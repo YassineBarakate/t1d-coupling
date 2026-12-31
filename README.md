@@ -115,7 +115,7 @@ sur toute colonne de `test.parquet` hors liste blanche.
 
 ## 5. Installation
 
-Python 3.13, sur processeur. Aucun calcul GPU n'est nécessaire.
+Python 3.13.
 
 ```powershell
 pip install -r requirements.txt
@@ -124,12 +124,40 @@ pip install -r requirements.txt
 Puis définissez les quatre variables d'environnement décrites dans
 [`CHEMINS.md`](CHEMINS.md) et ajoutez `noyau/` au `PYTHONPATH`.
 
+### Processeur ou GPU, selon l'étape
+
+Les étapes d'analyse numérique — **4A, 4B, 6D, 6E et 8** — tournent sur
+**processeur seul** et ne chargent aucun réseau.
+
+Les six étapes qui entraînent des réseaux — **3B, 3C, 5, 6C, 7 et 7B** —
+**exigent CUDA et s'arrêtent sans**. Le module d'entraînement ouvre sur
+`assert torch.cuda.is_available(), 'CUDA absent : arret'`, fixe l'appareil par
+`DEV = v5.select_device('cuda')`, puis réserve une fraction de la mémoire du
+GPU. Il n'existe aucun repli sur processeur dans ce dépôt.
+
+### Machine de référence
+
+Tous les temps publiés ici ont été mesurés sur :
+
+| | |
+|---|---|
+| processeur | Intel Core Ultra 7 155H — 16 coeurs physiques, 22 logiques |
+| mémoire vive | 16 Go |
+| GPU | NVIDIA GeForce RTX 4060 Laptop |
+| torch | 2.11.0+cu128, CUDA 12.8 |
+
+Une **campagne de douze réseaux** au régime retenu — contexte 24 h, largeur 64,
+25 époques — y prend **8,3 à 8,8 heures**, soit 2 530 à 2 620 secondes par
+réseau. L'étude entière représente **125 réseaux entraînés et 64,8 heures** de
+calcul, somme des durées enregistrées dans les `fini.json`.
+
 ## 6. Reproduire
 
 Les étapes se suivent : chacune consomme les sorties de la précédente.
 
 Les durées sont celles **mesurées** sur la machine d'origine, et relevées dans les
-fichiers cités. Processeur seulement.
+fichiers cités, sur la machine de référence de la section 5 : les six étapes
+d'entraînement sur son GPU, les autres sur son processeur.
 
 | étape | ce qu'elle fait | durée mesurée | relevée dans |
 |---|---|---|---|
@@ -158,7 +186,7 @@ d'abord : il échoue vite si l'environnement est mal configuré.
 
 **Les poids des réseaux ne sont pas publiés** et ne se reproduisent pas à
 l'identique sur une autre machine : `torch` ne garantit pas le déterminisme entre
-versions de bibliothèque et architectures de processeur. Les graines sont fixées
+versions de bibliothèque, versions de CUDA et architectures de GPU. Les graines sont fixées
 et publiées, les MARD doivent se retrouver à l'écart-type entre graines près —
 de 0,06 à 0,19 point selon l'horizon — mais pas à la décimale.
 
