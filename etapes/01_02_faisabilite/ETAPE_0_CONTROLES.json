@@ -1,0 +1,216 @@
+{
+  "effectifs": {
+    "train": 40461,
+    "select": 8067,
+    "cal": 0,
+    "test": 13489
+  },
+  "effectifs_attendus": {
+    "train": 40461,
+    "select": 8067,
+    "test": 13489
+  },
+  "effectifs_ok": true,
+  "par_patient": {
+    "PAT1": {
+      "select": 2262,
+      "test": 3836,
+      "train": 11431
+    },
+    "PAT2": {
+      "select": 864,
+      "test": 1562,
+      "train": 4739
+    },
+    "PAT3": {
+      "select": 2545,
+      "test": 4053,
+      "train": 12977
+    },
+    "PAT4": {
+      "select": 2396,
+      "test": 4038,
+      "train": 11314
+    }
+  },
+  "plis": {
+    "P1": [
+      24179,
+      7996
+    ],
+    "P2": [
+      32271,
+      8094
+    ]
+  },
+  "plis_attendus": {
+    "P1": [
+      24179,
+      7996
+    ],
+    "P2": [
+      32271,
+      8094
+    ]
+  },
+  "plis_ok": true,
+  "alignement": {
+    "PAT1": {
+      "train_identique_t": true,
+      "train_identique_cible": true,
+      "ancre_egale_cgm_a_t": true
+    },
+    "PAT2": {
+      "train_identique_t": true,
+      "train_identique_cible": true,
+      "ancre_egale_cgm_a_t": true
+    },
+    "PAT3": {
+      "train_identique_t": true,
+      "train_identique_cible": true,
+      "ancre_egale_cgm_a_t": true
+    },
+    "PAT4": {
+      "train_identique_t": true,
+      "train_identique_cible": true,
+      "ancre_egale_cgm_a_t": true
+    }
+  },
+  "horizons": [
+    5,
+    10,
+    15,
+    30,
+    60,
+    90,
+    120
+  ],
+  "persistance_test": [
+    2.774521960888238,
+    5.174897751105522,
+    7.365427190612282,
+    12.943015461806771,
+    21.189670882398605,
+    26.270381126292477,
+    30.108248095387385
+  ],
+  "attendu": [
+    2.7745,
+    5.1749,
+    7.3654,
+    12.943,
+    21.1897,
+    26.2704,
+    30.1082
+  ],
+  "ecart": [
+    2.1960888237693155e-05,
+    -2.248894477752117e-06,
+    2.7190612281735582e-05,
+    1.5461806771810416e-05,
+    -2.9117601393124914e-05,
+    -1.8873707521294136e-05,
+    4.8095387384705646e-05
+  ],
+  "ecart_max": 4.8095387384705646e-05,
+  "persistance_ok": true,
+  "n_cibles_test_par_horizon": [
+    13479,
+    13470,
+    13461,
+    13435,
+    13393,
+    13363,
+    13333
+  ],
+  "empreintes": {
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\evaluation\\PAT1_clinical.npz": {
+      "sha256": "0bd8c39acbb8e93fcb89775da2f5283bef58f4e524fc22eb54315c2b141eda2f",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\evaluation\\PAT1_support.npz": {
+      "sha256": "cab692624f9602a2acb118ef690a4024f69f25cd9d6ca7d9c23ab46b5f2a4bbc",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\evaluation\\PAT2_clinical.npz": {
+      "sha256": "961b281568cfbf0015f218b3b63def93639498c9819f80b401410ecc85763fc0",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\evaluation\\PAT2_support.npz": {
+      "sha256": "1fbf5458084b5539406be5d491bed318511071ae28ec7eb0db3ba679f64dc674",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\evaluation\\PAT3_clinical.npz": {
+      "sha256": "72ca81ca62352db342de6be2646bde90b15ea9dc6c8829832bbf61911e917025",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\evaluation\\PAT3_support.npz": {
+      "sha256": "328e49e8144cfa2259753dd9aa542e52cb6f9e47053099ece4ff91d9436de77d",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\evaluation\\PAT4_clinical.npz": {
+      "sha256": "36403ed946ce899b056722d1a2e593c67a4e196c1a69aec3018e4a109cfc5afc",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\evaluation\\PAT4_support.npz": {
+      "sha256": "6324b838f9cd339994a13690467ed859975d9c79d0e48d8a9a374ff339e7cd05",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\train\\PAT1_clinical.npz": {
+      "sha256": "6e1551d2d7cf960d0c19fadaa2d15ab3376795d35cc965080239ff846de9a331",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\train\\PAT1_support.npz": {
+      "sha256": "4e17e44d979047d7b6aa839c3bdf45d9367432d5080c3477340a8c40e8fab1cd",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\train\\PAT2_clinical.npz": {
+      "sha256": "7dd439eec89831c030ed1cfc9b0016a5f1e7d19bfef2f5e4c15ea3ce39a287d2",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\train\\PAT2_support.npz": {
+      "sha256": "fbd9f7da88c6c10ea90d6fe435c593be202d6ddcff81714f693697b5625c9406",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\train\\PAT3_clinical.npz": {
+      "sha256": "cf3a1e9b15ae303d6defe0dbf89a2c57c3a909857e7a9b47f5a21c1068c56dc9",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\train\\PAT3_support.npz": {
+      "sha256": "7d436b595e7965b75544d74ffb5db65791c59d6ed2b81f0c9fe180c24460ea69",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\train\\PAT4_clinical.npz": {
+      "sha256": "23e83ea7e8e5eb953b0803af2cc94ad186b23085a72b90db4c83ae64dc3331aa",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\inputs\\train\\PAT4_support.npz": {
+      "sha256": "7c26547c07218d4a315ab65bfca31e4218315047a9c4d137745433ddd3fd7b66",
+      "inventaire": "identique"
+    },
+    "T1D_V5_ADVANCED_COMPACT_EXTENDED\\design.py": {
+      "sha256": "d9547d105d07287c9e5afef394e202d8effbef54ae7ecadf64ff70d63fe83a42",
+      "inventaire": "identique"
+    },
+    "T1D_P6_LOSS_PINN\\pilot.py": {
+      "sha256": "6767288b6567c9de6980cdfae625056c35221eadd12bf8e76162b17b547cb66f",
+      "inventaire": "identique"
+    },
+    "T1D_P6_LOSS_PINN\\RAPPORT_P6.md": {
+      "sha256": "57046730b1a3a521badc58e1fc606dd6a3b4986bfc4a6d21a8b3ee3f840c1d31",
+      "inventaire": "identique"
+    },
+    "T1D_P5_IDENTIFIABILITE_DYNAMIQUE\\p5.py": {
+      "sha256": "18a27619eb91ea10dd6c222295b6f1553f24cf5023c8ac790487381e38c3f259",
+      "inventaire": "identique"
+    },
+    "T1D_P5_IDENTIFIABILITE_DYNAMIQUE\\PARAMETER_ESTIMATES.csv": {
+      "sha256": "9270cf46ec3b35a7170cb57a7d3a524291a166ac078bf5d142cb3ce86ad950fc",
+      "inventaire": "identique"
+    },
+    "T1D_P5_IDENTIFIABILITE_DYNAMIQUE\\SELECTION_INTERNAL.csv": {
+      "sha256": "26d8be7e2c20fa239c774a44302307dfd5a7acefd209334ff3ec0565e1ef2dfd",
+      "inventaire": "identique"
+    }
+  }
+}

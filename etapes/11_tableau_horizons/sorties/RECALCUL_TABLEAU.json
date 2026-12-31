@@ -1,0 +1,10 @@
+{
+ "quand": "2026-12-27T00:53:34",
+ "controles": 3332,
+ "hors_tolerance": 0,
+ "pire_marge": 0.999998,
+ "nombres_relus_dans_le_markdown": 752,
+ "regle": "(a) et (b) : chemin de code distinct, tolerance 1e-12. (c) : tolerance a la decimale d ecriture du markdown, 3 decimales au tableau 1 et 2 au tableau 2.",
+ "verdict": "ACCORD",
+ "divergences": []
+}

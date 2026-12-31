@@ -1,0 +1,46 @@
+{
+ "regle": "le verrou n est jamais reecrit ; chaque correction est consignee ici avec les deux empreintes",
+ "corrections": [
+  {
+   "date": "2026-12-24T14:40:19",
+   "fichier": "c_calibrer_ordre.py",
+   "verrou": "PROTOCOLE_6_PHASE1",
+   "sha256_fige_par_le_verrou": "841a480d124cae258d4b8834043853ab1482b757f95cef4cddc0009e71c9f4ac",
+   "sha256_apres_correction": "59f85ecb12a4832b5a58c192aa6658f4228a09d1a1810f2ca1558fd624e6f072",
+   "nature": "Budget d evaluations porte de 55 a 300. 3C fixait 55, non contraignant pour son probleme (mediane 9). Avec le terme d ordre, la mediane monte a 43 et 15 sujets sur 77 de DEV atteignaient la limite ; le filtre d acceptation de 3C (status > 0) les rejetait, et ils basculaient sur les valeurs de population, qui sont inertes - ce qui aurait biaise le verdict vers le NO-GO par un defaut de budget et non par un fait. Le filtre d acceptation, la perte, les bornes et les departs sont inchanges. Le run DEV a 55 est conserve dans sorties pour comparaison.",
+   "calibrations_deja_ecrites": [
+    "r100\\DEV_CAL\\theta_ORDRE.npy"
+   ]
+  },
+  {
+   "date": "2026-12-24T17:42:38",
+   "fichier": "e_verdict.py",
+   "verrou": "PROTOCOLE_6_PHASE1",
+   "sha256_fige_par_le_verrou": "f132ce7c6b7e1c93afa9107c35fa77384e71e8efafeb822c547ad99f61f4e880",
+   "sha256_apres_correction": "358f9fc3cb86c900cdf35b2b8e5e5ea075959b369aba8c10d426d61e5f377034",
+   "nature": "ajout, avant tout usage du script : part d ordre respecte a plusieurs tolerances (le critere strict de b_mesures exige un defaut exactement nul, ce qui compte comme non respecte un ordre respecte a 3e-4 mmol/L pres), defaut d ordre maximal, bornes par poids de sensibilite, et liste des poids manquants. Aucune modification des deux seuils ni du calcul du verdict.",
+   "calibrations_deja_ecrites": [
+    "r100\\DEV_CAL\\theta_ORDRE.npy",
+    "r100\\TRAIN_CAL\\theta_ORDRE.npy",
+    "r100\\VALIDATION_CAL\\theta_ORDRE.npy",
+    "r100_nfev55\\DEV_CAL\\theta_ORDRE.npy"
+   ]
+  },
+  {
+   "date": "2026-12-24T19:51:32",
+   "fichier": "d_mesurer.py",
+   "verrou": "PROTOCOLE_6_PHASE1",
+   "sha256_fige_par_le_verrou": "9d01e57cdff202e93f95c679d8bf01cb486fca1043ff844c3084b01dc21d9073",
+   "sha256_apres_correction": "ea3617c83babca93f334be9aeee92445270af6a62ed96bc8749589a90ae9c546",
+   "nature": "ajout d un troisieme argument optionnel, la liste des partitions a mesurer (defaut : les trois, comportement inchange). Necessaire parce que les poids de sensibilite 1 et 10 ne sont calibres que sur TRAIN. Aucune mesure deja produite n est affectee.",
+   "calibrations_deja_ecrites": [
+    "r100\\DEV_CAL\\theta_ORDRE.npy",
+    "r100\\TRAIN_CAL\\theta_ORDRE.npy",
+    "r100\\VALIDATION_CAL\\theta_ORDRE.npy",
+    "r100_nfev55\\DEV_CAL\\theta_ORDRE.npy",
+    "r10\\TRAIN_CAL\\theta_ORDRE.npy",
+    "r1\\TRAIN_CAL\\theta_ORDRE.npy"
+   ]
+  }
+ ]
+}

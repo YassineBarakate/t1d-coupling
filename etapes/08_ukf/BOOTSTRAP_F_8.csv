@@ -1,0 +1,13 @@
+variante,grandeur,valeur
+UKF_contraint,f_point,0.067355931
+UKF_contraint,IC95_bas,-0.134645807
+UKF_contraint,IC95_haut,0.190247975
+UKF_contraint,diff_point,0.111421806
+UKF_contraint,diff_IC95_bas,-0.218960357
+UKF_contraint,diff_IC95_haut,0.326709581
+UKF_libre,f_point,0.027089811
+UKF_libre,IC95_bas,-0.105444142
+UKF_libre,IC95_haut,0.131939591
+UKF_libre,diff_point,0.044812618
+UKF_libre,diff_IC95_bas,-0.165301277
+UKF_libre,diff_IC95_haut,0.221905188

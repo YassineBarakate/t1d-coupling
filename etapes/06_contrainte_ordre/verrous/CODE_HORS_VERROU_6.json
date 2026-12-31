@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-24T17:53:37",
+ "objet": "scripts crees APRES le verrou PROTOCOLE_6_PHASE1, donc absents de sa liste de code",
+ "regle": "aucun n intervient dans le calcul du verdict GO / NO-GO",
+ "fichiers": {
+  "f_recalcul.py": {
+   "sha256": "c57e43f4a9b81280be3682f73d894bdf5a6ec5715840299b9c81439dbb09ce96",
+   "role": "recalcul independant des chiffres cles : rhs reecrit, RK45, grille et tolerances differentes"
+  },
+  "g_diagnostic.py": {
+   "sha256": "733000fc331246c03681fa6a21556165c8464b9a21dd78bcf6aa28c692d79a89",
+   "role": "diagnostic du mecanisme du NO-GO par substitution de SG, sans reoptimisation ; hors verrou"
+  }
+ }
+}

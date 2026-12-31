@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-22T22:53:12",
+ "tests": {
+  "causalite : futur et ligne insuline t modifies": {
+   "resultat": "PASS",
+   "ecart_max": 0,
+   "origines": 18
+  },
+  "la ligne t-5 est bien utilisee": {
+   "resultat": "PASS"
+  },
+  "unites : cascade 5 min = cascade 1 min du projet (U/min, U, g)": {
+   "resultat": "PASS",
+   "ecart_max": 2.8421709430404007e-13
+  },
+  "unites : 180,156 mg/dL = 10 mmol/L": {
+   "resultat": "PASS"
+  },
+  "solveur de reference : prior plasma et capteur (mmol/L)": {
+   "resultat": "PASS",
+   "plasma_max": 0.00022824671289622955,
+   "capteur_max": 0.002486314658052713,
+   "cas": 16
+  },
+  "parametres a 5 % pres": {
+   "resultat": "PASS",
+   "D2": 17032,
+   "Pcal": 17040,
+   "Pcal0": 17040,
+   "M": 17040
+  },
+  "initialisation : encodeur identique, Pcal=Pcal0=M": {
+   "resultat": "PASS"
+  },
+  "positivite, poids x20 et entrees x5": {
+   "resultat": "PASS"
+  },
+  "ancrage : plasma a t et capteur parti de la mesure": {
+   "resultat": "PASS",
+   "plasma": 0.0,
+   "capteur_vs_solveur": 1.1901590823981678e-13
+  },
+  "gradients : autodiff = differences finies, aucun nul": {
+   "resultat": "PASS",
+   "ecart_relatif_max": 8.6562997852325e-09
+  },
+  "reprise : identique au bit pres": {
+   "resultat": "PASS"
+  },
+  "patients : TRAIN, DEV, VALIDATION disjoints ; DEV et VALIDATION absents de TEST": {
+   "resultat": "PASS"
+  },
+  "patients communs : derniere cible 24 h avant la fin": {
+   "resultat": "PASS",
+   "marge_pas": 506
+  },
+  "scelles : VALIDATION, etudes reservees, TEST": {
+   "resultat": "PASS"
+  },
+  "calibration causale : origines d ajustement dans la fenetre des 14 jours valides": {
+   "resultat": "PASS"
+  },
+  "origines de modele strictement apres la fenetre (fenetre d entree de 60 min comprise)": {
+   "resultat": "PASS",
+   "marge_jours": 1
+  },
+  "bras M sans terme repas : egal a la limite kappa_M -> 0 et au solveur": {
+   "resultat": "PASS",
+   "quadrature_max": 1.0220180257647371e-10,
+   "solveur_max": 6.7483796328815515e-12
+  },
+  "prior par patient : permuter les theta change le prior": {
+   "resultat": "PASS",
+   "ecart_max": 5.059953509587497,
+   "thetas_distincts": 16
+  }
+ }
+}

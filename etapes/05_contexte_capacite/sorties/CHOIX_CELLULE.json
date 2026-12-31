@@ -1,0 +1,143 @@
+{
+ "regle_1e": "la cellule la moins couteuse parmi celles a 0.3 point du meilleur MARD 60/90/120 sur DEV complet",
+ "la_regle_ne_departage_pas": {
+  "paires_non_separables": 23,
+  "paires_comparees": 28,
+  "plancher_de_bruit_max": 0.56999,
+  "consequence": "le critere de performance ne separe presque rien : le choix ne repose pas sur une superiorite demontree, mais sur la meilleure moyenne, la stabilite entre graines et le fait d avoir trois graines confirmees"
+ },
+ "lecture_A_moyenne_par_cellule": {
+  "meilleur_MARD": 20.35361,
+  "seuil": 20.65361,
+  "admissibles": [
+   {
+    "nt": 48,
+    "w": 24,
+    "MARD": 20.59272,
+    "s_epoque": 63.9,
+    "graines": 2
+   },
+   {
+    "nt": 288,
+    "w": 24,
+    "MARD": 20.63304,
+    "s_epoque": 64.1,
+    "graines": 2
+   },
+   {
+    "nt": 2016,
+    "w": 24,
+    "MARD": 20.40948,
+    "s_epoque": 67.3,
+    "graines": 3
+   },
+   {
+    "nt": 288,
+    "w": 64,
+    "MARD": 20.35361,
+    "s_epoque": 100.0,
+    "graines": 3
+   },
+   {
+    "nt": 2016,
+    "w": 64,
+    "MARD": 20.37622,
+    "s_epoque": 103.1,
+    "graines": 3
+   }
+  ],
+  "designerait": {
+   "nt": 48,
+   "w": 24,
+   "s_epoque": 63.9
+  }
+ },
+ "lecture_B_meilleur_MARD_toutes_graines": {
+  "meilleur_MARD": 20.15698,
+  "seuil": 20.45698,
+  "admissibles": [
+   {
+    "nt": 2016,
+    "w": 24,
+    "MARD": 20.40948,
+    "s_epoque": 67.3,
+    "graines": 3
+   },
+   {
+    "nt": 288,
+    "w": 64,
+    "MARD": 20.35361,
+    "s_epoque": 100.0,
+    "graines": 3
+   },
+   {
+    "nt": 2016,
+    "w": 64,
+    "MARD": 20.37622,
+    "s_epoque": 103.1,
+    "graines": 3
+   }
+  ],
+  "designerait": {
+   "nt": 2016,
+   "w": 24,
+   "s_epoque": 67.3
+  }
+ },
+ "cellules_confirmees": [
+  {
+   "nt": 2016,
+   "w": 64,
+   "graines": 3,
+   "MARD_moyen": 20.37622,
+   "MARD_min": 20.36627,
+   "MARD_max": 20.38489,
+   "etendue_graines": 0.01861,
+   "s_epoque": 103.1
+  },
+  {
+   "nt": 288,
+   "w": 64,
+   "graines": 3,
+   "MARD_moyen": 20.35361,
+   "MARD_min": 20.22836,
+   "MARD_max": 20.42589,
+   "etendue_graines": 0.19753,
+   "s_epoque": 100.0
+  },
+  {
+   "nt": 2016,
+   "w": 24,
+   "graines": 3,
+   "MARD_moyen": 20.40948,
+   "MARD_min": 20.15698,
+   "MARD_max": 20.72698,
+   "etendue_graines": 0.56999,
+   "s_epoque": 67.3
+  }
+ ],
+ "retenue": {
+  "nt": 288,
+  "w": 64,
+  "patch": 12,
+  "jetons": 24,
+  "lot": 2048,
+  "MARD": 20.35361,
+  "s_epoque": 100.0,
+  "etendue_graines": 0.19753,
+  "graines": 3,
+  "parametres_D": 110303,
+  "parametres_Pcal": 108696
+ },
+ "motif_de_la_retenue": "La regle 1.e ne departage pas : 23 paires sur 28 sont NON SEPARABLES, et ses deux lectures designent des cellules differentes (48/24 par la moyenne des cellules, 2016/24 par le meilleur MARD toutes graines ou en se limitant aux cellules confirmees). La cellule 288/64 est retenue sur trois motifs, declares comme tels et non comme une superiorite demontree : la meilleure moyenne (20,354), une etendue entre graines de 0,198 point contre 0,570 pour 2016/24, et trois graines confirmees. Decision de l utilisateur, apres lui avoir soumis les deux lectures.",
+ "regime_secondaire_documente": {
+  "nt": 2016,
+  "w": 24,
+  "motif": "reglage d une semaine de Karagoz, Breton et El Fathi (arXiv:2505.08821) : documente dans le rapport avec ses chiffres de criblage et son instabilite, non reentraine"
+ },
+ "meilleur_MARD": 20.35361,
+ "seuil": 20.65361,
+ "plancher_de_bruit_max": 0.56999,
+ "paires_non_separables": 23,
+ "paires_comparees": 28
+}

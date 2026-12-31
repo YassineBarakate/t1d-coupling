@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-28T14:41:02",
+ "etape": "8",
+ "objet": "UKF, l alternative classique a l estimation d etat : fermer l attaque selon laquelle le prior serait artificiellement faible parce que gp0 vient de quatre mesures CGM",
+ "heritage": {
+  "regime": "etape 5 : contexte 288 pas, largeur 64, lot 2048 — pour D seulement ; l UKF n a pas de reseau",
+  "decoupage": "DECOUPAGE_3B_LOCK : TRAIN 696 sujets (691 avec origine), DEV 77, VALIDATION 137",
+  "theta": "theta_PCAL.npy de 3C, le MEME fichier que Phi, D, Pcal, Pcal0 et Pin",
+  "EDO": "official_rhs de v3_core, par la quadrature exacte de v5 ; un pas du filtre reproduit un pas de Phi a 8,882e-15",
+  "capteur": "v5.sensor_matrix(tauC), relu et non reinvente"
+ },
+ "reglage_sha256": "e450ea181eb3b57ff0d542b86240e607e13f1b0de0f0ca746d370d528987fde9",
+ "contrastes_sha256": "97ac6838b4663a6eb22abf3f9042322276a32584a1181752b4fbda52ba4b958d",
+ "code_sha256": {
+  "commun8.py": "fbe2c419e9e766081a19a93a63e0b6849fe921fc11a1d2156453df02dcda3c80",
+  "ukf8.py": "8abb35bad38f0d250243ab5a4b6421311e8aa7ed89dc0a102b014c7d7eb66be0",
+  "serie8.py": "128e5f673a2d9a65dd736efdf2b212a753d5e35c111e01f9a497c4981439f0ac",
+  "a_controle8.py": "ccd49dd45b8a07ae4e7ea6386e263ef5e856ae5c280b30acd8546f203bdeb166",
+  "b_verifier8.py": "2d82c054efb38f9373c31a17bde0f7a86308cb76089353d9cb766501cd4329cb",
+  "c_sanite8.py": "47a3b80288de26de89dc09dfb04ea16f08d3ec4363766415fb8e68c0c8de05a0",
+  "d_verrous8.py": "b21e84692e6c26ff3cb4ac78a601dbd98691e3126801e4a09011b5bdd3a882c6"
+ },
+ "ecarts_au_mandat": [
+  {
+   "piece": "§4, le cout",
+   "constat": "le mandat annonce « des milliards d evaluations de l EDO » et envisage un sous-echantillon d origines. Il n y a AUCUNE evaluation d EDO : la dynamique de Phi est analytique. DEV complet coute 0,92 h a W = 288.",
+   "decision": "prémisse reconnue fausse par le mandant le 2026-12-28 ; son §4(b) tombe. Aucun sous-echantillon sur DEV. A consigner au rapport."
+  },
+  {
+   "piece": "§Objet, l etendue de l attaque",
+   "constat": "le mandat ecrit que « le prior initialise l etat glycemique par extrapolation des quatre dernieres mesures ». En realite SEUL gp0 vient de quatre points ; les six etats de cascade viennent de cascade5 sur tout l historique declare, et Gs est la mesure elle-meme.",
+   "decision": "correction acceptee par le mandant : l attaque porte sur UN etat sur HUIT. A ecrire ainsi dans le rapport."
+  },
+  {
+   "piece": "§3, R",
+   "constat": "le mandat propose d estimer R puis de l adopter ; l assistant a mesure deux estimateurs separes par un facteur 8",
+   "decision": "CHANGEMENT du mandant : R devient un AXE de la grille, 50 points au lieu de 25, pour pouvoir ecrire « R et Q ont ete regles ensemble sur TRAIN »"
+  },
+  {
+   "piece": "§4(a), la fenetre",
+   "constat": "l assistant proposait 144 pas",
+   "decision": "CHANGEMENT du mandant : 288 pour l evaluation de DEV, 144 pour la grille, plus un controle de classement a 288"
+  },
+  {
+   "piece": "defauts de l assistant, consignes",
+   "constat": "(a) « + Qd » ajoutait le bruit de processus a chaque LIGNE de P au lieu de sa diagonale : la trace passait de 19,5 a 2,6e6 en 288 pas et le filtre divergeait. (b) alpha = 1e-3 donnait wm[0] = -1e6 et rendait P indefinie.",
+   "decision": "les deux corriges avant tout balayage, et consignes dans les docstrings de ukf8.py comme dans le rapport"
+  }
+ ],
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ],
+ "validation": "FERMEE sans condition. garde_validation_8 refuse toute lecture, et aucun verrou de cette etape ne l ouvre.",
+ "aucun_paquet_installe": "l UKF est ecrit ici, en numpy ; ni filterpy ni rien d autre"
+}

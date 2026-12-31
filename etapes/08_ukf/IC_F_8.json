@@ -1,0 +1,207 @@
+{
+ "quand": "2026-12-28T23:10:43",
+ "partition": "DEV",
+ "sujets": 77,
+ "tirages": 5000,
+ "graine_du_bootstrap": 20261225,
+ "unite_de_reechantillonnage": "le sujet de DEV, tire avec remise",
+ "protocole": "identique aux contrastes verrouilles de l etape 8 : meme graine, meme nombre de tirages, meme matrice d indices, pour que les intervalles soient comparables",
+ "MARD_point": {
+  "Phi": 21.983971478,
+  "D": 20.329747368,
+  "UKF_contraint": 21.872549673,
+  "UKF_libre": 21.93915886
+ },
+ "denominateur": {
+  "point": 1.654224111,
+  "IC95": [
+   1.351027145,
+   1.944691055
+  ],
+  "minimum_sur_les_tirages": 1.013469594,
+  "tirages_non_positifs": 0,
+  "piege": "celui de l etape 7B : un rapport dont le denominateur peut s annuler n a pas d intervalle de percentiles interpretable. Le compte est rapporte, jamais ecarte en silence."
+ },
+ "variantes": {
+  "UKF_contraint": {
+   "variante": "contrainte active",
+   "f_point": 0.067356,
+   "f_point_pct": 6.736,
+   "IC95": [
+    -0.134646,
+    0.190248
+   ],
+   "IC95_pct": [
+    -13.465,
+    19.025
+   ],
+   "tirages_exploitables": 5000,
+   "tirages_denominateur_non_positif": 0,
+   "enjambe_zero": true,
+   "distance_borne_haute_au_seuil_C": 0.709752,
+   "difference_Phi_moins_UKF": {
+    "point": 0.111421806,
+    "IC95": [
+     -0.218960357,
+     0.326709581
+    ],
+    "enjambe_zero": true,
+    "unite": "point de MARD sur 60-90-120, grandeur bien definie quoi qu il arrive au denominateur"
+   },
+   "controle_a_reponse_connue": {
+    "applicable": true,
+    "pourquoi": "la reponse connue porte sur la variante principale, celle du contraste verrouille",
+    "denominateur_fixe": 1.654253,
+    "f_transpose": [
+     -0.132362,
+     0.197497
+    ],
+    "attendu_par_le_mandant": [
+     -0.133,
+     0.197
+    ],
+    "ecart_bornes": [
+     0.000638,
+     0.000497
+    ],
+    "tolerance": 0.02,
+    "accord": true,
+    "ecart_au_bootstrap_complet": [
+     0.002284,
+     0.007249
+    ],
+    "quoi_de_ce_dernier": "ce que la variabilite du denominateur ajoute : le bootstrap complet le laisse varier, le controle le tient fixe"
+   },
+   "sensibilite_aux_graines": {
+    "f_par_graine": {
+     "101": 0.063131,
+     "149": 0.070637,
+     "263": 0.063466,
+     "397": 0.071512,
+     "541": 0.062602,
+     "647": 0.059256,
+     "659": 0.06521,
+     "673": 0.072302,
+     "727": 0.066891,
+     "787": 0.067893,
+     "829": 0.084908,
+     "983": 0.066896
+    },
+    "etendue": 0.025652,
+    "attendu_par_le_mandant": 0.006,
+    "MARD_long_de_D_par_graine": {
+     "101": 20.219036016,
+     "149": 20.406575148,
+     "263": 20.228356331,
+     "397": 20.425888909,
+     "541": 20.204119409,
+     "647": 20.10361022,
+     "659": 20.275301794,
+     "673": 20.442910147,
+     "727": 20.318246007,
+     "787": 20.342827668,
+     "829": 20.671714089,
+     "983": 20.318382675
+    },
+    "MARD_long_de_D_etendue": 0.568103869,
+    "MARD_long_de_D_ecart_type": 0.147014887,
+    "transposition": "f = numerateur / (MARD_Phi - MARD_D) : une etendue de 0.5681 point sur MARD_D deplace le denominateur d autant, et f de 0.025652. Avec l ecart-type (0.1470) au lieu de l etendue, on retrouve environ 0.0060, soit l ordre de grandeur que le mandant attendait : l ecart vient de ce que l etendue de douze tirages vaut environ 3,5 ecarts-types.",
+    "quoi": "le numerateur ne depend d aucune graine (Phi et l UKF sont deterministes) ; seul le denominateur en depend, par D"
+   },
+   "lecture": "B"
+  },
+  "UKF_libre": {
+   "variante": "sans contrainte",
+   "f_point": 0.02709,
+   "f_point_pct": 2.709,
+   "IC95": [
+    -0.105444,
+    0.13194
+   ],
+   "IC95_pct": [
+    -10.544,
+    13.194
+   ],
+   "tirages_exploitables": 5000,
+   "tirages_denominateur_non_positif": 0,
+   "enjambe_zero": true,
+   "distance_borne_haute_au_seuil_C": 0.76806,
+   "difference_Phi_moins_UKF": {
+    "point": 0.044812618,
+    "IC95": [
+     -0.165301277,
+     0.221905188
+    ],
+    "enjambe_zero": true,
+    "unite": "point de MARD sur 60-90-120, grandeur bien definie quoi qu il arrive au denominateur"
+   },
+   "controle_a_reponse_connue": {
+    "applicable": false,
+    "pourquoi": "la reponse connue du mandant a ete annoncee pour le contraste verrouille, qui porte sur la variante PRINCIPALE ; la variante libre a un autre numerateur, donc son IC n a aucune raison de la retrouver",
+    "denominateur_fixe": 1.654253,
+    "f_transpose": [
+     -0.099925,
+     0.134142
+    ],
+    "attendu_par_le_mandant": [
+     -0.133,
+     0.197
+    ],
+    "ecart_bornes": [
+     0.033075,
+     -0.062858
+    ],
+    "tolerance": 0.02,
+    "accord": null,
+    "ecart_au_bootstrap_complet": [
+     0.005519,
+     0.002203
+    ],
+    "quoi_de_ce_dernier": "ce que la variabilite du denominateur ajoute : le bootstrap complet le laisse varier, le controle le tient fixe"
+   },
+   "sensibilite_aux_graines": {
+    "f_par_graine": {
+     "101": 0.025391,
+     "149": 0.028409,
+     "263": 0.025525,
+     "397": 0.028761,
+     "541": 0.025178,
+     "647": 0.023832,
+     "659": 0.026227,
+     "673": 0.029079,
+     "727": 0.026903,
+     "787": 0.027306,
+     "829": 0.034149,
+     "983": 0.026905
+    },
+    "etendue": 0.010317,
+    "attendu_par_le_mandant": 0.006,
+    "MARD_long_de_D_par_graine": {
+     "101": 20.219036016,
+     "149": 20.406575148,
+     "263": 20.228356331,
+     "397": 20.425888909,
+     "541": 20.204119409,
+     "647": 20.10361022,
+     "659": 20.275301794,
+     "673": 20.442910147,
+     "727": 20.318246007,
+     "787": 20.342827668,
+     "829": 20.671714089,
+     "983": 20.318382675
+    },
+    "MARD_long_de_D_etendue": 0.568103869,
+    "MARD_long_de_D_ecart_type": 0.147014887,
+    "transposition": "f = numerateur / (MARD_Phi - MARD_D) : une etendue de 0.5681 point sur MARD_D deplace le denominateur d autant, et f de 0.010317. Avec l ecart-type (0.1470) au lieu de l etendue, on retrouve environ 0.0024, soit l ordre de grandeur que le mandant attendait : l ecart vient de ce que l etendue de douze tirages vaut environ 3,5 ecarts-types.",
+    "quoi": "le numerateur ne depend d aucune graine (Phi et l UKF sont deterministes) ; seul le denominateur en depend, par D"
+   },
+   "lecture": "B"
+  }
+ },
+ "intervalle_du_choix_d_implementation": {
+  "bas": 0.02709,
+  "haut": 0.067356,
+  "quoi": "ce que le rapport de l etape 8 appelait « intervalle » : il ne mesure que le choix contrainte / pas de contrainte, et non l incertitude d echantillonnage"
+ },
+ "conclusion": "l IC95 de f enjambe zero, donc la frontiere entre les lectures A et B n est pas tranchee par les donnees ; les deux lectures disent la meme chose — le filtre ne remplace pas le reseau — et c est la distance de la borne haute au seuil 0,90 de la lecture C qui porte la conclusion"
+}

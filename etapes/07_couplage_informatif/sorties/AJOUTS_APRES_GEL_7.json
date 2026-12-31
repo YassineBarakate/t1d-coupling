@@ -1,0 +1,95 @@
+{
+ "quand": "2026-12-26T23:54:40",
+ "verrou_sha256": "fd3b34d9a3966e10aba55924b5e3c97b657bcb8fbf48c11efddb9d6e4d41f8cf",
+ "regle": "VERROU_7 fige l etat SUR DEV ; VALIDATION s ajoute ensuite dans les memes tableaux",
+ "fichiers_qui_grandissent": {
+  "PLACEBO_APPARIE_7.csv": {
+   "lignes_DEV_au_gel": 12672,
+   "lignes_DEV_apres": 12672,
+   "lignes_totales_apres": 25344,
+   "partitions_apres": [
+    "DEV",
+    "VALIDATION"
+   ],
+   "sha256_au_gel": "692611730a1b8b64ed0f87ae77c5662fb653d8b0eee0ea68d10de33f7b95d718",
+   "sha256_apres": "a26586005a952e198aeac2c73e479020ea6e4fbf894338fd56df245997a7f96d",
+   "DEV_inchange": true,
+   "colonnes_qui_different": {}
+  },
+  "CONTRASTES_7.csv": {
+   "lignes_DEV_au_gel": 48,
+   "lignes_DEV_apres": 48,
+   "lignes_totales_apres": 96,
+   "partitions_apres": [
+    "DEV",
+    "VALIDATION"
+   ],
+   "sha256_au_gel": "707eb64a16b49a446907b786c532ec7fcf738ac87937d0bf77dbc1f5a18cf1c4",
+   "sha256_apres": "e797f757c2b14cda7267e9e3f96e8a2022237d376b8ad607fc373977d9597ebf",
+   "DEV_inchange": true,
+   "colonnes_qui_different": {}
+  },
+  "PROFIL_HORIZON_7.csv": {
+   "lignes_DEV_au_gel": 21,
+   "lignes_DEV_apres": 21,
+   "lignes_totales_apres": 42,
+   "partitions_apres": [
+    "DEV",
+    "VALIDATION"
+   ],
+   "sha256_au_gel": "ae607a76938c492767bf17e620922ac0d119cc8c848be26a2f19a658d21cddf8",
+   "sha256_apres": "13396b1f7c4b886bcb180bd940169a20bcf8d5f32c5f9fa7e6be1f55a2f11883",
+   "DEV_inchange": true,
+   "colonnes_qui_different": {}
+  },
+  "sorties/PLANCHER_7.json": {
+   "compare_a": "JUGEMENT_DEV_7.json, fige dans VERROU_7",
+   "entrees_DEV_verifiees": 24,
+   "DEV_inchange": true,
+   "colonnes_qui_different": {},
+   "partitions_apres": [
+    "DEV",
+    "VALIDATION"
+   ],
+   "sha256_au_gel": "d1b29bc46634b32dcb2d9a80a79080905d6f0063bc709deccf2b593b2ecdf32c",
+   "sha256_apres": "877fec2889adfc31e59ebf3f931ec271cbe20663c3bde80af29f903ee6ed60ca"
+  }
+ },
+ "lignes_DEV_toutes_inchangees": true,
+ "fichiers_nouveaux": {
+  "VALIDATION_7.csv": "581e80b1295d249ccf2d3e3d883455ed1c2784046a7d6edc348a2409e5f4741e",
+  "sorties/AJOUTS_APRES_GEL_7.json": "0b7c5e84c8daae82dd90bef3721640a78ff0926d3a1e763a880a72d756278b22",
+  "sorties/CONTRASTES_7_AU_GEL.csv": "707eb64a16b49a446907b786c532ec7fcf738ac87937d0bf77dbc1f5a18cf1c4",
+  "sorties/JUGEMENT_VALIDATION_7.json": "a67337a58d1efa893bab17c7513842bf2fc143bc0f31407fa382b2000ead7131",
+  "sorties/PLACEBO_APPARIE_7_AU_GEL.csv": "692611730a1b8b64ed0f87ae77c5662fb653d8b0eee0ea68d10de33f7b95d718",
+  "sorties/PROFIL_HORIZON_7_AU_GEL.csv": "ae607a76938c492767bf17e620922ac0d119cc8c848be26a2f19a658d21cddf8",
+  "sorties/VALIDATION_COMPLET_7.csv": "829a446cd4cf59bfd1db6931d9f100ae2b2b36d1f9a5a56d33e98fceb0650381",
+  "verrous/VERROU_7.json": "fd3b34d9a3966e10aba55924b5e3c97b657bcb8fbf48c11efddb9d6e4d41f8cf",
+  "verrous/VERROU_7.sha256": "22caa5ff1074d66dd07faa9029256d210e3ded59b3ad76a9372dd58e8775330d",
+  "donnees_privees/VALIDATION/mard_sujets_D.npz": "158203e42e8c465ed6a6fc9ec84557705679f5ab4afcfaba6d0ec16c3930a246",
+  "donnees_privees/VALIDATION/mard_sujets_Pcal.npz": "58b4e58ac140edc17c14cb5f6ecd159c32724685dd58adb42abf8d5e946b63a4",
+  "donnees_privees/VALIDATION/mard_sujets_persistance.npz": "7bdaf21ca9fed59af56395b8f03a0b35af498baee296349b6f8b013511d7884c",
+  "donnees_privees/VALIDATION/mard_sujets_Pin.npz": "d69f2f3ba0a0af2f2135946974c3d83d57092570504b3d6cce8d2e67cb095463",
+  "donnees_privees/VALIDATION/metriques_sujets_7.npz": "e7fdc0308088f85a00bc94b6ac841e4670dfe3943b6be1d7109ab7d29a05c2b0"
+ },
+ "fichiers_changes": {
+  "CONTRASTES_7.csv": {
+   "au_gel": "707eb64a16b49a446907b786c532ec7fcf738ac87937d0bf77dbc1f5a18cf1c4",
+   "apres": "e797f757c2b14cda7267e9e3f96e8a2022237d376b8ad607fc373977d9597ebf"
+  },
+  "PLACEBO_APPARIE_7.csv": {
+   "au_gel": "692611730a1b8b64ed0f87ae77c5662fb653d8b0eee0ea68d10de33f7b95d718",
+   "apres": "a26586005a952e198aeac2c73e479020ea6e4fbf894338fd56df245997a7f96d"
+  },
+  "PROFIL_HORIZON_7.csv": {
+   "au_gel": "ae607a76938c492767bf17e620922ac0d119cc8c848be26a2f19a658d21cddf8",
+   "apres": "13396b1f7c4b886bcb180bd940169a20bcf8d5f32c5f9fa7e6be1f55a2f11883"
+  },
+  "sorties/PLANCHER_7.json": {
+   "au_gel": "d1b29bc46634b32dcb2d9a80a79080905d6f0063bc709deccf2b593b2ecdf32c",
+   "apres": "877fec2889adfc31e59ebf3f931ec271cbe20663c3bde80af29f903ee6ed60ca"
+  }
+ },
+ "fichiers_disparus": [],
+ "attendu": "les seuls fichiers changes doivent etre les trois tableaux qui recoivent VALIDATION, plus sorties\\PLANCHER_7.json qui recoit ses planchers ; tout autre changement est a expliquer"
+}

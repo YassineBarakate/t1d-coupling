@@ -1,0 +1,1475 @@
+{
+ "A_200": {
+  "tous": {
+   "ensemble": {
+    "n": 800,
+    "sujets": 200,
+    "couverture": 0.8125,
+    "et": 0.016121203927759304,
+    "iid": 0.59875,
+    "chi2_blocs": 0.7725,
+    "q95_ratio": 2.470498150695977,
+    "rate_estime_trop_bas": 0.105,
+    "rate_estime_trop_haut": 0.0825,
+    "biais_log_median": -9.370837439353196e-13
+   },
+   "kappa_I": {
+    "n": 200,
+    "sujets": 200,
+    "couverture": 0.765,
+    "et": 0.030056479497755473,
+    "iid": 0.56,
+    "chi2_blocs": 0.725,
+    "q95_ratio": 2.464424992232191,
+    "rate_estime_trop_bas": 0.02,
+    "rate_estime_trop_haut": 0.215,
+    "biais_log_median": 0.48730435576024134
+   },
+   "kappa_M": {
+    "n": 200,
+    "sujets": 200,
+    "couverture": 0.835,
+    "et": 0.02631229148928473,
+    "iid": 0.625,
+    "chi2_blocs": 0.8,
+    "q95_ratio": 2.2817501756659553,
+    "rate_estime_trop_bas": 0.105,
+    "rate_estime_trop_haut": 0.06,
+    "biais_log_median": -2.282063427117388e-13
+   },
+   "Gref": {
+    "n": 200,
+    "sujets": 200,
+    "couverture": 0.77,
+    "et": 0.029832025555495197,
+    "iid": 0.545,
+    "chi2_blocs": 0.73,
+    "q95_ratio": 2.7891408414930874,
+    "rate_estime_trop_bas": 0.2,
+    "rate_estime_trop_haut": 0.03,
+    "biais_log_median": -0.15400455867372015
+   },
+   "SG": {
+    "n": 200,
+    "sujets": 200,
+    "couverture": 0.88,
+    "et": 0.02303591253524935,
+    "iid": 0.665,
+    "chi2_blocs": 0.835,
+    "q95_ratio": 1.4487112976359904,
+    "rate_estime_trop_bas": 0.095,
+    "rate_estime_trop_haut": 0.025,
+    "biais_log_median": -0.03759544476895315
+   }
+  },
+  "verite_interieure": {
+   "ensemble": {
+    "n": 673,
+    "sujets": 200,
+    "couverture": 0.7964338781575037,
+    "et": 0.017645808844851858,
+    "iid": 0.5601783060921248,
+    "chi2_blocs": 0.7533432392273403,
+    "q95_ratio": 2.586947791602817,
+    "rate_estime_trop_bas": 0.12481426448736999,
+    "rate_estime_trop_haut": 0.0787518573551263,
+    "biais_log_median": -0.0956563971961115
+   },
+   "kappa_I": {
+    "n": 161,
+    "sujets": 161,
+    "couverture": 0.7577639751552795,
+    "et": 0.033870869961530777,
+    "iid": 0.546583850931677,
+    "chi2_blocs": 0.7204968944099379,
+    "q95_ratio": 2.4557866609282906,
+    "rate_estime_trop_bas": 0.024844720496894408,
+    "rate_estime_trop_haut": 0.21739130434782608,
+    "biais_log_median": 0.4073650539101772
+   },
+   "kappa_M": {
+    "n": 154,
+    "sujets": 154,
+    "couverture": 0.8181818181818182,
+    "et": 0.031181560935001604,
+    "iid": 0.577922077922078,
+    "chi2_blocs": 0.7792207792207793,
+    "q95_ratio": 2.248031936944462,
+    "rate_estime_trop_bas": 0.13636363636363635,
+    "rate_estime_trop_haut": 0.045454545454545456,
+    "biais_log_median": -0.3386714050896798
+   },
+   "Gref": {
+    "n": 200,
+    "sujets": 200,
+    "couverture": 0.77,
+    "et": 0.029832025555495197,
+    "iid": 0.545,
+    "chi2_blocs": 0.73,
+    "q95_ratio": 2.7891408414930874,
+    "rate_estime_trop_bas": 0.2,
+    "rate_estime_trop_haut": 0.03,
+    "biais_log_median": -0.15400455867372015
+   },
+   "SG": {
+    "n": 158,
+    "sujets": 158,
+    "couverture": 0.8481012658227848,
+    "et": 0.02864515040296974,
+    "iid": 0.5759493670886076,
+    "chi2_blocs": 0.7911392405063291,
+    "q95_ratio": 1.8364194967955336,
+    "rate_estime_trop_bas": 0.12025316455696203,
+    "rate_estime_trop_haut": 0.03164556962025317,
+    "biais_log_median": -0.19242062242357072
+   }
+  },
+  "verite_a_la_borne": {
+   "ensemble": {
+    "n": 127,
+    "sujets": 117,
+    "couverture": 0.8976377952755905,
+    "et": 0.028823808694519542,
+    "iid": 0.8031496062992126,
+    "chi2_blocs": 0.8740157480314961,
+    "q95_ratio": 1.7448700689793166,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.10236220472440945,
+    "biais_log_median": 6.93667345783392e-12
+   },
+   "kappa_I": {
+    "n": 39,
+    "sujets": 39,
+    "couverture": 0.7948717948717948,
+    "et": 0.06550424345215437,
+    "iid": 0.6153846153846154,
+    "chi2_blocs": 0.7435897435897436,
+    "q95_ratio": 1.9841239201950456,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.20512820512820512,
+    "biais_log_median": 3.860913815492678
+   },
+   "kappa_M": {
+    "n": 46,
+    "sujets": 46,
+    "couverture": 0.8913043478260869,
+    "et": 0.04639945099589021,
+    "iid": 0.782608695652174,
+    "chi2_blocs": 0.8695652173913043,
+    "q95_ratio": 2.246316216773082,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.10869565217391304,
+    "biais_log_median": 1.2490453116149435e-11
+   },
+   "Gref": {
+    "n": 0,
+    "sujets": 0,
+    "couverture": null,
+    "et": null,
+    "iid": null,
+    "chi2_blocs": null
+   },
+   "SG": {
+    "n": 42,
+    "sujets": 42,
+    "couverture": 1.0,
+    "et": 0.0,
+    "iid": 1.0,
+    "chi2_blocs": 1.0,
+    "q95_ratio": 0.1720899749777237,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": 0.0
+   }
+  },
+  "estime_interieur": {
+   "ensemble": {
+    "n": 637,
+    "sujets": 200,
+    "couverture": 0.8241758241758241,
+    "et": 0.01716813695227606,
+    "iid": 0.5996860282574569,
+    "chi2_blocs": 0.7786499215070644,
+    "q95_ratio": 1.9818184485914756,
+    "rate_estime_trop_bas": 0.07378335949764521,
+    "rate_estime_trop_haut": 0.10204081632653061,
+    "biais_log_median": 0.0246174363548937
+   },
+   "kappa_I": {
+    "n": 181,
+    "sujets": 181,
+    "couverture": 0.7458563535911602,
+    "et": 0.03245121581345506,
+    "iid": 0.5359116022099447,
+    "chi2_blocs": 0.7016574585635359,
+    "q95_ratio": 2.628553287006355,
+    "rate_estime_trop_bas": 0.016574585635359115,
+    "rate_estime_trop_haut": 0.23756906077348067,
+    "biais_log_median": 0.5638318969942843
+   },
+   "kappa_M": {
+    "n": 138,
+    "sujets": 138,
+    "couverture": 0.855072463768116,
+    "et": 0.030075761450292338,
+    "iid": 0.6304347826086957,
+    "chi2_blocs": 0.8188405797101449,
+    "q95_ratio": 2.0537942878484268,
+    "rate_estime_trop_bas": 0.06521739130434782,
+    "rate_estime_trop_haut": 0.07971014492753623,
+    "biais_log_median": 0.051101963586189944
+   },
+   "Gref": {
+    "n": 187,
+    "sujets": 187,
+    "couverture": 0.8128342245989305,
+    "et": 0.028599453705548967,
+    "iid": 0.5828877005347594,
+    "chi2_blocs": 0.7700534759358288,
+    "q95_ratio": 1.6980981486024243,
+    "rate_estime_trop_bas": 0.15508021390374332,
+    "rate_estime_trop_haut": 0.03208556149732621,
+    "biais_log_median": -0.1380237186288399
+   },
+   "SG": {
+    "n": 131,
+    "sujets": 131,
+    "couverture": 0.916030534351145,
+    "et": 0.024324504024906612,
+    "iid": 0.6793893129770993,
+    "chi2_blocs": 0.8549618320610687,
+    "q95_ratio": 1.3428756436247973,
+    "rate_estime_trop_bas": 0.04580152671755725,
+    "rate_estime_trop_haut": 0.03816793893129771,
+    "biais_log_median": 0.006942541729267
+   }
+  },
+  "estime_a_la_borne": {
+   "ensemble": {
+    "n": 163,
+    "sujets": 128,
+    "couverture": 0.7668711656441718,
+    "et": 0.03520787447406663,
+    "iid": 0.5950920245398773,
+    "chi2_blocs": 0.7484662576687117,
+    "q95_ratio": 4.061402574760475,
+    "rate_estime_trop_bas": 0.22699386503067484,
+    "rate_estime_trop_haut": 0.006134969325153374,
+    "biais_log_median": -0.419874794945552
+   },
+   "kappa_I": {
+    "n": 19,
+    "sujets": 19,
+    "couverture": 0.9473684210526315,
+    "et": 0.05263157894736842,
+    "iid": 0.7894736842105263,
+    "chi2_blocs": 0.9473684210526315,
+    "q95_ratio": 0.7017597446564209,
+    "rate_estime_trop_bas": 0.05263157894736842,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": 0.0
+   },
+   "kappa_M": {
+    "n": 62,
+    "sujets": 62,
+    "couverture": 0.7903225806451613,
+    "et": 0.052121044358699666,
+    "iid": 0.6129032258064516,
+    "chi2_blocs": 0.7580645161290323,
+    "q95_ratio": 3.884685789143214,
+    "rate_estime_trop_bas": 0.1935483870967742,
+    "rate_estime_trop_haut": 0.016129032258064516,
+    "biais_log_median": -3.4597761629422763
+   },
+   "Gref": {
+    "n": 13,
+    "sujets": 13,
+    "couverture": 0.15384615384615385,
+    "et": 0.10415433852097385,
+    "iid": 0.0,
+    "chi2_blocs": 0.15384615384615385,
+    "q95_ratio": 7.207769200326975,
+    "rate_estime_trop_bas": 0.8461538461538461,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -1.2720682623585309
+   },
+   "SG": {
+    "n": 69,
+    "sujets": 69,
+    "couverture": 0.8115942028985508,
+    "et": 0.0474200647405742,
+    "iid": 0.6376811594202898,
+    "chi2_blocs": 0.7971014492753623,
+    "q95_ratio": 3.2244947229027567,
+    "rate_estime_trop_bas": 0.18840579710144928,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -0.1793177738709062
+   }
+  },
+  "verite_interieure_autre_borne": {
+   "ensemble": {
+    "n": 341,
+    "sujets": 117,
+    "couverture": 0.7859237536656891,
+    "et": 0.025238040528264595,
+    "iid": 0.5659824046920822,
+    "chi2_blocs": 0.7390029325513197,
+    "q95_ratio": 2.628553287006355,
+    "rate_estime_trop_bas": 0.13196480938416422,
+    "rate_estime_trop_haut": 0.08211143695014662,
+    "biais_log_median": -0.1166531250075492
+   },
+   "kappa_I": {
+    "n": 78,
+    "sujets": 78,
+    "couverture": 0.7307692307692307,
+    "et": 0.05054836466713622,
+    "iid": 0.5769230769230769,
+    "chi2_blocs": 0.6923076923076923,
+    "q95_ratio": 3.362863470746513,
+    "rate_estime_trop_bas": 0.01282051282051282,
+    "rate_estime_trop_haut": 0.2564102564102564,
+    "biais_log_median": 0.23605266410574316
+   },
+   "kappa_M": {
+    "n": 71,
+    "sujets": 71,
+    "couverture": 0.8450704225352113,
+    "et": 0.0432478576664078,
+    "iid": 0.647887323943662,
+    "chi2_blocs": 0.8028169014084507,
+    "q95_ratio": 2.08134226026824,
+    "rate_estime_trop_bas": 0.1267605633802817,
+    "rate_estime_trop_haut": 0.028169014084507043,
+    "biais_log_median": -0.3255754107738041
+   },
+   "Gref": {
+    "n": 117,
+    "sujets": 117,
+    "couverture": 0.7606837606837606,
+    "et": 0.03961495460787807,
+    "iid": 0.5470085470085471,
+    "chi2_blocs": 0.7094017094017094,
+    "q95_ratio": 2.886048603502037,
+    "rate_estime_trop_bas": 0.20512820512820512,
+    "rate_estime_trop_haut": 0.03418803418803419,
+    "biais_log_median": -0.1551025925890717
+   },
+   "SG": {
+    "n": 75,
+    "sujets": 75,
+    "couverture": 0.8266666666666667,
+    "et": 0.04400382183783968,
+    "iid": 0.5066666666666667,
+    "chi2_blocs": 0.7733333333333333,
+    "q95_ratio": 1.6809665474182094,
+    "rate_estime_trop_bas": 0.14666666666666667,
+    "rate_estime_trop_haut": 0.02666666666666667,
+    "biais_log_median": -0.2925218775557594
+   }
+  },
+  "verite_tous_interieurs": {
+   "ensemble": {
+    "n": 332,
+    "sujets": 83,
+    "couverture": 0.8072289156626506,
+    "et": 0.024739793814272815,
+    "iid": 0.5542168674698795,
+    "chi2_blocs": 0.7680722891566265,
+    "q95_ratio": 2.191339901979359,
+    "rate_estime_trop_bas": 0.11746987951807229,
+    "rate_estime_trop_haut": 0.07530120481927711,
+    "biais_log_median": -0.08869059190580561
+   },
+   "kappa_I": {
+    "n": 83,
+    "sujets": 83,
+    "couverture": 0.7831325301204819,
+    "et": 0.04551011283857881,
+    "iid": 0.5180722891566265,
+    "chi2_blocs": 0.7469879518072289,
+    "q95_ratio": 1.6829413933370039,
+    "rate_estime_trop_bas": 0.03614457831325301,
+    "rate_estime_trop_haut": 0.18072289156626506,
+    "biais_log_median": 0.4917093770736748
+   },
+   "kappa_M": {
+    "n": 83,
+    "sujets": 83,
+    "couverture": 0.7951807228915663,
+    "et": 0.04456679569425886,
+    "iid": 0.5180722891566265,
+    "chi2_blocs": 0.7590361445783133,
+    "q95_ratio": 2.466464237115733,
+    "rate_estime_trop_bas": 0.14457831325301204,
+    "rate_estime_trop_haut": 0.060240963855421686,
+    "biais_log_median": -0.3517673994055555
+   },
+   "Gref": {
+    "n": 83,
+    "sujets": 83,
+    "couverture": 0.7831325301204819,
+    "et": 0.045510112838578816,
+    "iid": 0.5421686746987951,
+    "chi2_blocs": 0.7590361445783133,
+    "q95_ratio": 2.5541586942345536,
+    "rate_estime_trop_bas": 0.1927710843373494,
+    "rate_estime_trop_haut": 0.024096385542168676,
+    "biais_log_median": -0.1505018568622096
+   },
+   "SG": {
+    "n": 83,
+    "sujets": 83,
+    "couverture": 0.8674698795180723,
+    "et": 0.03744359785176956,
+    "iid": 0.6385542168674698,
+    "chi2_blocs": 0.8072289156626506,
+    "q95_ratio": 1.7531951884019974,
+    "rate_estime_trop_bas": 0.0963855421686747,
+    "rate_estime_trop_haut": 0.03614457831325301,
+    "biais_log_median": -0.1208261517694069
+   }
+  },
+  "quatre_a_la_fois": 0.495
+ },
+ "A_2000": {
+  "tous": {
+   "ensemble": {
+    "n": 8000,
+    "sujets": 200,
+    "couverture": 0.81325,
+    "et": 0.0068566394848442805,
+    "iid": 0.59425,
+    "chi2_blocs": 0.779,
+    "q95_ratio": 2.5007776069448875,
+    "rate_estime_trop_bas": 0.11975,
+    "rate_estime_trop_haut": 0.067,
+    "biais_log_median": -0.0312014532626977
+   },
+   "kappa_I": {
+    "n": 2000,
+    "sujets": 200,
+    "couverture": 0.805,
+    "et": 0.014208603805812616,
+    "iid": 0.5765,
+    "chi2_blocs": 0.769,
+    "q95_ratio": 2.793270814281012,
+    "rate_estime_trop_bas": 0.0305,
+    "rate_estime_trop_haut": 0.1645,
+    "biais_log_median": 0.3130312384637509
+   },
+   "kappa_M": {
+    "n": 2000,
+    "sujets": 200,
+    "couverture": 0.838,
+    "et": 0.012612508746653936,
+    "iid": 0.6425,
+    "chi2_blocs": 0.8055,
+    "q95_ratio": 2.1293721707696776,
+    "rate_estime_trop_bas": 0.115,
+    "rate_estime_trop_haut": 0.047,
+    "biais_log_median": -0.0621341909441704
+   },
+   "Gref": {
+    "n": 2000,
+    "sujets": 200,
+    "couverture": 0.752,
+    "et": 0.014527049799577234,
+    "iid": 0.5005,
+    "chi2_blocs": 0.7105,
+    "q95_ratio": 2.816723442530668,
+    "rate_estime_trop_bas": 0.229,
+    "rate_estime_trop_haut": 0.019,
+    "biais_log_median": -0.1892325678424845
+   },
+   "SG": {
+    "n": 2000,
+    "sujets": 200,
+    "couverture": 0.858,
+    "et": 0.011372186824258083,
+    "iid": 0.6575,
+    "chi2_blocs": 0.831,
+    "q95_ratio": 2.0582670917215755,
+    "rate_estime_trop_bas": 0.1045,
+    "rate_estime_trop_haut": 0.0375,
+    "biais_log_median": -0.0109483842027628
+   }
+  },
+  "verite_interieure": {
+   "ensemble": {
+    "n": 6730,
+    "sujets": 200,
+    "couverture": 0.7955423476968796,
+    "et": 0.007463625397781973,
+    "iid": 0.5566121842496285,
+    "chi2_blocs": 0.7582466567607726,
+    "q95_ratio": 2.5870813459178743,
+    "rate_estime_trop_bas": 0.14234769687964338,
+    "rate_estime_trop_haut": 0.06210995542347697,
+    "biais_log_median": -0.1361336970873169
+   },
+   "kappa_I": {
+    "n": 1610,
+    "sujets": 161,
+    "couverture": 0.7987577639751553,
+    "et": 0.01586011192714043,
+    "iid": 0.5645962732919255,
+    "chi2_blocs": 0.7627329192546584,
+    "q95_ratio": 2.771836064640561,
+    "rate_estime_trop_bas": 0.037888198757763975,
+    "rate_estime_trop_haut": 0.16335403726708075,
+    "biais_log_median": 0.23559871962053908
+   },
+   "kappa_M": {
+    "n": 1540,
+    "sujets": 154,
+    "couverture": 0.8136363636363636,
+    "et": 0.014245241338350971,
+    "iid": 0.5798701298701299,
+    "chi2_blocs": 0.775974025974026,
+    "q95_ratio": 2.2518251341076465,
+    "rate_estime_trop_bas": 0.14935064935064934,
+    "rate_estime_trop_haut": 0.03701298701298701,
+    "biais_log_median": -0.40647189397488565
+   },
+   "Gref": {
+    "n": 2000,
+    "sujets": 200,
+    "couverture": 0.752,
+    "et": 0.014527049799577234,
+    "iid": 0.5005,
+    "chi2_blocs": 0.7105,
+    "q95_ratio": 2.816723442530668,
+    "rate_estime_trop_bas": 0.229,
+    "rate_estime_trop_haut": 0.019,
+    "biais_log_median": -0.1892325678424845
+   },
+   "SG": {
+    "n": 1580,
+    "sujets": 158,
+    "couverture": 0.829746835443038,
+    "et": 0.013242675490279215,
+    "iid": 0.5968354430379746,
+    "chi2_blocs": 0.7968354430379747,
+    "q95_ratio": 2.294846286216012,
+    "rate_estime_trop_bas": 0.13227848101265824,
+    "rate_estime_trop_haut": 0.0379746835443038,
+    "biais_log_median": -0.16267974054409556
+   }
+  },
+  "verite_a_la_borne": {
+   "ensemble": {
+    "n": 1270,
+    "sujets": 117,
+    "couverture": 0.9070866141732283,
+    "et": 0.014010700762171879,
+    "iid": 0.7937007874015748,
+    "chi2_blocs": 0.8889763779527559,
+    "q95_ratio": 1.793288476570153,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.09291338582677165,
+    "biais_log_median": 2.9657387656767822e-12
+   },
+   "kappa_I": {
+    "n": 390,
+    "sujets": 39,
+    "couverture": 0.8307692307692308,
+    "et": 0.0320580289794804,
+    "iid": 0.6256410256410256,
+    "chi2_blocs": 0.7948717948717948,
+    "q95_ratio": 3.0513078990891658,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.16923076923076924,
+    "biais_log_median": 3.661290351612898
+   },
+   "kappa_M": {
+    "n": 460,
+    "sujets": 46,
+    "couverture": 0.9195652173913044,
+    "et": 0.02359471921950458,
+    "iid": 0.8521739130434782,
+    "chi2_blocs": 0.9043478260869565,
+    "q95_ratio": 1.689793557320094,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.08043478260869565,
+    "biais_log_median": 4.707345624409554e-13
+   },
+   "Gref": {
+    "n": 0,
+    "sujets": 0,
+    "couverture": null,
+    "et": null,
+    "iid": null,
+    "chi2_blocs": null
+   },
+   "SG": {
+    "n": 420,
+    "sujets": 42,
+    "couverture": 0.9642857142857143,
+    "et": 0.010680356653745365,
+    "iid": 0.8857142857142857,
+    "chi2_blocs": 0.9595238095238096,
+    "q95_ratio": 0.6704719937901041,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.03571428571428571,
+    "biais_log_median": 0.0
+   }
+  },
+  "estime_interieur": {
+   "ensemble": {
+    "n": 6311,
+    "sujets": 200,
+    "couverture": 0.8218982728569165,
+    "et": 0.00772675043367493,
+    "iid": 0.5865948344160988,
+    "chi2_blocs": 0.7849786087783236,
+    "q95_ratio": 2.339824658462879,
+    "rate_estime_trop_bas": 0.09364601489462843,
+    "rate_estime_trop_haut": 0.08445571224845508,
+    "biais_log_median": 0.0009773483890453
+   },
+   "kappa_I": {
+    "n": 1745,
+    "sujets": 200,
+    "couverture": 0.7868194842406877,
+    "et": 0.015688650941502697,
+    "iid": 0.5392550143266476,
+    "chi2_blocs": 0.7461318051575931,
+    "q95_ratio": 2.89183444023426,
+    "rate_estime_trop_bas": 0.02464183381088825,
+    "rate_estime_trop_haut": 0.18853868194842408,
+    "biais_log_median": 0.4662676679477698
+   },
+   "kappa_M": {
+    "n": 1334,
+    "sujets": 192,
+    "couverture": 0.8553223388305847,
+    "et": 0.012487749072864955,
+    "iid": 0.643928035982009,
+    "chi2_blocs": 0.820839580209895,
+    "q95_ratio": 1.8512602331105317,
+    "rate_estime_trop_bas": 0.07646176911544228,
+    "rate_estime_trop_haut": 0.068215892053973,
+    "biais_log_median": -0.0002522470375344
+   },
+   "Gref": {
+    "n": 1871,
+    "sujets": 199,
+    "couverture": 0.7888829502939605,
+    "et": 0.013602811662232735,
+    "iid": 0.5350080171031534,
+    "chi2_blocs": 0.7477284874398717,
+    "q95_ratio": 2.495793418640124,
+    "rate_estime_trop_bas": 0.190807055050775,
+    "rate_estime_trop_haut": 0.020309994655264563,
+    "biais_log_median": -0.1615474128017043
+   },
+   "SG": {
+    "n": 1361,
+    "sujets": 192,
+    "couverture": 0.8795003673769287,
+    "et": 0.011681293954632849,
+    "iid": 0.6620132255694342,
+    "chi2_blocs": 0.8508449669360764,
+    "q95_ratio": 1.7993389401759512,
+    "rate_estime_trop_bas": 0.0653930933137399,
+    "rate_estime_trop_haut": 0.055106539309331376,
+    "biais_log_median": 0.0419885487017878
+   }
+  },
+  "estime_a_la_borne": {
+   "ensemble": {
+    "n": 1689,
+    "sujets": 197,
+    "couverture": 0.7809354647720544,
+    "et": 0.01700413328171709,
+    "iid": 0.6228537596210776,
+    "chi2_blocs": 0.7566607460035524,
+    "q95_ratio": 3.06461723103218,
+    "rate_estime_trop_bas": 0.2172883362936649,
+    "rate_estime_trop_haut": 0.0017761989342806395,
+    "biais_log_median": -0.5487677933027627
+   },
+   "kappa_I": {
+    "n": 255,
+    "sujets": 91,
+    "couverture": 0.9294117647058824,
+    "et": 0.01816589231954224,
+    "iid": 0.8313725490196079,
+    "chi2_blocs": 0.9254901960784314,
+    "q95_ratio": 1.163699463820165,
+    "rate_estime_trop_bas": 0.07058823529411765,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -1.598832177763966e-12
+   },
+   "kappa_M": {
+    "n": 666,
+    "sujets": 140,
+    "couverture": 0.8033033033033034,
+    "et": 0.027101875091597814,
+    "iid": 0.6396396396396397,
+    "chi2_blocs": 0.7747747747747747,
+    "q95_ratio": 2.5618287089564555,
+    "rate_estime_trop_bas": 0.1921921921921922,
+    "rate_estime_trop_haut": 0.0045045045045045045,
+    "biais_log_median": -3.3171672258802793
+   },
+   "Gref": {
+    "n": 129,
+    "sujets": 47,
+    "couverture": 0.21705426356589147,
+    "et": 0.05252638532115091,
+    "iid": 0.0,
+    "chi2_blocs": 0.17054263565891473,
+    "q95_ratio": 6.97057193265223,
+    "rate_estime_trop_bas": 0.7829457364341085,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -1.2720682623585309
+   },
+   "SG": {
+    "n": 639,
+    "sujets": 142,
+    "couverture": 0.812206572769953,
+    "et": 0.027213590552692037,
+    "iid": 0.647887323943662,
+    "chi2_blocs": 0.7887323943661971,
+    "q95_ratio": 2.5133438612291736,
+    "rate_estime_trop_bas": 0.18779342723004694,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -0.179283051776081
+   }
+  },
+  "verite_interieure_autre_borne": {
+   "ensemble": {
+    "n": 3410,
+    "sujets": 117,
+    "couverture": 0.7689149560117302,
+    "et": 0.010565182614818489,
+    "iid": 0.5278592375366569,
+    "chi2_blocs": 0.7319648093841642,
+    "q95_ratio": 2.8150083821906815,
+    "rate_estime_trop_bas": 0.16422287390029325,
+    "rate_estime_trop_haut": 0.06686217008797654,
+    "biais_log_median": -0.15801056942961217
+   },
+   "kappa_I": {
+    "n": 780,
+    "sujets": 78,
+    "couverture": 0.7666666666666667,
+    "et": 0.025785473912469884,
+    "iid": 0.5371794871794872,
+    "chi2_blocs": 0.7294871794871794,
+    "q95_ratio": 2.9912278533185312,
+    "rate_estime_trop_bas": 0.038461538461538464,
+    "rate_estime_trop_haut": 0.19487179487179487,
+    "biais_log_median": 0.21584211669652914
+   },
+   "kappa_M": {
+    "n": 710,
+    "sujets": 71,
+    "couverture": 0.8183098591549296,
+    "et": 0.018419421466011734,
+    "iid": 0.5830985915492958,
+    "chi2_blocs": 0.7816901408450704,
+    "q95_ratio": 2.1597794636128698,
+    "rate_estime_trop_bas": 0.15070422535211267,
+    "rate_estime_trop_haut": 0.030985915492957747,
+    "biais_log_median": -0.42887869154998065
+   },
+   "Gref": {
+    "n": 1170,
+    "sujets": 117,
+    "couverture": 0.7299145299145299,
+    "et": 0.019808431092081316,
+    "iid": 0.47606837606837604,
+    "chi2_blocs": 0.6914529914529914,
+    "q95_ratio": 3.153962869422314,
+    "rate_estime_trop_bas": 0.24786324786324787,
+    "rate_estime_trop_haut": 0.022222222222222223,
+    "biais_log_median": -0.19967434988246152
+   },
+   "SG": {
+    "n": 750,
+    "sujets": 75,
+    "couverture": 0.7853333333333333,
+    "et": 0.02024118834717235,
+    "iid": 0.5466666666666666,
+    "chi2_blocs": 0.7506666666666667,
+    "q95_ratio": 2.5927423129983085,
+    "rate_estime_trop_bas": 0.17733333333333334,
+    "rate_estime_trop_haut": 0.037333333333333336,
+    "biais_log_median": -0.21503431290566255
+   }
+  },
+  "verite_tous_interieurs": {
+   "ensemble": {
+    "n": 3320,
+    "sujets": 83,
+    "couverture": 0.8228915662650602,
+    "et": 0.009849409946783218,
+    "iid": 0.5861445783132531,
+    "chi2_blocs": 0.7852409638554216,
+    "q95_ratio": 2.293135561956831,
+    "rate_estime_trop_bas": 0.11987951807228915,
+    "rate_estime_trop_haut": 0.0572289156626506,
+    "biais_log_median": -0.10441919357124496
+   },
+   "kappa_I": {
+    "n": 830,
+    "sujets": 83,
+    "couverture": 0.8289156626506025,
+    "et": 0.018504958829169433,
+    "iid": 0.5903614457831325,
+    "chi2_blocs": 0.7939759036144578,
+    "q95_ratio": 2.414066184066906,
+    "rate_estime_trop_bas": 0.03734939759036145,
+    "rate_estime_trop_haut": 0.13373493975903614,
+    "biais_log_median": 0.25910418060445417
+   },
+   "kappa_M": {
+    "n": 830,
+    "sujets": 83,
+    "couverture": 0.8096385542168675,
+    "et": 0.021315428931270038,
+    "iid": 0.5771084337349398,
+    "chi2_blocs": 0.7710843373493976,
+    "q95_ratio": 2.2558182534173845,
+    "rate_estime_trop_bas": 0.14819277108433734,
+    "rate_estime_trop_haut": 0.04216867469879518,
+    "biais_log_median": -0.39346320357458897
+   },
+   "Gref": {
+    "n": 830,
+    "sujets": 83,
+    "couverture": 0.7831325301204819,
+    "et": 0.02077115115422408,
+    "iid": 0.5349397590361445,
+    "chi2_blocs": 0.7373493975903614,
+    "q95_ratio": 2.5576309702900195,
+    "rate_estime_trop_bas": 0.20240963855421687,
+    "rate_estime_trop_haut": 0.014457831325301205,
+    "biais_log_median": -0.17086641243272735
+   },
+   "SG": {
+    "n": 830,
+    "sujets": 83,
+    "couverture": 0.8698795180722891,
+    "et": 0.01623864595849942,
+    "iid": 0.6421686746987951,
+    "chi2_blocs": 0.8385542168674699,
+    "q95_ratio": 1.922500795633361,
+    "rate_estime_trop_bas": 0.09156626506024096,
+    "rate_estime_trop_haut": 0.03855421686746988,
+    "biais_log_median": -0.10323557553654394
+   }
+  },
+  "quatre_a_la_fois": 0.487
+ },
+ "B_1000": {
+  "tous": {
+   "ensemble": {
+    "n": 4000,
+    "sujets": 200,
+    "couverture": 0.78875,
+    "et": 0.007421596050695463,
+    "iid": 0.584,
+    "chi2_blocs": 0.74975,
+    "q95_ratio": 3.038120200952378,
+    "rate_estime_trop_bas": 0.12425,
+    "rate_estime_trop_haut": 0.087,
+    "biais_log_median": -3.885780586188056e-15
+   },
+   "kappa_I": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.876,
+    "et": 0.010567799769100425,
+    "iid": 0.676,
+    "chi2_blocs": 0.844,
+    "q95_ratio": 2.0321308751851848,
+    "rate_estime_trop_bas": 0.032,
+    "rate_estime_trop_haut": 0.092,
+    "biais_log_median": 0.17054182182122254
+   },
+   "kappa_M": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.855,
+    "et": 0.010791537723242265,
+    "iid": 0.66,
+    "chi2_blocs": 0.817,
+    "q95_ratio": 2.024039636737944,
+    "rate_estime_trop_bas": 0.036,
+    "rate_estime_trop_haut": 0.109,
+    "biais_log_median": 0.10400202098985595
+   },
+   "Gref": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.6,
+    "et": 0.018485360226773183,
+    "iid": 0.386,
+    "chi2_blocs": 0.558,
+    "q95_ratio": 5.000036442632706,
+    "rate_estime_trop_bas": 0.394,
+    "rate_estime_trop_haut": 0.006,
+    "biais_log_median": -0.33238597462543523
+   },
+   "SG": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.824,
+    "et": 0.011303043571085147,
+    "iid": 0.614,
+    "chi2_blocs": 0.78,
+    "q95_ratio": 2.2538820294133024,
+    "rate_estime_trop_bas": 0.035,
+    "rate_estime_trop_haut": 0.141,
+    "biais_log_median": 0.22550187817230674
+   }
+  },
+  "verite_interieure": {
+   "ensemble": {
+    "n": 3365,
+    "sujets": 200,
+    "couverture": 0.7735512630014859,
+    "et": 0.00820095882477763,
+    "iid": 0.5569093610698366,
+    "chi2_blocs": 0.7331352154531946,
+    "q95_ratio": 3.184405110462144,
+    "rate_estime_trop_bas": 0.14769687964338782,
+    "rate_estime_trop_haut": 0.0787518573551263,
+    "biais_log_median": -0.1047901498955927
+   },
+   "kappa_I": {
+    "n": 805,
+    "sujets": 161,
+    "couverture": 0.8633540372670807,
+    "et": 0.012135666883590013,
+    "iid": 0.639751552795031,
+    "chi2_blocs": 0.8273291925465839,
+    "q95_ratio": 2.0592053588278874,
+    "rate_estime_trop_bas": 0.03975155279503106,
+    "rate_estime_trop_haut": 0.0968944099378882,
+    "biais_log_median": 0.1109399798821649
+   },
+   "kappa_M": {
+    "n": 770,
+    "sujets": 154,
+    "couverture": 0.8532467532467533,
+    "et": 0.012228507618735457,
+    "iid": 0.6415584415584416,
+    "chi2_blocs": 0.812987012987013,
+    "q95_ratio": 1.9963371922163842,
+    "rate_estime_trop_bas": 0.046753246753246755,
+    "rate_estime_trop_haut": 0.1,
+    "biais_log_median": 0.07084371150708546
+   },
+   "Gref": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.6,
+    "et": 0.018485360226773183,
+    "iid": 0.386,
+    "chi2_blocs": 0.558,
+    "q95_ratio": 5.000036442632706,
+    "rate_estime_trop_bas": 0.394,
+    "rate_estime_trop_haut": 0.006,
+    "biais_log_median": -0.33238597462543523
+   },
+   "SG": {
+    "n": 790,
+    "sujets": 158,
+    "couverture": 0.8240506329113924,
+    "et": 0.012869715980211065,
+    "iid": 0.6063291139240506,
+    "chi2_blocs": 0.7810126582278482,
+    "q95_ratio": 2.1622236587765156,
+    "rate_estime_trop_bas": 0.04430379746835443,
+    "rate_estime_trop_haut": 0.13164556962025317,
+    "biais_log_median": 0.1783927479512677
+   }
+  },
+  "verite_a_la_borne": {
+   "ensemble": {
+    "n": 635,
+    "sujets": 117,
+    "couverture": 0.8692913385826772,
+    "et": 0.013160307171091975,
+    "iid": 0.7275590551181103,
+    "chi2_blocs": 0.8377952755905512,
+    "q95_ratio": 2.1543302855824633,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.13070866141732285,
+    "biais_log_median": 0.954533685778946
+   },
+   "kappa_I": {
+    "n": 195,
+    "sujets": 39,
+    "couverture": 0.9282051282051282,
+    "et": 0.018713234020688748,
+    "iid": 0.8256410256410256,
+    "chi2_blocs": 0.9128205128205128,
+    "q95_ratio": 1.3664669973188408,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.07179487179487179,
+    "biais_log_median": 3.3245470916979967
+   },
+   "kappa_M": {
+    "n": 230,
+    "sujets": 46,
+    "couverture": 0.8608695652173913,
+    "et": 0.023152145562569112,
+    "iid": 0.7217391304347827,
+    "chi2_blocs": 0.8304347826086956,
+    "q95_ratio": 1.9134741181958035,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.1391304347826087,
+    "biais_log_median": 3.2229537240682977
+   },
+   "Gref": {
+    "n": 0,
+    "sujets": 0,
+    "couverture": null,
+    "et": null,
+    "iid": null,
+    "chi2_blocs": null
+   },
+   "SG": {
+    "n": 210,
+    "sujets": 42,
+    "couverture": 0.8238095238095238,
+    "et": 0.023809523809523808,
+    "iid": 0.6428571428571429,
+    "chi2_blocs": 0.7761904761904762,
+    "q95_ratio": 2.707089188183761,
+    "rate_estime_trop_bas": 0.0,
+    "rate_estime_trop_haut": 0.1761904761904762,
+    "biais_log_median": 0.5236924392550137
+   }
+  },
+  "estime_interieur": {
+   "ensemble": {
+    "n": 3428,
+    "sujets": 200,
+    "couverture": 0.7774212368728122,
+    "et": 0.008346967856907167,
+    "iid": 0.5647607934655776,
+    "chi2_blocs": 0.7359976662777129,
+    "q95_ratio": 3.047539500318978,
+    "rate_estime_trop_bas": 0.12106184364060676,
+    "rate_estime_trop_haut": 0.10151691948658109,
+    "biais_log_median": 0.08407533520760996
+   },
+   "kappa_I": {
+    "n": 799,
+    "sujets": 199,
+    "couverture": 0.8648310387984981,
+    "et": 0.012221734020512114,
+    "iid": 0.6620775969962454,
+    "chi2_blocs": 0.8310387984981227,
+    "q95_ratio": 2.0731584277600335,
+    "rate_estime_trop_bas": 0.02002503128911139,
+    "rate_estime_trop_haut": 0.11514392991239049,
+    "biais_log_median": 0.4075368920187134
+   },
+   "kappa_M": {
+    "n": 806,
+    "sujets": 199,
+    "couverture": 0.8362282878411911,
+    "et": 0.013105399041486132,
+    "iid": 0.6364764267990074,
+    "chi2_blocs": 0.7915632754342432,
+    "q95_ratio": 2.2393419925558984,
+    "rate_estime_trop_bas": 0.028535980148883373,
+    "rate_estime_trop_haut": 0.13523573200992556,
+    "biais_log_median": 0.27482546579536205
+   },
+   "Gref": {
+    "n": 963,
+    "sujets": 200,
+    "couverture": 0.6188992731048806,
+    "et": 0.01815789174478689,
+    "iid": 0.40083073727933544,
+    "chi2_blocs": 0.5784008307372793,
+    "q95_ratio": 4.560982133994971,
+    "rate_estime_trop_bas": 0.37487019730010385,
+    "rate_estime_trop_haut": 0.006230529595015576,
+    "biais_log_median": -0.3205090848979777
+   },
+   "SG": {
+    "n": 860,
+    "sujets": 200,
+    "couverture": 0.8186046511627907,
+    "et": 0.013050887449479234,
+    "iid": 0.5906976744186047,
+    "chi2_blocs": 0.772093023255814,
+    "q95_ratio": 2.377669697342181,
+    "rate_estime_trop_bas": 0.01744186046511628,
+    "rate_estime_trop_haut": 0.16395348837209303,
+    "biais_log_median": 0.31986118713731715
+   }
+  },
+  "estime_a_la_borne": {
+   "ensemble": {
+    "n": 572,
+    "sujets": 184,
+    "couverture": 0.8566433566433567,
+    "et": 0.015385710861304995,
+    "iid": 0.6993006993006993,
+    "chi2_blocs": 0.8321678321678322,
+    "q95_ratio": 2.703231028774562,
+    "rate_estime_trop_bas": 0.14335664335664336,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -0.8021585937985343
+   },
+   "kappa_I": {
+    "n": 201,
+    "sujets": 108,
+    "couverture": 0.9203980099502488,
+    "et": 0.020067367552291136,
+    "iid": 0.7313432835820896,
+    "chi2_blocs": 0.8955223880597015,
+    "q95_ratio": 1.5436795457700316,
+    "rate_estime_trop_bas": 0.07960199004975124,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -2.8888820835834945
+   },
+   "kappa_M": {
+    "n": 194,
+    "sujets": 102,
+    "couverture": 0.9329896907216495,
+    "et": 0.0187553403210512,
+    "iid": 0.7577319587628866,
+    "chi2_blocs": 0.9226804123711341,
+    "q95_ratio": 1.305959265334011,
+    "rate_estime_trop_bas": 0.06701030927835051,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -1.3314149783993635e-10
+   },
+   "Gref": {
+    "n": 37,
+    "sujets": 32,
+    "couverture": 0.10810810810810811,
+    "et": 0.05131031045927024,
+    "iid": 0.0,
+    "chi2_blocs": 0.02702702702702703,
+    "q95_ratio": 10.037218707523206,
+    "rate_estime_trop_bas": 0.8918918918918919,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -1.247400145040389
+   },
+   "SG": {
+    "n": 140,
+    "sujets": 88,
+    "couverture": 0.8571428571428571,
+    "et": 0.03258261225088907,
+    "iid": 0.7571428571428571,
+    "chi2_blocs": 0.8285714285714286,
+    "q95_ratio": 1.5860690310247274,
+    "rate_estime_trop_bas": 0.14285714285714285,
+    "rate_estime_trop_haut": 0.0,
+    "biais_log_median": -0.11326211980230061
+   }
+  },
+  "verite_interieure_autre_borne": {
+   "ensemble": {
+    "n": 1705,
+    "sujets": 117,
+    "couverture": 0.7565982404692082,
+    "et": 0.01189561255911185,
+    "iid": 0.5419354838709678,
+    "chi2_blocs": 0.718475073313783,
+    "q95_ratio": 3.3261490781685707,
+    "rate_estime_trop_bas": 0.16422287390029325,
+    "rate_estime_trop_haut": 0.07917888563049853,
+    "biais_log_median": -0.1216066065815347
+   },
+   "kappa_I": {
+    "n": 390,
+    "sujets": 78,
+    "couverture": 0.8564102564102564,
+    "et": 0.01668394810912485,
+    "iid": 0.6487179487179487,
+    "chi2_blocs": 0.823076923076923,
+    "q95_ratio": 2.06450222212552,
+    "rate_estime_trop_bas": 0.04358974358974359,
+    "rate_estime_trop_haut": 0.1,
+    "biais_log_median": 0.17852806026807605
+   },
+   "kappa_M": {
+    "n": 355,
+    "sujets": 71,
+    "couverture": 0.8169014084507042,
+    "et": 0.019134798274396365,
+    "iid": 0.6281690140845071,
+    "chi2_blocs": 0.780281690140845,
+    "q95_ratio": 2.1485625033389235,
+    "rate_estime_trop_bas": 0.04507042253521127,
+    "rate_estime_trop_haut": 0.13802816901408452,
+    "biais_log_median": 0.0938356653189968
+   },
+   "Gref": {
+    "n": 585,
+    "sujets": 117,
+    "couverture": 0.6017094017094017,
+    "et": 0.026091919233963604,
+    "iid": 0.37094017094017095,
+    "chi2_blocs": 0.5572649572649573,
+    "q95_ratio": 4.987147467568181,
+    "rate_estime_trop_bas": 0.39145299145299145,
+    "rate_estime_trop_haut": 0.006837606837606838,
+    "biais_log_median": -0.3297595218628393
+   },
+   "SG": {
+    "n": 375,
+    "sujets": 75,
+    "couverture": 0.8373333333333334,
+    "et": 0.018480409235878018,
+    "iid": 0.616,
+    "chi2_blocs": 0.8026666666666666,
+    "q95_ratio": 1.8228064740222345,
+    "rate_estime_trop_bas": 0.048,
+    "rate_estime_trop_haut": 0.11466666666666667,
+    "biais_log_median": 0.1109213977857433
+   }
+  },
+  "verite_tous_interieurs": {
+   "ensemble": {
+    "n": 1660,
+    "sujets": 83,
+    "couverture": 0.7909638554216868,
+    "et": 0.011047960598108279,
+    "iid": 0.572289156626506,
+    "chi2_blocs": 0.7481927710843373,
+    "q95_ratio": 3.061515196196919,
+    "rate_estime_trop_bas": 0.13072289156626507,
+    "rate_estime_trop_haut": 0.0783132530120482,
+    "biais_log_median": -0.0812265737481485
+   },
+   "kappa_I": {
+    "n": 415,
+    "sujets": 83,
+    "couverture": 0.8698795180722891,
+    "et": 0.017626995212138275,
+    "iid": 0.6313253012048192,
+    "chi2_blocs": 0.8313253012048193,
+    "q95_ratio": 2.022995681640572,
+    "rate_estime_trop_bas": 0.03614457831325301,
+    "rate_estime_trop_haut": 0.09397590361445783,
+    "biais_log_median": 0.028993365441365
+   },
+   "kappa_M": {
+    "n": 415,
+    "sujets": 83,
+    "couverture": 0.8843373493975903,
+    "et": 0.014991615612542851,
+    "iid": 0.653012048192771,
+    "chi2_blocs": 0.8409638554216867,
+    "q95_ratio": 1.821611303568623,
+    "rate_estime_trop_bas": 0.04819277108433735,
+    "rate_estime_trop_haut": 0.06746987951807229,
+    "biais_log_median": 0.0162614550130965
+   },
+   "Gref": {
+    "n": 415,
+    "sujets": 83,
+    "couverture": 0.5975903614457831,
+    "et": 0.025308899939466424,
+    "iid": 0.4072289156626506,
+    "chi2_blocs": 0.5590361445783133,
+    "q95_ratio": 4.956422637963212,
+    "rate_estime_trop_bas": 0.39759036144578314,
+    "rate_estime_trop_haut": 0.004819277108433735,
+    "biais_log_median": -0.3362658090667071
+   },
+   "SG": {
+    "n": 415,
+    "sujets": 83,
+    "couverture": 0.8120481927710843,
+    "et": 0.017929695067441014,
+    "iid": 0.5975903614457831,
+    "chi2_blocs": 0.7614457831325301,
+    "q95_ratio": 2.5373094780813563,
+    "rate_estime_trop_bas": 0.04096385542168675,
+    "rate_estime_trop_haut": 0.14698795180722893,
+    "biais_log_median": 0.2240337942888626
+   }
+  },
+  "quatre_a_la_fois": 0.426
+ },
+ "decomposition": {
+  "ensemble": {
+   "verite": {
+    "n": 4000,
+    "sujets": 200,
+    "couverture": 0.807,
+    "et": 0.008395380399976018
+   },
+   "cible": {
+    "n": 4000,
+    "sujets": 200,
+    "couverture": 0.89875,
+    "et": 0.006305034081895937
+   },
+   "q95_ratio_cible": 1.5661980507112272,
+   "biais_cible_log_q25_50_75": [
+    -0.3297358186867117,
+    -0.060678729387864505,
+    0.17336996851329992
+   ],
+   "part_cible_negative": 0.55625,
+   "part_cible_positive": 0.36
+  },
+  "kappa_I": {
+   "verite": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.796,
+    "et": 0.016892209259547483
+   },
+   "cible": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.892,
+    "et": 0.01049910261779046
+   },
+   "q95_ratio_cible": 1.6644094313530142,
+   "biais_cible_log_q25_50_75": [
+    0.016931119351981126,
+    0.3494143280783475,
+    1.1461167152493084
+   ],
+   "part_cible_negative": 0.2,
+   "part_cible_positive": 0.765
+  },
+  "kappa_M": {
+   "verite": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.836,
+    "et": 0.01531970846121699
+   },
+   "cible": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.91,
+    "et": 0.009160764050555487
+   },
+   "q95_ratio_cible": 1.5065373969637168,
+   "biais_cible_log_q25_50_75": [
+    -1.1310268623825848,
+    -0.18246818162578926,
+    3.952393967665479e-14
+   ],
+   "part_cible_negative": 0.63,
+   "part_cible_positive": 0.205
+  },
+  "Gref": {
+   "verite": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.745,
+    "et": 0.01724418188970489
+   },
+   "cible": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.892,
+    "et": 0.01078245364157265
+   },
+   "q95_ratio_cible": 1.5196453548854751,
+   "biais_cible_log_q25_50_75": [
+    -0.43090947004533153,
+    -0.19111019277691485,
+    -0.07054225484501953
+   ],
+   "part_cible_negative": 0.865,
+   "part_cible_positive": 0.13
+  },
+  "SG": {
+   "verite": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.851,
+    "et": 0.014388542342911906
+   },
+   "cible": {
+    "n": 1000,
+    "sujets": 200,
+    "couverture": 0.901,
+    "et": 0.0102233843681874
+   },
+   "q95_ratio_cible": 1.5906073580684037,
+   "biais_cible_log_q25_50_75": [
+    -0.27640261849090864,
+    -0.0563234712661384,
+    0.08253999951989825
+   ],
+   "part_cible_negative": 0.53,
+   "part_cible_positive": 0.34
+  }
+ },
+ "recalage": {
+  "A": {
+   "kappa_I": {
+    "facteur": 2.793270814281012,
+    "couverture_validation_croisee": [
+     0.936,
+     0.963
+    ]
+   },
+   "kappa_M": {
+    "facteur": 2.1293721707696776,
+    "couverture_validation_croisee": [
+     0.96,
+     0.936
+    ]
+   },
+   "Gref": {
+    "facteur": 2.816723442530668,
+    "couverture_validation_croisee": [
+     0.957,
+     0.943
+    ]
+   },
+   "SG": {
+    "facteur": 2.0582670917215755,
+    "couverture_validation_croisee": [
+     0.947,
+     0.952
+    ]
+   }
+  },
+  "B": {
+   "kappa_I": {
+    "facteur": 2.0321308751851848,
+    "couverture_validation_croisee": [
+     0.96,
+     0.932
+    ]
+   },
+   "kappa_M": {
+    "facteur": 2.024039636737944,
+    "couverture_validation_croisee": [
+     0.952,
+     0.942
+    ]
+   },
+   "Gref": {
+    "facteur": 5.000036442632706,
+    "couverture_validation_croisee": [
+     0.948,
+     0.954
+    ]
+   },
+   "SG": {
+    "facteur": 2.2538820294133024,
+    "couverture_validation_croisee": [
+     0.938,
+     0.956
+    ]
+   }
+  }
+ }
+}

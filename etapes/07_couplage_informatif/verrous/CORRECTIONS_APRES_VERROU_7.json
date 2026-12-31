@@ -1,0 +1,29 @@
+{
+ "etape": 7,
+ "protocole_sha256": "420a5bae30c01fe82cbc94c2b2a5b7becae8183f8f3662e787289797faf56523",
+ "corrections": [
+  {
+   "quand": "2026-12-26T14:11:41",
+   "motif": "correction de l incident des verrous : verrou() et verifier() redefinies dans commun7.py pour viser V, les quatre verrous ayant ete ecrits dans le dossier de 6C au premier passage (sorties\\INCIDENT_VERROUS_7.json)",
+   "au_moment_de_la_correction": "aucun entrainement n avait eu lieu ; la campagne du bras Pin a ete lancee apres",
+   "fichiers_modifies": {
+    "commun7.py": {
+     "avant": "c041897b09375a4fa3eda43a2e24574341f4dcb928846b27fdce5ddd6f7cd4a2",
+     "apres": "374b043d667fd2b7a469b0f40fe36129456c5bd83f6b12b5ba13f602742dd46f"
+    }
+   },
+   "fichiers_ajoutes": {
+    "f_campagne7.py": "e8dd35d0e9c954c1e71d8ee0b18060bc38c2aa13ef940c5bbd14c8342e22fc3e",
+    "z_correction_apres_verrou7.py": "43b7ff6c1fab4dea6a97b6db65620d4ea59294fe2f707c78232f1b9ade5248c2",
+    "z_incident_verrous7.py": "0d8ea667afa3e2f4d7d5759052e07bf107e130108acbc604e52428c373998606"
+   },
+   "fichiers_disparus": [],
+   "regime_intact": {
+    "modeles7_sha256": "2aeaf79a166085ff76ae2acf9fbba2ea40988a258781c0ab8180f3db89e4d1c8",
+    "egal_a_la_derivation": true,
+    "egal_au_protocole": true,
+    "egal_au_code_sha256_du_protocole": true
+   }
+  }
+ ]
+}

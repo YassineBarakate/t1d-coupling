@@ -1,0 +1,49 @@
+{
+ "quand": "2026-12-28T22:48:23",
+ "couple": {
+  "sigma_G": 0.15,
+  "sigma_z": 0.16,
+  "R": 0.00025676
+ },
+ "fenetre": 288,
+ "filtre_independant": {
+  "origines": 60,
+  "ecart_max_par_etat": {
+   "Gp": 5.329070518200751e-15,
+   "S1": 2.042810365310288e-14,
+   "S2": 6.217248937900877e-15,
+   "I": 1.2212453270876722e-15,
+   "X_sur_kI": 2.7755575615628914e-15,
+   "Q1_sur_Ag": 2.8421709430404007e-13,
+   "Q2_sur_Ag": 3.979039320256561e-13,
+   "Gs": 0.0
+  }
+ },
+ "contre_DOP853": {
+  "origines": 12,
+  "ecart_max": 0.00034603820388312556,
+  "ecart_median": 3.86566574772651e-05,
+  "tolerance": 0.001,
+  "accord": true,
+  "note": "DOP853 rtol 1e-11 atol 1e-12 sur official_rhs a huit etats, depuis l etat du filtre, sur 120 min, avec une Kinetics ou SG est celui du sujet. L ecart attendu est celui de la quadrature GL5 de Phi, mesure a 1,24e-04 mmol/L en 4A.",
+  "erreur_de_controle_corrigee": {
+   "quoi": "la premiere version passait core.K a official_rhs, donc SG = 0,02 au lieu du SG du sujet (0,002 a 0,013 sur l echantillon tire)",
+   "ecart_mesure_avec_l_erreur": "4,384 mmol/L au maximum, 0,850 median",
+   "ecart_apres_correction": "2,89e-04 mmol/L au maximum, 2,03e-05 median (echantillon de diagnostic a 8 origines)",
+   "balayage_de_la_conversion_du_basal": "x60 (U/h, convention de official_rhs : u/60) donne 2,89e-04 ; x12, x5 et x1 donnent 1,2e-01 a 1,5e-01 ; x300 donne 4,6e-01. Le facteur 60 est donc confirme par la mesure, pas suppose.",
+   "portee": "erreur du SCRIPT DE CONTROLE, pas du filtre ni du prior : aucun chiffre de RESULTATS_UKF_8.csv, CONTRASTES_8.csv ou JUGEMENT_DEV_8.json n en depend."
+  }
+ },
+ "lecture_re_derivee": {
+  "f": 0.067356,
+  "lecture": "B",
+  "lecture_du_fichier": "B",
+  "concorde": true
+ },
+ "controles": 498,
+ "hors_tolerance": 0,
+ "pire_marge": 0.999139,
+ "regle": "tolerance a la decimale d ecriture, valeur BRUTE ; pour une colonne derivee de colonnes deja arrondies, le demi-pas de chaque entree s ajoute",
+ "verdict": "ACCORD",
+ "divergences": []
+}

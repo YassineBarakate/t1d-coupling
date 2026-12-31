@@ -1,0 +1,61 @@
+{
+ "quand": "2026-12-28T01:32:31",
+ "chiffres": 395,
+ "non_conformes": 0,
+ "regle": "tolerance a la decimale d ecriture DU RAPPORT, comparaison sur la valeur brute",
+ "note": "les libelles reprennent la numerotation des sections de RAPPORT_7B.md",
+ "empreintes": {
+  "9.5 PROTOCOLE_7B.json": {
+   "ecrit": "bf78428efc1454fc",
+   "lu": "bf78428efc1454fc",
+   "accord": true
+  },
+  "9.5 GRAINES_7B.json": {
+   "ecrit": "3a19697185693f67",
+   "lu": "3a19697185693f67",
+   "accord": true
+  },
+  "9.5 CONTRASTES_PREVUS_7B.json": {
+   "ecrit": "f2c2aa4c2be45314",
+   "lu": "f2c2aa4c2be45314",
+   "accord": true
+  },
+  "9.5 CAPACITE_7B.json": {
+   "ecrit": "1dfef9192a891ef5",
+   "lu": "1dfef9192a891ef5",
+   "accord": true
+  },
+  "9.5 CORRECTIONS_APRES_VERROU_7B.json": {
+   "ecrit": "ed68e3c466fe4c63",
+   "lu": "ed68e3c466fe4c63",
+   "accord": true
+  },
+  "9.5 VERROU_7B.json": {
+   "ecrit": "a61beb47b297303b",
+   "lu": "a61beb47b297303b",
+   "accord": true
+  },
+  "9.5 modeles7b.py": {
+   "ecrit": "0bd2a09b45809d16",
+   "lu": "0bd2a09b45809d16",
+   "accord": true
+  },
+  "9.5 NORMES.json": {
+   "ecrit": "678472786ff78a41",
+   "lu": "678472786ff78a41",
+   "accord": true
+  },
+  "9.5 v3_core.py": {
+   "ecrit": "e11f686f0221e0bc",
+   "lu": "e11f686f0221e0bc",
+   "accord": true
+  },
+  "9.5 v5_final.py": {
+   "ecrit": "966b9a4411dbb3bb",
+   "lu": "966b9a4411dbb3bb",
+   "accord": true
+  }
+ },
+ "verdict": "CONFORME",
+ "ecarts": []
+}

@@ -1,0 +1,119 @@
+{
+ "quand": "2026-12-26T06:54:59",
+ "partition": "DEV",
+ "statut": "EXPLORATOIRE, rien n est preenregistre",
+ "bornes": {
+  "bas": 0.301194,
+  "haut": 3.320117,
+  "borne_tanh": 1.2
+ },
+ "trois_mesures": {
+  "i": "requis = cible / Gp_prior(horizon), approximation du mandat, ignore l operateur capteur",
+  "ii": "alpha uniforme exact, resolu sur la sortie du capteur",
+  "iii": "intervalle atteignable exact, A >= 0 donc sortie monotone en chaque a_i : mesure decisive, independante de la graine et du bras"
+ },
+ "par_bras": {
+  "Pcal": {
+   "5": {
+    "tanh_median": 0.01958,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0007,
+    "alpha_uniforme_hors_bornes_pct": 0.0523,
+    "hors_atteinte_pct": 0.0523
+   },
+   "10": {
+    "tanh_median": 0.02489,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0008,
+    "alpha_uniforme_hors_bornes_pct": 0.0052,
+    "hors_atteinte_pct": 0.0052
+   },
+   "15": {
+    "tanh_median": 0.02745,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0005,
+    "alpha_uniforme_hors_bornes_pct": 0.0048,
+    "hors_atteinte_pct": 0.0048
+   },
+   "30": {
+    "tanh_median": 0.03705,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0041,
+    "alpha_uniforme_hors_bornes_pct": 0.0091,
+    "hors_atteinte_pct": 0.0091
+   },
+   "60": {
+    "tanh_median": 0.04984,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0314,
+    "alpha_uniforme_hors_bornes_pct": 0.0389,
+    "hors_atteinte_pct": 0.0389
+   },
+   "90": {
+    "tanh_median": 0.05261,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0717,
+    "alpha_uniforme_hors_bornes_pct": 0.0784,
+    "hors_atteinte_pct": 0.0784
+   },
+   "120": {
+    "tanh_median": 0.04055,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.1213,
+    "alpha_uniforme_hors_bornes_pct": 0.1238,
+    "hors_atteinte_pct": 0.1238
+   }
+  },
+  "Pord": {
+   "5": {
+    "tanh_median": 0.04147,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0002,
+    "alpha_uniforme_hors_bornes_pct": 0.052,
+    "hors_atteinte_pct": 0.052
+   },
+   "10": {
+    "tanh_median": 0.06463,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0148,
+    "alpha_uniforme_hors_bornes_pct": 0.004,
+    "hors_atteinte_pct": 0.004
+   },
+   "15": {
+    "tanh_median": 0.07844,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.0398,
+    "alpha_uniforme_hors_bornes_pct": 0.0098,
+    "hors_atteinte_pct": 0.0098
+   },
+   "30": {
+    "tanh_median": 0.10335,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.1708,
+    "alpha_uniforme_hors_bornes_pct": 0.0633,
+    "hors_atteinte_pct": 0.0633
+   },
+   "60": {
+    "tanh_median": 0.12254,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.658,
+    "alpha_uniforme_hors_bornes_pct": 0.4934,
+    "hors_atteinte_pct": 0.4934
+   },
+   "90": {
+    "tanh_median": 0.11997,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.9155,
+    "alpha_uniforme_hors_bornes_pct": 0.8295,
+    "hors_atteinte_pct": 0.8295
+   },
+   "120": {
+    "tanh_median": 0.07761,
+    "part_tanh_sup_0_9_pct": 0.0,
+    "requis_mandat_hors_bornes_pct": 0.9955,
+    "alpha_uniforme_hors_bornes_pct": 0.9574,
+    "hors_atteinte_pct": 0.9574
+   }
+  }
+ }
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "bras": "B0",
+  "patient": "PAT1",
+  "pli": "P2",
+  "n": 9120,
+  "preparation_s": 4.21387230000073,
+  "ajustement_s": 7.537130499998966,
+  "calcul_s": 6.912627800002156,
+  "pas": 300,
+  "parametres": 16656,
+  "vram_max_Mio": 241.24365234375,
+  "perte_debut": 0.09245134145021439,
+  "perte_fin": 0.07313840836286545
+ },
+ {
+  "bras": "B1",
+  "patient": "PAT1",
+  "pli": "P2",
+  "n": 9120,
+  "preparation_s": 0.34413880000101926,
+  "ajustement_s": 7.097351899999921,
+  "calcul_s": 6.481309799997689,
+  "pas": 300,
+  "parametres": 16656,
+  "vram_max_Mio": 241.98046875,
+  "perte_debut": 0.08676738291978836,
+  "perte_fin": 0.07392653077840805
+ },
+ {
+  "bras": "B2",
+  "patient": "PAT1",
+  "pli": "P2",
+  "n": 9120,
+  "preparation_s": 0.22464490000129445,
+  "ajustement_s": 2.86204109999926,
+  "calcul_s": 2.506275199999436,
+  "pas": 300,
+  "parametres": 3256,
+  "vram_max_Mio": 241.98046875,
+  "perte_debut": 0.09275119006633759,
+  "perte_fin": 0.07577227056026459
+ },
+ {
+  "bras": "G",
+  "patient": "PAT1",
+  "pli": "P2",
+  "n": 9120,
+  "preparation_s": 0.33577019999938784,
+  "ajustement_s": 7.64631990000089,
+  "calcul_s": 6.9842819000004965,
+  "pas": 300,
+  "parametres": 17313,
+  "vram_max_Mio": 241.98046875,
+  "perte_debut": 0.09231629222631454,
+  "perte_fin": 0.07319039851427078
+ },
+ {
+  "bras": "F",
+  "patient": "PAT1",
+  "pli": "P2",
+  "n": 9120,
+  "preparation_s": 0.33137410000017553,
+  "ajustement_s": 7.308918099999573,
+  "calcul_s": 6.676122099992426,
+  "pas": 300,
+  "parametres": 16800,
+  "vram_max_Mio": 242.3076171875,
+  "perte_debut": 0.09240766614675522,
+  "perte_fin": 0.07287494838237762
+ }
+]

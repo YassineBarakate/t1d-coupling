@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-23T01:21:26",
+ "temoins": {
+  "cas": [
+   {
+    "texte": "patient <id>",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   },
+   {
+    "texte": "AZT1D <id>",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   },
+   {
+    "texte": "| Étude | MARD | / |---|---| / | AZT1D | <id> |",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   },
+   {
+    "texte": "| Étude | Patients | / |---|---| / | AZT1D | 3 |",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   },
+   {
+    "texte": "AZT1D : 3 patients",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   },
+   {
+    "texte": "horizon 120 min",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   },
+   {
+    "texte": "MARD 20,53 %",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   }
+  ],
+  "verdict": "PASS"
+ },
+ "temoins_indice": {
+  "cas": [
+   {
+    "cas": "['TRAIN', 'population_3B'] indices [0, 1, 2, -1]",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   },
+   {
+    "cas": "['TRAIN'] indices [PAT1, PAT2, PAT3]",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   },
+   {
+    "cas": "['population_3B'] indices [713]",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   },
+   {
+    "cas": "['TRAIN'] indices [0, 1, 3]",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   }
+  ],
+  "verdict": "PASS"
+ },
+ "identifiants": {
+  "identifiants_du_decoupage": 784,
+  "forme": "entiers de 1 a 4 chiffres, non identifiants isoles",
+  "regle": "interdit : colonne cle, groupe de moins de 3 patients, nombre accole a une etude sans intitule d effectif",
+  "fichiers_examines": [
+   "RAPPORT_ETAPE_3C.md",
+   "DECISION_3C.md",
+   "RESULTATS_3C.csv",
+   "CONTRASTES_3C.csv",
+   "PLAUSIBILITE_PRIOR.csv"
+  ],
+  "occurrences": [],
+  "verdict": "PASS"
+ },
+ "chiffres": {
+  "valeurs_sources": 68644,
+  "non_retrouves": [],
+  "verdict": "PASS"
+ }
+}

@@ -1,0 +1,321 @@
+{
+ "quand": "2026-12-28T23:29:47",
+ "nature": "verrou de CLOTURE des cinq reprises de 8-bis ; il ne preenregistre rien et ne remplace pas VERROU_8, qui reste la reference de l etape 8",
+ "verrou_8": {
+  "sha256": "25780aeec2ce737486762230ae0e4b53aded03235081820e7bc9a10e8d39e4f7",
+  "verrous_de_prevision": {
+   "REGLAGE_PREVU_8": "e450ea181eb3b57ff0d542b86240e607e13f1b0de0f0ca746d370d528987fde9",
+   "CONTRASTES_PREVUS_8": "97ac6838b4663a6eb22abf3f9042322276a32584a1181752b4fbda52ba4b958d",
+   "PROTOCOLE_8": "d5eb6f4a6e306cd8f2588f4fe1b0357c5a632f691b21eaad0e3625e40a1f3bf3"
+  }
+ },
+ "reprise_1_intervalle_de_f": {
+  "f_point": 0.067356,
+  "f_point_pct": 6.736,
+  "IC95": [
+   -0.134646,
+   0.190248
+  ],
+  "IC95_pct": [
+   -13.465,
+   19.025
+  ],
+  "enjambe_zero": true,
+  "distance_borne_haute_au_seuil_C": 0.709752,
+  "difference_Phi_moins_UKF": {
+   "point": 0.111421806,
+   "IC95": [
+    -0.218960357,
+    0.326709581
+   ],
+   "enjambe_zero": true,
+   "unite": "point de MARD sur 60-90-120, grandeur bien definie quoi qu il arrive au denominateur"
+  },
+  "denominateur": {
+   "point": 1.654224111,
+   "IC95": [
+    1.351027145,
+    1.944691055
+   ],
+   "minimum_sur_les_tirages": 1.013469594,
+   "tirages_non_positifs": 0,
+   "piege": "celui de l etape 7B : un rapport dont le denominateur peut s annuler n a pas d intervalle de percentiles interpretable. Le compte est rapporte, jamais ecarte en silence."
+  },
+  "controle_a_reponse_connue": {
+   "applicable": true,
+   "pourquoi": "la reponse connue porte sur la variante principale, celle du contraste verrouille",
+   "denominateur_fixe": 1.654253,
+   "f_transpose": [
+    -0.132362,
+    0.197497
+   ],
+   "attendu_par_le_mandant": [
+    -0.133,
+    0.197
+   ],
+   "ecart_bornes": [
+    0.000638,
+    0.000497
+   ],
+   "tolerance": 0.02,
+   "accord": true,
+   "ecart_au_bootstrap_complet": [
+    0.002284,
+    0.007249
+   ],
+   "quoi_de_ce_dernier": "ce que la variabilite du denominateur ajoute : le bootstrap complet le laisse varier, le controle le tient fixe"
+  },
+  "sensibilite_aux_graines": {
+   "etendue": 0.025652,
+   "attendu_par_le_mandant": 0.006,
+   "MARD_long_de_D_etendue": 0.568103869,
+   "MARD_long_de_D_ecart_type": 0.147014887,
+   "transposition": "f = numerateur / (MARD_Phi - MARD_D) : une etendue de 0.5681 point sur MARD_D deplace le denominateur d autant, et f de 0.025652. Avec l ecart-type (0.1470) au lieu de l etendue, on retrouve environ 0.0060, soit l ordre de grandeur que le mandant attendait : l ecart vient de ce que l etendue de douze tirages vaut environ 3,5 ecarts-types."
+  },
+  "variante_libre": {
+   "f_point_pct": 2.709,
+   "IC95_pct": [
+    -10.544,
+    13.194
+   ],
+   "enjambe_zero": true
+  },
+  "conclusion": "l IC95 de f enjambe zero, donc la frontiere entre les lectures A et B n est pas tranchee par les donnees ; les deux lectures disent la meme chose — le filtre ne remplace pas le reseau — et c est la distance de la borne haute au seuil 0,90 de la lecture C qui porte la conclusion"
+ },
+ "reprise_2_fenetre": {
+  "premisse_du_mandat": {
+   "ecrit": "« memes 100 000 origines » pour le diagnostic TRAIN",
+   "reel": "le diagnostic d ecretage d ECRETAGE_8.json porte sur 3 000 origines (eb_ecretage8.N_DIAG), graine GRAINE_8 + 2 ; les 100 000 origines, graine GRAINE_8, sont celles de la GRILLE de reglage",
+   "consequence": "la troisieme difference listee par le mandat est « 3 000 contre 853 279 » et non « 100 000 contre 853 279 » ; les quatre configurations ci-dessous couvrent les deux lectures"
+  },
+  "decomposition": {
+   "depart_TRAIN_3000_W144": 0.2832,
+   "effet_de_la_fenetre": 9e-06,
+   "effet_du_nombre_d_origines": -0.078758,
+   "fenetre_et_origines_ensemble": -0.078755,
+   "arrivee_TRAIN_100000_W288": 0.204445,
+   "arrivee_DEV": 0.066609,
+   "reste_attribuable_a_la_population": -0.137836,
+   "ecart_total_a_expliquer": -0.216591
+  },
+  "verdict": "la POPULATION explique l essentiel",
+  "controle_de_reprise": {
+   "attendu": 0.2832,
+   "obtenu": 0.2832,
+   "ecart": 0.0,
+   "tolerance": 1e-06,
+   "accord": true,
+   "quoi": "A rejoue exactement ECRETAGE_8.json : meme point, memes 3 000 origines, meme graine, meme fenetre. S il ne le redonne pas, la decomposition qui suit ne vaut rien."
+  },
+  "phrase_retiree": {
+   "quoi": "« deplacement de f : 0,171 »",
+   "ou": "dite au mandant le 2026-12-28, jamais ecrite dans RAPPORT_8.md",
+   "pourquoi": "elle etait calculee depuis le chiffre TRAIN ; sur la partition mesuree, la contrainte deplace f de 0.0403"
+  }
+ },
+ "reprise_3_unites_du_basal": {
+  "chaine": [
+   "c_series.py:68",
+   "c_series.py:48",
+   "c_series.py:145",
+   "v3_core.py:155",
+   "v3_core.py:175"
+  ],
+  "conclusion": "u_cascade (c_series.py:48 et 145) est un debit en U/min, parce que operators (v3_core.py:155) injecte u dans S1 sans facteur ; official_rhs (v3_core.py:174) attend un debit en U/h, par son u/60. Le facteur 60 du controle est la conversion entre les deux, et il est inscrit dans le modele, pas choisi.",
+  "pas_deux_conventions": "la ligne notee par le mandant, u = bk[k-1]/5, est la MEME expression que celle de cascade5 : c est l entree de l operateur, pas une autre convention. Rien ne se compense.",
+  "facteurs_en_accord": [
+   "60.0"
+  ],
+  "ordre_de_grandeur": {
+   "sujets": 40,
+   "pas_a_basal_non_nul": 1962458,
+   "bk_mediane": 0.083333,
+   "bk_quartiles": [
+    0.050083,
+    0.136
+   ],
+   "u_cascade_mediane_U_par_min": 0.016667,
+   "u_edo_mediane_U_par_h": 1.0,
+   "basal_journalier_implicite_U": 24.0,
+   "basal_journalier_si_bk_etait_un_debit_horaire_U": 2.0,
+   "lecture": "le modele traite bk comme une DOSE PAR PAS DE 5 MIN : u_edo = 12 x bk. Le basal journalier implicite vaut alors 24.0 U/jour a la mediane. Si bk etait un debit horaire, il vaudrait 2.0 U/jour. C est le premier chiffre qui est physiologiquement plausible pour un adulte type 1, donc la convention du code est coherente avec les donnees."
+  }
+ },
+ "reprise_4_dop853_contre_4A": {
+  "erreur_d_attribution": {
+   "ecrit": "« l erreur de quadrature GL5 du prior mesuree a 1,24e-04 en 4A »",
+   "reel": "1,24e-4 est la mesure PRELIMINAIRE annoncee dans le mandat 4A ; 4A a mesure une distribution sur 300 origines et l a declaree « confirmee en ordre de grandeur, 64 % des cas dessous » (RAPPORT_4A.md, ligne 31)",
+   "consequence": "il n y a pas de facteur 2,8 a expliquer entre deux mesures : il y avait un chiffre de mandat compare a un maximum sur douze tirages"
+  },
+  "meme_grandeur": true,
+  "meme_tolerance": true,
+  "meme_convention": true,
+  "rapports": {
+   "medianes": 0.4983,
+   "maxima": 0.3614
+  },
+  "verdict": "les deux controles mesurent la MEME grandeur, avec la MEME tolerance et la MEME convention d entree ; leurs distributions se recouvrent, et le « facteur 2,8 » du rapport 8 venait d une erreur d attribution : 1,24e-04 etait la mesure PRELIMINAIRE du mandant, non une mesure de 4A. Le point est clos."
+ },
+ "reprise_5_denominateur": {
+  "passage_du_rapport": "il vaut 1,654253 depuis les MARD publiees de TABLEAU_HORIZONS (arrondies a quatre decimales) et 1,654224 depuis les MARD par sujet ; l ecart, 2,9e-05 point, est celui de l arrondi de publication",
+  "ou": "§2 du rapport"
+ },
+ "reprise_6_conclusion": {
+  "section": "§15, « Ce que ce resultat etablit »",
+  "these": "le deficit de Phi aux horizons longs n est pas un probleme d estimation d etat",
+  "trois_mesures": [
+   "deplacement de gp0 : 0,156 mmol/L en moyenne",
+   "ecart de 7e-06 point entre W = 144 et W = 288",
+   "a sigma_z = 0,32 les horizons courts s ameliorent pendant que la fenetre longue se degrade de 0,178 point"
+  ],
+  "ajout": "a 5 minutes, Pcal bat encore l UKF : 1,804921 contre 1,880515, soit 4,0 %"
+ },
+ "reprise_7_incertitudes": {
+  "section": "§8, « Toutes les incertitudes, dans la meme unite »"
+ },
+ "reprise_8_methode": {
+  "constat": "toutes les erreurs de l etape 8 sont dans le code auxiliaire ; rien ne verifiait les verificateurs",
+  "applique_des_8bis": [
+   "l_icf8.py : controle a reponse connue, l IC annonce par le mandant avant le calcul",
+   "m_fenetre_ecretage8.py : rejoue la configuration d origine et s arrete si elle ne revient pas",
+   "n_unites_basal8.py : verifie que chaque ligne citee contient le motif attendu"
+  ],
+  "pour_la_suite": "un controle a reponse connue pour chaque script de controle"
+ },
+ "etat_du_code": {
+  "modifies_depuis_VERROU_8": [],
+  "ajoutes_depuis_VERROU_8": [
+   {
+    "fichier": "i_tables8.py",
+    "sha256": "bbb5e5410693ee6a3c157c486f13540caf9909daf11ca3381738788c16ae8f33",
+    "role": "ajout des tables T11 a T15 (IC de f, incertitudes, decomposition du 4,25, chaine d unites, DOP853 contre 4A) ; les tables T1 a T10 sont inchangees"
+   },
+   {
+    "fichier": "j_assembler8.py",
+    "sha256": "0bde2b6e5a2af3f9977680e87c85058a5ead860284797ec9516ef9a8edaf71b3",
+    "role": "script de 8-bis, ecrit apres VERROU_8"
+   },
+   {
+    "fichier": "k_verifie_rapport8.py",
+    "sha256": "3e76ff51120975927c0f128086eac7ce8cc213a19eb3a93ab46905690c7bdf8a",
+    "role": "ajout des chiffres de 8-bis a la confrontation texte / livrable"
+   },
+   {
+    "fichier": "l_icf8.py",
+    "sha256": "e38e855d0250016270aa4632d09bffe41cda50993391d00c51021e1a71db6dd2",
+    "role": "script de 8-bis, ecrit apres VERROU_8"
+   },
+   {
+    "fichier": "m_fenetre_ecretage8.py",
+    "sha256": "69ae4b3d87818d7d3fc5957d36241e92f568f7158de84b8ea05caaf970985139",
+    "role": "script de 8-bis, ecrit apres VERROU_8"
+   },
+   {
+    "fichier": "n_unites_basal8.py",
+    "sha256": "586465fcea71fd93a26c4ee69a56b400fdcaaf422de51fc5e438db4d0de8a43f",
+    "role": "script de 8-bis, ecrit apres VERROU_8"
+   },
+   {
+    "fichier": "o_dop853_4a8.py",
+    "sha256": "12c7b104dc1b84cadbbd0a79ec975158cff4e1756550b45e25dc305526885b47",
+    "role": "script de 8-bis, ecrit apres VERROU_8"
+   },
+   {
+    "fichier": "p_verrou_8bis.py",
+    "sha256": "6f3d620dba84c4c4cb44beb2964504eef10c353188d5a736e180bcbfc4a31682",
+    "role": "script de 8-bis, ecrit apres VERROU_8"
+   }
+  ],
+  "disparus": [],
+  "regle": "un verrou ne se reecrit pas ; les ecarts se declarent"
+ },
+ "livrables_de_l_etape_8_intacts": {
+  "RESULTATS_UKF_8.csv": {
+   "attendu": "5025b480027ee462d321f04649ce774a7fccf68801fcd6c194c1a1e54b840722",
+   "obtenu": "5025b480027ee462d321f04649ce774a7fccf68801fcd6c194c1a1e54b840722",
+   "intact": true
+  },
+  "CONTRASTES_8.csv": {
+   "attendu": "0d2774600bdd85f3f8e54ae517a208052c8831de33a8b64b2ef6974cc0a1d65b",
+   "obtenu": "0d2774600bdd85f3f8e54ae517a208052c8831de33a8b64b2ef6974cc0a1d65b",
+   "intact": true
+  },
+  "TAU_SENSIBILITE_8.csv": {
+   "attendu": "7c3511a948c768a92f704f0cdf6ee251f9028b0a82c09b4f546c73060cd58e17",
+   "obtenu": "7c3511a948c768a92f704f0cdf6ee251f9028b0a82c09b4f546c73060cd58e17",
+   "intact": true
+  },
+  "REGLAGE_Q_8.json": {
+   "attendu": "ee09112acc851cf45a2686f3b8a49c934a6797c9fc23abdb14afc258322a5c66",
+   "obtenu": "ee09112acc851cf45a2686f3b8a49c934a6797c9fc23abdb14afc258322a5c66",
+   "intact": true
+  },
+  "DIAGNOSTIC_FILTRE_8.json": {
+   "attendu": "c0c1eb229aea70335b11a5b2a16f5771a10673c9a868c52ca38a9cea73f47843",
+   "obtenu": "c0c1eb229aea70335b11a5b2a16f5771a10673c9a868c52ca38a9cea73f47843",
+   "intact": true
+  },
+  "ECRETAGE_8.json": {
+   "attendu": "9c3ae558359d182608d0e97ed67b477c1cb03e3279b3dc07a98ba8eaf5026912",
+   "obtenu": "9c3ae558359d182608d0e97ed67b477c1cb03e3279b3dc07a98ba8eaf5026912",
+   "intact": true
+  },
+  "CORRECTIONS_APRES_VERROU_8.json": {
+   "attendu": "4883a76363e219b52b00072bf4f2836fbb740ce4bd1f3983223fd50ecd3dab36",
+   "obtenu": "4883a76363e219b52b00072bf4f2836fbb740ce4bd1f3983223fd50ecd3dab36",
+   "intact": true
+  }
+ },
+ "nouveaux_livrables_sha256": {
+  "IC_F_8.json": "e9f2b600d8dad12c426e8ed17877c392f1f69498f6ebd2dc6ace59b95d59f439",
+  "BOOTSTRAP_F_8.csv": "4a2a2b85600edf25e1782dac56f684a2e5272f40f63508794f64bc4f3e4d8b34",
+  "FENETRE_ECRETAGE_8.json": "40ea48d8f32025a1b89935e90c3227eb4606096e246c4e9ce8be1da6c4d22fb1",
+  "UNITES_BASAL_8.json": "5cb6bc342d2a06ede4f2a898581bda30e7db3084f6888250be927b25313932ba",
+  "DOP853_CONTRE_4A_8.json": "dfa3f358536529f5576c473706d89330222f2ea05d98b940236de8c806e0b7e6"
+ },
+ "rapport_sha256": "8dcb2e1a0609dbcd55c84a22cbab84c47f0ba394482e2e22c4eb9f3b5eee6fee",
+ "gabarit_sha256": "5d0b8011d3d5145feeda1b31e2de6a4d06d457f3b740ba496028a37ecbadb7ae",
+ "tables_sha256": "0f5e39d158156a3f63e73b86acf56724850cd1f2ea28bcf3de6062529cd3d753",
+ "code_sha256": {
+  "a_controle8.py": "ccd49dd45b8a07ae4e7ea6386e263ef5e856ae5c280b30acd8546f203bdeb166",
+  "b_verifier8.py": "2d82c054efb38f9373c31a17bde0f7a86308cb76089353d9cb766501cd4329cb",
+  "c_sanite8.py": "47a3b80288de26de89dc09dfb04ea16f08d3ec4363766415fb8e68c0c8de05a0",
+  "commun8.py": "fbe2c419e9e766081a19a93a63e0b6849fe921fc11a1d2156453df02dcda3c80",
+  "d_verrous8.py": "b21e84692e6c26ff3cb4ac78a601dbd98691e3126801e4a09011b5bdd3a882c6",
+  "e_grille8.py": "4b92cdfb153159196fb7d9551c28d48754b6355bddebf623b96b7293f67c8906",
+  "ea_fenetre8.py": "7485a16ad0a30df8d25ca12c98de00665b5cb5d367512f59d1f585cd8b48f0bb",
+  "eb_ecretage8.py": "97d23ffbfcc3001c1ebe11f42cce87d9c5830aa2cb0349c67434cf5dccc2e54d",
+  "ec_correction8.py": "9952d41815e26db65ff253740a661ba3ef52d67397159f2aff3d011c405dc1c4",
+  "f_ukf_dev8.py": "81bbe8663369a3443a2f750fcc9243370a715c782fe3a62f8c276e93091e5ae3",
+  "g_contrastes8.py": "30ef41f215168e63455848b86d0c34c1dfca5ca104d31bc07ea09c23b2577981",
+  "h_verrou_final8.py": "509ea361b9b31b78e752aed613d5c068a6d375a2c264d4e5671da6b593575f6e",
+  "i_tables8.py": "bbb5e5410693ee6a3c157c486f13540caf9909daf11ca3381738788c16ae8f33",
+  "j_assembler8.py": "0bde2b6e5a2af3f9977680e87c85058a5ead860284797ec9516ef9a8edaf71b3",
+  "k_verifie_rapport8.py": "3e76ff51120975927c0f128086eac7ce8cc213a19eb3a93ab46905690c7bdf8a",
+  "l_icf8.py": "e38e855d0250016270aa4632d09bffe41cda50993391d00c51021e1a71db6dd2",
+  "m_fenetre_ecretage8.py": "69ae4b3d87818d7d3fc5957d36241e92f568f7158de84b8ea05caaf970985139",
+  "n_unites_basal8.py": "586465fcea71fd93a26c4ee69a56b400fdcaaf422de51fc5e438db4d0de8a43f",
+  "o_dop853_4a8.py": "12c7b104dc1b84cadbbd0a79ec975158cff4e1756550b45e25dc305526885b47",
+  "p_verrou_8bis.py": "6f3d620dba84c4c4cb44beb2964504eef10c353188d5a736e180bcbfc4a31682",
+  "serie8.py": "128e5f673a2d9a65dd736efdf2b212a753d5e35c111e01f9a497c4981439f0ac",
+  "ukf8.py": "8abb35bad38f0d250243ab5a4b6421311e8aa7ed89dc0a102b014c7d7eb66be0",
+  "z_recalcul8.py": "452b48f3aae1e15c23c941549da9244d479f08198648e45cd81f01b3bbb85f9f",
+  "zz_integrite8.py": "d40bd7bb82dc344ab6a61b941eb38d73f0d6c31d9dc8ee7eebe7d9def70cfd75"
+ },
+ "controles": {
+  "recalcul": "ACCORD",
+  "recalcul_controles": 498,
+  "recalcul_hors_tolerance": 0,
+  "integrite": "COMPLETE",
+  "chiffres_du_texte": {
+   "cites": 72,
+   "absents": 0,
+   "verdict": "ACCORD"
+  }
+ },
+ "validation": {
+  "ouverte": false,
+  "lue": false,
+  "note": "VALIDATION n a pas ete ouverte, ni a l etape 8 ni a 8-bis. Aucune septieme ouverture n a ete demandee."
+ }
+}

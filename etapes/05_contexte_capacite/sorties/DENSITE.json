@@ -1,0 +1,36 @@
+{
+ "plafond_3B_3C": 2000,
+ "TRAIN_3B": {
+  "sujets": 696,
+  "sans_origine": 0,
+  "origines": 1356579,
+  "au_plafond": 647,
+  "part_au_plafond": 0.9296,
+  "jours_couverts_med": 365.2,
+  "densite_q25": 4.619,
+  "densite_med": 5.424,
+  "densite_q75": 7.274,
+  "densite_moy": 6.828,
+  "densite_max": 46.137
+ },
+ "TRAIN_3C": {
+  "sujets": 696,
+  "sans_origine": 0,
+  "origines": 1328106,
+  "au_plafond": 639,
+  "part_au_plafond": 0.9181,
+  "jours_couverts_med": 259.1,
+  "densite_q25": 6.109,
+  "densite_med": 7.678,
+  "densite_q75": 9.206,
+  "densite_moy": 9.994,
+  "densite_max": 47.28
+ },
+ "cible": {
+  "densite_mediane_3B": 5.424,
+  "jours_couverts_med_3C": 259.1,
+  "plafond_pour_densite_3B": 1405,
+  "densite_mediane_3C": 7.678,
+  "rapport_3C_sur_3B": 1.42
+ }
+}

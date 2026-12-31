@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-25T00:15:24",
+ "partition": "VALIDATION",
+ "rapport_poids": 100.0,
+ "marge": 0.3,
+ "SG_fixe": 0.02,
+ "parametres_estimes": [
+  "kappa_I",
+  "kappa_M",
+  "Gref"
+ ],
+ "sujets": 137,
+ "origines": 13700,
+ "secondes": 608.0,
+ "replis": 0,
+ "part_a_la_borne": {
+  "kappa_I": 0.0,
+  "kappa_M": 0.0,
+  "Gref": 0.0
+ },
+ "quantiles": {
+  "kappa_I": [
+   0.050203,
+   0.067915,
+   0.075766,
+   0.080332,
+   0.098917
+  ],
+  "kappa_M": [
+   0.006301,
+   0.046681,
+   0.070277,
+   0.098717,
+   0.271511
+  ],
+  "Gref": [
+   5.977509,
+   8.766302,
+   9.686279,
+   11.515703,
+   17.641026
+  ]
+ },
+ "cout_median": 0.01667102,
+ "cout_donnees_median": 0.06166436,
+ "cout_ordre_median": 0.00066907,
+ "nfev_median": 29,
+ "nfev_q90": 35,
+ "nfev_au_budget": 0,
+ "budget_nfev": 300
+}

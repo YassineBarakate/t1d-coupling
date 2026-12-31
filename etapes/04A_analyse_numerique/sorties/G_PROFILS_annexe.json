@@ -1,0 +1,63 @@
+{
+ "mode": "annexe",
+ "sujets": 150,
+ "secondes": 32.7,
+ "sujets_a_la_borne": 81,
+ "par_parametre": {
+  "kappa_I": {
+   "fermes": 58,
+   "ouverts_bas": 92,
+   "ouverts_haut": 0,
+   "a_la_borne": 22,
+   "ouverts_bas_hors_borne": 70,
+   "iid_ouverts": 62,
+   "ratio_haut_bas_median_fermes": 4.535536983409655,
+   "ic_bas_med": 0.0001,
+   "ic_haut_med": 0.018067412282642404,
+   "inflation_kappa_med": 2.258460372049142
+  },
+  "kappa_M": {
+   "fermes": 59,
+   "ouverts_bas": 91,
+   "ouverts_haut": 0,
+   "a_la_borne": 36,
+   "ouverts_bas_hors_borne": 55,
+   "iid_ouverts": 71,
+   "ratio_haut_bas_median_fermes": 4.9847891456414,
+   "ic_bas_med": 0.0001,
+   "ic_haut_med": 0.02120667646719841,
+   "inflation_kappa_med": 2.325575763853408
+  },
+  "Gref": {
+   "fermes": 146,
+   "ouverts_bas": 4,
+   "ouverts_haut": 0,
+   "a_la_borne": 0,
+   "ouverts_bas_hors_borne": 4,
+   "iid_ouverts": 2,
+   "ratio_haut_bas_median_fermes": 1.8921599517711658,
+   "ic_bas_med": 5.494640033545819,
+   "ic_haut_med": 10.711881061636088,
+   "inflation_kappa_med": 2.239110106189078
+  },
+  "SG": {
+   "fermes": 75,
+   "ouverts_bas": 75,
+   "ouverts_haut": 0,
+   "a_la_borne": 31,
+   "ouverts_bas_hors_borne": 44,
+   "iid_ouverts": 51,
+   "ratio_haut_bas_median_fermes": 3.224070520738804,
+   "ic_bas_med": 0.002044342293216845,
+   "ic_haut_med": 0.009804954001919502,
+   "inflation_kappa_med": 2.3320581366566278
+  }
+ },
+ "tous_fermes": 10,
+ "blocs_min_max": [
+  14,
+  25
+ ],
+ "delta_min_profil": 3.128489467485451e-08,
+ "delta_min_relatif": 2.912260658960752e-09
+}

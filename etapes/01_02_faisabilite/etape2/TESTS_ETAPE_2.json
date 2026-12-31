@@ -1,0 +1,227 @@
+{
+ "verdict": "PASS",
+ "tests": [
+  {
+   "test": "P+ sans fuite PAT1 P1",
+   "verdict": "PASS",
+   "patient": "PAT1",
+   "pli": "P1",
+   "derniere_cible_ajustement": 29264,
+   "derniere_cible_choix": 36580,
+   "premiere_origine_validation": 36585,
+   "marge_min": 5
+  },
+  {
+   "test": "P+ sans fuite PAT1 P2",
+   "verdict": "PASS",
+   "patient": "PAT1",
+   "pli": "P2",
+   "derniere_cible_ajustement": 38654,
+   "derniere_cible_choix": 48245,
+   "premiere_origine_validation": 48250,
+   "marge_min": 5
+  },
+  {
+   "test": "P+ sans fuite PAT2 P1",
+   "verdict": "PASS",
+   "patient": "PAT2",
+   "pli": "P1",
+   "derniere_cible_ajustement": 12734,
+   "derniere_cible_choix": 16485,
+   "premiere_origine_validation": 16490,
+   "marge_min": 5
+  },
+  {
+   "test": "P+ sans fuite PAT2 P2",
+   "verdict": "PASS",
+   "patient": "PAT2",
+   "pli": "P2",
+   "derniere_cible_ajustement": 17219,
+   "derniere_cible_choix": 21225,
+   "premiere_origine_validation": 21230,
+   "marge_min": 5
+  },
+  {
+   "test": "P+ sans fuite PAT3 P1",
+   "verdict": "PASS",
+   "patient": "PAT3",
+   "pli": "P1",
+   "derniere_cible_ajustement": 33614,
+   "derniere_cible_choix": 42430,
+   "premiere_origine_validation": 42435,
+   "marge_min": 5
+  },
+  {
+   "test": "P+ sans fuite PAT3 P2",
+   "verdict": "PASS",
+   "patient": "PAT3",
+   "pli": "P2",
+   "derniere_cible_ajustement": 44809,
+   "derniere_cible_choix": 55875,
+   "premiere_origine_validation": 55880,
+   "marge_min": 5
+  },
+  {
+   "test": "P+ sans fuite PAT4 P1",
+   "verdict": "PASS",
+   "patient": "PAT4",
+   "pli": "P1",
+   "derniere_cible_ajustement": 35064,
+   "derniere_cible_choix": 43320,
+   "premiere_origine_validation": 43325,
+   "marge_min": 5
+  },
+  {
+   "test": "P+ sans fuite PAT4 P2",
+   "verdict": "PASS",
+   "patient": "PAT4",
+   "pli": "P2",
+   "derniere_cible_ajustement": 45369,
+   "derniere_cible_choix": 55510,
+   "premiere_origine_validation": 55515,
+   "marge_min": 5
+  },
+  {
+   "test": "rejeu A1 archive PAT1",
+   "verdict": "PASS",
+   "ecart_max_MARD": 3.552713678800501e-15
+  },
+  {
+   "test": "rejeu A1 archive PAT2",
+   "verdict": "PASS",
+   "ecart_max_MARD": 3.552713678800501e-15
+  },
+  {
+   "test": "rejeu A1 archive PAT3",
+   "verdict": "PASS",
+   "ecart_max_MARD": 0.0
+  },
+  {
+   "test": "rejeu A1 archive PAT4",
+   "verdict": "PASS",
+   "ecart_max_MARD": 3.552713678800501e-15
+  },
+  {
+   "test": "causalite B0",
+   "verdict": "PASS",
+   "ecart": 0.0
+  },
+  {
+   "test": "positivite et borne Gp0 B0",
+   "verdict": "PASS",
+   "ratio_min": 1.0,
+   "ratio_max": 1.0
+  },
+  {
+   "test": "ancrage CGM B0",
+   "verdict": "PASS"
+  },
+  {
+   "test": "gradients B0",
+   "verdict": "PASS",
+   "rapport_diff_finie": 0.9999874289645806
+  },
+  {
+   "test": "causalite B1",
+   "verdict": "PASS",
+   "ecart": 0.0
+  },
+  {
+   "test": "positivite et borne Gp0 B1",
+   "verdict": "PASS",
+   "ratio_min": 1.0,
+   "ratio_max": 1.0
+  },
+  {
+   "test": "ancrage CGM B1",
+   "verdict": "PASS"
+  },
+  {
+   "test": "initialisation B1",
+   "verdict": "PASS"
+  },
+  {
+   "test": "gradients B1",
+   "verdict": "PASS",
+   "rapport_diff_finie": 1.0000132173958178
+  },
+  {
+   "test": "causalite B2",
+   "verdict": "PASS",
+   "ecart": 0.0
+  },
+  {
+   "test": "positivite et borne Gp0 B2",
+   "verdict": "PASS",
+   "ratio_min": 1.0,
+   "ratio_max": 1.0
+  },
+  {
+   "test": "ancrage CGM B2",
+   "verdict": "PASS"
+  },
+  {
+   "test": "gradients B2",
+   "verdict": "PASS",
+   "rapport_diff_finie": 1.0000005082122496
+  },
+  {
+   "test": "causalite G",
+   "verdict": "PASS",
+   "ecart": 0.0
+  },
+  {
+   "test": "positivite et borne Gp0 G",
+   "verdict": "PASS",
+   "ratio_min": 0.9222400188446045,
+   "ratio_max": 1.0490232706069946
+  },
+  {
+   "test": "ancrage CGM G",
+   "verdict": "PASS"
+  },
+  {
+   "test": "initialisation G",
+   "verdict": "PASS"
+  },
+  {
+   "test": "gradients G",
+   "verdict": "PASS",
+   "rapport_diff_finie": 1.0000063035860263
+  },
+  {
+   "test": "causalite F",
+   "verdict": "PASS",
+   "ecart": 0.0
+  },
+  {
+   "test": "positivite et borne Gp0 F",
+   "verdict": "PASS",
+   "ratio_min": 1.0,
+   "ratio_max": 1.0
+  },
+  {
+   "test": "ancrage CGM F",
+   "verdict": "PASS"
+  },
+  {
+   "test": "initialisation F",
+   "verdict": "PASS"
+  },
+  {
+   "test": "gradients F",
+   "verdict": "PASS",
+   "rapport_diff_finie": 0.999986620203009
+  },
+  {
+   "test": "reprise G",
+   "verdict": "PASS",
+   "identique_au_bit": true
+  },
+  {
+   "test": "reprise F",
+   "verdict": "PASS",
+   "identique_au_bit": true
+  }
+ ]
+}

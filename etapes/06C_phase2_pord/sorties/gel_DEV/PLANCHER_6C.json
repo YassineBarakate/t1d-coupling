@@ -1,0 +1,52 @@
+{
+ "quand": "2026-12-26T05:11:10",
+ "lu_avant": "tout contraste entre bras",
+ "sujets": {
+  "DEV": 77
+ },
+ "tirages": 5000,
+ "coupes_declarees": 462,
+ "coupes_parcourues": 462,
+ "regle": "l effet est declare mesurable si sa valeur absolue depasse la MOITIE du plancher ; sinon NON MESURABLE et rien n est conclu",
+ "statut": "critere preenregistre de l etape 5 ; VERDICT OFFICIEL",
+ "planchers": {
+  "DEV|apparie_6c6|D": {
+   "plancher": 1.02736,
+   "mediane": 0.30807,
+   "q90": 0.6678,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal": {
+   "plancher": 0.6723,
+   "mediane": 0.19721,
+   "q90": 0.46835,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pord": {
+   "plancher": 0.605,
+   "mediane": 0.16321,
+   "q90": 0.37538,
+   "comparaisons": 462
+  },
+  "DEV|paires|D": {
+   "plancher": 2.74822,
+   "mediane": 0.61322,
+   "q90": 1.68483,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal": {
+   "plancher": 1.68306,
+   "mediane": 0.39185,
+   "q90": 1.14575,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pord": {
+   "plancher": 1.30155,
+   "mediane": 0.37274,
+   "q90": 0.92426,
+   "comparaisons": 66
+  }
+ },
+ "plancher_retenu_DEV_paires": 2.74822,
+ "plancher_retenu_DEV_apparie_6c6": 1.02736
+}

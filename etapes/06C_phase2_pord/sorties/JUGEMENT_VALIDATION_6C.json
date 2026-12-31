@@ -1,0 +1,87 @@
+{
+ "quand": "2026-12-26T05:42:24",
+ "partition": "VALIDATION",
+ "sujets": 137,
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "tirages": 5000,
+ "placebo_avant_tout": "le plancher apparie 6c6 a ete calcule et ecrit par t_placebo6c.py avant que le moindre contraste entre bras ne soit lu",
+ "plancher_apparie_par_bras_pct": {
+  "D": 1.15843,
+  "Pcal": 0.74203,
+  "Pord": 0.7006
+ },
+ "plancher_paires_par_bras_pct": {
+  "D": 2.60557,
+  "Pcal": 1.6171,
+  "Pord": 1.44738
+ },
+ "contraste_principal": {
+  "contraste": "Pord contre Pcal",
+  "horizon": "60-90-120",
+  "MARD_a": 23.743262801,
+  "MARD_b": 21.209254671,
+  "gain_relatif_pct": -11.94765,
+  "IC95_bas": -14.37085,
+  "IC95_haut": -9.82484,
+  "p_bootstrap": 0.0002,
+  "sujets_ameliores_pct": 8.76,
+  "plancher_apparie_pct": 0.74203,
+  "mesurable": "mesurable",
+  "lecture": "PERTE",
+  "mesurable_etape5": "mesurable",
+  "lecture_etape5": "PERTE",
+  "t_gain_moyen_pct": -11.95015,
+  "t_IC_bas": -12.41704,
+  "t_IC_haut": -11.48326,
+  "t_p_brut": 0.0,
+  "t_graines_positives": 0.0,
+  "t_graines_negatives": 12.0
+ },
+ "contraste_secondaire": {
+  "contraste": "Pord contre D",
+  "horizon": "60-90-120",
+  "MARD_a": 23.743262801,
+  "MARD_b": 20.651975918,
+  "gain_relatif_pct": -14.96848,
+  "IC95_bas": -17.54693,
+  "IC95_haut": -12.74394,
+  "p_bootstrap": 0.0002,
+  "sujets_ameliores_pct": 3.65,
+  "plancher_apparie_pct": 1.15843,
+  "mesurable": "mesurable",
+  "lecture": "PERTE",
+  "mesurable_etape5": "mesurable",
+  "lecture_etape5": "PERTE",
+  "t_gain_moyen_pct": -14.9751,
+  "t_IC_bas": -15.65128,
+  "t_IC_haut": -14.29893,
+  "t_p_brut": 0.0,
+  "t_graines_positives": 0.0,
+  "t_graines_negatives": 12.0
+ },
+ "lecture_du_mandat": {
+  "condition": "Pord < Pcal",
+  "conclusion": "la contrainte degrade ; a rapporter tel quel",
+  "lecture_principal": "PERTE",
+  "lecture_secondaire": "PERTE"
+ },
+ "deux_seuils": {
+  "preenregistre": "mesurable si |effet| > plancher / 2",
+  "etape5": "mesurable si |effet| >= 2 * plancher, le plus exigeant des deux",
+  "concordent": true
+ },
+ "VALIDATION": "ouverte une seule fois, apres le gel consigne dans VERROU_6C.json"
+}

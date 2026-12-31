@@ -1,0 +1,323 @@
+{
+ "quand": "2026-12-28T00:28:07",
+ "lu_avant": "tout contraste entre bras",
+ "sujets": {
+  "DEV": 77
+ },
+ "tirages": 5000,
+ "coupes_declarees": 462,
+ "coupes_parcourues": 462,
+ "bras_couverts": [
+  "D",
+  "Pcal",
+  "Pcal0"
+ ],
+ "regle": "plancher de placebo apparie 6 contre 6, 462 coupes, calcule POUR CHACUNE DES HUIT FENETRES comme a l etape 7, et LU AVANT tout contraste entre bras",
+ "methode": "identique a l etape 7 : plancher calcule pour chacune des huit fenetres, retenu comme le pire des trois bras, fenetre par fenetre.",
+ "planchers": {
+  "DEV|apparie_6c6|D|10": {
+   "plancher": 6.20963,
+   "mediane": 1.69029,
+   "q90": 3.83961,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|D|120": {
+   "plancher": 1.15248,
+   "mediane": 0.32499,
+   "q90": 0.73398,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|D|15": {
+   "plancher": 4.11669,
+   "mediane": 1.35518,
+   "q90": 2.91712,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|D|30": {
+   "plancher": 2.34552,
+   "mediane": 0.72248,
+   "q90": 1.68479,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|D|5": {
+   "plancher": 10.14093,
+   "mediane": 2.97778,
+   "q90": 7.01188,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|D|60": {
+   "plancher": 1.41907,
+   "mediane": 0.39372,
+   "q90": 0.93563,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|D|60-90-120": {
+   "plancher": 1.02736,
+   "mediane": 0.30807,
+   "q90": 0.6678,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|D|90": {
+   "plancher": 1.53326,
+   "mediane": 0.46081,
+   "q90": 0.98501,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal|10": {
+   "plancher": 3.69849,
+   "mediane": 1.19289,
+   "q90": 2.45503,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal|120": {
+   "plancher": 0.69605,
+   "mediane": 0.17553,
+   "q90": 0.4224,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal|15": {
+   "plancher": 2.25839,
+   "mediane": 0.81539,
+   "q90": 1.62779,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal|30": {
+   "plancher": 2.44376,
+   "mediane": 0.564,
+   "q90": 1.39844,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal|5": {
+   "plancher": 5.93492,
+   "mediane": 1.25656,
+   "q90": 2.99724,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal|60": {
+   "plancher": 1.2796,
+   "mediane": 0.32044,
+   "q90": 0.74598,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal|60-90-120": {
+   "plancher": 0.6723,
+   "mediane": 0.19721,
+   "q90": 0.46835,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal|90": {
+   "plancher": 0.76452,
+   "mediane": 0.21743,
+   "q90": 0.54768,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal0|10": {
+   "plancher": 3.40672,
+   "mediane": 1.00578,
+   "q90": 2.236,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal0|120": {
+   "plancher": 0.50851,
+   "mediane": 0.13875,
+   "q90": 0.33262,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal0|15": {
+   "plancher": 3.79874,
+   "mediane": 0.94127,
+   "q90": 2.19872,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal0|30": {
+   "plancher": 2.96592,
+   "mediane": 0.75463,
+   "q90": 1.71903,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal0|5": {
+   "plancher": 4.49538,
+   "mediane": 1.21605,
+   "q90": 2.69415,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal0|60": {
+   "plancher": 0.93535,
+   "mediane": 0.26729,
+   "q90": 0.57086,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal0|60-90-120": {
+   "plancher": 0.5933,
+   "mediane": 0.17787,
+   "q90": 0.38622,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal0|90": {
+   "plancher": 0.62436,
+   "mediane": 0.19329,
+   "q90": 0.40505,
+   "comparaisons": 462
+  },
+  "DEV|paires|D|10": {
+   "plancher": 12.00753,
+   "mediane": 4.34519,
+   "q90": 9.38136,
+   "comparaisons": 66
+  },
+  "DEV|paires|D|120": {
+   "plancher": 2.6393,
+   "mediane": 0.74385,
+   "q90": 1.8787,
+   "comparaisons": 66
+  },
+  "DEV|paires|D|15": {
+   "plancher": 10.16684,
+   "mediane": 2.72642,
+   "q90": 7.18544,
+   "comparaisons": 66
+  },
+  "DEV|paires|D|30": {
+   "plancher": 5.40467,
+   "mediane": 1.20985,
+   "q90": 4.3558,
+   "comparaisons": 66
+  },
+  "DEV|paires|D|5": {
+   "plancher": 22.46661,
+   "mediane": 7.49605,
+   "q90": 15.5367,
+   "comparaisons": 66
+  },
+  "DEV|paires|D|60": {
+   "plancher": 3.20945,
+   "mediane": 0.85124,
+   "q90": 2.37061,
+   "comparaisons": 66
+  },
+  "DEV|paires|D|60-90-120": {
+   "plancher": 2.74822,
+   "mediane": 0.61322,
+   "q90": 1.68483,
+   "comparaisons": 66
+  },
+  "DEV|paires|D|90": {
+   "plancher": 3.52634,
+   "mediane": 1.00128,
+   "q90": 2.51023,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal|10": {
+   "plancher": 10.69578,
+   "mediane": 2.43643,
+   "q90": 5.98273,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal|120": {
+   "plancher": 1.28785,
+   "mediane": 0.46563,
+   "q90": 1.03665,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal|15": {
+   "plancher": 6.9342,
+   "mediane": 1.41203,
+   "q90": 4.46356,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal|30": {
+   "plancher": 4.1517,
+   "mediane": 1.70812,
+   "q90": 3.46998,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal|5": {
+   "plancher": 11.01559,
+   "mediane": 4.29349,
+   "q90": 7.27421,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal|60": {
+   "plancher": 2.66522,
+   "mediane": 0.84437,
+   "q90": 1.79055,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal|60-90-120": {
+   "plancher": 1.68306,
+   "mediane": 0.39185,
+   "q90": 1.14575,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal|90": {
+   "plancher": 1.93174,
+   "mediane": 0.40582,
+   "q90": 1.38211,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal0|10": {
+   "plancher": 8.77498,
+   "mediane": 2.3477,
+   "q90": 5.17342,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal0|120": {
+   "plancher": 1.09253,
+   "mediane": 0.38804,
+   "q90": 0.83698,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal0|15": {
+   "plancher": 7.73034,
+   "mediane": 2.32684,
+   "q90": 5.48775,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal0|30": {
+   "plancher": 6.33973,
+   "mediane": 2.15677,
+   "q90": 3.84586,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal0|5": {
+   "plancher": 8.54338,
+   "mediane": 2.88778,
+   "q90": 6.75423,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal0|60": {
+   "plancher": 2.13001,
+   "mediane": 0.58644,
+   "q90": 1.52006,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal0|60-90-120": {
+   "plancher": 1.40998,
+   "mediane": 0.34556,
+   "q90": 0.97054,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal0|90": {
+   "plancher": 1.56093,
+   "mediane": 0.38908,
+   "q90": 1.05214,
+   "comparaisons": 66
+  }
+ },
+ "plancher_retenu|DEV|paires|60-90-120": 2.74822,
+ "plancher_retenu|DEV|paires|5": 22.46661,
+ "plancher_retenu|DEV|paires|10": 12.00753,
+ "plancher_retenu|DEV|paires|15": 10.16684,
+ "plancher_retenu|DEV|paires|30": 6.33973,
+ "plancher_retenu|DEV|paires|60": 3.20945,
+ "plancher_retenu|DEV|paires|90": 3.52634,
+ "plancher_retenu|DEV|paires|120": 2.6393,
+ "plancher_retenu|DEV|apparie_6c6|60-90-120": 1.02736,
+ "plancher_retenu|DEV|apparie_6c6|5": 10.14093,
+ "plancher_retenu|DEV|apparie_6c6|10": 6.20963,
+ "plancher_retenu|DEV|apparie_6c6|15": 4.11669,
+ "plancher_retenu|DEV|apparie_6c6|30": 2.96592,
+ "plancher_retenu|DEV|apparie_6c6|60": 1.41907,
+ "plancher_retenu|DEV|apparie_6c6|90": 1.53326,
+ "plancher_retenu|DEV|apparie_6c6|120": 1.15248
+}

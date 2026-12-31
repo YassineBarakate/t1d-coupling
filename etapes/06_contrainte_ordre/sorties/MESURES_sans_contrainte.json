@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-24T14:23:38",
+ "etiquette": "sans_contrainte",
+ "source": "3C",
+ "marge_mmol_par_L": 0.3,
+ "protocole_3c": "reference_solution depuis Gp=Gs=9 mmol/L, basal median du patient, cascades vides ; ecart maximal NON SIGNE a la trajectoire sans evenement",
+ "reponses_signees": "Gp(dose, t) - Gp(0, t) aux instants 60, 90 et 120 min",
+ "par_partition": {
+  "TRAIN": {
+   "sujets": 696,
+   "distributions": {
+    "sensibilite_1U": {
+     "n": 696,
+     "min": 0.0006,
+     "q1": 0.0492,
+     "mediane": 0.2268,
+     "q3": 0.4709,
+     "max": 3.1537
+    },
+    "repas_10g": {
+     "n": 696,
+     "min": 0.001,
+     "q1": 0.0291,
+     "mediane": 0.2127,
+     "q3": 0.4625,
+     "max": 2.5507
+    },
+    "evenements_60g_6U": {
+     "n": 696,
+     "min": 0.0033,
+     "q1": 0.4241,
+     "mediane": 0.9465,
+     "q3": 1.6626,
+     "max": 10.0098
+    },
+    "derive_120min": {
+     "n": 696,
+     "min": 0.0037,
+     "q1": 0.5461,
+     "mediane": 1.0302,
+     "q3": 1.7661,
+     "max": 4.1631
+    },
+    "part_evenements": {
+     "n": 696,
+     "min": 0.0012,
+     "q1": 0.3894,
+     "mediane": 1.0544,
+     "q3": 2.3772,
+     "max": 228.8776
+    },
+    "glucides_50g_a_120min": {
+     "n": 696,
+     "min": 0.0051,
+     "q1": 0.1304,
+     "mediane": 0.9483,
+     "q3": 2.0741,
+     "max": 10.9835
+    },
+    "insuline_1U_a_120min": {
+     "n": 696,
+     "min": -2.1142,
+     "q1": -0.3025,
+     "mediane": -0.1455,
+     "q3": -0.0338,
+     "max": -0.0006
+    },
+    "defaut_ordre": {
+     "n": 696,
+     "min": 0.0,
+     "q1": 0.6451,
+     "mediane": 1.3287,
+     "q3": 2.1027,
+     "max": 3.5668
+    }
+   },
+   "part_sensibilite_dans_0p5_6": 0.2284,
+   "mediane_part_evenements": 1.0544,
+   "part_ordre_respecte": 0.0086,
+   "part_a_la_borne": {
+    "kappa_I": 0.1739,
+    "kappa_M": 0.2126,
+    "Gref": 0.0,
+    "SG": 0.1983
+   }
+  },
+  "DEV": {
+   "sujets": 77,
+   "distributions": {
+    "sensibilite_1U": {
+     "n": 77,
+     "min": 0.001,
+     "q1": 0.0439,
+     "mediane": 0.2246,
+     "q3": 0.4216,
+     "max": 1.6087
+    },
+    "repas_10g": {
+     "n": 77,
+     "min": 0.0016,
+     "q1": 0.0875,
+     "mediane": 0.2331,
+     "q3": 0.4751,
+     "max": 9.3657
+    },
+    "evenements_60g_6U": {
+     "n": 77,
+     "min": 0.0046,
+     "q1": 0.498,
+     "mediane": 0.9719,
+     "q3": 1.8805,
+     "max": 46.1005
+    },
+    "derive_120min": {
+     "n": 77,
+     "min": 0.0039,
+     "q1": 0.463,
+     "mediane": 0.9097,
+     "q3": 1.8678,
+     "max": 3.3066
+    },
+    "part_evenements": {
+     "n": 77,
+     "min": 0.002,
+     "q1": 0.4532,
+     "mediane": 1.1709,
+     "q3": 3.724,
+     "max": 146.5257
+    },
+    "glucides_50g_a_120min": {
+     "n": 77,
+     "min": 0.0078,
+     "q1": 0.4117,
+     "mediane": 1.076,
+     "q3": 2.176,
+     "max": 40.381
+    },
+    "insuline_1U_a_120min": {
+     "n": 77,
+     "min": -1.012,
+     "q1": -0.2722,
+     "mediane": -0.1467,
+     "q3": -0.0321,
+     "max": -0.0009
+    },
+    "defaut_ordre": {
+     "n": 77,
+     "min": 0.0412,
+     "q1": 0.6496,
+     "mediane": 1.3338,
+     "q3": 1.793,
+     "max": 3.5497
+    }
+   },
+   "part_sensibilite_dans_0p5_6": 0.2208,
+   "mediane_part_evenements": 1.1709,
+   "part_ordre_respecte": 0.0,
+   "part_a_la_borne": {
+    "kappa_I": 0.1818,
+    "kappa_M": 0.1818,
+    "Gref": 0.0,
+    "SG": 0.1688
+   }
+  },
+  "VALIDATION": {
+   "sujets": 137,
+   "distributions": {
+    "sensibilite_1U": {
+     "n": 137,
+     "min": 0.0009,
+     "q1": 0.086,
+     "mediane": 0.2275,
+     "q3": 0.4461,
+     "max": 1.5136
+    },
+    "repas_10g": {
+     "n": 137,
+     "min": 0.0014,
+     "q1": 0.0452,
+     "mediane": 0.2571,
+     "q3": 0.4634,
+     "max": 1.6915
+    },
+    "evenements_60g_6U": {
+     "n": 137,
+     "min": 0.0044,
+     "q1": 0.4944,
+     "mediane": 0.9348,
+     "q3": 1.4416,
+     "max": 6.1981
+    },
+    "derive_120min": {
+     "n": 137,
+     "min": 0.0091,
+     "q1": 0.4851,
+     "mediane": 1.0003,
+     "q3": 1.8767,
+     "max": 3.9758
+    },
+    "part_evenements": {
+     "n": 137,
+     "min": 0.0032,
+     "q1": 0.3911,
+     "mediane": 0.9811,
+     "q3": 2.2293,
+     "max": 80.658
+    },
+    "glucides_50g_a_120min": {
+     "n": 137,
+     "min": 0.0072,
+     "q1": 0.1862,
+     "mediane": 1.1641,
+     "q3": 2.0823,
+     "max": 7.4259
+    },
+    "insuline_1U_a_120min": {
+     "n": 137,
+     "min": -0.9195,
+     "q1": -0.281,
+     "mediane": -0.1641,
+     "q3": -0.0582,
+     "max": -0.0008
+    },
+    "defaut_ordre": {
+     "n": 137,
+     "min": 0.0771,
+     "q1": 0.6152,
+     "mediane": 1.3606,
+     "q3": 2.1291,
+     "max": 3.5457
+    }
+   },
+   "part_sensibilite_dans_0p5_6": 0.2044,
+   "mediane_part_evenements": 0.9811,
+   "part_ordre_respecte": 0.0,
+   "part_a_la_borne": {
+    "kappa_I": 0.1606,
+    "kappa_M": 0.1898,
+    "Gref": 0.0,
+    "SG": 0.219
+   }
+  }
+ },
+ "secondes": 55.1
+}

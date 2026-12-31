@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-24T21:29:56",
+ "etape": "6B",
+ "objet": "variante a SG fixe : la contrainte d ordre est-elle atteignable sans deplacer l implausibilite ?",
+ "ecrit_avant": "tout recalibrage de l etape 6B",
+ "heritage": {
+  "verdict_phase_1": "NO-GO, preenregistre, NON REVISE par cette etape",
+  "verrou_phase_1": "4bac2edf99ccf648977a89711e85d5eeed99c1ac3697696f8b2b44d5ede91d1f",
+  "jugement_phase_1": "b0564794e3bc5a1873051d89aa3c6775298735a2dcab26d39af3e3017b7b0fdd",
+  "nature": "6B est une variante declaree, pas une relecture de la phase 1"
+ },
+ "contrainte": {
+  "marge_mmol_par_L": 0.3,
+  "charnieres": 12,
+  "instants_min": [
+   60.0,
+   90.0,
+   120.0
+  ],
+  "glucides_g": [
+   0.0,
+   50.0,
+   100.0
+  ],
+  "insuline_U": [
+   0.0,
+   1.0,
+   3.0
+  ],
+  "SG_fixe": 0.02,
+  "parametres_estimes": [
+   "kappa_I",
+   "kappa_M",
+   "Gref"
+  ],
+  "bornes_des_estimes": {
+   "kappa_I": [
+    0.0001,
+    1.0
+   ],
+   "kappa_M": [
+    0.0001,
+    0.3
+   ],
+   "Gref": [
+    2.0,
+    60.0
+   ]
+  },
+  "aucune_valeur_cible": "le residu ne contient que les charnieres et les donnees ; SG fixe est une cinetique imposee, du meme genre que ke, p2, tauI, tauG et tauC, non une cible d amplitude"
+ },
+ "inchange": {
+  "etat_initial": "Gp = Gs = 9 mmol/L, cascades vides, basal median du sujet",
+  "solveur": "DOP853, rtol 1e-11, atol 1e-12 (reference_solution)",
+  "perte": "Huber, f_scale 0,15",
+  "budget_nfev": 300,
+  "filtre_acceptation": "status > 0, comme 3C",
+  "departs": "population de 3B et les deux departs de P5, tronques aux estimes",
+  "decoupage": {
+   "TRAIN": 696,
+   "DEV": 77,
+   "VALIDATION": 137
+  },
+  "decoupage_verrou": "b469baf4e0d491b505b0458799a682a9501fad4ac5599b82421f34051985c9e2"
+ },
+ "poids": {
+  "rapports": [
+   1.0,
+   10.0,
+   100.0
+  ],
+  "principal": "choisi par regle, voir regle_du_poids"
+ },
+ "regle_du_poids": {
+  "enonce": "le poids principal est le PLUS FAIBLE des trois rapports qui satisfait la condition 1, evaluee sur TRAIN. Les conditions 2 a 5 sont ensuite jugees sur ce poids-la, et sur lui seul.",
+  "si_aucun": "NO-GO sur la condition 1 ; le rapport le dit et nomme l ecart du meilleur des trois.",
+  "ordre_d_examen": [
+   1.0,
+   10.0,
+   100.0
+  ],
+  "non_renegociable": true,
+  "motif": "la phase 1 a montre que le rapport 1 donne la meilleure amplitude (3,4747 mmol/L a 50 g contre 3,41 attendu) mais un defaut d ordre residuel de 0,1481, et ne satisfait la condition 1 qu a 3,30 %. Avec SG fixe la contrainte a moins de travail : un poids plus faible pourrait suffire. Le choix est pose avant de lire les autres conditions."
+ },
+ "conditions": {
+  "1": {
+   "libelle": "part des sujets respectant l ordre, tolerance 1e-3 mmol/L sur la somme des 12 defauts a charnieres",
+   "seuil": 0.95,
+   "sens": ">=",
+   "grandeur": "part_ordre_respecte_tol"
+  },
+  "2": {
+   "libelle": "part des sujets de sensibilite a 1 U dans [0,5 ; 6] mmol/L/U",
+   "seuil": 0.9,
+   "sens": ">=",
+   "grandeur": "part_sensibilite_dans_0p5_6"
+  },
+  "3": {
+   "libelle": "part a une borne, pour kappa_I ET pour kappa_M, chacun",
+   "seuil": 0.1,
+   "sens": "<",
+   "grandeur": [
+    "kappa_I",
+    "kappa_M"
+   ]
+  },
+  "4": {
+   "libelle": "part a une borne, pour Gref",
+   "seuil": 0.1,
+   "sens": "<",
+   "grandeur": "Gref"
+  },
+  "4bis": {
+   "libelle": "Gref median dans [5 ; 12] mmol/L ET au moins 90 % des sujets dans [4 ; 16]",
+   "seuil_mediane": [
+    5.0,
+    12.0
+   ],
+   "seuil_part": 0.9,
+   "domaine_large": [
+    4.0,
+    16.0
+   ],
+   "sens": "les deux",
+   "grandeur": "Gref"
+  },
+  "5": {
+   "libelle": "reponse mediane a 50 g de glucides, a 120 min, dans [1,7 ; 6,8] mmol/L",
+   "seuil": [
+    1.7,
+    6.8
+   ],
+   "sens": "dans",
+   "grandeur": "glucides_50g_a_120min"
+  }
+ },
+ "verdict": {
+  "GO": "les CINQ conditions satisfaites, sur TRAIN, au poids principal",
+  "NO_GO": "sinon ; nommer la condition et l ecart",
+  "partition_de_reference": "TRAIN",
+  "VALIDATION": "mesuree en regard, ne porte aucun verdict",
+  "non_renegociables": true,
+  "apres": "AUCUN reseau n est entraine dans cette etape. Meme en cas de GO, arret sur les livrables."
+ },
+ "controle_du_mandat": [
+  {
+   "enonce": "100 % des sujets respectent l ordre a 1e-3 contre 0,86 % sans contrainte",
+   "mesure": "100,00 % contre 1,01 % a la tolerance 1e-3 ; 0,86 % est la part aux tolerances 0 et 1e-4, non a 1e-3",
+   "statut": "ecart mineur, sans consequence"
+  },
+  {
+   "enonce": "part de sensibilite 22,84 % -> 100,00 % sur les trois partitions",
+   "mesure": "identique",
+   "statut": "confirme"
+  },
+  {
+   "enonce": "kappa_I 17,39 % -> 0,00 % et kappa_M 21,26 % -> 0,29 %",
+   "mesure": "identique",
+   "statut": "confirme"
+  },
+  {
+   "enonce": "SG 19,83 % -> 78,45 %, aux trois poids 73,85 / 79,60 / 78,45",
+   "mesure": "identique",
+   "statut": "confirme"
+  },
+  {
+   "enonce": "remettre SG a 0,02 conserve 100 % de sensibilite plausible, annule exactement le defaut d ordre, et donne 2,56 mmol/L a 50 g",
+   "mesure": "identique (DIAGNOSTIC_SG.json de l etape 6)",
+   "statut": "confirme"
+  },
+  {
+   "enonce": "la phase 1 a vu Gref deriver a une mediane de 20,7 mmol/L dans le run a budget serre",
+   "mesure": "20,73 sur DEV, run nfev55",
+   "statut": "confirme"
+  },
+  {
+   "enonce": "rapport 1 : 3,4747 mmol/L a 50 g, defaut d ordre 0,1481",
+   "mesure": "identique",
+   "statut": "confirme"
+  },
+  {
+   "enonce": "[fait non releve par le mandat] le deplacement de la phase 1 touche DEJA Gref : mediane 7,286 -> 25,179 mmol/L et part dans [4 ; 16] 95,55 % -> 19,54 %, sans qu aucune borne soit touchee (1,29 %). La condition 4bis echoue donc deja pour le prior contraint a SG libre, et elle est satisfaite par le prior de 3C (mediane 7,286, 95,55 % dans [4 ; 16]) : elle n est ni impossible d avance, ni acquise d avance.",
+   "mesure": "mesure sur les CSV par sujet de l etape 6",
+   "statut": "signale au rapport de phase 1"
+  }
+ ],
+ "ecarts_au_mandat": [
+  {
+   "point": "« 0,86 % sans contrainte » pour l ordre a 1e-3",
+   "constat": "la part sans contrainte vaut 1,01 % a cette tolerance ; 0,86 % est celle des tolerances 0 et 1e-4",
+   "suite": "le chiffre de la phase 1 est repris, l ecart est signale"
+  },
+  {
+   "point": "SG fixe et vecteur estime",
+   "constat": "le mandat retire SG du vecteur estime sans dire comment le representer",
+   "suite": "decision technique : le theta ecrit garde quatre composantes, la quatrieme valant 0,02 pour tous, afin que le chemin de mesure de l etape 6 s applique sans modification. Verifie par assertion a l ecriture."
+  },
+  {
+   "point": "les trois departs de 3C portent sur quatre parametres",
+   "constat": "trois seulement sont desormais estimes",
+   "suite": "les departs sont tronques aux composantes estimees ; aucun autre changement"
+  },
+  {
+   "point": "ordre des calculs impose par la regle de choix du poids",
+   "constat": "la condition 1 doit etre connue pour les TROIS poids avant de designer le principal",
+   "suite": "les trois poids sont calibres sur TRAIN d abord ; seul le poids principal est ensuite etendu a DEV et VALIDATION, qui ne portent aucun verdict"
+  }
+ ],
+ "code_sha256": {
+  "commun6.py": "baed0ec543768933ccf0ffbdf229e259c797a2c90f59456e806e0c6f0a569f0a",
+  "commun6b.py": "e13d634a75112a953bda8b3a4af90eafc28d3207d64c3dd7aadf156145658a18",
+  "b_mesures.py": "77102849bdf03df29e0b1fa0f51cab7179fa8b7d169535a47f807c81d7510305",
+  "c_calibrer_sg_fixe.py": "d594e2150ca4a18e9d4bc96fad3addf37eaa22cd26a7345485b2bbf071a1cd8c",
+  "d_mesurer6b.py": "0f59ecb8988243f54a11a8cd5795adbaf808ae7ba87d502b7c00879d7630f108",
+  "e_verdict6b.py": "77b76f0544beb3018fee1ddf4f0dd6058b919e8cfb6921571c4f5b5884c03734",
+  "f_recalcul6b.py": "1db3afcb616e2fb1d40e07be59138b88545a6de793f78ad95bd1190989d109fe",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c"
+ },
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ]
+}

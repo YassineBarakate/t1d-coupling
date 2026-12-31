@@ -1,0 +1,87 @@
+{
+ "quand": "2026-12-26T05:11:21",
+ "partition": "DEV",
+ "sujets": 77,
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "tirages": 5000,
+ "placebo_avant_tout": "le plancher apparie 6c6 a ete calcule et ecrit par t_placebo6c.py avant que le moindre contraste entre bras ne soit lu",
+ "plancher_apparie_par_bras_pct": {
+  "D": 1.02736,
+  "Pcal": 0.6723,
+  "Pord": 0.605
+ },
+ "plancher_paires_par_bras_pct": {
+  "D": 2.74822,
+  "Pcal": 1.68306,
+  "Pord": 1.30155
+ },
+ "contraste_principal": {
+  "contraste": "Pord contre Pcal",
+  "horizon": "60-90-120",
+  "MARD_a": 23.432654662,
+  "MARD_b": 20.792250618,
+  "gain_relatif_pct": -12.69898,
+  "IC95_bas": -15.86102,
+  "IC95_haut": -9.98032,
+  "p_bootstrap": 0.0002,
+  "sujets_ameliores_pct": 7.79,
+  "plancher_apparie_pct": 0.6723,
+  "mesurable": "mesurable",
+  "lecture": "PERTE",
+  "mesurable_etape5": "mesurable",
+  "lecture_etape5": "PERTE",
+  "t_gain_moyen_pct": -12.702,
+  "t_IC_bas": -13.21348,
+  "t_IC_haut": -12.19051,
+  "t_p_brut": 0.0,
+  "t_graines_positives": 0.0,
+  "t_graines_negatives": 12.0
+ },
+ "contraste_secondaire": {
+  "contraste": "Pord contre D",
+  "horizon": "60-90-120",
+  "MARD_a": 23.432654662,
+  "MARD_b": 20.329747368,
+  "gain_relatif_pct": -15.26289,
+  "IC95_bas": -18.81161,
+  "IC95_haut": -12.25505,
+  "p_bootstrap": 0.0002,
+  "sujets_ameliores_pct": 1.3,
+  "plancher_apparie_pct": 1.02736,
+  "mesurable": "mesurable",
+  "lecture": "PERTE",
+  "mesurable_etape5": "mesurable",
+  "lecture_etape5": "PERTE",
+  "t_gain_moyen_pct": -15.26849,
+  "t_IC_bas": -15.87754,
+  "t_IC_haut": -14.65945,
+  "t_p_brut": 0.0,
+  "t_graines_positives": 0.0,
+  "t_graines_negatives": 12.0
+ },
+ "lecture_du_mandat": {
+  "condition": "Pord < Pcal",
+  "conclusion": "la contrainte degrade ; a rapporter tel quel",
+  "lecture_principal": "PERTE",
+  "lecture_secondaire": "PERTE"
+ },
+ "deux_seuils": {
+  "preenregistre": "mesurable si |effet| > plancher / 2",
+  "etape5": "mesurable si |effet| >= 2 * plancher, le plus exigeant des deux",
+  "concordent": true
+ },
+ "VALIDATION": "fermee : ce jugement ne porte que sur DEV"
+}

@@ -1,0 +1,21 @@
+parametre,valeur,unite,sens,borne_basse,borne_haute,a_la_borne,estimation,partition,patients,origines
+kappa_I,0.00671569340632999,1/(U/min) par mmol/L,sensibilite a l insuline,0.0001,1.0,False,"objectif I0 de P5 (least_squares, Huber 0,15 sur erreur relative, 7 horizons, 3 departs)",TRAIN hors DEV,696,69600
+kappa_M,0.004469021812985844,mmol/L par (g/min),effet des glucides,0.0001,0.3,False,"objectif I0 de P5 (least_squares, Huber 0,15 sur erreur relative, 7 horizons, 3 departs)",TRAIN hors DEV,696,69600
+Gref,6.744818560080318,mmol/L,glycemie de base,2.0,60.0,False,"objectif I0 de P5 (least_squares, Huber 0,15 sur erreur relative, 7 horizons, 3 departs)",TRAIN hors DEV,696,69600
+SG,0.0048497890238788565,1/min,efficacite du glucose,0.002,0.04,False,"objectif I0 de P5 (least_squares, Huber 0,15 sur erreur relative, 7 horizons, 3 departs)",TRAIN hors DEV,696,69600
+TDD_reference,38.65764236450195,U/jour,dose quotidienne de reference (mediane de TRAIN hors DEV),,,False,mediane par patient puis entre patients,TRAIN hors DEV,696,69600
+kappa_I par patient,kappa_I x (TDD_reference / TDD passee),idem kappa_I,adaptation individuelle causale,0.25,4.0,False,rapport borne ; kappa_M reste commun,TRAIN hors DEV,696,69600
+MARD_prior_ajustement_5min,2.16,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_prior_ajustement_10min,4.29,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_prior_ajustement_15min,6.39,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_prior_ajustement_30min,11.87,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_prior_ajustement_60min,19.26,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_prior_ajustement_90min,23.04,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_prior_ajustement_120min,25.11,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_persistance_ajustement_5min,2.85,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_persistance_ajustement_10min,5.37,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_persistance_ajustement_15min,7.68,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_persistance_ajustement_30min,13.47,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_persistance_ajustement_60min,21.86,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_persistance_ajustement_90min,27.25,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600
+MARD_persistance_ajustement_120min,31.05,%,controle de l ajustement du prior seul,,,False,MARD moyenne par patient,TRAIN hors DEV (origines d ajustement),696,69600

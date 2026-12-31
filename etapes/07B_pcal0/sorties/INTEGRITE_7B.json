@@ -1,0 +1,287 @@
+{
+ "quand": "2026-12-28T01:30:24",
+ "sources_de_reference": {
+  "v3_core.py": {
+   "original": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+   "chargee_depuis": "T1D_V6_ETAPE_6C\\code\\v3_core.py",
+   "chargee": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+   "copie_locale_dans_l_etape_7B": false,
+   "identique": true
+  },
+  "v5_final.py": {
+   "original": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+   "chargee_depuis": "T1D_V6_ETAPE_6C\\code\\v5_final.py",
+   "chargee": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+   "copie_locale_dans_l_etape_7B": false,
+   "identique": true
+  }
+ },
+ "reseaux": {
+  "nombre": 36,
+  "intacts": 36,
+  "aussi_dans_6C": 24,
+  "detail": {
+   "D|288|64|101": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|149": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|263": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|397": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|541": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|647": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|659": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|673": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|727": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|787": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|829": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "D|288|64|983": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|101": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|149": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|263": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|397": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|541": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|647": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|659": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|673": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|727": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|787": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|829": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal|288|64|983": {
+    "intact": true,
+    "aussi_dans_6C": true
+   },
+   "Pcal0|288|64|101": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|149": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|263": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|397": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|541": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|647": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|659": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|673": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|727": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|787": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|829": {
+    "intact": true,
+    "aussi_dans_6C": false
+   },
+   "Pcal0|288|64|983": {
+    "intact": true,
+    "aussi_dans_6C": false
+   }
+  }
+ },
+ "verrous_voisins": {
+  "6C": {
+   "fichiers": 8,
+   "coherents": {
+    "CODE_HORS_VERROU_6C.json": true,
+    "CONTRASTES_PREVUS_6C.json": true,
+    "GRAINES_6C.json": true,
+    "PROTOCOLE_6C.json": true,
+    "VERROU_6C.json": true
+   },
+   "tous_coherents": true,
+   "aucun_verrou_de_7B": true
+  },
+  "etape_7": {
+   "fichiers": 12,
+   "coherents": {
+    "CAPACITE_7.json": true,
+    "CONTRASTES_PREVUS_7.json": true,
+    "CORRECTIONS_APRES_VERROU_7.json": true,
+    "GRAINES_7.json": true,
+    "PROTOCOLE_7.json": true,
+    "VERROU_7.json": true
+   },
+   "tous_coherents": true,
+   "aucun_verrou_de_7B": true
+  }
+ },
+ "verrous_7B": {
+  "CAPACITE_7B.json": true,
+  "CONTRASTES_PREVUS_7B.json": true,
+  "CORRECTIONS_APRES_VERROU_7B.json": true,
+  "GRAINES_7B.json": true,
+  "PROTOCOLE_7B.json": true,
+  "VERROU_7B.json": true
+ },
+ "verrous_bien_places": {
+  "hors_du_dossier": [],
+  "dans_les_verrous_de_7B": [
+   "CAPACITE_7B.json",
+   "CAPACITE_7B.sha256",
+   "CONTRASTES_PREVUS_7B.json",
+   "CONTRASTES_PREVUS_7B.sha256",
+   "CORRECTIONS_APRES_VERROU_7B.json",
+   "CORRECTIONS_APRES_VERROU_7B.sha256",
+   "GRAINES_7B.json",
+   "GRAINES_7B.sha256",
+   "PROTOCOLE_7B.json",
+   "PROTOCOLE_7B.sha256",
+   "VERROU_7B.json",
+   "VERROU_7B.sha256"
+  ]
+ },
+ "modeles7b": {
+  "sha256": "0bd2a09b45809d1696291970579117484ec5b0b0431c2574d53d84e78c65c7fc",
+  "egal_a_la_derivation": true,
+  "egal_au_protocole": true,
+  "egal_au_code_sha256": true
+ },
+ "confidentialite": {
+  "RESULTATS_7B.csv": {
+   "lignes": 320,
+   "colonnes": 15,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  },
+  "VALIDATION_7B.csv": {
+   "lignes": 320,
+   "colonnes": 15,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  },
+  "CONTRASTES_7B.csv": {
+   "lignes": 96,
+   "colonnes": 32,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  },
+  "PLACEBO_APPARIE_7B.csv": {
+   "lignes": 25344,
+   "colonnes": 17,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  },
+  "PROFIL_HORIZON_7B.csv": {
+   "lignes": 42,
+   "colonnes": 22,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  },
+  "TAU_7B.csv": {
+   "lignes": 64,
+   "colonnes": 11,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  }
+ },
+ "ecritures_hors_etape_7B": {
+  "depuis": "2026-12-27 15:00:00",
+  "nombre": 0,
+  "fichiers": []
+ },
+ "scelles": {
+  "mentionnes_dans_le_code": {
+   "test.parquet": true,
+   "PEDAP": true,
+   "OhioT1DM": true,
+   "T1D-UOM": true
+  },
+  "note": "une mention en commentaire n est pas un chemin ; aucun Path ne mene a ces jeux"
+ },
+ "verdict": "COMPLETE"
+}

@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce dépôt, merci de le citer comme suit."
+title: "t1d-coupling : couplage d'un prior physiologique et d'un réseau pour la prévision glycémique"
+abstract: >-
+  Code et livrables de l'étude du couplage entre un modèle compartimental
+  glucose-insuline à huit états et un encodeur Crossformer, pour la prévision
+  glycémique multi-horizons dans le diabète de type 1. Le dépôt contient
+  l'analyse numérique du schéma, l'étude d'identifiabilité, les campagnes
+  d'entraînement, les verrous de préenregistrement et les rapports de chaque
+  étape.
+type: software
+authors:
+  - family-names: Barakate
+    given-names: Yassine
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+license-url: "https://opensource.org/licenses/MIT"
+keywords:
+  - diabète de type 1
+  - prévision glycémique
+  - modèle compartimental
+  - apprentissage profond
+  - identifiabilité
+  - préenregistrement
+references:
+  - type: article
+    authors:
+      - family-names: Liu
+        given-names: Chengyuan
+    title: >-
+      Long-Term Glucose Forecasting Using a Physiological Model and
+      Deconvolution of the Continuous Glucose Monitoring Signal
+    journal: Sensors
+    volume: 19
+    issue: 19
+    start: 4338
+    year: 2019
+    doi: 10.3390/s19194338
+    notes: "structure du coeur à sept états"
+  - type: article
+    authors:
+      - family-names: Ramkissoon
+        given-names: Charrise M.
+      - family-names: Herrero
+        given-names: Pau
+      - family-names: Bondia
+        given-names: Jorge
+      - family-names: Vehí
+        given-names: Josep
+    title: >-
+      Unannounced Meals in the Artificial Pancreas: Detection Using Continuous
+      Glucose Monitoring
+    journal: Sensors
+    volume: 18
+    issue: 3
+    start: 884
+    year: 2018
+    doi: 10.3390/s18030884
+    notes: "filtre interstitiel ; origine de la valeur tauC = 8,2237 min, voir le README"

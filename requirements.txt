@@ -1,0 +1,13 @@
+# Python 3.13.5, Windows. Versions relevees sur la machine d'origine.
+# Aucune bibliotheque de simulation du diabete n'est utilisee : le modele a 8 etats
+# est implemente dans noyau/v3_core.py et noyau/v5_final.py.
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.14.1
+numba==0.61.0
+llvmlite==0.44.0
+torch==2.11.0        # installe en 2.11.0+cu128 ; le calcul de ce depot est sur processeur
+pyarrow==19.0.0
+matplotlib==3.9.2
+threadpoolctl==3.5.0
+psutil==5.9.0

@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-27T15:23:39",
+ "etape": "7B",
+ "ecrit_avant": "tout entrainement du bras Pcal0",
+ "question": "le terme de physique dans la perte, ou la facon dont le prior entre : lequel des deux produit le gain de Pin mesure a l etape 7 ? Pcal0 ne change QU UNE des deux choses.",
+ "pourquoi_pas_l_autre_coupe": "« Pin avec lambda = 0,003 » n est pas implementable « tout le reste identique » : la tete de Pin est celle de D, sept sorties, un seul retour, sans residu physique a penaliser ; lui en ajouter un changerait l architecture et detruirait la propriete qui porte l argument de l etape 7 (poids nuls sur les 25 colonnes => Pin EST D au bit pres).",
+ "contrastes": [
+  {
+   "no": 1,
+   "contraste": "Pcal0 contre D",
+   "fenetre": "60-90-120",
+   "role": "declare",
+   "nature": "NON-INFERIORITE",
+   "marge_pct": 1.1375,
+   "regle": "non-inferiorite ETABLIE si la borne basse de l IC 95 % des douze gains, par le test t apparie par graine, est strictement superieure a -1.1375 ; NON ETABLIE sinon",
+   "origine_de_la_marge": "LA MEME QU A L ETAPE 7, pour que les deux resultats soient comparables : moitie exacte de la perte de Pcal contre D sur DEV a 12 graines, 2.27501 %",
+   "statut": "RAPPORTE SEPAREMENT, comme un fait declare, etabli ou non. Le mandant a retire le 2026-12-27 la double condition qui liait ce contraste aux lectures : il n est la condition d AUCUNE lecture."
+  },
+  {
+   "no": 2,
+   "contraste": "Pcal0 contre Pcal",
+   "fenetre": "60-90-120",
+   "role": "principal",
+   "nature": "mesure directe de ce que vaut lambda",
+   "seuil": null,
+   "regle": "pas de seuil : l effet et son IC 95 %"
+  },
+  {
+   "no": 3,
+   "contraste": "profil aux sept horizons, Pcal0 contre D et Pcal0 contre Pcal",
+   "fenetre": "les 7 horizons",
+   "role": "secondaire",
+   "nature": "description",
+   "question": "retirer lambda DEPLACE-t-il la bascule — le changement de signe du gain, entre 15 et 30 min pour Pcal, verifie comme seul changement de signe aux deux partitions — ou ne fait-il que decaler le niveau ?"
+  },
+  {
+   "no": 4,
+   "contraste": "Pcal contre D",
+   "fenetre": "60-90-120",
+   "role": "continuite",
+   "nature": "reprise",
+   "attendu": {
+    "DEV_bootstrap": -2.27501,
+    "VALIDATION_bootstrap": -2.69843,
+    "DEV_test_t": -2.28229,
+    "VALIDATION_test_t": -2.70561
+   },
+   "regle": "doit redonner ces quatre valeurs ; tout ecart est a signaler"
+  }
+ ],
+ "partage": {
+  "formule": "part de lambda = (MARD_Pcal - X) / exces ; part du couplage = (X - MARD_D) / exces, ou X est la MARD de Pcal0 sur 60-90-120 et l exces est la CONSTANTE declaree",
+  "exces_en_points_de_MARD": {
+   "DEV": 0.46250325,
+   "VALIDATION": 0.557278753
+  },
+  "exces_verifie": "aux neuf decimales contre RESULTATS_7.csv et VALIDATION_7.csv, code\\a_controle7b.py",
+  "somme": "les deux parts sommentyes a 1 exactement, par construction, sur l estimation ponctuelle",
+  "troncature": "AUCUNE : une part negative ou superieure a 100 % est un resultat",
+  "IC_principal": {
+   "nom": "(i) denominateur fixe",
+   "formule": "part_lambda(s) = (Pcal_s - X_s) / exces, l exces restant la constante declaree ; IC 95 % de Student sur les 12 valeurs",
+   "porte_le_verdict": true,
+   "pourquoi": "arbitrage du mandant du 2026-12-27, CONTRE la proposition de l assistant. L IC vient alors de la seule dispersion de Pcal0 entre graines, qui est ce qu on veut mesurer. Par graine les deux parts sommentyes a (Pcal_s - D_s)/exces, qui ne vaut 1 qu en moyenne : exact et sans consequence, puisque c est l estimation ponctuelle que l article rapporte et que le partage par graine n a aucun usage."
+  },
+  "IC_secondaire": {
+   "nom": "(ii) denominateur apparie",
+   "formule": "part_lambda(s) = (Pcal_s - X_s) / (Pcal_s - D_s)",
+   "porte_le_verdict": false,
+   "pourquoi_ecarte": "PROBLEME DE FIELLER : le denominateur traverse zero. Sur DEV, les douze Pcal_s - D_s valent de -0.029329 (graine 829) a +0.850500 (graine 101), soit 11 positifs et 1 negatif, et un rapport de 29 entre la plus grande et la valeur absolue de la plus petite. Simulation verifiee par l assistant : un Pcal0 ameliorant chaque graine de 0,2313 point, donc de part exactement 0,500, donne par (ii) une moyenne de -0,195, un ecart-type de 2,427 et un IC 95 % de [-1,74 ; +1,35]. Une seule graine suffit a rendre l IC inutilisable.",
+   "rapporte": "les 12 valeurs par graine sont ecrites dans PARTAGE_LAMBDA_7B.json, pour que l outlier de la graine 829 soit lisible et non masque dans une moyenne"
+  }
+ },
+ "lectures": {
+  "regle": "LA PART DE LAMBDA SEULE. Le mandant a reecrit le §5 le 2026-12-27 pour fermer le trou que l assistant avait signale : aucun resultat ne peut sortir des quatre.",
+  "A": "part < 25 % -> le couplage etait la cause ; le §8 de l etape 7 est ferme et le resultat de Pin s attribue a la facon dont le prior entre",
+  "C": "part entre 25 et 75 % -> les deux contribuent ; l article rapporte le partage avec son IC",
+  "B": "part > 75 % -> lambda etait la cause ; le resultat de l etape 7 doit etre reattribue",
+  "D": "part < 0 % ou > 100 % -> non prevu, a rapporter tel quel, sans chercher a le ramener dans une des trois autres",
+  "code": "def lecture_du_partage(part_lambda):\n    \"\"\"A / C / B / D, par la part de lambda seule. Ecrite AVANT tout calcul de contraste.\"\"\"\n    if part_lambda < 0 or part_lambda > 1:\n        return 'D'\n    if part_lambda < .25:\n        return 'A'\n    if part_lambda <= .75:\n        return 'C'\n    return 'B'\n"
+ },
+ "analyse": {
+  "ordre": "les deux criteres dans cet ordre, sans en choisir un apres lecture",
+  "un": "plancher de placebo apparie 6 contre 6, 462 coupes, calcule POUR CHACUNE DES HUIT FENETRES comme a l etape 7, et LU AVANT tout contraste entre bras",
+  "deux": "test t apparie par graine sur les 12 gains, IC 95 %, correction de Holm sur les sept horizons, la fenetre 60-90-120 hors correction, comptes de signes. C est lui qui porte le verdict.",
+  "bootstrap": "rapporte a cote, jamais substitue"
+ },
+ "tau": {
+  "formule": "tau = (MARD_bras - MARD_D) / (MARD_prior_nu_Pcal - MARD_D)",
+  "prior_nu": "repris de TABLEAU_HORIZONS.csv, predicteur = \"prior nu Pcal\", mesure = \"moyenne\", verifie inchange contre BALAYAGE_AMPLITUDE_6E.csv aux 16 cases : AUCUN recalcul",
+  "denominateur_imprime": true,
+  "phrase_exigee": "LE SIGNE DE TAU EST LISIBLE AUX SEPT HORIZONS, SA VALEUR SEULEMENT A PARTIR DE 30 MINUTES. A 5 minutes le meme tau vaut -3,0859 sur DEV et -1,8580 sur VALIDATION pour la meme quantite, parce que le denominateur y vaut 0,0737 et 0,1108 point. Ni filtre, ni tronque.",
+  "bras_rapportes": [
+   "Pcal",
+   "Pord",
+   "Pin",
+   "Pcal0"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-22T22:55:57",
+ "secondes_par_epoque": {
+  "D2": 25.59,
+  "Pcal": 27.02,
+  "Pcal0": 26.93,
+  "M": 26.65
+ },
+ "secondes_chargement": 26.3,
+ "reseaux": 12,
+ "epoques": 25,
+ "total_h": 2.2196211981666845,
+ "VRAM_Mio": 1971.474609375,
+ "taux": 0.003,
+ "origines_TRAIN": 1328106,
+ "origines_DEV": 899138
+}

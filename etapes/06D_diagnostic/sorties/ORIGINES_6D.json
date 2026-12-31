@@ -1,0 +1,735 @@
+{
+ "quand": "2026-12-26T06:45:07",
+ "statut": "EXPLORATOIRE, rien n est preenregistre",
+ "reserve": "l origine d etude confond dispositif, epoque, protocole et population ; sur DEV la modalite est totalement confondue avec l etude",
+ "par_partition": {
+  "DEV": {
+   "sujets": 77,
+   "par_etude": {
+    "Loop": 61,
+    "ReplaceBG": 15,
+    "AZT1D": 1
+   },
+   "par_modalite": {
+    "AID": 62,
+    "SAP": 14,
+    "?": 1
+   },
+   "confusion_etude_modalite": {
+    "?": {
+     "AZT1D": 0,
+     "Loop": 0,
+     "ReplaceBG": 1
+    },
+    "AID": {
+     "AZT1D": 1,
+     "Loop": 61,
+     "ReplaceBG": 0
+    },
+    "SAP": {
+     "AZT1D": 0,
+     "Loop": 0,
+     "ReplaceBG": 14
+    }
+   },
+   "basal": {
+    "changements_par_jour": {
+     "mediane": 85.48,
+     "min": 2.45,
+     "max": 163.38,
+     "par_etude": {
+      "AZT1D": 12.53,
+      "Loop": 98.45,
+      "ReplaceBG": 5.45
+     }
+    }
+   },
+   "correlations": {
+    "Pcal|5|changements_basal_par_jour": {
+     "pearson": -0.1605,
+     "spearman": -0.1145,
+     "n": 77
+    },
+    "Pcal|5|corr_basal_glycemie": {
+     "pearson": -0.1699,
+     "spearman": -0.2558,
+     "n": 77
+    },
+    "Pcal|5|valeurs_basal_distinctes": {
+     "pearson": 0.0321,
+     "spearman": 0.1145,
+     "n": 77
+    },
+    "Pcal|5|changements_basal_AID_seuls": {
+     "pearson": -0.3378,
+     "spearman": -0.1695,
+     "n": 62
+    },
+    "Pcal|10|changements_basal_par_jour": {
+     "pearson": -0.0387,
+     "spearman": 0.0192,
+     "n": 77
+    },
+    "Pcal|10|corr_basal_glycemie": {
+     "pearson": -0.0321,
+     "spearman": 0.0049,
+     "n": 77
+    },
+    "Pcal|10|valeurs_basal_distinctes": {
+     "pearson": 0.1369,
+     "spearman": 0.2464,
+     "n": 77
+    },
+    "Pcal|10|changements_basal_AID_seuls": {
+     "pearson": -0.2827,
+     "spearman": -0.2654,
+     "n": 62
+    },
+    "Pcal|15|changements_basal_par_jour": {
+     "pearson": -0.0338,
+     "spearman": -0.0156,
+     "n": 77
+    },
+    "Pcal|15|corr_basal_glycemie": {
+     "pearson": 0.0104,
+     "spearman": -0.0053,
+     "n": 77
+    },
+    "Pcal|15|valeurs_basal_distinctes": {
+     "pearson": 0.1122,
+     "spearman": 0.1457,
+     "n": 77
+    },
+    "Pcal|15|changements_basal_AID_seuls": {
+     "pearson": -0.2775,
+     "spearman": -0.2656,
+     "n": 62
+    },
+    "Pcal|30|changements_basal_par_jour": {
+     "pearson": 0.0951,
+     "spearman": 0.0322,
+     "n": 77
+    },
+    "Pcal|30|corr_basal_glycemie": {
+     "pearson": 0.2073,
+     "spearman": 0.035,
+     "n": 77
+    },
+    "Pcal|30|valeurs_basal_distinctes": {
+     "pearson": 0.061,
+     "spearman": -0.0178,
+     "n": 77
+    },
+    "Pcal|30|changements_basal_AID_seuls": {
+     "pearson": -0.0421,
+     "spearman": -0.0549,
+     "n": 62
+    },
+    "Pcal|60|changements_basal_par_jour": {
+     "pearson": 0.0521,
+     "spearman": -0.0089,
+     "n": 77
+    },
+    "Pcal|60|corr_basal_glycemie": {
+     "pearson": 0.1616,
+     "spearman": -0.0322,
+     "n": 77
+    },
+    "Pcal|60|valeurs_basal_distinctes": {
+     "pearson": 0.0296,
+     "spearman": -0.0455,
+     "n": 77
+    },
+    "Pcal|60|changements_basal_AID_seuls": {
+     "pearson": -0.1239,
+     "spearman": -0.1071,
+     "n": 62
+    },
+    "Pcal|90|changements_basal_par_jour": {
+     "pearson": 0.0231,
+     "spearman": -0.0213,
+     "n": 77
+    },
+    "Pcal|90|corr_basal_glycemie": {
+     "pearson": 0.1089,
+     "spearman": -0.0346,
+     "n": 77
+    },
+    "Pcal|90|valeurs_basal_distinctes": {
+     "pearson": 0.0088,
+     "spearman": -0.0519,
+     "n": 77
+    },
+    "Pcal|90|changements_basal_AID_seuls": {
+     "pearson": -0.1098,
+     "spearman": -0.058,
+     "n": 62
+    },
+    "Pcal|120|changements_basal_par_jour": {
+     "pearson": 0.0076,
+     "spearman": -0.0063,
+     "n": 77
+    },
+    "Pcal|120|corr_basal_glycemie": {
+     "pearson": 0.0844,
+     "spearman": -0.0352,
+     "n": 77
+    },
+    "Pcal|120|valeurs_basal_distinctes": {
+     "pearson": -0.0355,
+     "spearman": -0.0517,
+     "n": 77
+    },
+    "Pcal|120|changements_basal_AID_seuls": {
+     "pearson": -0.0891,
+     "spearman": -0.0459,
+     "n": 62
+    },
+    "Pcal|long|changements_basal_par_jour": {
+     "pearson": 0.0257,
+     "spearman": -0.0103,
+     "n": 77
+    },
+    "Pcal|long|corr_basal_glycemie": {
+     "pearson": 0.1154,
+     "spearman": -0.0359,
+     "n": 77
+    },
+    "Pcal|long|valeurs_basal_distinctes": {
+     "pearson": -0.0026,
+     "spearman": -0.0577,
+     "n": 77
+    },
+    "Pcal|long|changements_basal_AID_seuls": {
+     "pearson": -0.1072,
+     "spearman": -0.0537,
+     "n": 62
+    },
+    "Pord|5|changements_basal_par_jour": {
+     "pearson": -0.1694,
+     "spearman": -0.1817,
+     "n": 77
+    },
+    "Pord|5|corr_basal_glycemie": {
+     "pearson": -0.1381,
+     "spearman": -0.2414,
+     "n": 77
+    },
+    "Pord|5|valeurs_basal_distinctes": {
+     "pearson": -0.1593,
+     "spearman": -0.2931,
+     "n": 77
+    },
+    "Pord|5|changements_basal_AID_seuls": {
+     "pearson": -0.1858,
+     "spearman": 0.0235,
+     "n": 62
+    },
+    "Pord|10|changements_basal_par_jour": {
+     "pearson": -0.0818,
+     "spearman": -0.0923,
+     "n": 77
+    },
+    "Pord|10|corr_basal_glycemie": {
+     "pearson": -0.0333,
+     "spearman": -0.0658,
+     "n": 77
+    },
+    "Pord|10|valeurs_basal_distinctes": {
+     "pearson": -0.2187,
+     "spearman": -0.2901,
+     "n": 77
+    },
+    "Pord|10|changements_basal_AID_seuls": {
+     "pearson": -0.0308,
+     "spearman": -0.0924,
+     "n": 62
+    },
+    "Pord|15|changements_basal_par_jour": {
+     "pearson": -0.0492,
+     "spearman": -0.0765,
+     "n": 77
+    },
+    "Pord|15|corr_basal_glycemie": {
+     "pearson": -0.0006,
+     "spearman": -0.0505,
+     "n": 77
+    },
+    "Pord|15|valeurs_basal_distinctes": {
+     "pearson": -0.2503,
+     "spearman": -0.2899,
+     "n": 77
+    },
+    "Pord|15|changements_basal_AID_seuls": {
+     "pearson": 0.0152,
+     "spearman": -0.1193,
+     "n": 62
+    },
+    "Pord|30|changements_basal_par_jour": {
+     "pearson": -0.017,
+     "spearman": -0.0209,
+     "n": 77
+    },
+    "Pord|30|corr_basal_glycemie": {
+     "pearson": 0.0238,
+     "spearman": -0.0127,
+     "n": 77
+    },
+    "Pord|30|valeurs_basal_distinctes": {
+     "pearson": -0.2447,
+     "spearman": -0.2987,
+     "n": 77
+    },
+    "Pord|30|changements_basal_AID_seuls": {
+     "pearson": 0.0356,
+     "spearman": -0.0606,
+     "n": 62
+    },
+    "Pord|60|changements_basal_par_jour": {
+     "pearson": 0.0044,
+     "spearman": -0.0015,
+     "n": 77
+    },
+    "Pord|60|corr_basal_glycemie": {
+     "pearson": 0.0357,
+     "spearman": -0.0198,
+     "n": 77
+    },
+    "Pord|60|valeurs_basal_distinctes": {
+     "pearson": -0.2313,
+     "spearman": -0.2818,
+     "n": 77
+    },
+    "Pord|60|changements_basal_AID_seuls": {
+     "pearson": 0.0328,
+     "spearman": -0.0277,
+     "n": 62
+    },
+    "Pord|90|changements_basal_par_jour": {
+     "pearson": -0.0121,
+     "spearman": 0.0099,
+     "n": 77
+    },
+    "Pord|90|corr_basal_glycemie": {
+     "pearson": 0.0062,
+     "spearman": -0.0369,
+     "n": 77
+    },
+    "Pord|90|valeurs_basal_distinctes": {
+     "pearson": -0.2262,
+     "spearman": -0.2629,
+     "n": 77
+    },
+    "Pord|90|changements_basal_AID_seuls": {
+     "pearson": 0.028,
+     "spearman": 0.0268,
+     "n": 62
+    },
+    "Pord|120|changements_basal_par_jour": {
+     "pearson": -0.0505,
+     "spearman": 0.0027,
+     "n": 77
+    },
+    "Pord|120|corr_basal_glycemie": {
+     "pearson": -0.0492,
+     "spearman": -0.0725,
+     "n": 77
+    },
+    "Pord|120|valeurs_basal_distinctes": {
+     "pearson": -0.244,
+     "spearman": -0.2546,
+     "n": 77
+    },
+    "Pord|120|changements_basal_AID_seuls": {
+     "pearson": 0.0177,
+     "spearman": 0.0662,
+     "n": 62
+    },
+    "Pord|long|changements_basal_par_jour": {
+     "pearson": -0.0222,
+     "spearman": -0.0032,
+     "n": 77
+    },
+    "Pord|long|corr_basal_glycemie": {
+     "pearson": -0.0033,
+     "spearman": -0.0456,
+     "n": 77
+    },
+    "Pord|long|valeurs_basal_distinctes": {
+     "pearson": -0.2412,
+     "spearman": -0.2832,
+     "n": 77
+    },
+    "Pord|long|changements_basal_AID_seuls": {
+     "pearson": 0.0253,
+     "spearman": 0.0233,
+     "n": 62
+    }
+   }
+  },
+  "VALIDATION": {
+   "sujets": 137,
+   "par_etude": {
+    "Loop": 107,
+    "ReplaceBG": 27,
+    "AZT1D": 3
+   },
+   "par_modalite": {
+    "AID": 110,
+    "SAP": 26,
+    "?": 1
+   },
+   "confusion_etude_modalite": {
+    "?": {
+     "AZT1D": 0,
+     "Loop": 0,
+     "ReplaceBG": 1
+    },
+    "AID": {
+     "AZT1D": 3,
+     "Loop": 107,
+     "ReplaceBG": 0
+    },
+    "SAP": {
+     "AZT1D": 0,
+     "Loop": 0,
+     "ReplaceBG": 26
+    }
+   },
+   "basal": {
+    "changements_par_jour": {
+     "mediane": 86.39,
+     "min": 2.31,
+     "max": 228.4,
+     "par_etude": {
+      "AZT1D": 14.09,
+      "Loop": 103.15,
+      "ReplaceBG": 5.16
+     }
+    }
+   },
+   "correlations": {
+    "Pcal|5|changements_basal_par_jour": {
+     "pearson": -0.1388,
+     "spearman": -0.1441,
+     "n": 137
+    },
+    "Pcal|5|corr_basal_glycemie": {
+     "pearson": -0.1352,
+     "spearman": -0.226,
+     "n": 137
+    },
+    "Pcal|5|valeurs_basal_distinctes": {
+     "pearson": 0.0047,
+     "spearman": 0.0564,
+     "n": 137
+    },
+    "Pcal|5|changements_basal_AID_seuls": {
+     "pearson": -0.278,
+     "spearman": -0.1713,
+     "n": 110
+    },
+    "Pcal|10|changements_basal_par_jour": {
+     "pearson": -0.049,
+     "spearman": -0.011,
+     "n": 137
+    },
+    "Pcal|10|corr_basal_glycemie": {
+     "pearson": -0.1045,
+     "spearman": -0.1057,
+     "n": 137
+    },
+    "Pcal|10|valeurs_basal_distinctes": {
+     "pearson": 0.0524,
+     "spearman": 0.1337,
+     "n": 137
+    },
+    "Pcal|10|changements_basal_AID_seuls": {
+     "pearson": -0.1536,
+     "spearman": -0.157,
+     "n": 110
+    },
+    "Pcal|15|changements_basal_par_jour": {
+     "pearson": -0.0803,
+     "spearman": -0.0158,
+     "n": 137
+    },
+    "Pcal|15|corr_basal_glycemie": {
+     "pearson": -0.1022,
+     "spearman": -0.0997,
+     "n": 137
+    },
+    "Pcal|15|valeurs_basal_distinctes": {
+     "pearson": -0.0091,
+     "spearman": 0.0608,
+     "n": 137
+    },
+    "Pcal|15|changements_basal_AID_seuls": {
+     "pearson": -0.17,
+     "spearman": -0.1571,
+     "n": 110
+    },
+    "Pcal|30|changements_basal_par_jour": {
+     "pearson": -0.0341,
+     "spearman": 0.0438,
+     "n": 137
+    },
+    "Pcal|30|corr_basal_glycemie": {
+     "pearson": -0.0406,
+     "spearman": -0.0316,
+     "n": 137
+    },
+    "Pcal|30|valeurs_basal_distinctes": {
+     "pearson": -0.0704,
+     "spearman": -0.0569,
+     "n": 137
+    },
+    "Pcal|30|changements_basal_AID_seuls": {
+     "pearson": 0.0385,
+     "spearman": 0.0679,
+     "n": 110
+    },
+    "Pcal|60|changements_basal_par_jour": {
+     "pearson": -0.0743,
+     "spearman": 0.0132,
+     "n": 137
+    },
+    "Pcal|60|corr_basal_glycemie": {
+     "pearson": -0.0641,
+     "spearman": -0.0541,
+     "n": 137
+    },
+    "Pcal|60|valeurs_basal_distinctes": {
+     "pearson": -0.0879,
+     "spearman": -0.0745,
+     "n": 137
+    },
+    "Pcal|60|changements_basal_AID_seuls": {
+     "pearson": -0.0466,
+     "spearman": -0.0061,
+     "n": 110
+    },
+    "Pcal|90|changements_basal_par_jour": {
+     "pearson": -0.0867,
+     "spearman": -0.0306,
+     "n": 137
+    },
+    "Pcal|90|corr_basal_glycemie": {
+     "pearson": -0.0676,
+     "spearman": -0.0628,
+     "n": 137
+    },
+    "Pcal|90|valeurs_basal_distinctes": {
+     "pearson": -0.0966,
+     "spearman": -0.1188,
+     "n": 137
+    },
+    "Pcal|90|changements_basal_AID_seuls": {
+     "pearson": -0.0454,
+     "spearman": -0.0148,
+     "n": 110
+    },
+    "Pcal|120|changements_basal_par_jour": {
+     "pearson": -0.1092,
+     "spearman": -0.0934,
+     "n": 137
+    },
+    "Pcal|120|corr_basal_glycemie": {
+     "pearson": -0.0838,
+     "spearman": -0.1058,
+     "n": 137
+    },
+    "Pcal|120|valeurs_basal_distinctes": {
+     "pearson": -0.1118,
+     "spearman": -0.1596,
+     "n": 137
+    },
+    "Pcal|120|changements_basal_AID_seuls": {
+     "pearson": -0.0568,
+     "spearman": -0.0448,
+     "n": 110
+    },
+    "Pcal|long|changements_basal_par_jour": {
+     "pearson": -0.0937,
+     "spearman": -0.0475,
+     "n": 137
+    },
+    "Pcal|long|corr_basal_glycemie": {
+     "pearson": -0.0744,
+     "spearman": -0.0823,
+     "n": 137
+    },
+    "Pcal|long|valeurs_basal_distinctes": {
+     "pearson": -0.1016,
+     "spearman": -0.1272,
+     "n": 137
+    },
+    "Pcal|long|changements_basal_AID_seuls": {
+     "pearson": -0.0505,
+     "spearman": -0.028,
+     "n": 110
+    },
+    "Pord|5|changements_basal_par_jour": {
+     "pearson": -0.1434,
+     "spearman": -0.1892,
+     "n": 137
+    },
+    "Pord|5|corr_basal_glycemie": {
+     "pearson": -0.0972,
+     "spearman": -0.1462,
+     "n": 137
+    },
+    "Pord|5|valeurs_basal_distinctes": {
+     "pearson": -0.1446,
+     "spearman": -0.2672,
+     "n": 137
+    },
+    "Pord|5|changements_basal_AID_seuls": {
+     "pearson": -0.257,
+     "spearman": -0.2102,
+     "n": 110
+    },
+    "Pord|10|changements_basal_par_jour": {
+     "pearson": -0.0509,
+     "spearman": -0.0645,
+     "n": 137
+    },
+    "Pord|10|corr_basal_glycemie": {
+     "pearson": -0.0019,
+     "spearman": 0.0115,
+     "n": 137
+    },
+    "Pord|10|valeurs_basal_distinctes": {
+     "pearson": -0.1515,
+     "spearman": -0.2469,
+     "n": 137
+    },
+    "Pord|10|changements_basal_AID_seuls": {
+     "pearson": -0.1842,
+     "spearman": -0.2008,
+     "n": 110
+    },
+    "Pord|15|changements_basal_par_jour": {
+     "pearson": -0.0106,
+     "spearman": -0.0289,
+     "n": 137
+    },
+    "Pord|15|corr_basal_glycemie": {
+     "pearson": 0.049,
+     "spearman": 0.0603,
+     "n": 137
+    },
+    "Pord|15|valeurs_basal_distinctes": {
+     "pearson": -0.1466,
+     "spearman": -0.2442,
+     "n": 137
+    },
+    "Pord|15|changements_basal_AID_seuls": {
+     "pearson": -0.1691,
+     "spearman": -0.181,
+     "n": 110
+    },
+    "Pord|30|changements_basal_par_jour": {
+     "pearson": 0.0193,
+     "spearman": 0.001,
+     "n": 137
+    },
+    "Pord|30|corr_basal_glycemie": {
+     "pearson": 0.0703,
+     "spearman": 0.0709,
+     "n": 137
+    },
+    "Pord|30|valeurs_basal_distinctes": {
+     "pearson": -0.1264,
+     "spearman": -0.2263,
+     "n": 137
+    },
+    "Pord|30|changements_basal_AID_seuls": {
+     "pearson": -0.1338,
+     "spearman": -0.1342,
+     "n": 110
+    },
+    "Pord|60|changements_basal_par_jour": {
+     "pearson": 0.0037,
+     "spearman": -0.0197,
+     "n": 137
+    },
+    "Pord|60|corr_basal_glycemie": {
+     "pearson": 0.0767,
+     "spearman": 0.0418,
+     "n": 137
+    },
+    "Pord|60|valeurs_basal_distinctes": {
+     "pearson": -0.1293,
+     "spearman": -0.2136,
+     "n": 137
+    },
+    "Pord|60|changements_basal_AID_seuls": {
+     "pearson": -0.1256,
+     "spearman": -0.1318,
+     "n": 110
+    },
+    "Pord|90|changements_basal_par_jour": {
+     "pearson": -0.0333,
+     "spearman": -0.0546,
+     "n": 137
+    },
+    "Pord|90|corr_basal_glycemie": {
+     "pearson": 0.0595,
+     "spearman": 0.0126,
+     "n": 137
+    },
+    "Pord|90|valeurs_basal_distinctes": {
+     "pearson": -0.147,
+     "spearman": -0.2182,
+     "n": 137
+    },
+    "Pord|90|changements_basal_AID_seuls": {
+     "pearson": -0.1044,
+     "spearman": -0.1055,
+     "n": 110
+    },
+    "Pord|120|changements_basal_par_jour": {
+     "pearson": -0.0805,
+     "spearman": -0.0887,
+     "n": 137
+    },
+    "Pord|120|corr_basal_glycemie": {
+     "pearson": 0.0276,
+     "spearman": -0.0298,
+     "n": 137
+    },
+    "Pord|120|valeurs_basal_distinctes": {
+     "pearson": -0.1852,
+     "spearman": -0.2475,
+     "n": 137
+    },
+    "Pord|120|changements_basal_AID_seuls": {
+     "pearson": -0.1068,
+     "spearman": -0.0914,
+     "n": 110
+    },
+    "Pord|long|changements_basal_par_jour": {
+     "pearson": -0.0415,
+     "spearman": -0.064,
+     "n": 137
+    },
+    "Pord|long|corr_basal_glycemie": {
+     "pearson": 0.0519,
+     "spearman": -0.0009,
+     "n": 137
+    },
+    "Pord|long|valeurs_basal_distinctes": {
+     "pearson": -0.1603,
+     "spearman": -0.2379,
+     "n": 137
+    },
+    "Pord|long|changements_basal_AID_seuls": {
+     "pearson": -0.1139,
+     "spearman": -0.1164,
+     "n": 110
+    }
+   }
+  }
+ }
+}

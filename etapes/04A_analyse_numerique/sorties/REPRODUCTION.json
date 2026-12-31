@@ -1,0 +1,19 @@
+{
+ "fichiers": 25,
+ "identiques": 25,
+ "differents": [],
+ "codes_retour": {
+  "a_quadrature.py": 0,
+  "e_structure.py": 0,
+  "g0_controle.py": 0,
+  "b_pas.py": 0,
+  "c_capteur.py": 0,
+  "d_faible.py": 0,
+  "f2_symetrie.py": 0,
+  "f_sensibilite.py": 0,
+  "g_profils.py 30": 0,
+  "g_profils.py annexe": 0,
+  "h_lien.py": 0,
+  "z_assemble.py": 0
+ }
+}

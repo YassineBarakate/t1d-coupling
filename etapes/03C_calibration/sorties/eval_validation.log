@@ -1,0 +1,40 @@
+﻿python.exe : C:\Users\MSI\Documents\T1D_V6_ETAPE_3C\code\evaluer3c.py:86: RuntimeWarning: Mean of empty slice
+At line:3 char:1
++ & C:\Users\MSI\anaconda3\python.exe -B evaluer3c.py VALIDATION *>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\MSI\Do... of empty slice:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  moy = {c: np.nanmean([gs[s][c] for s in gs], 0) for c in next(iter(gs.values()))}
+{
+ "date": "2026-12-23T01:15:15",
+ "partition": "VALIDATION",
+ "principal": {
+  "gain_relatif_pct": -1.1054139755084957,
+  "IC95_bas": -2.6387948178221006,
+  "IC95_haut": 0.3568199658213267,
+  "MARD_a": 21.334303329121525,
+  "MARD_b": 21.101049380292817,
+  "lecture": "INDETERMINE"
+ },
+ "par_etude": {
+  "Loop": {
+   "gain_relatif_pct": -1.30621082656599,
+   "IC95_bas": -3.2111920827058578,
+   "IC95_haut": 0.42370895174927764,
+   "lecture": "INDETERMINE"
+  },
+  "ReplaceBG": {
+   "gain_relatif_pct": -0.521783537153242,
+   "IC95_bas": -1.82499620601552,
+   "IC95_haut": 0.7693428722969068,
+   "lecture": "INDETERMINE"
+  }
+ },
+ "quartiles_part_evenements": [
+  0.3911,
+  0.9811,
+  2.2293
+ ],
+ "general": false
+}

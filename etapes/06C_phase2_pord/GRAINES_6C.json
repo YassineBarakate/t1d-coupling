@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-25T11:44:43",
+ "etape": "6C",
+ "ecrit_avant": "le premier entrainement de l etape 6C ; aucun reseau de 6C n existe a cette date",
+ "procede": {
+  "bassin": "nombres premiers de 100 a 999, prives des six graines de l etape 5",
+  "taille_du_bassin": 137,
+  "generateur": "numpy.random.default_rng(G).choice(bassin, 6, replace=False)",
+  "G": 20261225,
+  "note": "G est la constante de graine de l etape 6C, 20261225, fixee dans commun6c.py"
+ },
+ "graines_etape_5": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787
+ ],
+ "graines_neuves": [
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "toutes": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "emploi": {
+  "D": {
+   "graines": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787,
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ],
+   "deja_entrainees": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787
+   ],
+   "a_entrainer": [
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ]
+  },
+  "Pcal": {
+   "graines": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787,
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ],
+   "deja_entrainees": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787
+   ],
+   "a_entrainer": [
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ]
+  },
+  "Pord": {
+   "graines": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787,
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ],
+   "deja_entrainees": [],
+   "a_entrainer": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787,
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ]
+  }
+ },
+ "entrainements_neufs": 24,
+ "ecart_au_mandat": "Le mandat ecrit en §2 \"Les 12 graines neuves sont tirees\", alors que son propre tableau donne 6 entrainements neufs pour D et 6 pour Pcal, soit 6 graines neuves partagees par les trois bras, et un total de 6 + 6 + 12 = 24 entrainements neufs qu il annonce aussi. Douze graines neuves donneraient 18 graines par bras et 12 + 12 + 12 = 36 entrainements. Les deux chiffres du tableau concordent ; le \"12\" du texte est donc lu comme un lapsus pour 6, et six graines neuves sont tirees.",
+ "regime": {
+  "nt": 288,
+  "w": 64,
+  "lot": 2048,
+  "source": "regime retenu de l etape 5, inchange"
+ },
+ "lambda_par_bras": {
+  "D": 0.0,
+  "Pcal": 0.003,
+  "Pord": 0.003
+ },
+ "lambda_motif": "Le mandat ne donne pas lambda pour Pord. Il est pris egal a celui de Pcal, 0,003, parce que le contraste principal Pord contre Pcal ne doit differer que par le CONTENU du prior et jamais par la force du couplage ; un autre lambda confondrait les deux effets."
+}

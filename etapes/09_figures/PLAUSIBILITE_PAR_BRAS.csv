@@ -1,0 +1,61 @@
+bras,prior,parametres,partition,grandeur,valeur,source
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U",,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,TRAIN,"Part respectant l ordre, tolerance 1e-3",,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,TRAIN,Sensibilite a 1 U : mediane,,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,TRAIN,"Reponse a 50 g, 120 min",,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,TRAIN,"Reponse a 1 U, 120 min",,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,TRAIN,Part des evenements : mediane,,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,TRAIN,Gref : part dans [4 ; 16],,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,DEV,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",,sans objet : ce bras n a pas de prior
+D,aucun,aucun prior : lambda = 0 et aucune entree de physique,VALIDATION,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",,sans objet : ce bras n a pas de prior
+Pcal,3C,theta_PCAL.npy de 3C,TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U",0.228448,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal,3C,theta_PCAL.npy de 3C,TRAIN,"Part respectant l ordre, tolerance 1e-3",0.010057,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal,3C,theta_PCAL.npy de 3C,TRAIN,Sensibilite a 1 U : mediane,0.226819,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal,3C,theta_PCAL.npy de 3C,TRAIN,"Reponse a 50 g, 120 min",0.948259,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal,3C,theta_PCAL.npy de 3C,TRAIN,"Reponse a 1 U, 120 min",-0.145501,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal,3C,theta_PCAL.npy de 3C,TRAIN,Part des evenements : mediane,1.054443,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal,3C,theta_PCAL.npy de 3C,TRAIN,Gref : part dans [4 ; 16],0.95546,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal,3C,theta_PCAL.npy de 3C,TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2284,"PLAUSIBILITE_TRAIN.json de 3C, part_sensibilite_dans_0p5_6"
+Pcal,3C,theta_PCAL.npy de 3C,DEV,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2208,"PLAUSIBILITE_DEV.json de 3C, part_sensibilite_dans_0p5_6"
+Pcal,3C,theta_PCAL.npy de 3C,VALIDATION,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2044,"PLAUSIBILITE_VALIDATION.json de 3C, part_sensibilite_dans_0p5_6"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U",0.228448,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",TRAIN,"Part respectant l ordre, tolerance 1e-3",0.010057,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",TRAIN,Sensibilite a 1 U : mediane,0.226819,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",TRAIN,"Reponse a 50 g, 120 min",0.948259,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",TRAIN,"Reponse a 1 U, 120 min",-0.145501,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",TRAIN,Part des evenements : mediane,1.054443,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",TRAIN,Gref : part dans [4 ; 16],0.95546,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2284,"PLAUSIBILITE_TRAIN.json de 3C, part_sensibilite_dans_0p5_6"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",DEV,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2208,"PLAUSIBILITE_DEV.json de 3C, part_sensibilite_dans_0p5_6"
+Pcal0,3C,"theta_PCAL.npy de 3C, lambda = 0",VALIDATION,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2044,"PLAUSIBILITE_VALIDATION.json de 3C, part_sensibilite_dans_0p5_6"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U",0.228448,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",TRAIN,"Part respectant l ordre, tolerance 1e-3",0.010057,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",TRAIN,Sensibilite a 1 U : mediane,0.226819,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",TRAIN,"Reponse a 50 g, 120 min",0.948259,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",TRAIN,"Reponse a 1 U, 120 min",-0.145501,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",TRAIN,Part des evenements : mediane,1.054443,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",TRAIN,Gref : part dans [4 ; 16],0.95546,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2284,"PLAUSIBILITE_TRAIN.json de 3C, part_sensibilite_dans_0p5_6"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",DEV,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2208,"PLAUSIBILITE_DEV.json de 3C, part_sensibilite_dans_0p5_6"
+Pin,3C,"theta_PCAL.npy de 3C, prior en entree",VALIDATION,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2044,"PLAUSIBILITE_VALIDATION.json de 3C, part_sensibilite_dans_0p5_6"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U",1.0,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « contraint, SG fixe, r=100 », TRAIN (696 sujets)"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",TRAIN,"Part respectant l ordre, tolerance 1e-3",1.0,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « contraint, SG fixe, r=100 », TRAIN (696 sujets)"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",TRAIN,Sensibilite a 1 U : mediane,0.866465,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « contraint, SG fixe, r=100 », TRAIN (696 sujets)"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",TRAIN,"Reponse a 50 g, 120 min",3.924581,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « contraint, SG fixe, r=100 », TRAIN (696 sujets)"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",TRAIN,"Reponse a 1 U, 120 min",-0.818111,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « contraint, SG fixe, r=100 », TRAIN (696 sujets)"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",TRAIN,Part des evenements : mediane,2.438209,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « contraint, SG fixe, r=100 », TRAIN (696 sujets)"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",TRAIN,Gref : part dans [4 ; 16],0.987069,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « contraint, SG fixe, r=100 », TRAIN (696 sujets)"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",1.0,"PLAUSIBILITE_SG_FIXE_6B.csv, TRAIN uniquement"
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",DEV,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",,NON MESURE : 6B n a publie la plausibilite que sur TRAIN
+Pord,6B,"theta_SGFIXE.npy de 6B, SG fixe, r = 100",VALIDATION,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",,NON MESURE : 6B n a publie la plausibilite que sur TRAIN
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U",0.228448,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",TRAIN,"Part respectant l ordre, tolerance 1e-3",0.010057,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",TRAIN,Sensibilite a 1 U : mediane,0.226819,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",TRAIN,"Reponse a 50 g, 120 min",0.948259,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",TRAIN,"Reponse a 1 U, 120 min",-0.145501,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",TRAIN,Part des evenements : mediane,1.054443,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",TRAIN,Gref : part dans [4 ; 16],0.95546,"PLAUSIBILITE_SG_FIXE_6B.csv, colonne « 3C, sans contrainte », TRAIN (696 sujets)"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",TRAIN,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2284,"PLAUSIBILITE_TRAIN.json de 3C, part_sensibilite_dans_0p5_6"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",DEV,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2208,"PLAUSIBILITE_DEV.json de 3C, part_sensibilite_dans_0p5_6"
+UKF,3C,"theta_PCAL.npy de 3C, INCHANGE (mandat 8 : « ne les touche pas »)",VALIDATION,"Part de sensibilite dans [0,5 ; 6] mmol/L/U (par partition)",0.2044,"PLAUSIBILITE_VALIDATION.json de 3C, part_sensibilite_dans_0p5_6"

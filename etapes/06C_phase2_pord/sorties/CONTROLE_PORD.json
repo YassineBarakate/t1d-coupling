@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-25T11:48:08",
+ "etape": "6C",
+ "regime": {
+  "nt": 288,
+  "w": 64,
+  "lot": 2048,
+  "taux": 0.003
+ },
+ "reproduction_Pcal_graine_149": {
+  "epoque": 1,
+  "etape_5": {
+   "obs": 0.09948467463254929,
+   "phys": 0.26548898220062256,
+   "DEV": [
+    1.9403,
+    3.9002,
+    5.9132,
+    11.0366,
+    17.5526,
+    21.4894,
+    23.9126
+   ],
+   "DEV_long": 20.98484002101628,
+   "init": "87d21dd027ffc73a250fb0d020e2f6115c0701cf66fac0a312a684352b97c4af"
+  },
+  "etape_6C": {
+   "obs": 0.09948467463254929,
+   "phys": 0.26548898220062256,
+   "DEV": [
+    1.9403,
+    3.9002,
+    5.9132,
+    11.0366,
+    17.5526,
+    21.4894,
+    23.9126
+   ],
+   "DEV_long": 20.98484002101628,
+   "init": "87d21dd027ffc73a250fb0d020e2f6115c0701cf66fac0a312a684352b97c4af"
+  },
+  "ecarts": {
+   "obs": 0.0,
+   "phys": 0.0,
+   "DEV": 0.0,
+   "DEV_long": 0.0
+  },
+  "initialisation_identique": true,
+  "verdict": "IDENTIQUE AU BIT"
+ },
+ "prior_Pord": {
+  "source": "T1D_V6_ETAPE_6B\\donnees_privees\\r100\\TRAIN_CAL\\theta_SGFIXE.npy",
+  "positif": true,
+  "fini": true,
+  "q_fini": true,
+  "prior_min": 0.10000000149011612,
+  "prior_median": 6.672785758972168,
+  "prior_max": 34.80741882324219,
+  "ecart_au_prior_de_3C": {
+   "median": 0.835564136505127,
+   "max": 23.97231674194336,
+   "part_non_nuls": 0.959999006648681
+  },
+  "parametres": 108696,
+  "parametres_Pcal": 108696,
+  "parametres_D": 110303
+ },
+ "cout": {
+  "epoque_1_Pord": {
+   "obs": 0.11540360003709793,
+   "phys": 2.0383636951446533,
+   "DEV": [
+    2.0396,
+    4.3498,
+    6.8244,
+    12.9688,
+    20.6623,
+    24.4169,
+    26.308
+   ],
+   "DEV_long": 23.795727500752594,
+   "secondes": 102.3
+  },
+  "secondes_par_epoque": 102.3,
+  "secondes_par_reseau_25_epoques": 2556.3,
+  "entrainements_neufs": 24,
+  "total_estime_secondes": 61351.7,
+  "total_estime_heures": 17.04,
+  "mandat_annonce_heures": 11,
+  "etape_5_mediane_par_reseau": 2518.6,
+  "etape_5_extrapole_heures": 16.79,
+  "ecart_au_mandat": "le mandat annonce 11 h ; la mesure donne 17.0 h, et l etape 5 extrapole a 16.8 h"
+ }
+}

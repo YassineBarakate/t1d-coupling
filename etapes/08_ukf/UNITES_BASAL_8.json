@@ -1,0 +1,212 @@
+{
+ "quand": "2026-12-28T23:15:25",
+ "chaine": [
+  {
+   "fichier": "c_series.py",
+   "chemin": "T1D_V6_ETAPE_5\\code\\c_series.py",
+   "ligne": 68,
+   "code": "bk = np.where(i >= 0, b[np.maximum(i, 0)], 0.)",
+   "quoi": "bk : forward-fill du basal declare, une valeur par pas de 5 min"
+  },
+  {
+   "fichier": "c_series.py",
+   "chemin": "T1D_V6_ETAPE_5\\code\\c_series.py",
+   "ligne": 48,
+   "code": "w[:] = Z[k]; w[0] += B[k]; w[4] += nu * C[k]; Z[k + 1] = Phi @ w + Gam * (b[k] / 5.)",
+   "quoi": "cascade5 : u = bk / 5 entre par Gam"
+  },
+  {
+   "fichier": "c_series.py",
+   "chemin": "T1D_V6_ETAPE_5\\code\\c_series.py",
+   "ligne": 145,
+   "code": "u=(bk[k - 1] / 5).astype(np.float32), gp0=gp0.astype(np.float32),",
+   "quoi": "la ligne notee par le mandant : u = bk[k-1] / 5, rangee dans le jeu de donnees"
+  },
+  {
+   "fichier": "v3_core.py",
+   "chemin": "T1D_V6_ETAPES_1_2\\code2\\v3_core.py",
+   "ligne": 155,
+   "code": "M=np.zeros((7,7)); M[:6,:6]=cascade_matrix(k); M[0,6]=1.",
+   "quoi": "operators : M[0,6] = 1. — u entre dans S1 sans facteur, donc u est en U/min"
+  },
+  {
+   "fichier": "v3_core.py",
+   "chemin": "T1D_V6_ETAPES_1_2\\code2\\v3_core.py",
+   "ligne": 175,
+   "code": "u/60-S1/k.tauI,(S1-S2)/k.tauI,-Q1/k.tauG,",
+   "quoi": "official_rhs : dS1/dt = u/60 - S1/tauI — official_rhs attend un debit en U/h"
+  }
+ ],
+ "conclusion": "u_cascade (c_series.py:48 et 145) est un debit en U/min, parce que operators (v3_core.py:155) injecte u dans S1 sans facteur ; official_rhs (v3_core.py:174) attend un debit en U/h, par son u/60. Le facteur 60 du controle est la conversion entre les deux, et il est inscrit dans le modele, pas choisi.",
+ "pas_deux_conventions": "la ligne notee par le mandant, u = bk[k-1]/5, est la MEME expression que celle de cascade5 : c est l entree de l operateur, pas une autre convention. Rien ne se compense.",
+ "verification_sur_le_chemin_du_modele": {
+  "quoi": "un pas de cascade5 — (Phi, Gam) = operators(K, 5) — contre official_rhs integre par DOP853 (rtol 1e-12, atol 1e-14) sur 5 min, etat de depart non nul, cinq tirages",
+  "tolerance": 1e-10,
+  "ecart_max_par_facteur": {
+   "60.0": 5.329070518200751e-15,
+   "12.0": 1.3247343762951789,
+   "5.0": 1.5179248061715587,
+   "1.0": 1.62831933752949
+  },
+  "facteurs_en_accord": [
+   "60.0"
+  ],
+  "essais": [
+   {
+    "essai": 0,
+    "u_cascade": 0.346465,
+    "facteur": 60.0,
+    "ecart_max_sur_les_six_etats": 5.329070518200751e-15,
+    "accord": 1.0
+   },
+   {
+    "essai": 0,
+    "u_cascade": 0.346465,
+    "facteur": 12.0,
+    "ecart_max_sur_les_six_etats": 1.3247343762951789,
+    "accord": 0.0
+   },
+   {
+    "essai": 0,
+    "u_cascade": 0.346465,
+    "facteur": 5.0,
+    "ecart_max_sur_les_six_etats": 1.5179248061715587,
+    "accord": 0.0
+   },
+   {
+    "essai": 0,
+    "u_cascade": 0.346465,
+    "facteur": 1.0,
+    "ecart_max_sur_les_six_etats": 1.62831933752949,
+    "accord": 0.0
+   },
+   {
+    "essai": 1,
+    "u_cascade": 0.239661,
+    "facteur": 60.0,
+    "ecart_max_sur_les_six_etats": 1.7763568394002505e-15,
+    "accord": 1.0
+   },
+   {
+    "essai": 1,
+    "u_cascade": 0.239661,
+    "facteur": 12.0,
+    "ecart_max_sur_les_six_etats": 0.916358685259584,
+    "accord": 0.0
+   },
+   {
+    "essai": 1,
+    "u_cascade": 0.239661,
+    "facteur": 5.0,
+    "ecart_max_sur_les_six_etats": 1.0499943268599399,
+    "accord": 0.0
+   },
+   {
+    "essai": 1,
+    "u_cascade": 0.239661,
+    "facteur": 1.0,
+    "ecart_max_sur_les_six_etats": 1.126357550631572,
+    "accord": 0.0
+   },
+   {
+    "essai": 2,
+    "u_cascade": 0.150996,
+    "facteur": 60.0,
+    "ecart_max_sur_les_six_etats": 4.440892098500626e-16,
+    "accord": 1.0
+   },
+   {
+    "essai": 2,
+    "u_cascade": 0.150996,
+    "facteur": 12.0,
+    "ecart_max_sur_les_six_etats": 0.5773432374289693,
+    "accord": 0.0
+   },
+   {
+    "essai": 2,
+    "u_cascade": 0.150996,
+    "facteur": 5.0,
+    "ecart_max_sur_les_six_etats": 0.6615391262206933,
+    "accord": 0.0
+   },
+   {
+    "essai": 2,
+    "u_cascade": 0.150996,
+    "facteur": 1.0,
+    "ecart_max_sur_les_six_etats": 0.7096510626731076,
+    "accord": 0.0
+   },
+   {
+    "essai": 3,
+    "u_cascade": 0.115901,
+    "facteur": 60.0,
+    "ecart_max_sur_les_six_etats": 1.7763568394002505e-15,
+    "accord": 1.0
+   },
+   {
+    "essai": 3,
+    "u_cascade": 0.115901,
+    "facteur": 12.0,
+    "ecart_max_sur_les_six_etats": 0.4431567525214626,
+    "accord": 0.0
+   },
+   {
+    "essai": 3,
+    "u_cascade": 0.115901,
+    "facteur": 5.0,
+    "ecart_max_sur_les_six_etats": 0.5077837789308428,
+    "accord": 0.0
+   },
+   {
+    "essai": 3,
+    "u_cascade": 0.115901,
+    "facteur": 1.0,
+    "ecart_max_sur_les_six_etats": 0.5447135083076315,
+    "accord": 0.0
+   },
+   {
+    "essai": 4,
+    "u_cascade": 0.02921,
+    "facteur": 60.0,
+    "ecart_max_sur_les_six_etats": 3.552713678800501e-15,
+    "accord": 1.0
+   },
+   {
+    "essai": 4,
+    "u_cascade": 0.02921,
+    "facteur": 12.0,
+    "ecart_max_sur_les_six_etats": 0.11168707779531117,
+    "accord": 0.0
+   },
+   {
+    "essai": 4,
+    "u_cascade": 0.02921,
+    "facteur": 5.0,
+    "ecart_max_sur_les_six_etats": 0.12797477664046042,
+    "accord": 0.0
+   },
+   {
+    "essai": 4,
+    "u_cascade": 0.02921,
+    "facteur": 1.0,
+    "ecart_max_sur_les_six_etats": 0.13728203312340326,
+    "accord": 0.0
+   }
+  ]
+ },
+ "ordre_de_grandeur_du_basal": {
+  "sujets": 40,
+  "pas_a_basal_non_nul": 1962458,
+  "bk_mediane": 0.083333,
+  "bk_quartiles": [
+   0.050083,
+   0.136
+  ],
+  "u_cascade_mediane_U_par_min": 0.016667,
+  "u_edo_mediane_U_par_h": 1.0,
+  "basal_journalier_implicite_U": 24.0,
+  "basal_journalier_si_bk_etait_un_debit_horaire_U": 2.0,
+  "lecture": "le modele traite bk comme une DOSE PAR PAS DE 5 MIN : u_edo = 12 x bk. Le basal journalier implicite vaut alors 24.0 U/jour a la mediane. Si bk etait un debit horaire, il vaudrait 2.0 U/jour. C est le premier chiffre qui est physiologiquement plausible pour un adulte type 1, donc la convention du code est coherente avec les donnees."
+ },
+ "portee": "l UKF et Phi emploient la MEME convention, c est le meme code : le contraste de l etape 8 est propre quelle que soit la reponse. Ce point concerne l article, pas cette etape."
+}

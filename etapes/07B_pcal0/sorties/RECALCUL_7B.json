@@ -1,0 +1,108 @@
+{
+ "quand": "2026-12-28T01:26:36",
+ "reseaux_rejoues": {
+  "D": [
+   829,
+   983
+  ],
+  "Pcal": [
+   541,
+   727
+  ],
+  "Pcal0": [
+   647,
+   983
+  ]
+ },
+ "ecarts_a": {
+  "D|829": {
+   "boucle_float64": 1.5761550287152204e-08,
+   "boucle_conversion_de_metriques": 0.0
+  },
+  "D|983": {
+   "boucle_float64": 1.2143484440230168e-08,
+   "boucle_conversion_de_metriques": 0.0
+  },
+  "Pcal|541": {
+   "boucle_float64": 2.3435472229493826e-08,
+   "boucle_conversion_de_metriques": 0.0
+  },
+  "Pcal|727": {
+   "boucle_float64": 3.1407658696025464e-08,
+   "boucle_conversion_de_metriques": 0.0
+  },
+  "Pcal0|647": {
+   "boucle_float64": 2.3435475782207504e-08,
+   "boucle_conversion_de_metriques": 0.0
+  },
+  "Pcal0|983": {
+   "boucle_float64": 2.3435475782207504e-08,
+   "boucle_conversion_de_metriques": 0.0
+  }
+ },
+ "controles": 1476,
+ "hors_tolerance": 0,
+ "pire_marge": 0.997027,
+ "regle": "tolerance fixee a la decimale d ecriture, comparaison sur la valeur BRUTE ; pour une colonne recalculee a partir de colonnes DEJA ARRONDIES, le demi-pas de chaque entree s ajoute (voir ctrl)",
+ "premier_passage": {
+  "quand": "2026-12-28T01:16",
+  "hors_tolerance": 15,
+  "pire_marge": 1.996013,
+  "toutes": "(f) tau ... | numerateur, aux deux partitions",
+  "cause": "TAU_7B.csv ecrit numerateur = round(MARD_bras - MARD_D, 9) tandis que ce script le recalculait comme round(MARD_bras, 9) - round(MARD_D, 9) : deux ordres d operation, ecart jusqu a 1e-9 pour une tolerance de 5,01e-10. Aucun desaccord sur la grandeur elle-meme — les colonnes MARD, elles, concordaient. Corrige en ajoutant le demi-pas de chaque entree arrondie, et consigne ici plutot que masque."
+ },
+ "verdicts_re_derives": {
+  "DEV": {
+   "non_inferiorite_etablie": false,
+   "borne_basse": -2.06454,
+   "marge": -1.1375,
+   "strictement_superieur": false,
+   "Pcal0_contre_Pcal": 0.77992,
+   "Pcal0_contre_Pcal_IC": [
+    0.41608,
+    1.14377
+   ],
+   "Pcal0_contre_Pcal_graines": [
+    11,
+    1
+   ],
+   "reprise_Pcal_contre_D_bootstrap": -2.27501,
+   "reprise_Pcal_contre_D_test_t": -2.28229,
+   "part_lambda": 0.351435,
+   "part_couplage": 0.648565,
+   "somme": 0.999999999942,
+   "lecture": "C",
+   "lecture_du_fichier": "C",
+   "concorde": true,
+   "denominateurs_negatifs": [
+    "829"
+   ]
+  },
+  "VALIDATION": {
+   "non_inferiorite_etablie": false,
+   "borne_basse": -2.4661,
+   "marge": -1.1375,
+   "strictement_superieur": false,
+   "Pcal0_contre_Pcal": 0.8007,
+   "Pcal0_contre_Pcal_IC": [
+    0.42057,
+    1.18084
+   ],
+   "Pcal0_contre_Pcal_graines": [
+    11,
+    1
+   ],
+   "reprise_Pcal_contre_D_bootstrap": -2.69843,
+   "reprise_Pcal_contre_D_test_t": -2.70561,
+   "part_lambda": 0.305503,
+   "part_couplage": 0.694497,
+   "somme": 0.999999999774,
+   "lecture": "C",
+   "lecture_du_fichier": "C",
+   "concorde": true,
+   "denominateurs_negatifs": []
+  }
+ },
+ "verdict": "ACCORD",
+ "divergences": []
+}

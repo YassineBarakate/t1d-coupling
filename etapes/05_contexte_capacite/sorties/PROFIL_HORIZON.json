@@ -1,0 +1,118 @@
+{
+ "DEV | cellule retenue": {
+  "horizons_ou_le_prior_gagne": [
+   5,
+   10,
+   15
+  ],
+  "horizons_ou_il_perd": [
+   30,
+   60,
+   90,
+   120
+  ],
+  "bascule_entre": [
+   15,
+   30
+  ],
+  "benefice_lu": [],
+  "perte_lue": [
+   60,
+   90
+  ],
+  "non_mesurable": [
+   5,
+   10,
+   15,
+   30,
+   120
+  ]
+ },
+ "DEV | configuration de 3C": {
+  "horizons_ou_le_prior_gagne": [
+   5,
+   10,
+   15,
+   30
+  ],
+  "horizons_ou_il_perd": [
+   60,
+   90,
+   120
+  ],
+  "bascule_entre": [
+   30,
+   60
+  ],
+  "benefice_lu": [],
+  "perte_lue": [],
+  "non_mesurable": [
+   5,
+   10,
+   15,
+   30,
+   60,
+   90,
+   120
+  ]
+ },
+ "VALIDATION | cellule retenue": {
+  "horizons_ou_le_prior_gagne": [
+   5,
+   10,
+   15
+  ],
+  "horizons_ou_il_perd": [
+   30,
+   60,
+   90,
+   120
+  ],
+  "bascule_entre": [
+   15,
+   30
+  ],
+  "benefice_lu": [],
+  "perte_lue": [
+   60,
+   90,
+   120
+  ],
+  "non_mesurable": [
+   5,
+   10,
+   15,
+   30
+  ]
+ },
+ "VALIDATION | configuration de 3C": {
+  "horizons_ou_le_prior_gagne": [
+   5,
+   10
+  ],
+  "horizons_ou_il_perd": [
+   15,
+   30,
+   60,
+   90,
+   120
+  ],
+  "bascule_entre": [
+   10,
+   15
+  ],
+  "benefice_lu": [],
+  "perte_lue": [],
+  "non_mesurable": [
+   5,
+   10,
+   15,
+   30,
+   60,
+   90,
+   120
+  ]
+ },
+ "note": "plancher recalcule par horizon ; les lectures donnees ici sous le temoin apparie ne remplacent pas le verdict preenregistre de JUGEMENT_5.json, qui porte sur la seule moyenne 60/90/120 sous le temoin par paires",
+ "VALIDATION": "contrastes ajoutes apres la livraison du rapport, a la demande de l utilisateur ; calcules depuis les metriques par sujet deja ecrites, sans reouverture de donnees"
+}

@@ -1,0 +1,92 @@
+﻿{
+ "date": "2026-12-25T11:47:02",
+ "etape": "6C",
+ "objet": "phase 2 : un prior physiologiquement correct change-t-il la prevision ?",
+ "ecrit_avant": "tout entrainement de l etape 6C ; aucun reseau Pord n existe a cette date",
+ "heritage": {
+  "regime": "etape 5, cellule retenue, inchange : contexte 24 h, 288 pas, patch 12, 24 jetons, largeur 64, lot 2048, 25 epoques, taux 0,003",
+  "decoupage": "DECOUPAGE_3B_LOCK : TRAIN 696, DEV 77, VALIDATION 137",
+  "donnees": "series preparees de l etape 5, lues en place et jamais recopiees",
+  "normes": "NORMES.json de l etape 5, apprises sur TRAIN hors DEV, copiees a l identique",
+  "prior_Pord": "etape 6B, poids r = 100, theta_SGFIXE.npy, les trois partitions",
+  "reseaux_repris": "les 12 reseaux D et Pcal du regime, empreintes verifiees contre OUVERTURE_VALIDATION_5.json"
+ },
+ "bras": {
+  "D": {
+   "lam": 0.0,
+   "prior_TRAIN": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_3C\\donnees_privees\\TRAIN_CAL\\theta_PCAL.npy",
+   "role": "sans physique"
+  },
+  "Pcal": {
+   "lam": 0.003,
+   "prior_TRAIN": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_3C\\donnees_privees\\TRAIN_CAL\\theta_PCAL.npy",
+   "role": "prior de 3C, non contraint"
+  },
+  "Pord": {
+   "lam": 0.003,
+   "prior_TRAIN": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_6B\\donnees_privees\\r100\\TRAIN_CAL\\theta_SGFIXE.npy",
+   "role": "prior contraint de 6B, SG fixe, r = 100"
+  }
+ },
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "graines_sha256": "64bdd72a938c550d2662c381816e9a65d0dba03f502be6aeab5bdf349a31da83",
+ "contrastes_sha256": "ef9dd58774c7b6016ecc3a23cf24968754ef9fa58a317db55dc26b31555a85d5",
+ "coupes_placebo": 462,
+ "ecarts_au_mandat": [
+  {
+   "piece": "§2, \"Les 12 graines neuves sont tirees\"",
+   "constat": "le tableau du meme §2 donne 6 entrainements neufs pour D et 6 pour Pcal, et le total annonce est 24 ; douze graines neuves en donneraient 36",
+   "decision": "six graines neuves, partagees par les trois bras ; 24 entrainements neufs",
+   "consigne_dans": "GRAINES_6C.json, champ ecart_au_mandat"
+  },
+  {
+   "piece": "§2, \"de l ordre de 11 heures\"",
+   "constat": "les douze reseaux du meme regime a l etape 5 ont pris 2 518,6 s en mediane ; 24 entrainements neufs valent donc environ 16,8 h, et non 11 h",
+   "decision": "le cout reel est mesure sur un controle avant d engager la campagne, et rapporte",
+   "consigne_dans": "sorties\\REPRISE_ETAPE_5.json et sorties\\CONTROLE_PORD.json"
+  },
+  {
+   "piece": "§1, \"110 303 parametres\"",
+   "constat": "c est le nombre du bras D ; les bras a prior en ont 108 696, la tete physique differant de la tete directe. Ecart de 1,46 %, sous les 5 % exiges en 3B",
+   "decision": "les deux nombres sont rapportes ; Pord a exactement la capacite de Pcal",
+   "consigne_dans": "sorties\\REPRISE_ETAPE_5.json, champ parametres_par_bras"
+  },
+  {
+   "piece": "§2, lambda du bras Pord",
+   "constat": "le mandat ne le donne pas",
+   "decision": "lambda = 0,003, celui de Pcal, pour que le contraste principal ne differe que par le contenu du prior",
+   "consigne_dans": "GRAINES_6C.json, champ lambda_motif"
+  },
+  {
+   "piece": "§6, reentrainement avant VALIDATION",
+   "constat": "le mandat ne le precise pas ; l etape 5 n a pas reentraine, ses poids ne dependant que de TRAIN (OUVERTURE_VALIDATION_5.json, champ reentrainement)",
+   "decision": "aucun reentrainement, comme a l etape 5, pour que la comparaison reste valide",
+   "consigne_dans": "CONTRASTES_PREVUS_6C.json, champ reentrainement_avant_validation"
+  }
+ ],
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ],
+ "validation": "fermee ; la garde est commun6c.garde_validation_6c, et elle ne cede qu a l existence de verrous\\VERROU_6C.json"
+}
+
+controle du mandat : 23 grandeurs, toutes confirmees : True
+ecarts au mandat consignes : 5
+code verrouille : 23 fichiers
+PROTOCOLE_6C empreinte 332b1bae0ae58f25d0851a2e0d0466a1d339c0647b865734a2e26d46c6838351

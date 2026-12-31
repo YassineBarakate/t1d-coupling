@@ -1,0 +1,56 @@
+{
+ "quand": "2026-12-27T00:52:36",
+ "sujets": {
+  "DEV": 77,
+  "VALIDATION": 137
+ },
+ "concordance": {
+  "D|DEV|6C": {
+   "graines_comparees": 12,
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "D|DEV|etape 5": {
+   "graines_comparees": 6,
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "D|VALIDATION|6C": {
+   "graines_comparees": 12,
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "D|VALIDATION|etape 5": "fichier absent",
+  "Pcal|DEV|6C": {
+   "graines_comparees": 12,
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "Pcal|DEV|etape 5": {
+   "graines_comparees": 6,
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "Pcal|VALIDATION|6C": {
+   "graines_comparees": 12,
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "Pcal|VALIDATION|etape 5": "fichier absent",
+  "prior_nu_6D_contre_6E": {
+   "lignes": 28,
+   "ecart_max_6D_contre_MARD_groupee": 0.0,
+   "ecart_max_6D_contre_MARD_par_sujet": 0.6404999999999994,
+   "explication": "AMPLITUDE_PRIOR_6D.MARD_prior_nu est la MARD GROUPEE (toutes origines dans une seule moyenne), pas la MARD par sujet. Elle coincide avec MARD_groupee de 6E et pas avec MARD_par_sujet. Le tableau emploie MARD_par_sujet, convention de 3B/3C/5/6C ; les deux valeurs sont rapportees ici.",
+   "horizons_absents_de_6D": [
+    "60-90-120"
+   ]
+  },
+  "gains_contre_les_fichiers_publies": {
+   "lignes": 64,
+   "ecart_max_bootstrap": 4.9825509855772054e-06,
+   "ecart_max_test_t": 4.926259798310184e-06,
+   "note": "le gain bootstrap publie et celui recalcule ici emploient la meme definition ; l ecart attendu est celui de l arrondi a 5 decimales des fichiers publies"
+  }
+ }
+}

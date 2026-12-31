@@ -1,0 +1,91 @@
+{
+ "quand": "2026-12-26T05:42:18",
+ "lu_avant": "tout contraste entre bras",
+ "sujets": {
+  "DEV": 77,
+  "VALIDATION": 137
+ },
+ "tirages": 5000,
+ "coupes_declarees": 462,
+ "coupes_parcourues": 462,
+ "regle": "l effet est declare mesurable si sa valeur absolue depasse la MOITIE du plancher ; sinon NON MESURABLE et rien n est conclu",
+ "statut": "critere preenregistre de l etape 5 ; VERDICT OFFICIEL",
+ "planchers": {
+  "DEV|apparie_6c6|D": {
+   "plancher": 1.02736,
+   "mediane": 0.30807,
+   "q90": 0.6678,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pcal": {
+   "plancher": 0.6723,
+   "mediane": 0.19721,
+   "q90": 0.46835,
+   "comparaisons": 462
+  },
+  "DEV|apparie_6c6|Pord": {
+   "plancher": 0.605,
+   "mediane": 0.16321,
+   "q90": 0.37538,
+   "comparaisons": 462
+  },
+  "DEV|paires|D": {
+   "plancher": 2.74822,
+   "mediane": 0.61322,
+   "q90": 1.68483,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pcal": {
+   "plancher": 1.68306,
+   "mediane": 0.39185,
+   "q90": 1.14575,
+   "comparaisons": 66
+  },
+  "DEV|paires|Pord": {
+   "plancher": 1.30155,
+   "mediane": 0.37274,
+   "q90": 0.92426,
+   "comparaisons": 66
+  },
+  "VALIDATION|apparie_6c6|D": {
+   "plancher": 1.15843,
+   "mediane": 0.31901,
+   "q90": 0.71436,
+   "comparaisons": 462
+  },
+  "VALIDATION|apparie_6c6|Pcal": {
+   "plancher": 0.74203,
+   "mediane": 0.19733,
+   "q90": 0.46856,
+   "comparaisons": 462
+  },
+  "VALIDATION|apparie_6c6|Pord": {
+   "plancher": 0.7006,
+   "mediane": 0.17051,
+   "q90": 0.40388,
+   "comparaisons": 462
+  },
+  "VALIDATION|paires|D": {
+   "plancher": 2.60557,
+   "mediane": 0.79326,
+   "q90": 1.68328,
+   "comparaisons": 66
+  },
+  "VALIDATION|paires|Pcal": {
+   "plancher": 1.6171,
+   "mediane": 0.48339,
+   "q90": 1.12299,
+   "comparaisons": 66
+  },
+  "VALIDATION|paires|Pord": {
+   "plancher": 1.44738,
+   "mediane": 0.46044,
+   "q90": 0.93136,
+   "comparaisons": 66
+  }
+ },
+ "plancher_retenu_DEV_paires": 2.74822,
+ "plancher_retenu_DEV_apparie_6c6": 1.02736,
+ "plancher_retenu_VALIDATION_paires": 2.60557,
+ "plancher_retenu_VALIDATION_apparie_6c6": 1.15843
+}

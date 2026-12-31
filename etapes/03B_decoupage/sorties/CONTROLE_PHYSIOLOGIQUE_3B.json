@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-22T22:32:42",
+ "bornes": {
+  "bolus_1U": [
+   -4.0,
+   -1.0
+  ],
+  "repas_50g": [
+   1.5,
+   6.0
+  ],
+  "retour_h": [
+   2.0,
+   12.0
+  ]
+ },
+ "parametres_3B": {
+  "kappa_I": 0.00671569340632999,
+  "kappa_M": 0.004469021812985844,
+  "Gref": 6.744818560080318,
+  "SG": 0.0048497890238788565
+ },
+ "controle_3B": {
+  "bolus_1U": -0.1761,
+  "repas_50g": 0.6465,
+  "retour_h": 3.5,
+  "admissible": false,
+  "detail": {
+   "bolus_1U": "hors bornes",
+   "repas_50g": "hors bornes",
+   "retour_h": "ok"
+  }
+ },
+ "controle_3B_tolerance_relachee": {
+  "bolus_1U": -0.1761,
+  "repas_50g": 0.6465,
+  "retour_h": 3.5,
+  "admissible": false,
+  "detail": {
+   "bolus_1U": "hors bornes",
+   "repas_50g": "hors bornes",
+   "retour_h": "ok"
+  }
+ },
+ "secondes_strict": 0.08,
+ "secondes_relache": 0.03,
+ "ecart_strict_relache": {
+  "bolus_1U": 0.0,
+  "repas_50g": 0.0,
+  "retour_h": 0.0
+ },
+ "note": "effet = ecart a la trajectoire sans evenement, basal nul, depart au repos a 8 mmol/L"
+}

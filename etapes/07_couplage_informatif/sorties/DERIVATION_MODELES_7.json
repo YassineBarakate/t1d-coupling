@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-26T13:56:53",
+ "source": "T1D_V6_ETAPE_6C\\code\\modeles6c.py",
+ "sha256_source": "e2d48c10dfe4e9154e0033e8b15cf380feabed8cbb6455bd28a4fee7f889cb81",
+ "destination": "T1D_V6_ETAPE_7\\code\\modeles7.py",
+ "sha256_destination": "2aeaf79a166085ff76ae2acf9fbba2ea40988a258781c0ab8180f3db89e4d1c8",
+ "normes_reprises_de": "T1D_V6_ETAPE_6C\\sorties\\NORMES.json",
+ "sha256_normes": "678472786ff78a41a5c583e6a3f68a800f15afcc992f57f975fae87129f16bc3",
+ "substitutions": [
+  {
+   "vieux": "from commun6c import *",
+   "neuf": "from commun7 import *"
+  },
+  {
+   "vieux": "LAM = {'D': 0., 'Pcal': .003, 'Pord': .003}       # Pord au MEME lambda que Pcal",
+   "neuf": "LAM = {'D': 0., 'Pcal': .003, 'Pord': .003, 'Pin': 0.}   # Pin : couplage informatif, donc\n#                                                          AUCUN terme physique dans la perte"
+  },
+  {
+   "vieux": "BRAS = ('D', 'Pcal', 'Pord')",
+   "neuf": "BRAS = ('D', 'Pcal', 'Pin')                       # Pord n est pas un bras de l etape 7"
+  },
+  {
+   "vieux": "        h = round((63 if bras == 'D' else 48) * w / 24); n = 7 if bras == 'D' else 24",
+   "neuf": "        tete_de_D = bras in ('D', 'Pin')           # Pin reprend la tete de D au caractere pres\n        h = round((63 if tete_de_D else 48) * w / 24); n = 7 if tete_de_D else 24"
+  },
+  {
+   "vieux": "        if s.bras == 'D':\n            return g0[:, None] * a, None",
+   "neuf": "        if s.bras in ('D', 'Pin'):\n            return g0[:, None] * a, None"
+  },
+  {
+   "vieux": "        assert bool((s.prior > 0).all() & torch.isfinite(s.prior).all())\n        s.ech = t(np.maximum(.25, np.array(N['echelle_horizon'])[[0, 2, 3, 4, 6]]))",
+   "neuf": "        assert bool((s.prior > 0).all() & torch.isfinite(s.prior).all())\n        if bras == 'Pin':\n            # COUPLAGE INFORMATIF : le prior n entre que par le contexte scalaire. 24 mouvements\n            # du prior nu dans l espace capteur, (prior @ A + g0*rho)_j - g0 pour j = 1..24, plus\n            # gp0 - g0, le seul des huit etats a l origine qui n entrait pas deja. Normalisation\n            # par NORMES_PIN.json, apprise sur TRAIN seulement avant tout entrainement.\n            Ac, rc = capteur()\n            nu = s.prior @ Ac + s.g0[:, None] * rc\n            brut = torch.cat([nu - s.g0[:, None], (t(gp0) - s.g0)[:, None]], 1)\n            NP = normes_pin()\n            s.c = torch.cat([s.c, (brut - t(np.array(NP['mu'], np.float32)))\n                             / t(np.array(NP['sd'], np.float32))], 1)\n        s.ech = t(np.maximum(.25, np.array(N['echelle_horizon'])[[0, 2, 3, 4, 6]]))"
+  },
+  {
+   "vieux": "garde_validation_6c(part)",
+   "neuf": "garde_validation_7(part)"
+  }
+ ],
+ "lignes_retirees": 13,
+ "lignes_ajoutees": 27,
+ "diff": [
+  "--- modeles6c.py",
+  "+++ modeles7.py",
+  "@@ -1,6 +1,7 @@",
+  "-\"\"\"Bras D, Pcal et Pord. DERIVE de l'etape 5 par code\\\\a_deriver_modeles.py : ne pas editer a la main.",
+  "-",
+  "-Quatre substitutions sur modeles5.py, et quatre seulement : le module commun (racine d'ecriture 6C),",
+  "-l'ajout du bras Pord au MEME lambda que Pcal, la source du prior par sujet passee en argument du jeu,",
+  "-et la garde de VALIDATION. Tout le reste — encodeur, tete, perte, horizons, optimiseur, planificateur,",
+  "-budget, taux, lot, selection d'epoque et reprise — est celui de l'etape 5, au caractere pres.",
+  "+\"\"\"Bras D, Pcal et Pin. DERIVE de 6C par code\\\\b_deriver_modeles7.py : ne pas editer a la main.",
+  "+",
+  "+Six substitutions sur modeles6c.py, et six seulement : le module commun (racine d'ecriture 7), le",
+  "+bras Pin a lambda = 0, sa tete qui est celle de D, sa sortie qui est celle de D, les 25 colonnes de",
+  "+contexte qui portent le prior, et la garde de VALIDATION. Tout le reste — encodeur, tete de D et de",
+  "+Pcal, perte, horizons, optimiseur, planificateur, budget, taux, lot, selection d'epoque et reprise —",
+  "+est celui de l'etape 5, au caractere pres, par l'intermediaire de 6C.",
+  "@@ -8 +9 @@",
+  "-from commun6c import *",
+  "+from commun7 import *",
+  "@@ -20,2 +21,3 @@",
+  "-LAM = {'D': 0., 'Pcal': .003, 'Pord': .003}       # Pord au MEME lambda que Pcal",
+  "-BRAS = ('D', 'Pcal', 'Pord')",
+  "+LAM = {'D': 0., 'Pcal': .003, 'Pord': .003, 'Pin': 0.}   # Pin : couplage informatif, donc",
+  "+#                                                          AUCUN terme physique dans la perte",
+  "+BRAS = ('D', 'Pcal', 'Pin')                       # Pord n est pas un bras de l etape 7",
+  "@@ -68 +70,2 @@",
+  "-        h = round((63 if bras == 'D' else 48) * w / 24); n = 7 if bras == 'D' else 24",
+  "+        tete_de_D = bras in ('D', 'Pin')           # Pin reprend la tete de D au caractere pres",
+  "+        h = round((63 if tete_de_D else 48) * w / 24); n = 7 if tete_de_D else 24",
+  "@@ -74 +77 @@",
+  "-        if s.bras == 'D':",
+  "+        if s.bras in ('D', 'Pin'):",
+  "@@ -111 +114 @@",
+  "-    garde_validation_6c(part)",
+  "+    garde_validation_7(part)",
+  "@@ -151 +154 @@",
+  "-        garde_validation_6c(part)",
+  "+        garde_validation_7(part)",
+  "@@ -175,0 +179,11 @@",
+  "+        if bras == 'Pin':",
+  "+            # COUPLAGE INFORMATIF : le prior n entre que par le contexte scalaire. 24 mouvements",
+  "+            # du prior nu dans l espace capteur, (prior @ A + g0*rho)_j - g0 pour j = 1..24, plus",
+  "+            # gp0 - g0, le seul des huit etats a l origine qui n entrait pas deja. Normalisation",
+  "+            # par NORMES_PIN.json, apprise sur TRAIN seulement avant tout entrainement.",
+  "+            Ac, rc = capteur()",
+  "+            nu = s.prior @ Ac + s.g0[:, None] * rc",
+  "+            brut = torch.cat([nu - s.g0[:, None], (t(gp0) - s.g0)[:, None]], 1)",
+  "+            NP = normes_pin()",
+  "+            s.c = torch.cat([s.c, (brut - t(np.array(NP['mu'], np.float32)))",
+  "+                             / t(np.array(NP['sd'], np.float32))], 1)"
+ ]
+}

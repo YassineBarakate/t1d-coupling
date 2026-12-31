@@ -1,0 +1,114 @@
+{
+ "quand": "2026-12-26T07:01:45",
+ "partition": "VALIDATION",
+ "statut": "COMPLEMENTAIRE et EXPLORATOIRE, hors mandat",
+ "motif": "le test 2 ecarte l amplitude disponible et renvoie a la forme du prior ; cette mesure la quantifie en comparant le mouvement du prior nu a celui de la realite",
+ "definition": {
+  "prior_nu": "prior @ A + g0 * rho, soit la prevision a facteur de correction 1",
+  "plat": "|cible - g0| < 0.5 mmol/L"
+ },
+ "par_bras": {
+  "Pcal": {
+   "5": {
+    "rapport_median": 0.8637,
+    "mauvais_sens_pct": 31.667,
+    "plus_du_double_pct": 18.863,
+    "MARD_prior_nu": 2.0903,
+    "MARD_persistance": 2.7824
+   },
+   "10": {
+    "rapport_median": 0.5653,
+    "mauvais_sens_pct": 31.465,
+    "plus_du_double_pct": 15.671,
+    "MARD_prior_nu": 4.2117,
+    "MARD_persistance": 5.2666
+   },
+   "15": {
+    "rapport_median": 0.5277,
+    "mauvais_sens_pct": 32.784,
+    "plus_du_double_pct": 14.786,
+    "MARD_prior_nu": 6.3152,
+    "MARD_persistance": 7.5365
+   },
+   "30": {
+    "rapport_median": 0.5055,
+    "mauvais_sens_pct": 35.295,
+    "plus_du_double_pct": 15.109,
+    "MARD_prior_nu": 11.7697,
+    "MARD_persistance": 13.2462
+   },
+   "60": {
+    "rapport_median": 0.5378,
+    "mauvais_sens_pct": 35.374,
+    "plus_du_double_pct": 16.733,
+    "MARD_prior_nu": 18.8712,
+    "MARD_persistance": 21.4355
+   },
+   "90": {
+    "rapport_median": 0.5937,
+    "mauvais_sens_pct": 34.251,
+    "plus_du_double_pct": 17.916,
+    "MARD_prior_nu": 22.4507,
+    "MARD_persistance": 26.6142
+   },
+   "120": {
+    "rapport_median": 0.6272,
+    "mauvais_sens_pct": 33.273,
+    "plus_du_double_pct": 18.742,
+    "MARD_prior_nu": 24.4,
+    "MARD_persistance": 30.1273
+   }
+  },
+  "Pord": {
+   "5": {
+    "rapport_median": 1.0955,
+    "mauvais_sens_pct": 36.188,
+    "plus_du_double_pct": 25.506,
+    "MARD_prior_nu": 2.4155,
+    "MARD_persistance": 2.7824
+   },
+   "10": {
+    "rapport_median": 0.9863,
+    "mauvais_sens_pct": 38.82,
+    "plus_du_double_pct": 31.075,
+    "MARD_prior_nu": 5.7234,
+    "MARD_persistance": 5.2666
+   },
+   "15": {
+    "rapport_median": 1.1533,
+    "mauvais_sens_pct": 40.198,
+    "plus_du_double_pct": 35.254,
+    "MARD_prior_nu": 9.3231,
+    "MARD_persistance": 7.5365
+   },
+   "30": {
+    "rapport_median": 1.4244,
+    "mauvais_sens_pct": 39.931,
+    "plus_du_double_pct": 40.222,
+    "MARD_prior_nu": 18.3761,
+    "MARD_persistance": 13.2462
+   },
+   "60": {
+    "rapport_median": 1.3952,
+    "mauvais_sens_pct": 36.618,
+    "plus_du_double_pct": 38.937,
+    "MARD_prior_nu": 26.8934,
+    "MARD_persistance": 21.4355
+   },
+   "90": {
+    "rapport_median": 1.3029,
+    "mauvais_sens_pct": 34.201,
+    "plus_du_double_pct": 35.949,
+    "MARD_prior_nu": 29.3928,
+    "MARD_persistance": 26.6142
+   },
+   "120": {
+    "rapport_median": 1.2083,
+    "mauvais_sens_pct": 32.744,
+    "plus_du_double_pct": 33.467,
+    "MARD_prior_nu": 30.3291,
+    "MARD_persistance": 30.1273
+   }
+  }
+ }
+}

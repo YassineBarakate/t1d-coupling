@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-26T14:04:01",
+ "etape": 7,
+ "objet": "couplage informatif (Pin) contre couplage contraint (Pcal) et reseau seul (D)",
+ "ecrit_avant": "le premier entrainement du bras Pin",
+ "accord_du_mandant": {
+  "date": "2026-12-26",
+  "marge_de_non_inferiorite": "1.1375 % (et non 1.15) : moitie exacte de la perte mesuree, le mandant ayant refuse de garder la marge la plus indulgente apres avoir vu l ecart",
+  "seuil_du_gain_court": "5.6 %, conserve",
+  "etats_a_l_origine": "gp0 - g0 seulement ; les six etats de cascade entrent deja pour les trois bras depuis 3B"
+ },
+ "heritage": {
+  "regime": "etape 5 : contexte 288 pas, largeur 64, patch 12, 24 jetons",
+  "decoupage": "DECOUPAGE_3B_LOCK : TRAIN 696, DEV 77, VALIDATION 137",
+  "epoque": "choisie sur DEV, MARD 60/90/120 a poids egal par sujet",
+  "normes": "NORMES.json reprise de 6C, elle-meme reprise de l etape 5, empreinte 678472786ff78a41a5c583e6a3f68a800f15afcc992f57f975fae87129f16bc3",
+  "reseaux_repris": "les 12 de D et les 12 de Pcal, geles en 6C, non reentraines"
+ },
+ "bras": {
+  "D": {
+   "lam": 0.0,
+   "prior": "T1D_V6_ETAPE_3C\\donnees_privees\\TRAIN_CAL\\theta_PCAL.npy",
+   "role": "sans physique"
+  },
+  "Pcal": {
+   "lam": 0.003,
+   "prior": "T1D_V6_ETAPE_3C\\donnees_privees\\TRAIN_CAL\\theta_PCAL.npy",
+   "role": "couplage contraint, prior de 3C"
+  },
+  "Pin": {
+   "lam": 0.0,
+   "prior": "T1D_V6_ETAPE_3C\\donnees_privees\\TRAIN_CAL\\theta_PCAL.npy",
+   "role": "couplage informatif, prior de 3C, tete de D, lambda = 0"
+  }
+ },
+ "graines_sha256": "3179b2faca4699998668363440c4818a9315749351381fbca7beb7f1c3830265",
+ "contrastes_sha256": "d290037094d258d1c118352a1f2066ad43f28247e41be5e12045e07da4f17ee9",
+ "capacite_sha256": "dea418ebeb78de28d7e1f1b1fe361ec641eefcbd703947c786a3c7a5687d008a",
+ "coupes_placebo": 462,
+ "derivation_du_code": "2aeaf79a166085ff76ae2acf9fbba2ea40988a258781c0ab8180f3db89e4d1c8",
+ "normes_pin_sha256": "495e07d1af375f5526e9bf44b9ac3fc8af82f0b6b9ebc80e198a8bc866e6d3bf",
+ "reprise_6C": "REGIME INCHANGE",
+ "controle_du_mandat": "3 ECARTS",
+ "ecarts_au_mandat": [
+  {
+   "piece": "§Objet, « 2,9 % sur VALIDATION »",
+   "constat": "CONTRASTES_6C.csv donne -2.69843 % par bootstrap et -2.70561 % par le test t apparie pour Pcal contre D sur 60-90-120 ; aucune lecture ne vaut 2,9",
+   "decision": "le rapport ecrit 2,70 %",
+   "consigne_dans": "sorties\\CONTROLE_MANDAT_7.json"
+  },
+  {
+   "piece": "§3.2, « A donnait +11,17 % »",
+   "constat": "le gain vaut 11.18548 % par bootstrap et 10.69603 % par le test t apparie",
+   "decision": "le seuil de 5,6 % est conserve tel quel, sur accord du mandant",
+   "consigne_dans": "verrous\\CONTRASTES_PREVUS_7.json, contraste 2"
+  },
+  {
+   "piece": "§3.1, marge « moitie de la perte (-2,275 %) » annoncee a 1,15 %",
+   "constat": "la moitie de 2.27501 vaut 1.1375 ; 1,15 est la moitie du chiffre arrondi",
+   "decision": "marge fixee a 1.1375 %, sur arbitrage du mandant",
+   "consigne_dans": "verrous\\CONTRASTES_PREVUS_7.json, contraste 1"
+  }
+ ],
+ "code_sha256": {
+  "a_controle7.py": "24368baef6cb0fce463a41546fc9f8f851152482797f8324cbfebb3a3784998f",
+  "b_deriver_modeles7.py": "e38b7fb6aa2edb16c449d19eda7e16d197533f1e5f1ba712f9a0515bd8572c1c",
+  "c_normes_pin.py": "dbba7f0cac68e0ff089d44b8027c230938548563127a11d2f3201618685fc214",
+  "commun7.py": "c041897b09375a4fa3eda43a2e24574341f4dcb928846b27fdce5ddd6f7cd4a2",
+  "d_reprise7.py": "c090f1f8021c20ba2cb5c7ad0c6589dc3ddfaef768b42a0e88f8df5b316feb3c",
+  "e_verrous7.py": "dad404546626a9a22196ce42f8996f7a03d9d02fc28732ad6ca06f82e87dfc89",
+  "modeles7.py": "2aeaf79a166085ff76ae2acf9fbba2ea40988a258781c0ab8180f3db89e4d1c8"
+ },
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ],
+ "validation": "fermee ; garde_validation_7 refuse toute lecture tant que VERROU_7.json n existe pas"
+}

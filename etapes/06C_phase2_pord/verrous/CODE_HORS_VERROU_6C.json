@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-25T11:52:50",
+ "etape": "6C",
+ "verrou": "PROTOCOLE_6C",
+ "regle": "les pilotes sont recenses ici avec leurs empreintes ; la substance du calcul — modele, donnees, priors, perte, optimiseur — est dans modeles6c.py et commun6c.py, que le verrou fige",
+ "scripts": [
+  {
+   "fichier": "a_deriver_modeles.py",
+   "sha256": "2be0fd29477593d7a2f4b1a352926b913d925ee285c295dca88caaf29816438a",
+   "motif": "derive modeles6c.py de modeles5.py ; anterieur au verrou, qui fige son resultat",
+   "dans_le_verrou": true
+  },
+  {
+   "fichier": "b_graines.py",
+   "sha256": "7451fcf297511e055f658506cfedf597cb006dcb5d93bed7ce4aa4af664d7d64",
+   "motif": "tire les graines ; son resultat est fige par GRAINES_6C.sha256",
+   "dans_le_verrou": true
+  },
+  {
+   "fichier": "c_contrastes_prevus.py",
+   "sha256": "7da3e9d67b36f0ef61dfd111bf42a58a1a68769637fbfd5905940717f77c51e4",
+   "motif": "declare les contrastes ; fige par CONTRASTES_PREVUS_6C.sha256",
+   "dans_le_verrou": true
+  },
+  {
+   "fichier": "d_reprise5.py",
+   "sha256": "05c049eb9198218648c798c44c317addaa3a1a8d07327355fd0640e699001369",
+   "motif": "verifie et copie les reseaux de l etape 5 ; fige par REPRISE_ETAPE_5.json",
+   "dans_le_verrou": true
+  },
+  {
+   "fichier": "e_verrou_protocole.py",
+   "sha256": "67b3babd4d0dc800b315ff2b5a7873814f2698f17d072493d6a3f288504563db",
+   "motif": "ecrit PROTOCOLE_6C.json, donc anterieur au verrou et non verrouillable par lui",
+   "dans_le_verrou": true
+  },
+  {
+   "fichier": "f_controle.py",
+   "sha256": "2f8efc20801ca031b462159ac0216b61b3da0a96f4110927d3953bd13786c035",
+   "motif": "controle de reproduction, de prior et de cout, avant la campagne",
+   "dans_le_verrou": false
+  },
+  {
+   "fichier": "g_phase2.py",
+   "sha256": "0c8dfe477d741b1a11f21dd149aa2882de71aacc62acaacb84a400f9693f03b0",
+   "motif": "pilote les 24 entrainements ; toute la logique d entrainement est dans modeles6c.py, qui est verrouille",
+   "dans_le_verrou": false
+  }
+ ],
+ "dans_le_verrou": [
+  "a_deriver_modeles.py",
+  "acces5.py",
+  "b_graines.py",
+  "c_contrastes_prevus.py",
+  "commun5.py",
+  "commun6c.py",
+  "d_reprise5.py",
+  "e_verrou_protocole.py",
+  "h_persistance.py",
+  "i_evaluer.py",
+  "k_placebo.py",
+  "m_contrastes.py",
+  "modeles5.py",
+  "modeles6c.py",
+  "n_validation.py",
+  "o_placebo_apparie.py",
+  "p_profil_horizon.py",
+  "pied.py",
+  "q_lien_4a.py",
+  "v3_core.py",
+  "v5_final.py",
+  "z_predictions.py",
+  "z_recalcul.py"
+ ],
+ "ni_l_un_ni_l_autre": []
+}

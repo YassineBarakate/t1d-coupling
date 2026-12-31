@@ -1,0 +1,101 @@
+{
+ "etape": 1,
+ "date": "2026-12-22T14:22:10",
+ "patients": [
+  "PAT1",
+  "PAT2",
+  "PAT3",
+  "PAT4"
+ ],
+ "horizons": [
+  5,
+  10,
+  15,
+  30,
+  60,
+  90,
+  120
+ ],
+ "bras": {
+  "C": "CGM, bolus, glucides, basal, cascade, heure, passes",
+  "C+M": "C + proteines, graisses, fibres passees",
+  "C+A": "C + FC, pas, kcal, minutes de marche passes",
+  "C+A_sansFC": "C+A sans FC (variante ajoutee)",
+  "O1": "C + bolus, glucides, basal de (t,t+h]",
+  "O2": "O1 + macros et activite passees et de (t,t+h], sans FC"
+ },
+ "modele": "sklearn HistGradientBoostingRegressor(absolute_error), cible y(t+h)-y(t), poids 1/y, par patient et horizon, sans arret precoce, random_state 149",
+ "grille": {
+  "A": {
+   "learning_rate": 0.05,
+   "max_iter": 300,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 40,
+   "l2_regularization": 1.0
+  },
+  "B": {
+   "learning_rate": 0.05,
+   "max_iter": 150,
+   "max_leaf_nodes": 7,
+   "min_samples_leaf": 100,
+   "l2_regularization": 1.0
+  },
+  "C": {
+   "learning_rate": 0.03,
+   "max_iter": 300,
+   "max_leaf_nodes": 31,
+   "min_samples_leaf": 60,
+   "l2_regularization": 1.0
+  }
+ },
+ "choix_config": "une seule configuration pour tous les bras : MARD longue 60/90/120 minimale, moyenne des 6 bras, 4 patients, plis P1 et P2",
+ "courbe": "fractions 25, 50, 100 % : partie la plus recente du bloc d ajustement",
+ "partitions": "P1, P2 (design.py) ; SELECT ouvert une fois apres CHOIX_ETAPE1.json ; TEST et CAL fermes",
+ "fc": "Le fichier de FC (Sleep Data) n a ni rythme jour/nuit ni correlation avec les pas : horloge non credible. C+A est execute comme demande mais son resultat n est interpretable que si C+A_sansFC le confirme. O2 n utilise pas la FC.",
+ "activite": "un intervalle est compte a sa minute de fin ; intervalles futurs comptes s ils finissent dans (t,t+h] (le premier peut avoir commence avant t)",
+ "contrastes": [
+  [
+   "C+M",
+   "C"
+  ],
+  [
+   "C+A",
+   "C"
+  ],
+  [
+   "C+A_sansFC",
+   "C"
+  ],
+  [
+   "O1",
+   "C"
+  ],
+  [
+   "O2",
+   "C"
+  ],
+  [
+   "O2",
+   "O1"
+  ]
+ ],
+ "statistique": "MARD longue 60/90/120, macro patients, bootstrap par jours calendaires, 2000 tirages, IC95, Holm sur les 6 contrastes de SELECT",
+ "lecture": {
+  "seuil_120": "O2 > 12 % a 120 min : seuil non soutenu pour ces donnees et ce modele, pas une limite absolue",
+  "levier": "O1 meilleur que C d au moins 5 % relatif (MARD longue, SELECT) : evenements futurs = levier a etudier ; sinon apport faible pour ce modele"
+ },
+ "strates": {
+  "evenement": "bolus ou glucides > 0 dans (t,t+h]",
+  "hausse": "y(t+h)-y(t) > 3 mmol/L, repas note ou non dans (t-60,t+h]",
+  "heure": "0-6,6-12,12-18,18-24",
+  "regime": "cible <3.9, 3.9-10, >10 mmol/L"
+ },
+ "reserve": "heures de reception inconnues : retrospectif, evenements supposes connus a leur heure enregistree (STOP_CAUSAL)",
+ "code_sha256": {
+  "donnees.py": "be5a88b66c321b0e1eeac26773f5e17a5e9978948e20a731d0e8fbd5698b024e",
+  "variables.py": "5a5be015ee9560ff862541b1b2d9e085d72b58edf9c28821e5f777540c3230d5",
+  "etape1.py": "784c0ead267fb8ae588dbc9c4a4d1eb8bcaadee7f08d3fb201b5ba92f15bdd58",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d"
+ },
+ "tests_sha256": "400491030da4bac8df891f0c6f900a901d6678dd413cb7f6cdd6506f8d50d5dc"
+}

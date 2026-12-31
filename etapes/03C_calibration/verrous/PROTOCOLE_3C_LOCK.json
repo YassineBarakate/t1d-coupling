@@ -1,0 +1,493 @@
+{
+ "etape": "3C",
+ "date": "2026-12-22T22:57:22",
+ "question": "Un prior calibre par patient, de facon causale, ameliore-t-il la prevision a 60/90/120 min chez des patients jamais vus ?",
+ "motif": "Le prior de population de 3B est physiologiquement presque inerte : 60 g + 6 U deplacent la trajectoire de 0,1627 mmol/L au plus sur 120 min, contre 1,0574 mmol/L de derive vers Gref.",
+ "donnees": {
+  "source": "train.parquet (lecture seule)",
+  "decoupage_sha256": "b469baf4e0d491b505b0458799a682a9501fad4ac5599b82421f34051985c9e2",
+  "scelles": [
+   "test.parquet",
+   "PEDAP",
+   "OhioT1DM",
+   "T1D-UOM",
+   "VALIDATION jusqu a OUVERTURE_VALIDATION_3C.json"
+  ],
+  "effectifs": {
+   "TRAIN": 696,
+   "DEV": 77,
+   "VALIDATION": 137
+  },
+  "origines": {
+   "TRAIN": 1328106,
+   "DEV": 899138,
+   "VALIDATION": "non construit"
+  },
+  "origines_calibration": {
+   "TRAIN": 69600,
+   "DEV": 7700
+  },
+  "origines_3B": {
+   "TRAIN": 1356579,
+   "DEV": 1067339,
+   "VALIDATION": 1875660
+  }
+ },
+ "fenetre_calibration": {
+  "regle": "les 14 premiers jours VALIDES du patient (CGM >= 70 %, basal >= 80 %, au moins un bolus et un apport de glucides)",
+  "origines_ajustement": "jour valide, jour <= jfin, et cible a 120 min dans la fenetre",
+  "origines_modele": "toute la fenetre d entree de 60 min est posterieure a jfin",
+  "jfin_median": {
+   "TRAIN": 70,
+   "DEV": 78
+  },
+  "jours_valides_median": {
+   "TRAIN": 233,
+   "DEV": 255
+  }
+ },
+ "calibration": {
+  "objectif": "I0 de P5 : Huber 0,15 sur erreur relative, 7 horizons",
+  "bornes": {
+   "kappa_I": [
+    0.0001,
+    1.0
+   ],
+   "kappa_M": [
+    0.0001,
+    0.3
+   ],
+   "Gref": [
+    2.0,
+    60.0
+   ],
+   "SG": [
+    0.002,
+    0.04
+   ]
+  },
+  "departs": [
+   [
+    0.00671569340632999,
+    0.004469021812985844,
+    6.744818560080318,
+    0.0048497890238788565
+   ],
+   [
+    0.01,
+    0.03,
+    8.0,
+    0.02
+   ],
+   [
+    0.001,
+    0.06,
+    9.0,
+    0.01
+   ]
+  ],
+  "jeux": {
+   "PCAL": "kappa_I, kappa_M, Gref, SG libres",
+   "M": "kappa_I = kappa_M = 0 ; Gref et SG libres"
+  },
+  "replis": {
+   "TRAIN": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "DEV": {
+    "PCAL": 0,
+    "M": 0
+   }
+  },
+  "part_a_la_borne": {
+   "TRAIN": {
+    "PCAL": {
+     "kappa_I": 0.1739,
+     "kappa_M": 0.2126,
+     "Gref": 0.0,
+     "SG": 0.1983
+    },
+    "M": {
+     "Gref": 0.0,
+     "SG": 0.0029
+    }
+   },
+   "DEV": {
+    "PCAL": {
+     "kappa_I": 0.1818,
+     "kappa_M": 0.1818,
+     "Gref": 0.0,
+     "SG": 0.1688
+    },
+    "M": {
+     "Gref": 0.0,
+     "SG": 0.0
+    }
+   }
+  },
+  "quantiles": {
+   "TRAIN": {
+    "PCAL": {
+     "kappa_I": [
+      0.0001,
+      0.002301,
+      0.008505,
+      0.016299,
+      0.116911
+     ],
+     "kappa_M": [
+      0.0001,
+      0.001206,
+      0.008095,
+      0.01664,
+      0.079365
+     ],
+     "Gref": [
+      3.237919,
+      6.029617,
+      7.285983,
+      9.382381,
+      25.291843
+     ],
+     "SG": [
+      0.002,
+      0.002506,
+      0.005204,
+      0.008243,
+      0.030141
+     ]
+    },
+    "M": {
+     "Gref": [
+      3.082776,
+      5.448393,
+      5.976696,
+      6.532407,
+      10.4848
+     ],
+     "SG": [
+      0.002,
+      0.005501,
+      0.007814,
+      0.010524,
+      0.035072
+     ]
+    }
+   },
+   "DEV": {
+    "PCAL": {
+     "kappa_I": [
+      0.0001,
+      0.002558,
+      0.008098,
+      0.01436,
+      0.055142
+     ],
+     "kappa_M": [
+      0.0001,
+      0.003959,
+      0.009802,
+      0.021141,
+      0.3
+     ],
+     "Gref": [
+      4.0326,
+      6.153228,
+      7.42822,
+      9.100701,
+      15.559293
+     ],
+     "SG": [
+      0.002,
+      0.003011,
+      0.005467,
+      0.009262,
+      0.025488
+     ]
+    },
+    "M": {
+     "Gref": [
+      3.993877,
+      5.536041,
+      6.132908,
+      6.682871,
+      10.135613
+     ],
+     "SG": [
+      0.002394,
+      0.005383,
+      0.007311,
+      0.010847,
+      0.020428
+     ]
+    }
+   }
+  },
+  "secondes": {
+   "TRAIN": 65.7,
+   "DEV": 8.0
+  }
+ },
+ "plausibilite": {
+  "statut": "DESCRIPTIF : ne selectionne aucun patient",
+  "protocole": "reference_solution depuis Gp=Gs=9 mmol/L, basal constant au debit median du patient, cascades vides ; ecart a la trajectoire sans evenement",
+  "mediane_part_evenements": {
+   "TRAIN": 1.0544,
+   "DEV": 1.1709
+  },
+  "seuil_inerte": 0.25,
+  "verdict_inerte": {
+   "TRAIN": false,
+   "DEV": false
+  },
+  "part_sensibilite_dans_0p5_6": {
+   "TRAIN": 0.2284,
+   "DEV": 0.2208
+  },
+  "population_3B": {
+   "sensibilite_1U": 0.1803,
+   "repas_10g": 0.1269,
+   "evenements_60g_6U": 0.1627,
+   "derive_120min": 1.0574,
+   "part_evenements": 0.1539
+  },
+  "distributions": {
+   "TRAIN": {
+    "sensibilite_1U": {
+     "n": 696,
+     "min": 0.0006,
+     "q1": 0.0492,
+     "mediane": 0.2268,
+     "q3": 0.4709,
+     "max": 3.1537
+    },
+    "repas_10g": {
+     "n": 696,
+     "min": 0.001,
+     "q1": 0.0291,
+     "mediane": 0.2127,
+     "q3": 0.4625,
+     "max": 2.5507
+    },
+    "evenements_60g_6U": {
+     "n": 696,
+     "min": 0.0033,
+     "q1": 0.4241,
+     "mediane": 0.9465,
+     "q3": 1.6626,
+     "max": 10.0098
+    },
+    "derive_120min": {
+     "n": 696,
+     "min": 0.0037,
+     "q1": 0.5461,
+     "mediane": 1.0302,
+     "q3": 1.7661,
+     "max": 4.1631
+    },
+    "part_evenements": {
+     "n": 696,
+     "min": 0.0012,
+     "q1": 0.3894,
+     "mediane": 1.0544,
+     "q3": 2.3772,
+     "max": 228.8776
+    },
+    "sensibilite_1U_brut": {
+     "n": 696,
+     "min": 0.0,
+     "q1": 1.3887,
+     "mediane": 2.1853,
+     "q3": 2.9244,
+     "max": 4.6281
+    },
+    "repas_10g_brut": {
+     "n": 696,
+     "min": 0.0,
+     "q1": 0.0,
+     "mediane": 0.0,
+     "q3": 0.3048,
+     "max": 4.029
+    }
+   },
+   "DEV": {
+    "sensibilite_1U": {
+     "n": 77,
+     "min": 0.001,
+     "q1": 0.0439,
+     "mediane": 0.2246,
+     "q3": 0.4216,
+     "max": 1.6087
+    },
+    "repas_10g": {
+     "n": 77,
+     "min": 0.0016,
+     "q1": 0.0875,
+     "mediane": 0.2331,
+     "q3": 0.4751,
+     "max": 9.3657
+    },
+    "evenements_60g_6U": {
+     "n": 77,
+     "min": 0.0046,
+     "q1": 0.498,
+     "mediane": 0.9719,
+     "q3": 1.8805,
+     "max": 46.1005
+    },
+    "derive_120min": {
+     "n": 77,
+     "min": 0.0039,
+     "q1": 0.463,
+     "mediane": 0.9097,
+     "q3": 1.8678,
+     "max": 3.3066
+    },
+    "part_evenements": {
+     "n": 77,
+     "min": 0.002,
+     "q1": 0.4532,
+     "mediane": 1.1709,
+     "q3": 3.724,
+     "max": 146.5257
+    },
+    "sensibilite_1U_brut": {
+     "n": 77,
+     "min": 0.0,
+     "q1": 1.5497,
+     "mediane": 2.0438,
+     "q3": 2.7576,
+     "max": 4.0042
+    },
+    "repas_10g_brut": {
+     "n": 77,
+     "min": 0.0,
+     "q1": 0.0,
+     "mediane": 0.0,
+     "q3": 0.289,
+     "max": 8.3688
+    }
+   }
+  }
+ },
+ "bras": {
+  "D2": "bras direct, sept sorties, reentraine sur les origines reduites de 3C",
+  "Pcal": "decodeur de A1, prior calibre par patient, lambda = 0,003",
+  "Pcal0": "identique, lambda = 0",
+  "M": "prior de MOYENNE SEULE : aucun terme insuline, aucun terme repas ; Gref et SG calibres par patient sur la meme fenetre. q construit directement, sans jamais diviser par kappa_M",
+  "encodeur": "Crossformer 60 min de A1, identique a 3B, meme initialisation",
+  "parametres": {
+   "D2": 17032,
+   "Pcal": 17040,
+   "Pcal0": 17040,
+   "M": 17040
+  },
+  "lambda": {
+   "D2": 0.0,
+   "Pcal": 0.003,
+   "Pcal0": 0.0,
+   "M": 0.0
+  },
+  "sans_reseau": [
+   "prior calibre seul",
+   "prior M seul",
+   "prior de population seul",
+   "persistance"
+  ],
+  "rappel_3B": "D et P de 3B sont cites sans etre reentraines ; leurs origines different"
+ },
+ "entrainement": {
+  "optimiseur": "AdamW",
+  "weight_decay": 0.0001,
+  "lot": 2048,
+  "epoques": 25,
+  "graines": [
+   149,
+   263,
+   397
+  ],
+  "planificateur": "cosinus de lr a 1e-5 sur 25 epoques",
+  "gradient_clip": 5.0,
+  "taux": 0.003,
+  "reglage": "AUCUN : le taux de 3B est repris tel quel, ce qui favorise le bras direct",
+  "meilleure_epoque": "MARD moyenne 60/90/120 sur DEV, poids egal par patient",
+  "reseaux_finaux": 12,
+  "duree_mesuree_s_par_epoque": {
+   "D2": 25.59,
+   "Pcal": 27.02,
+   "Pcal0": 26.93,
+   "M": 26.65
+  },
+  "duree_estimee_h": 2.2196211981666845,
+  "VRAM_Mio": 1971.474609375
+ },
+ "evaluation": {
+  "principal": "Pcal contre D2, moyenne 60/90/120 min",
+  "secondaires": [
+   "Pcal contre Pcal0",
+   "Pcal contre M",
+   "M contre D2",
+   "prior calibre seul contre prior M seul"
+  ],
+  "correction": "Holm sur les quatre contrastes secondaires a 60/90/120",
+  "bootstrap": {
+   "tirages": 5000,
+   "unite": "patient",
+   "apparie": true,
+   "IC": 95,
+   "graine": 20261222
+  },
+  "lecture": {
+   "BENEFICE": "borne basse > 0 et gain >= 1 %",
+   "EQUIVALENCE": "IC entierement entre -1 % et +1 %",
+   "PERTE": "borne haute < 0 et perte >= 1 %",
+   "INDETERMINE": "sinon"
+  },
+  "generalite": "un BENEFICE n est general que si le signe est le meme dans Loop et ReplaceBG",
+  "sous_groupes": [
+   "etude",
+   "age",
+   "quartiles de la part des evenements"
+  ],
+  "rapporte": [
+   "chaque horizon",
+   "persistance",
+   "prior calibre seul",
+   "prior M seul",
+   "prior de population seul",
+   "MAE",
+   "RMSE",
+   "biais",
+   "hypoglycemie < 3,9",
+   "hyperglycemie > 10"
+  ],
+  "seuils": "7 % et 12 % rapportes, jamais optimises",
+  "VALIDATION": "ouverte une SECONDE fois, apres l entrainement et le figement des empreintes ; aucun choix de modele n y est fait, mais ce n est plus une confirmation totalement independante"
+ },
+ "reserves": [
+  "AZT1D : 3 patients en VALIDATION, descriptif seulement",
+  "Loop sous Dexcom G6 parait lisse : prudence a court terme",
+  "le traitement est confondu avec l etude et le capteur",
+  "resultats retrospectifs (STOP_CAUSAL)"
+ ],
+ "code_sha256": {
+  "commun.py": "5739fcc9188f4c6b021e6a1e720d0ab2743db1bee5a6999cd7172fa79bcb3ac2",
+  "acces.py": "750820b2501429808583afbe8a83891f43bbe5d9e99b17fc8f7cf9cbf6b8e4ea",
+  "pied.py": "3d7d527ea8373c2ee6ff729c124baed61eac945f4cb2a2ba59d617b77d015e00",
+  "a_origines3c.py": "e3c090760a12fdbba57ae43f5bc712b4580c33817ab8c467de5eb6233066ca7e",
+  "b_calibration.py": "0dc6fe2a29a7a15384836b3e2731a7ca69cce6ab0f3be4139a5cb6f265af27f4",
+  "c_plausibilite.py": "12ed0cbc9dc3335a44fb2efa24a7f08e37a2535ff4f4b7ef0bde92333f9c6233",
+  "modeles3c.py": "70abeafd4f1bf2a3c3865e66e9bc3f5242f836da3d0316a9534ab42db9dc6b93",
+  "tests3c.py": "0be423fc4ff566891b9946bce426e383f3da1c2da3ea2dea7f24d3a32459efa7",
+  "duree3c.py": "ed67cc3e33c5de63a563c050c65850cd3a33870c3cf55fbea10297b72572234a",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c"
+ },
+ "tests_sha256": "2c3bc312203ada0a08c8cc2cb7a56567dbd844e7692d3fd623cb744992b58dc8",
+ "tests": 18,
+ "ecarts": [
+  "Le modele d assistant a change plusieurs fois pendant 3C : les notes de session ont annonce Opus 5, Opus 5.6 puis Opus 5.5. Les 18 tests ont ete rejoues et les verrous de 3B verifies par SHA-256 apres le dernier changement connu, avant tout entrainement retenu.",
+  "L etape 3B-bis, commencee puis interrompue par l utilisateur, est abandonnee : elle a laisse dans 3B les fichiers code\\phys_controle.py, code\\evenements_bis.py et sorties\\CONTROLE_PHYSIOLOGIQUE_3B.json, qui ne touchent aucun verrou ni livrable de 3B."
+ ]
+}

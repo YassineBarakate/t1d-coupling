@@ -1,0 +1,341 @@
+{
+ "quand": "2026-12-27T00:06:41",
+ "etape": 7,
+ "question": "un couplage ou la physique n est qu une entree parmi d autres suffit-il a supprimer la perte longue en gardant le gain court ?",
+ "regime": {
+  "contexte": "24 h, 288 pas",
+  "largeur": 64,
+  "patch": 12,
+  "jetons": 24,
+  "decoupage": "DECOUPAGE_3B_LOCK : TRAIN 696, DEV 77, VALIDATION 137",
+  "epoque": "choisie sur DEV"
+ },
+ "capacite": {
+  "D": 110303,
+  "Pcal": 108696,
+  "Pin": 114503
+ },
+ "capacite_brute": {
+  "date": "2026-12-26T14:04:01",
+  "etape": 7,
+  "mesure_avant": "tout entrainement",
+  "contexte": {
+   "D": 23,
+   "Pcal": 23,
+   "Pin": 48
+  },
+  "parametres": {
+   "D": 110303,
+   "Pcal": 108696,
+   "Pin": 114503
+  },
+  "ecart_a_D_pct": {
+   "D": 0.0,
+   "Pcal": -1.457,
+   "Pin": 3.808
+  },
+  "plafond_5_pct": 115818.15000000001,
+  "Pin_tient": true,
+  "detail": "l encodeur est identique au bit pour les trois bras (94 336 parametres) ; l ecart de Pin vient entierement des 25 colonnes supplementaires de la premiere couche de la tete, soit 25 x 168 = 4 200 parametres",
+  "largeur_ajustee": false
+ },
+ "reprise_au_bit": {
+  "verdict": "REGIME INCHANGE",
+  "detail": "REGIME INCHANGE"
+ },
+ "campagne": {
+  "entrainements": 12,
+  "secondes": 31526,
+  "heures": 8.757
+ },
+ "controles_prealables": {
+  "reseaux_6C_intacts": 24,
+  "controle_croise_D": 0.0,
+  "controle_croise_Pcal": 0.0,
+  "coincidence_des_deux_jeux": {
+   "y": 0.0,
+   "g0": 0.0,
+   "pat": 0.0,
+   "prior": 0.0
+  }
+ },
+ "placebo": {
+  "lu_avant": "tout contraste entre bras",
+  "coupes": 462,
+  "difference_avec_6C": "6C ne calculait le plancher que sur la fenetre 60-90-120 et l appliquait aux sept horizons. L etape 7 ayant un contraste principal a 5 min, le plancher est calcule pour chacune des huit fenetres. Les deux sont rapportes : plancher_fenetre (employe) et plancher_long (celui de 6C).",
+  "planchers_retenus": {
+   "DEV|paires|60-90-120": 2.74822,
+   "DEV|paires|5": 22.46661,
+   "DEV|paires|10": 12.00753,
+   "DEV|paires|15": 10.16684,
+   "DEV|paires|30": 5.40467,
+   "DEV|paires|60": 3.27432,
+   "DEV|paires|90": 3.52634,
+   "DEV|paires|120": 2.6393,
+   "DEV|apparie_6c6|60-90-120": 1.02736,
+   "DEV|apparie_6c6|5": 11.35068,
+   "DEV|apparie_6c6|10": 6.20963,
+   "DEV|apparie_6c6|15": 4.11669,
+   "DEV|apparie_6c6|30": 2.44376,
+   "DEV|apparie_6c6|60": 1.74862,
+   "DEV|apparie_6c6|90": 1.53326,
+   "DEV|apparie_6c6|120": 1.15248,
+   "VALIDATION|paires|60-90-120": 2.60557,
+   "VALIDATION|paires|5": 24.47032,
+   "VALIDATION|paires|10": 10.74818,
+   "VALIDATION|paires|15": 9.83959,
+   "VALIDATION|paires|30": 4.77713,
+   "VALIDATION|paires|60": 3.40892,
+   "VALIDATION|paires|90": 2.76618,
+   "VALIDATION|paires|120": 2.9103,
+   "VALIDATION|apparie_6c6|60-90-120": 1.15843,
+   "VALIDATION|apparie_6c6|5": 10.57659,
+   "VALIDATION|apparie_6c6|10": 5.26221,
+   "VALIDATION|apparie_6c6|15": 3.79714,
+   "VALIDATION|apparie_6c6|30": 2.26101,
+   "VALIDATION|apparie_6c6|60": 1.56836,
+   "VALIDATION|apparie_6c6|90": 1.2721,
+   "VALIDATION|apparie_6c6|120": 1.40002
+  }
+ },
+ "DEV": {
+  "non_inferiorite": {
+   "marge_pct": 1.1375,
+   "gain_t": 0.63391,
+   "IC95": [
+    0.05007,
+    1.21774
+   ],
+   "p_brut": 0.03587685,
+   "graines": [
+    9.0,
+    3.0
+   ],
+   "etablie": true,
+   "strictement_superieur": true,
+   "gain_bootstrap": 0.63894,
+   "IC95_bootstrap": [
+    0.12496,
+    0.99141
+   ],
+   "lecture_bootstrap": "EQUIVALENCE",
+   "plancher_fenetre": 1.02736,
+   "mesurable": "mesurable",
+   "mesurable_etape5": "NON MESURABLE"
+  },
+  "gain_court": {
+   "seuil_pct": 5.6,
+   "gain_t": 4.58548,
+   "IC95": [
+    -1.20016,
+    10.37113
+   ],
+   "p_brut": 0.10892433,
+   "p_holm": 0.24657658,
+   "graines": [
+    8.0,
+    4.0
+   ],
+   "positif": true,
+   "separable_holm": false,
+   "atteint_seuil": false,
+   "succes": false,
+   "gain_bootstrap": 5.06664,
+   "IC95_bootstrap": [
+    4.00285,
+    6.22479
+   ],
+   "plancher_fenetre": 11.35068,
+   "mesurable": "NON MESURABLE"
+  },
+  "Pin_contre_Pcal_long": {
+   "contraste": "Pin contre Pcal",
+   "horizon": "60-90-120",
+   "MARD_a": 20.199852537,
+   "MARD_b": 20.792250618,
+   "gain_relatif_pct": 2.84913,
+   "IC95_bas": 1.84627,
+   "IC95_haut": 3.80937,
+   "p_bootstrap": 0.0002,
+   "sujets_ameliores_pct": 92.21,
+   "plancher_fenetre_pct": 0.78956,
+   "plancher_long_pct": 0.78956,
+   "mesurable": "mesurable",
+   "lecture": "BENEFICE",
+   "mesurable_etape5": "mesurable",
+   "lecture_etape5": "BENEFICE",
+   "t_gain_moyen_pct": 2.84733,
+   "t_ecart_type": 0.65166,
+   "t_IC_bas": 2.43329,
+   "t_IC_haut": 3.26138,
+   "t_p_brut": 1e-08,
+   "t_p_holm": NaN,
+   "t_graines_positives": 12.0,
+   "t_graines_negatives": 0.0
+  },
+  "reprise_Pcal_contre_D": {
+   "contraste": "Pcal contre D",
+   "horizon": "60-90-120",
+   "MARD_a": 20.792250618,
+   "MARD_b": 20.329747368,
+   "gain_relatif_pct": -2.27501,
+   "IC95_bas": -3.22555,
+   "IC95_haut": -1.42737,
+   "p_bootstrap": 0.0002,
+   "sujets_ameliores_pct": 25.97,
+   "plancher_fenetre_pct": 1.02736,
+   "plancher_long_pct": 1.02736,
+   "mesurable": "mesurable",
+   "lecture": "PERTE",
+   "mesurable_etape5": "mesurable",
+   "lecture_etape5": "PERTE",
+   "t_gain_moyen_pct": -2.28229,
+   "t_ecart_type": 1.14708,
+   "t_IC_bas": -3.01111,
+   "t_IC_haut": -1.55347,
+   "t_p_brut": 2.614e-05,
+   "t_p_holm": NaN,
+   "t_graines_positives": 1.0,
+   "t_graines_negatives": 11.0
+  },
+  "lecture": {
+   "laquelle": "D",
+   "texte": "Superieur a long terme -> non prevu, et le meilleur cas. A rapporter avec prudence et a confirmer.",
+   "detail": "Pin est strictement superieur a D sur 60-90-120 : la borne basse de l IC 95 % des douze gains est positive. La lecture D du mandat, non prevue, s applique, mais le gain court n est pas conserve"
+  }
+ },
+ "VALIDATION": {
+  "non_inferiorite": {
+   "marge_pct": 1.1375,
+   "gain_t": 0.77472,
+   "IC95": [
+    0.3096,
+    1.23985
+   ],
+   "p_brut": 0.00371529,
+   "graines": [
+    10.0,
+    2.0
+   ],
+   "etablie": true,
+   "strictement_superieur": true,
+   "gain_bootstrap": 0.77931,
+   "IC95_bootstrap": [
+    0.51975,
+    1.03307
+   ],
+   "lecture_bootstrap": "INDETERMINE",
+   "plancher_fenetre": 1.15843,
+   "mesurable": "mesurable",
+   "mesurable_etape5": "NON MESURABLE"
+  },
+  "gain_court": {
+   "seuil_pct": 5.6,
+   "gain_t": 4.95379,
+   "IC95": [
+    -0.5817,
+    10.48928
+   ],
+   "p_brut": 0.0745706,
+   "p_holm": 0.2237118,
+   "graines": [
+    9.0,
+    3.0
+   ],
+   "positif": true,
+   "separable_holm": false,
+   "atteint_seuil": false,
+   "succes": false,
+   "gain_bootstrap": 5.46092,
+   "IC95_bootstrap": [
+    4.45102,
+    6.67045
+   ],
+   "plancher_fenetre": 10.57659,
+   "mesurable": "mesurable"
+  },
+  "Pin_contre_Pcal_long": {
+   "contraste": "Pin contre Pcal",
+   "horizon": "60-90-120",
+   "MARD_a": 20.491033628,
+   "MARD_b": 21.209254671,
+   "gain_relatif_pct": 3.38636,
+   "IC95_bas": 2.49496,
+   "IC95_haut": 4.52273,
+   "p_bootstrap": 0.0002,
+   "sujets_ameliores_pct": 88.32,
+   "plancher_fenetre_pct": 0.74203,
+   "plancher_long_pct": 0.74203,
+   "mesurable": "mesurable",
+   "lecture": "BENEFICE",
+   "mesurable_etape5": "mesurable",
+   "lecture_etape5": "BENEFICE",
+   "t_gain_moyen_pct": 3.38414,
+   "t_ecart_type": 0.59784,
+   "t_IC_bas": 3.00429,
+   "t_IC_haut": 3.76399,
+   "t_p_brut": 0.0,
+   "t_p_holm": NaN,
+   "t_graines_positives": 12.0,
+   "t_graines_negatives": 0.0
+  },
+  "reprise_Pcal_contre_D": {
+   "contraste": "Pcal contre D",
+   "horizon": "60-90-120",
+   "MARD_a": 21.209254671,
+   "MARD_b": 20.651975918,
+   "gain_relatif_pct": -2.69843,
+   "IC95_bas": -4.07329,
+   "IC95_haut": -1.65004,
+   "p_bootstrap": 0.0002,
+   "sujets_ameliores_pct": 29.93,
+   "plancher_fenetre_pct": 1.15843,
+   "plancher_long_pct": 1.15843,
+   "mesurable": "mesurable",
+   "lecture": "PERTE",
+   "mesurable_etape5": "mesurable",
+   "lecture_etape5": "PERTE",
+   "t_gain_moyen_pct": -2.70561,
+   "t_ecart_type": 1.11638,
+   "t_IC_bas": -3.41492,
+   "t_IC_haut": -1.9963,
+   "t_p_brut": 4.12e-06,
+   "t_p_holm": NaN,
+   "t_graines_positives": 0.0,
+   "t_graines_negatives": 12.0
+  },
+  "lecture": {
+   "laquelle": "D",
+   "texte": "Superieur a long terme -> non prevu, et le meilleur cas. A rapporter avec prudence et a confirmer.",
+   "detail": "Pin est strictement superieur a D sur 60-90-120 : la borne basse de l IC 95 % des douze gains est positive. La lecture D du mandat, non prevue, s applique, mais le gain court n est pas conserve"
+  }
+ },
+ "recalcul": {
+  "controles": 1194,
+  "hors_tolerance": 0,
+  "pire_marge": 0.99651,
+  "verdict": "ACCORD"
+ },
+ "integrite": "COMPLETE",
+ "ajouts_apres_gel": {
+  "lignes_DEV_toutes_inchangees": true,
+  "fichiers_changes": [
+   "CONTRASTES_7.csv",
+   "PLACEBO_APPARIE_7.csv",
+   "PROFIL_HORIZON_7.csv",
+   "sorties/PLANCHER_7.json"
+  ]
+ },
+ "ambiguite_declaree": "Pin differe de Pcal par DEUX choses, la facon dont le prior entre et l absence du terme physique dans la perte ; le resultat ne pourra pas etre attribue a l une plutot qu a l autre. Une etape ulterieure a lambda = 0.003 les separerait. (mandat 7, §8)",
+ "cles_de_lecture": [
+  "Le prior entre dans le contexte scalaire, donc il atteint la TETE et non l encodeur. Le contraste 2 tranche ce point : on sait que ce prior porte +11 % a 5 min sous le couplage contraint, donc si Pin perd le gain court, c est la tete qui ne sait pas l exploiter, et non le prior qui serait inutile.",
+  "Pin utilise la tete de D a l identique, la ou Pcal a une tete differente (h = 128, 24 sorties, produit applique au prior). Le contraste Pin contre D isole donc le couplage, ce que le contraste Pcal contre D de 6C ne faisait pas."
+ ],
+ "VALIDATION_statut": "VALIDATION a deja ete ouverte en 3B, 3C, etape 5 et 6C, et lue sans verdict en 6B, 6D et 6E. Ce n est PAS un test independant : c est une reproduction sur d autres sujets. test.parquet reste scelle.",
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ]
+}

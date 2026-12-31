@@ -1,0 +1,91 @@
+{
+ "quand": "2026-12-26T05:11:45",
+ "plancher": 0.1,
+ "note": "la part est calculee sur les 25 valeurs de prior de chaque origine ; les quantiles sont la moyenne des quantiles par bloc de 100 000 origines",
+ "mesures": {
+  "TRAIN|Pcal": {
+   "origines": 885890,
+   "valeurs": 22147250,
+   "valeurs_au_plancher": 5,
+   "part_valeurs_pct": 2.3e-05,
+   "origines_concernees": 5,
+   "part_origines_pct": 0.000564,
+   "minimum": 0.1000000015,
+   "quantiles": {
+    "min": 0.46004,
+    "q01": 3.69513,
+    "q25": 5.76589,
+    "mediane": 6.92953,
+    "q75": 8.54887,
+    "q99": 15.00995,
+    "max": 23.66529
+   }
+  },
+  "TRAIN|Pord": {
+   "origines": 885890,
+   "valeurs": 22147250,
+   "valeurs_au_plancher": 5,
+   "part_valeurs_pct": 2.3e-05,
+   "origines_concernees": 5,
+   "part_origines_pct": 0.000564,
+   "minimum": 0.1000000015,
+   "quantiles": {
+    "min": 0.46004,
+    "q01": 3.87639,
+    "q25": 5.82689,
+    "mediane": 6.69707,
+    "q75": 7.74201,
+    "q99": 12.864,
+    "max": 27.83309
+   }
+  },
+  "DEV|Pcal": {
+   "origines": 853279,
+   "valeurs": 21331975,
+   "valeurs_au_plancher": 2,
+   "part_valeurs_pct": 9e-06,
+   "origines_concernees": 2,
+   "part_origines_pct": 0.000234,
+   "minimum": 0.1000000015,
+   "quantiles": {
+    "min": 0.55531,
+    "q01": 3.77643,
+    "q25": 5.87452,
+    "mediane": 6.98733,
+    "q75": 8.49568,
+    "q99": 14.59029,
+    "max": 23.28002
+   }
+  },
+  "DEV|Pord": {
+   "origines": 853279,
+   "valeurs": 21331975,
+   "valeurs_au_plancher": 2,
+   "part_valeurs_pct": 9e-06,
+   "origines_concernees": 2,
+   "part_origines_pct": 0.000234,
+   "minimum": 0.1000000015,
+   "quantiles": {
+    "min": 0.55531,
+    "q01": 3.85329,
+    "q25": 5.82591,
+    "mediane": 6.64057,
+    "q75": 7.62871,
+    "q99": 12.52167,
+    "max": 26.15122
+   }
+  }
+ },
+ "comparaison_TRAIN": {
+  "Pcal_pct": 2.3e-05,
+  "Pord_pct": 2.3e-05,
+  "Pord_bute_plus": false,
+  "rapport": 1.0
+ },
+ "comparaison_DEV": {
+  "Pcal_pct": 9e-06,
+  "Pord_pct": 9e-06,
+  "Pord_bute_plus": false,
+  "rapport": 1.0
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "note": "empreintes des verrous dans les dossiers d origine, avant mise en forme",
+ "verrous": {
+  "CHOIX_ETAPE1_LOCK.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:32:18",
+   "sha256": "edb32868a5962f9768fc95c6eead2fdba57874979b6de5899d8c02938fdb352b"
+  },
+  "CONFIG_ETAPE1.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:27:14",
+   "sha256": "209bf9d0b1dda382ab136a77ca362430f31eac74e4b750d24b6880ac859abeae"
+  },
+  "PROTOCOLE_ETAPE_1_LOCK.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:22:10",
+   "sha256": "808830c6364d1f33177336f636ef9fa7d560707d6072654643fea05604c65ee1"
+  },
+  "TESTS.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:21:27",
+   "sha256": "400491030da4bac8df891f0c6f900a901d6678dd413cb7f6cdd6506f8d50d5dc"
+  },
+  "CHOIX_ETAPE2_LOCK.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:53:50",
+   "sha256": "59328a9ab8452e135cdbe38959941387e331f45c558d751996fe7decf3352b95"
+  },
+  "MESURE_DUREE.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:41:38",
+   "sha256": "9f3df5b28405e8404e49c2992726253e723ac61342848896eb908a24ba4a0077"
+  },
+  "OUVERTURE_SELECT.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:53:57",
+   "sha256": "5ca4514d614db0f8ee6a4cb376becc9f7f6eb624089f992ec8222569fe0927ba"
+  },
+  "PASSES.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:53:28",
+   "sha256": "adb091d92ad83926dc5fcb15031dccf654be518aa3d8896a4d226213c685d6ba"
+  },
+  "PROTOCOLE_ETAPE_2_LOCK.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:42:09",
+   "sha256": "c23f8a507de3ffa66dd9fcbe1edd0fbca99558843b6f1112487aaddcabb9d255"
+  },
+  "TESTS_ETAPE_2.json (01_02_faisabilite)": {
+   "date": "2026-12-22 14:40:31",
+   "sha256": "d08c5df195c0b70418ba62bdd964c6ab6fe23746c1a70e567d36a8152f5fd841"
+  },
+  "DECOUPAGE_3B_LOCK.json (03B_decoupage)": {
+   "date": "2026-12-22 18:00:51",
+   "sha256": "b469baf4e0d491b505b0458799a682a9501fad4ac5599b82421f34051985c9e2"
+  },
+  "OUVERTURE_VALIDATION.json (03B_decoupage)": {
+   "date": "2026-12-22 21:41:42",
+   "sha256": "3e40697468b991a7c94af6d21d07a61e2205743ae70f9061bc9ddec88080d7b7"
+  },
+  "PARAMETRES_POPULATION_LOCK.json (03B_decoupage)": {
+   "date": "2026-12-22 18:02:28",
+   "sha256": "4aaa4c5b2eac898234083aeaf35d77a0f13438fb60d8b3ecf0a71841b79f0d5f"
+  },
+  "PROTOCOLE_3B_LOCK.json (03B_decoupage)": {
+   "date": "2026-12-22 18:24:12",
+   "sha256": "870d28e115156fd75d088ed4cab22d3ce410edc4eee1978644638f0f3130ab0a"
+  },
+  "TAUX_LOCK.json (03B_decoupage)": {
+   "date": "2026-12-22 18:57:08",
+   "sha256": "f8d6e2ecc50b60dfd81c0ae93aeb890e101c759d2af441533b0900f480e60f20"
+  },
+  "OUVERTURE_VALIDATION_3C.json (03C_calibration)": {
+   "date": "2026-12-23 01:12:13",
+   "sha256": "22a0949da2bd96fc1b2a2069c2afdb3b83d52cf6b3726d569643333fc5620c0c"
+  },
+  "PROTOCOLE_3C_LOCK.json (03C_calibration)": {
+   "date": "2026-12-22 22:57:22",
+   "sha256": "4ac058d05bb430a4cfb631f6ff6bd0f46138af64e12f55d7e5cde1142ce9c7b4"
+  },
+  "CORRECTIONS_APRES_VERROU.json (05_contexte_capacite)": {
+   "date": "2026-12-24 09:35:08",
+   "sha256": "66ebb6e05cd0045b367039d90503a02e78d84339ab40ce3663e8c4d460696d09"
+  },
+  "OUVERTURE_VALIDATION_5.json (05_contexte_capacite)": {
+   "date": "2026-12-24 09:46:42",
+   "sha256": "356e85e61a05b1893517759f68c09b529bfe6dcb52f908f4df50678e431e1972"
+  },
+  "PROTOCOLE_5_PHASE1.json (05_contexte_capacite)": {
+   "date": "2026-12-23 16:01:08",
+   "sha256": "0dd45a3a9c94a8b2e34a3104224dbaec3b8a452ab00d49fa4cf44b978c0730b1"
+  },
+  "PROTOCOLE_5_PHASE2.json (05_contexte_capacite)": {
+   "date": "2026-12-24 01:51:46",
+   "sha256": "c5758ed89f5732852c6af2384748dd0931033b2bb5caa90090f5044341b5b03e"
+  },
+  "CODE_HORS_VERROU_6.json (06_contrainte_ordre)": {
+   "date": "2026-12-24 17:53:37",
+   "sha256": "0f1dd42443b76fa9a7abd82b713fdde69b038997dd051a09b211964b3c639f67"
+  },
+  "CORRECTIONS_APRES_VERROU.json (06_contrainte_ordre)": {
+   "date": "2026-12-24 19:51:32",
+   "sha256": "7231f4c70b4b653746f1ca2b1e2aa918bdbc4cc6341b84fd9ae5f3b61a177557"
+  },
+  "PROTOCOLE_6_PHASE1.json (06_contrainte_ordre)": {
+   "date": "2026-12-24 14:26:37",
+   "sha256": "4bac2edf99ccf648977a89711e85d5eeed99c1ac3697696f8b2b44d5ede91d1f"
+  },
+  "CODE_HORS_VERROU_6B.json (06B_sg_fixe)": {
+   "date": "2026-12-25 00:19:01",
+   "sha256": "437bd3910a76339394ab53bca400f0f93cef93143ff1e97fc70329fb8ed8e5f1"
+  },
+  "CORRECTIONS_APRES_VERROU_6B.json (06B_sg_fixe)": {
+   "date": "2026-12-24 21:41:35",
+   "sha256": "ff6c6c6943770c30e3ea13cd20fc8e139d102c1e323d5d4c8a039488ef229ea6"
+  },
+  "PROTOCOLE_6B.json (06B_sg_fixe)": {
+   "date": "2026-12-24 21:29:56",
+   "sha256": "5dd8a678ee3002f68b589e39ab0cf259a4921a0bc906257d25da60b3dbc80aff"
+  },
+  "CODE_HORS_VERROU_6C.json (06C_phase2_pord)": {
+   "date": "2026-12-25 11:52:50",
+   "sha256": "927eac79c88639903632595ff57852a7fb577dde3989f5dafd9fb870fffb734d"
+  },
+  "PROTOCOLE_6C.json (06C_phase2_pord)": {
+   "date": "2026-12-25 11:47:02",
+   "sha256": "332b1bae0ae58f25d0851a2e0d0466a1d339c0647b865734a2e26d46c6838351"
+  },
+  "VERROU_6C.json (06C_phase2_pord)": {
+   "date": "2026-12-26 05:12:47",
+   "sha256": "f6889ce8e6ba8ea868aca5b2f73ded6cd23603b9c2e3a018df191f2a02eb79e5"
+  },
+  "CAPACITE_7.json (07_couplage_informatif)": {
+   "date": "2026-12-26 14:04:01",
+   "sha256": "dea418ebeb78de28d7e1f1b1fe361ec641eefcbd703947c786a3c7a5687d008a"
+  },
+  "CONTRASTES_PREVUS_7.json (07_couplage_informatif)": {
+   "date": "2026-12-26 14:04:01",
+   "sha256": "d290037094d258d1c118352a1f2066ad43f28247e41be5e12045e07da4f17ee9"
+  },
+  "CORRECTIONS_APRES_VERROU_7.json (07_couplage_informatif)": {
+   "date": "2026-12-26 14:11:41",
+   "sha256": "2c094c6071b036fd55bbaf42d998ec068d2e227bdf7d268c16ae2709e1904a22"
+  },
+  "GRAINES_7.json (07_couplage_informatif)": {
+   "date": "2026-12-26 14:04:01",
+   "sha256": "3179b2faca4699998668363440c4818a9315749351381fbca7beb7f1c3830265"
+  },
+  "PROTOCOLE_7.json (07_couplage_informatif)": {
+   "date": "2026-12-26 14:04:01",
+   "sha256": "420a5bae30c01fe82cbc94c2b2a5b7becae8183f8f3662e787289797faf56523"
+  },
+  "VERROU_7.json (07_couplage_informatif)": {
+   "date": "2026-12-26 23:19:10",
+   "sha256": "fd3b34d9a3966e10aba55924b5e3c97b657bcb8fbf48c11efddb9d6e4d41f8cf"
+  },
+  "CAPACITE_7B.json (07B_pcal0)": {
+   "date": "2026-12-27 15:23:39",
+   "sha256": "1dfef9192a891ef5dcfdb06fa5be9bcab1650e1c38f821827b40a82aa29c5da7"
+  },
+  "CONTRASTES_PREVUS_7B.json (07B_pcal0)": {
+   "date": "2026-12-27 15:23:39",
+   "sha256": "f2c2aa4c2be4531465891e3a04469eac030fb8fbc48ea1b51c06a185e5543c3c"
+  },
+  "CORRECTIONS_APRES_VERROU_7B.json (07B_pcal0)": {
+   "date": "2026-12-28 00:29:51",
+   "sha256": "ed68e3c466fe4c6350bcad0aca3785c9230e3a7b60bad3c9da455483ee4ef911"
+  },
+  "GRAINES_7B.json (07B_pcal0)": {
+   "date": "2026-12-27 15:23:39",
+   "sha256": "3a19697185693f671c7855c7ee4e1e32163ae36c202e0c5bf9da47b0ce86ca92"
+  },
+  "PROTOCOLE_7B.json (07B_pcal0)": {
+   "date": "2026-12-27 15:23:39",
+   "sha256": "bf78428efc1454fcf8814ca60b1632bbe65cd6740d094118f87a0a7f88e67aa0"
+  },
+  "VERROU_7B.json (07B_pcal0)": {
+   "date": "2026-12-28 00:30:07",
+   "sha256": "a61beb47b297303baeb17f9271727a1b0f64e43e4c9d8721e925474dae3b3004"
+  },
+  "CONTRASTES_PREVUS_8.json (08_ukf)": {
+   "date": "2026-12-28 14:41:02",
+   "sha256": "97ac6838b4663a6eb22abf3f9042322276a32584a1181752b4fbda52ba4b958d"
+  },
+  "PROTOCOLE_8.json (08_ukf)": {
+   "date": "2026-12-28 14:41:02",
+   "sha256": "d5eb6f4a6e306cd8f2588f4fe1b0357c5a632f691b21eaad0e3625e40a1f3bf3"
+  },
+  "REGLAGE_PREVU_8.json (08_ukf)": {
+   "date": "2026-12-28 14:41:02",
+   "sha256": "e450ea181eb3b57ff0d542b86240e607e13f1b0de0f0ca746d370d528987fde9"
+  },
+  "VERROU_8.json (08_ukf)": {
+   "date": "2026-12-28 22:50:27",
+   "sha256": "25780aeec2ce737486762230ae0e4b53aded03235081820e7bc9a10e8d39e4f7"
+  },
+  "VERROU_8BIS.json (08_ukf)": {
+   "date": "2026-12-28 23:29:47",
+   "sha256": "27d11d97e8e6f7a8bd59ec7890d105ec12db4260f8b974b33681316025605a34"
+  },
+  "VERROU_ESSAIS.json (10_robustesse_nfev)": {
+   "date": "2026-12-30 16:22:52",
+   "sha256": "c766636a723fb6a8b99606d1ab4b256df2b29bc1784ea594d66d0994be2d0927"
+  },
+  "VERROU_NFEV.json (10_robustesse_nfev)": {
+   "date": "2026-12-30 15:45:38",
+   "sha256": "6a78a26219dab201ef4085bb941aef016404e63872624ba6d9379c4d05058d4c"
+  }
+ }
+}

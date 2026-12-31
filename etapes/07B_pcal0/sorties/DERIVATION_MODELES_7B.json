@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-27T15:17:38",
+ "source": "T1D_V6_ETAPE_6C\\code\\modeles6c.py",
+ "sha256_source": "e2d48c10dfe4e9154e0033e8b15cf380feabed8cbb6455bd28a4fee7f889cb81",
+ "destination": "T1D_V6_ETAPE_7B\\code\\modeles7b.py",
+ "sha256_destination": "0bd2a09b45809d1696291970579117484ec5b0b0431c2574d53d84e78c65c7fc",
+ "normes_reprises_de": "T1D_V6_ETAPE_6C\\sorties\\NORMES.json",
+ "sha256_normes": "678472786ff78a41a5c583e6a3f68a800f15afcc992f57f975fae87129f16bc3",
+ "substitutions": [
+  {
+   "vieux": "from commun6c import *",
+   "neuf": "from commun7b import *"
+  },
+  {
+   "vieux": "LAM = {'D': 0., 'Pcal': .003, 'Pord': .003}       # Pord au MEME lambda que Pcal",
+   "neuf": "LAM = {'D': 0., 'Pcal': .003, 'Pord': .003, 'Pcal0': 0.}   # Pcal0 : Pcal a lambda = 0, et\n#                                                            RIEN D AUTRE ne change"
+  },
+  {
+   "vieux": "BRAS = ('D', 'Pcal', 'Pord')",
+   "neuf": "BRAS = ('D', 'Pcal', 'Pord', 'Pcal0')"
+  },
+  {
+   "vieux": "        super().__init__(); s.bras = bras; s.nt = nt; s.enc = Encodeur(nt, w)",
+   "neuf": "        # Les trois branches ci-dessous testent l egalite a 'D' : un nom mal orthographie\n        # recevrait silencieusement l architecture de Pcal. L assertion est gratuite.\n        assert bras in BRAS, f'bras inconnu : {bras!r} (attendus : {BRAS})'\n        super().__init__(); s.bras = bras; s.nt = nt; s.enc = Encodeur(nt, w)"
+  },
+  {
+   "vieux": "garde_validation_6c(part)",
+   "neuf": "garde_validation_7b(part)"
+  }
+ ],
+ "lignes_retirees": 11,
+ "lignes_ajoutees": 20,
+ "aucune_substitution_d_architecture": "les trois branches de Reseau testent l egalite a 'D', donc Pcal0 recoit la tete de Pcal sans qu une ligne soit touchee ; mesure avant derivation : Pcal0 108696 parametres, h = 128, 24 sorties, encodeur 94336, identique a Pcal",
+ "diff": [
+  "--- modeles6c.py",
+  "+++ modeles7b.py",
+  "@@ -1,6 +1,11 @@",
+  "-\"\"\"Bras D, Pcal et Pord. DERIVE de l'etape 5 par code\\\\a_deriver_modeles.py : ne pas editer a la main.",
+  "-",
+  "-Quatre substitutions sur modeles5.py, et quatre seulement : le module commun (racine d'ecriture 6C),",
+  "-l'ajout du bras Pord au MEME lambda que Pcal, la source du prior par sujet passee en argument du jeu,",
+  "-et la garde de VALIDATION. Tout le reste — encodeur, tete, perte, horizons, optimiseur, planificateur,",
+  "-budget, taux, lot, selection d'epoque et reprise — est celui de l'etape 5, au caractere pres.",
+  "+\"\"\"Bras D, Pcal, Pord et Pcal0. DERIVE de 6C par code\\\\b_deriver_modeles7b.py : ne pas editer a la main.",
+  "+",
+  "+Quatre substitutions sur modeles6c.py, et quatre seulement : le module commun (racine d'ecriture 7B),",
+  "+le bras Pcal0 a lambda = 0, une assertion que le nom du bras est dans BRAS, et la garde de VALIDATION.",
+  "+Tout le reste — encodeur, tete de D et de Pcal, perte, horizons, optimiseur, planificateur, budget,",
+  "+taux, lot, selection d'epoque et reprise — est celui de l'etape 5, au caractere pres, par",
+  "+l'intermediaire de 6C.",
+  "+",
+  "+Pcal0 ne demande AUCUN changement d'architecture : les trois branches de Reseau testent l'egalite a",
+  "+'D', donc tout bras qui n'est pas D recoit la tete de Pcal et le couplage multiplicatif. Pcal0 a donc",
+  "+108 696 parametres, comme Pcal. lambda n'est pas un parametre.",
+  "@@ -8 +13 @@",
+  "-from commun6c import *",
+  "+from commun7b import *",
+  "@@ -20,2 +25,3 @@",
+  "-LAM = {'D': 0., 'Pcal': .003, 'Pord': .003}       # Pord au MEME lambda que Pcal",
+  "-BRAS = ('D', 'Pcal', 'Pord')",
+  "+LAM = {'D': 0., 'Pcal': .003, 'Pord': .003, 'Pcal0': 0.}   # Pcal0 : Pcal a lambda = 0, et",
+  "+#                                                            RIEN D AUTRE ne change",
+  "+BRAS = ('D', 'Pcal', 'Pord', 'Pcal0')",
+  "@@ -66,0 +73,3 @@",
+  "+        # Les trois branches ci-dessous testent l egalite a 'D' : un nom mal orthographie",
+  "+        # recevrait silencieusement l architecture de Pcal. L assertion est gratuite.",
+  "+        assert bras in BRAS, f'bras inconnu : {bras!r} (attendus : {BRAS})'",
+  "@@ -111 +120 @@",
+  "-    garde_validation_6c(part)",
+  "+    garde_validation_7b(part)",
+  "@@ -151 +160 @@",
+  "-        garde_validation_6c(part)",
+  "+        garde_validation_7b(part)"
+ ]
+}

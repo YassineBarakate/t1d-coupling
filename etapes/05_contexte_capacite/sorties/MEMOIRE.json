@@ -1,0 +1,63 @@
+{
+ "TRAIN": {
+  "sujets": 696,
+  "pas_5min": 70918065,
+  "jours": 246243.28125,
+  "jours_med": 365.15625,
+  "jours_min": 28.00347222222222,
+  "jours_max": 996.8819444444445,
+  "lignes_parquet": 70918065,
+  "remplissage": 1.0,
+  "Mo_plein": 1702.0,
+  "Mo_compact": 1205.6
+ },
+ "DEV": {
+  "sujets": 77,
+  "pas_5min": 8383899,
+  "jours": 29110.760416666668,
+  "jours_med": 410.52777777777777,
+  "jours_min": 47.0,
+  "jours_max": 593.65625,
+  "lignes_parquet": 8383899,
+  "remplissage": 1.0,
+  "Mo_plein": 201.2,
+  "Mo_compact": 142.5
+ },
+ "VALIDATION": {
+  "sujets": 137,
+  "pas_5min": 14945066,
+  "jours": 51892.59027777778,
+  "jours_med": 387.4895833333333,
+  "jours_min": 39.00347222222222,
+  "jours_max": 587.4270833333334,
+  "lignes_parquet": 14945066,
+  "remplissage": 1.0,
+  "Mo_plein": 358.7,
+  "Mo_compact": 254.1
+ },
+ "TOTAL": {
+  "sujets": 910,
+  "pas_5min": 94247030,
+  "jours": 327246.6319444445,
+  "Mo_plein": 2261.9,
+  "Mo_compact": 1602.2
+ },
+ "TRAIN_DEV": {
+  "Mo_plein": 1903.2,
+  "Mo_compact": 1348.1
+ },
+ "estimation_mandat": {
+  "jours": 328000,
+  "Mo_plein": 2267.1,
+  "ecart_jours_pct": -0.2
+ },
+ "par_origine_octets": {
+  "index": 6,
+  "fenetre_materialisee": {
+   "12 pas": 288,
+   "48 pas": 1152,
+   "288 pas": 6912,
+   "2016 pas": 48384
+  }
+ }
+}

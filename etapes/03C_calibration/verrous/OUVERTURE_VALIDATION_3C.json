@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-23T01:12:13",
+ "modeles_sha256": {
+  "D2/149": "a36bce55bc21e6c21d480f20f8858b924963cb848735202dfe0db1cf5a94766a",
+  "D2/263": "fccbe0f1981ad390af09b7869f57e243809601e8ffc57cbc9f5e638c8064e425",
+  "D2/397": "a2b30704d1415f5777c172adae98bda9c0f2c8cade45eac65b0080c153be3f12",
+  "Pcal/149": "4960c97ded459f69e94b8e19bd372e477a54e3add2758bc40fcd622f57cf4509",
+  "Pcal/263": "b34ab9cfe7fe41231d04af99067350c4b4fc0f2a4a4bd4655092f315f45157b0",
+  "Pcal/397": "9c56744cfc7310dd7ef4492c020b2853e5914a45bee6b46153e2f7cdeb034853",
+  "Pcal0/149": "b4e6ede8074e63bb6d1a2205da656a4aa33bfbf014ab52c5af48b6d990934ca0",
+  "Pcal0/263": "1858f530243ec598816c4ec12c61b95180f222e41841c02d06bda8eecf0094f8",
+  "Pcal0/397": "4a8b0484a7f5c09ffd77dd4b1a597e35b00ff8a3976f3b6454c59ce0c087538e",
+  "M/149": "bc8271fa454e15f8474b4f3f77792ca13594f4b85dffda3e39797c224dff20cb",
+  "M/263": "dc47349d48751301aa67e4ea3b358d12fb748fb00c514f533320776771cb39f5",
+  "M/397": "91a98beb063d66600d868bcd395ad22fea791bd6685c86282f18b2a93774bd7c"
+ },
+ "regle": "seconde ouverture de VALIDATION ; aucun choix de modele n y est fait",
+ "limite": "VALIDATION a deja servi en 3B : ce n est plus une confirmation totalement independante. Une confirmation propre exigera l etape 3D."
+}

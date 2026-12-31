@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-22T22:17:12",
+ "temoins": {
+  "cas": [
+   {
+    "texte": "patient <id>",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   },
+   {
+    "texte": "AZT1D <id>",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   },
+   {
+    "texte": "| Étude | MARD | / |---|---| / | AZT1D | <id> |",
+    "attendu": true,
+    "detecte": true,
+    "ok": true
+   },
+   {
+    "texte": "| Étude | Patients | / |---|---| / | AZT1D | 3 |",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   },
+   {
+    "texte": "AZT1D : 3 patients",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   },
+   {
+    "texte": "horizon 120 min",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   },
+   {
+    "texte": "MARD 20,53 %",
+    "attendu": false,
+    "detecte": false,
+    "ok": true
+   }
+  ],
+  "verdict": "PASS"
+ },
+ "identifiants": {
+  "identifiants_du_decoupage": 784,
+  "forme": "entiers de 1 a 4 chiffres, non identifiants isoles",
+  "regle": "interdit : colonne cle, groupe de moins de 3 patients, nombre accole a une etude sans intitule d effectif",
+  "fichiers_examines": [
+   "RAPPORT_ETAPE_3B.md",
+   "DECISION_3B.md",
+   "CITATIONS.md",
+   "RESULTATS_3B.csv",
+   "CONTRASTES_3B.csv",
+   "PARAMETRES_POPULATION.csv"
+  ],
+  "occurrences": [],
+  "verdict": "PASS"
+ },
+ "chiffres": {
+  "valeurs_sources": 38399,
+  "non_retrouves": [],
+  "verdict": "PASS"
+ }
+}

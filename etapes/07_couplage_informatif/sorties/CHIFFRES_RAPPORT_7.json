@@ -1,0 +1,30 @@
+{
+ "quand": "2026-12-27T00:07:33",
+ "chiffres": 284,
+ "non_conformes": 0,
+ "regle": "tolerance a la decimale d ecriture DU RAPPORT, comparaison sur la valeur brute",
+ "empreintes": {
+  "§8 VERROU_7": {
+   "ecrit": "fd3b34d9a3966e10",
+   "lu": "fd3b34d9a3966e10",
+   "accord": true
+  },
+  "§8 PROTOCOLE_6C": {
+   "ecrit": "332b1bae0ae58f25",
+   "lu": "332b1bae0ae58f25",
+   "accord": true
+  },
+  "§8 VERROU_6C": {
+   "ecrit": "f6889ce8e6ba8ea8",
+   "lu": "f6889ce8e6ba8ea8",
+   "accord": true
+  },
+  "§1.1 NORMES_PIN": {
+   "ecrit": "495e07d1af375f55",
+   "lu": "495e07d1af375f55",
+   "accord": true
+  }
+ },
+ "verdict": "CONFORME",
+ "ecarts": []
+}

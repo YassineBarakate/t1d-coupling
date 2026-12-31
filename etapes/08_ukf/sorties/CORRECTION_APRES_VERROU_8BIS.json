@@ -1,0 +1,32 @@
+{
+ "quand": "2026-12-28T23:31:27",
+ "quoi": "2 retouches de texte au §18 de RAPPORT_8.md",
+ "porte_sur": "le texte seul : aucun chiffre, aucune table, aucun resultat",
+ "retouches": [
+  {
+   "ou": "§18, note sur les deux verrous",
+   "avant": "Un verrou ne se réécrit pas : les scripts venus ensuite sont scellés par VERROU_8BIS.json, qui liste aussi, un par un, les fichiers modifiés après VERROU_8 et ce qui a changé en eux.",
+   "apres": "Un verrou ne se réécrit pas : VERROU_8BIS.json scelle les scripts venus ensuite et compare, fichier par fichier, l'état du code à celui que VERROU_8 portait. Résultat : aucun des 16 fichiers scellés n'a été modifié, 8 ont été ajoutés (les trois scripts de fabrication du rapport et les cinq de 8-bis), aucun n'a disparu, et les 7 livrables scellés par VERROU_8 sont intacts à l'empreinte près.",
+   "pourquoi": "le verrou mesure qu AUCUN des 16 fichiers scelles n a ete modifie et que les 7 livrables sont intacts ; la formulation initiale ne le disait pas, alors que c est le fait qui compte"
+  },
+  {
+   "ou": "§18, table des livrables",
+   "avant": "| `code\\` | 24 scripts |",
+   "apres": "| `sorties\\CORRECTION_APRES_VERROU_8BIS.json` | les retouches de texte faites apres le verrou |\n| `code\\` | 25 scripts |",
+   "pourquoi": "ce script-ci, ecrit pour consigner la premiere retouche, porte le compte de 24 a 25 et ajoute son propre fichier a la liste des livrables"
+  }
+ ],
+ "nombre_de_scripts": 25,
+ "rapport_sha256_au_VERROU_8BIS": "8dcb2e1a0609dbcd55c84a22cbab84c47f0ba394482e2e22c4eb9f3b5eee6fee",
+ "rapport_sha256_apres_retouche": "865bcde608b109fa4bc212a01b85719d45b9eeac52ad481dfcd47e02829d04d6",
+ "change": true,
+ "verifie_contre_le_verrou": {
+  "fichiers_modifies": 0,
+  "fichiers_ajoutes": 8,
+  "fichiers_disparus": 0,
+  "livrables_intacts": 7,
+  "livrables_scelles": 7,
+  "source": "VERROU_8BIS.etat_du_code et .livrables_de_l_etape_8_intacts"
+ },
+ "regle": "un verrou ne se reecrit pas ; les ecarts se declarent"
+}

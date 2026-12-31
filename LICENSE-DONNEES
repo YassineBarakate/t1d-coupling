@@ -1,0 +1,31 @@
+Licence des livrables : Creative Commons Attribution 4.0 International
+=====================================================================
+
+Les rapports (`RAPPORT_*.md`, `DECISION_*.md`, `NOTE_*.md`), les tables (`*.csv`),
+les verrous (`verrous/*.json`) et les figures (`*.png`) de ce dépôt sont mis à
+disposition sous Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+    https://creativecommons.org/licenses/by/4.0/legalcode.fr
+
+Vous êtes libre de les partager et de les adapter, y compris à des fins
+commerciales, à condition de créditer la source, d'indiquer si des
+modifications ont été apportées, et de ne pas suggérer que l'auteur vous
+soutient dans votre usage.
+
+Titulaire : Yassine Barakate, 2026.
+
+Ce que ces fichiers ne contiennent pas
+--------------------------------------
+
+Aucune donnée de patient. Les tables sont agrégées par bras expérimental, par
+graine et par horizon de prévision ; là où un sujet apparaît, c'est sous un
+indice anonyme sans correspondance publiée avec un identifiant de source.
+
+`verrous/DECOUPAGE_PUBLIC.json` fait exception et contient les 910 identifiants
+du découpage. Ce sont des index dans les jeux publics Loop, ReplaceBG et AZT1D,
+non des données de patients : ils ne portent aucune mesure, aucune date et
+aucune caractéristique individuelle. Leur publication en clair est délibérée,
+l'espace des identifiants étant énumérable.
+
+Les données de glycémie elles-mêmes ne sont pas redistribuées ici. Voir la
+section « Les données » du README.

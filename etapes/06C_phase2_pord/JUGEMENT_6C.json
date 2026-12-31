@@ -1,0 +1,318 @@
+{
+ "quand": "2026-12-26T05:52:41",
+ "etape": "6C",
+ "regime": {
+  "nt": 288,
+  "w": 64,
+  "lot": 2048,
+  "patch": 12,
+  "jetons": 24
+ },
+ "decoupage": {
+  "TRAIN": 696,
+  "DEV": 77,
+  "VALIDATION": 137
+ },
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "bras": [
+  "D",
+  "Pcal",
+  "Pord"
+ ],
+ "entrainements_neufs": 24,
+ "duree_h": 16.96,
+ "verdict": {
+  "lecture": {
+   "condition": "Pord < Pcal",
+   "conclusion": "la contrainte degrade ; a rapporter tel quel",
+   "lecture_principal": "PERTE",
+   "lecture_secondaire": "PERTE"
+  },
+  "formulation_du_mandat": {
+   "condition": "Pord < Pcal",
+   "conclusion": "la contrainte degrade ; a rapporter tel quel"
+  },
+  "confirmee_sur": [
+   "DEV",
+   "VALIDATION"
+  ],
+  "principal": {
+   "DEV": {
+    "contraste": "Pord contre Pcal",
+    "horizon": "60-90-120",
+    "MARD_a": 23.432654662,
+    "MARD_b": 20.792250618,
+    "gain_relatif_pct": -12.69898,
+    "IC95_bas": -15.86102,
+    "IC95_haut": -9.98032,
+    "p_bootstrap": 0.0002,
+    "sujets_ameliores_pct": 7.79,
+    "plancher_apparie_pct": 0.6723,
+    "mesurable": "mesurable",
+    "lecture": "PERTE",
+    "mesurable_etape5": "mesurable",
+    "lecture_etape5": "PERTE",
+    "t_gain_moyen_pct": -12.702,
+    "t_IC_bas": -13.21348,
+    "t_IC_haut": -12.19051,
+    "t_p_brut": 0.0,
+    "t_graines_positives": 0.0,
+    "t_graines_negatives": 12.0
+   },
+   "VALIDATION": {
+    "contraste": "Pord contre Pcal",
+    "horizon": "60-90-120",
+    "MARD_a": 23.743262801,
+    "MARD_b": 21.209254671,
+    "gain_relatif_pct": -11.94765,
+    "IC95_bas": -14.37085,
+    "IC95_haut": -9.82484,
+    "p_bootstrap": 0.0002,
+    "sujets_ameliores_pct": 8.76,
+    "plancher_apparie_pct": 0.74203,
+    "mesurable": "mesurable",
+    "lecture": "PERTE",
+    "mesurable_etape5": "mesurable",
+    "lecture_etape5": "PERTE",
+    "t_gain_moyen_pct": -11.95015,
+    "t_IC_bas": -12.41704,
+    "t_IC_haut": -11.48326,
+    "t_p_brut": 0.0,
+    "t_graines_positives": 0.0,
+    "t_graines_negatives": 12.0
+   }
+  },
+  "secondaire": {
+   "DEV": {
+    "contraste": "Pord contre D",
+    "horizon": "60-90-120",
+    "MARD_a": 23.432654662,
+    "MARD_b": 20.329747368,
+    "gain_relatif_pct": -15.26289,
+    "IC95_bas": -18.81161,
+    "IC95_haut": -12.25505,
+    "p_bootstrap": 0.0002,
+    "sujets_ameliores_pct": 1.3,
+    "plancher_apparie_pct": 1.02736,
+    "mesurable": "mesurable",
+    "lecture": "PERTE",
+    "mesurable_etape5": "mesurable",
+    "lecture_etape5": "PERTE",
+    "t_gain_moyen_pct": -15.26849,
+    "t_IC_bas": -15.87754,
+    "t_IC_haut": -14.65945,
+    "t_p_brut": 0.0,
+    "t_graines_positives": 0.0,
+    "t_graines_negatives": 12.0
+   },
+   "VALIDATION": {
+    "contraste": "Pord contre D",
+    "horizon": "60-90-120",
+    "MARD_a": 23.743262801,
+    "MARD_b": 20.651975918,
+    "gain_relatif_pct": -14.96848,
+    "IC95_bas": -17.54693,
+    "IC95_haut": -12.74394,
+    "p_bootstrap": 0.0002,
+    "sujets_ameliores_pct": 3.65,
+    "plancher_apparie_pct": 1.15843,
+    "mesurable": "mesurable",
+    "lecture": "PERTE",
+    "mesurable_etape5": "mesurable",
+    "lecture_etape5": "PERTE",
+    "t_gain_moyen_pct": -14.9751,
+    "t_IC_bas": -15.65128,
+    "t_IC_haut": -14.29893,
+    "t_p_brut": 0.0,
+    "t_graines_positives": 0.0,
+    "t_graines_negatives": 12.0
+   }
+  }
+ },
+ "critere_1": {
+  "nom": "plancher de placebo apparie, 6 contre 6",
+  "statut": "critere preenregistre de l etape 5 ; VERDICT OFFICIEL",
+  "coupes": 462,
+  "plancher_apparie": {
+   "DEV": {
+    "D": 1.02736,
+    "Pcal": 0.6723,
+    "Pord": 0.605
+   },
+   "VALIDATION": {
+    "D": 1.15843,
+    "Pcal": 0.74203,
+    "Pord": 0.7006
+   }
+  },
+  "deux_seuils": {
+   "DEV": {
+    "preenregistre": "mesurable si |effet| > plancher / 2",
+    "etape5": "mesurable si |effet| >= 2 * plancher, le plus exigeant des deux",
+    "concordent": true
+   },
+   "VALIDATION": {
+    "preenregistre": "mesurable si |effet| > plancher / 2",
+    "etape5": "mesurable si |effet| >= 2 * plancher, le plus exigeant des deux",
+    "concordent": true
+   }
+  }
+ },
+ "critere_2": {
+  "nom": "test t apparie par graine",
+  "statut": "rapporte a cote, jamais substitue au precedent",
+  "graines": 12,
+  "correction": "Holm sur les sept horizons",
+  "principal": {
+   "DEV": {
+    "gain": -12.702,
+    "IC": [
+     -13.21348,
+     -12.19051
+    ],
+    "graines_negatives": 12.0
+   },
+   "VALIDATION": {
+    "gain": -11.95015,
+    "IC": [
+     -12.41704,
+     -11.48326
+    ],
+    "graines_negatives": 12.0
+   }
+  },
+  "divergence_entre_criteres": "aucune : les deux donnent PERTE sur les deux partitions et le meme ordre de grandeur"
+ },
+ "hypothese_5": {
+  "enonce": "si la perte aux horizons longs persiste avec Pord, la reponse insulinique sous-cliniquee en est la premiere cause",
+  "a_5": {
+   "correlations": {
+    "DEV": {
+     "sujets": 77,
+     "alignement_theta_ecart_max": 4.974580747330037e-10,
+     "sensibilite_1U": {
+      "mediane": 0.870919,
+      "min": 0.694933,
+      "max": 1.009481
+     },
+     "correlations": {
+      "60": {
+       "pearson": 0.2504,
+       "spearman": 0.1178,
+       "p": 0.028032
+      },
+      "90": {
+       "pearson": 0.2194,
+       "spearman": 0.1107,
+       "p": 0.055269
+      },
+      "120": {
+       "pearson": 0.2231,
+       "spearman": 0.152,
+       "p": 0.05116
+      }
+     }
+    },
+    "VALIDATION": {
+     "sujets": 137,
+     "alignement_theta_ecart_max": 4.979313072972502e-10,
+     "sensibilite_1U": {
+      "mediane": 0.867234,
+      "min": 0.717831,
+      "max": 1.003101
+     },
+     "correlations": {
+      "60": {
+       "pearson": 0.305,
+       "spearman": 0.2672,
+       "p": 0.00029
+      },
+      "90": {
+       "pearson": 0.3098,
+       "spearman": 0.2818,
+       "p": 0.00023
+      },
+      "120": {
+       "pearson": 0.3258,
+       "spearman": 0.2873,
+       "p": 0.000102
+      }
+     }
+    }
+   },
+   "lecture": "les sujets de sensibilite plus forte s en tirent mieux, donc correlation positive"
+  },
+  "b_5": {
+   "lecture": "la correlation de -0,83 doit faiblir",
+   "kappa_I": {
+    "etape5": {
+     "DEV": -0.83,
+     "VALIDATION": -0.837,
+     "source": "COMPLEMENTS_5.md, complement 3"
+    },
+    "Pcal_contre_D": {
+     "DEV": {
+      "pearson": -0.8622,
+      "spearman": -1.0
+     },
+     "VALIDATION": {
+      "pearson": -0.8422,
+      "spearman": -1.0
+     }
+    },
+    "Pord_contre_D": {
+     "DEV": {
+      "pearson": -0.5307,
+      "spearman": -0.3929
+     },
+     "VALIDATION": {
+      "pearson": -0.4365,
+      "spearman": -0.3929
+     }
+    }
+   }
+  }
+ },
+ "recalcul_independant": {
+  "DEV": {
+   "lignes": 692,
+   "hors_tolerance": 0,
+   "verdict": "ACCORD"
+  },
+  "VALIDATION": {
+   "lignes": 692,
+   "hors_tolerance": 0,
+   "verdict": "ACCORD"
+  }
+ },
+ "verrou": {
+  "protocole": "332b1bae0ae58f25d0851a2e0d0466a1d339c0647b865734a2e26d46c6838351",
+  "gel": "f6889ce8e6ba8ea868aca5b2f73ded6cd23603b9c2e3a018df191f2a02eb79e5",
+  "reseaux": 36,
+  "resultats_DEV_figes": 27
+ },
+ "validation": {
+  "ouverture": "unique, apres le gel",
+  "rappel": "VALIDATION a deja ete ouverte en 3B, en 3C et a l etape 5, et mesuree sans verdict en 6B ; ce n est pas un test independant. Une confirmation propre exigera test.parquet, qui reste scelle."
+ },
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ],
+ "phase_suivante": "aucune : le mandat 6C s arrete aux livrables"
+}

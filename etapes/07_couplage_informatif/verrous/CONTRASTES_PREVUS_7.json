@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-26T14:04:01",
+ "etape": 7,
+ "ecrit_avant": "tout entrainement du bras Pin",
+ "question": "un couplage ou la physique n est qu une entree parmi d autres suffit-il a supprimer la perte longue en gardant le gain court ?",
+ "contrastes": [
+  {
+   "no": 1,
+   "contraste": "Pin contre D",
+   "fenetre": "60-90-120",
+   "role": "principal",
+   "nature": "NON-INFERIORITE",
+   "question": "la perte longue disparait-elle ?",
+   "marge_pct": 1.1375,
+   "regle": "non-inferiorite ETABLIE si l IC 95 % du gain de Pin contre D, par le test t apparie par graine, exclut toute perte superieure a 1.1375 %, c est-a-dire si sa borne basse est strictement superieure a -1.1375 ; NON ETABLIE sinon",
+   "origine_de_la_marge": "moitie EXACTE de la perte de Pcal contre D sur DEV a 12 graines, 2.27501 % (CONTRASTES_6C.csv, gain_relatif_pct). Le mandat ecrivait 1.15, moitie du chiffre arrondi a 2.30 ; le mandant a tranche le 2026-12-26 pour la moitie exacte, la plus severe des deux, pour ne pas choisir la marge apres coup"
+  },
+  {
+   "no": 2,
+   "contraste": "Pin contre D",
+   "fenetre": "5",
+   "role": "principal",
+   "nature": "SUPERIORITE",
+   "question": "le gain court est-il conserve ?",
+   "seuil_pct": 5.6,
+   "regle": "succes si le gain est positif, separable de zero par le test t apparie, et vaut au moins 5.6 %",
+   "origine_du_seuil": "moitie du gain de Pcal contre D a 5 min sur DEV. Le mandat ecrit 11.17 % ; la valeur par bootstrap est 11.18548 (moitie 5.593) et celle du test t apparie 10.69603 (moitie 5.348). Le mandant a tranche le 2026-12-26 pour garder 5.6, le seuil le plus exigeant"
+  },
+  {
+   "no": 3,
+   "contraste": "Pin contre Pcal",
+   "fenetre": "60-90-120",
+   "role": "secondaire",
+   "nature": "comparaison",
+   "question": "le couplage informatif bat-il le contraint ?"
+  },
+  {
+   "no": 4,
+   "contraste": "profil",
+   "fenetre": "les 7 horizons",
+   "role": "secondaire",
+   "nature": "description",
+   "question": "ou se situe la bascule, si elle existe encore"
+  }
+ ],
+ "lectures_declarees": {
+  "A": "Pin non-inferieur a long terme ET superieur a court terme -> le couplage etait la cause ; l hybride devient meilleur que le reseau seul sur l ensemble des horizons. C est le resultat vise.",
+  "B": "Non-inferieur a long terme, gain court perdu -> le couplage supprime la perte mais aussi le gain : le reseau a simplement appris a ignorer la physique partout.",
+  "C": "Inferieur a long terme, comme A [le couplage contraint] -> le couplage n etait pas la cause. Plus aucune piste ne reste dans cette famille.",
+  "D": "Superieur a long terme -> non prevu, et le meilleur cas. A rapporter avec prudence et a confirmer."
+ },
+ "analyse": {
+  "ordre": "les deux criteres dans cet ordre, sans en choisir un apres lecture",
+  "un": "plancher de placebo apparie 6 contre 6, 462 coupes, declare AVANT toute lecture des contrastes entre bras",
+  "deux": "test t apparie par graine sur les 12 gains, IC 95 %, correction de Holm sur les sept horizons, comptes de signes. C est ce test qui porte le verdict de non-inferiorite, puisqu un plancher ne sait pas etablir une absence de difference.",
+  "divergence": "si les deux divergent, l expliquer par ce qui les separe — un maximum d ordre contre une erreur type — et non en preferant le plus favorable"
+ },
+ "cles_de_lecture": [
+  "Le prior entre dans le contexte scalaire, donc il atteint la TETE et non l encodeur. Le contraste 2 tranche ce point : on sait que ce prior porte +11 % a 5 min sous le couplage contraint, donc si Pin perd le gain court, c est la tete qui ne sait pas l exploiter, et non le prior qui serait inutile.",
+  "Pin utilise la tete de D a l identique, la ou Pcal a une tete differente (h = 128, 24 sorties, produit applique au prior). Le contraste Pin contre D isole donc le couplage, ce que le contraste Pcal contre D de 6C ne faisait pas."
+ ],
+ "ambiguite_declaree": "Pin differe de Pcal par DEUX choses, la facon dont le prior entre et l absence du terme physique dans la perte ; le resultat ne pourra pas etre attribue a l une plutot qu a l autre. Une etape ulterieure a lambda = 0.003 les separerait. (mandat 7, §8)"
+}

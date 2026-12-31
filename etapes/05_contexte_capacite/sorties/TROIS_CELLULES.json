@@ -1,0 +1,76 @@
+{
+ "critere": "MARD 60/90/120 sur DEV complet, moyenne des graines 149 et 263",
+ "graine_ajoutee": 397,
+ "classement": [
+  {
+   "nt": 2016,
+   "w": 24,
+   "MARD_moyen": 20.25073,
+   "MARD_min": 20.15698,
+   "MARD_max": 20.34447
+  },
+  {
+   "nt": 288,
+   "w": 64,
+   "MARD_moyen": 20.31747,
+   "MARD_min": 20.22836,
+   "MARD_max": 20.40658
+  },
+  {
+   "nt": 2016,
+   "w": 64,
+   "MARD_moyen": 20.3812,
+   "MARD_min": 20.37751,
+   "MARD_max": 20.38489
+  },
+  {
+   "nt": 48,
+   "w": 24,
+   "MARD_moyen": 20.59271,
+   "MARD_min": 20.53871,
+   "MARD_max": 20.64672
+  },
+  {
+   "nt": 288,
+   "w": 24,
+   "MARD_moyen": 20.63303,
+   "MARD_min": 20.38776,
+   "MARD_max": 20.87831
+  },
+  {
+   "nt": 48,
+   "w": 64,
+   "MARD_moyen": 20.70036,
+   "MARD_min": 20.66024,
+   "MARD_max": 20.74048
+  },
+  {
+   "nt": 12,
+   "w": 64,
+   "MARD_moyen": 20.74405,
+   "MARD_min": 20.6454,
+   "MARD_max": 20.8427
+  },
+  {
+   "nt": 12,
+   "w": 24,
+   "MARD_moyen": 20.91006,
+   "MARD_min": 20.84028,
+   "MARD_max": 20.97984
+  }
+ ],
+ "retenues": [
+  {
+   "nt": 2016,
+   "w": 24
+  },
+  {
+   "nt": 288,
+   "w": 64
+  },
+  {
+   "nt": 2016,
+   "w": 64
+  }
+ ]
+}

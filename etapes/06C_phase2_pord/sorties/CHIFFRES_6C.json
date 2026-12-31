@@ -1,0 +1,222 @@
+{
+ "quand": "2026-12-26T05:57:24",
+ "chiffres": {
+  "MARD 60-90-120, DEV, D": {
+   "rapport": 20.3297,
+   "fichier": 20.3297,
+   "accord": true
+  },
+  "MARD 60-90-120, DEV, Pcal": {
+   "rapport": 20.7923,
+   "fichier": 20.7923,
+   "accord": true
+  },
+  "MARD 60-90-120, DEV, Pord": {
+   "rapport": 23.4327,
+   "fichier": 23.4327,
+   "accord": true
+  },
+  "MARD 60-90-120, DEV, persistance": {
+   "rapport": 25.8276,
+   "fichier": 25.8276,
+   "accord": true
+  },
+  "MARD 60-90-120, VAL, D": {
+   "rapport": 20.652,
+   "fichier": 20.652,
+   "accord": true
+  },
+  "MARD 60-90-120, VAL, Pcal": {
+   "rapport": 21.2093,
+   "fichier": 21.2093,
+   "accord": true
+  },
+  "MARD 60-90-120, VAL, Pord": {
+   "rapport": 23.7433,
+   "fichier": 23.7433,
+   "accord": true
+  },
+  "MARD 60-90-120, VAL, persistance": {
+   "rapport": 26.5381,
+   "fichier": 26.5381,
+   "accord": true
+  },
+  "principal DEV, gain": {
+   "rapport": -12.699,
+   "fichier": -12.699,
+   "accord": true
+  },
+  "principal DEV, IC bas": {
+   "rapport": -15.861,
+   "fichier": -15.861,
+   "accord": true
+  },
+  "principal DEV, IC haut": {
+   "rapport": -9.98,
+   "fichier": -9.9803,
+   "accord": true
+  },
+  "principal VAL, gain": {
+   "rapport": -11.948,
+   "fichier": -11.9476,
+   "accord": true
+  },
+  "secondaire DEV, gain": {
+   "rapport": -15.263,
+   "fichier": -15.2629,
+   "accord": true
+  },
+  "secondaire VAL, gain": {
+   "rapport": -14.968,
+   "fichier": -14.9685,
+   "accord": true
+  },
+  "Pcal contre D, DEV, gain": {
+   "rapport": -2.275,
+   "fichier": -2.275,
+   "accord": true
+  },
+  "Pcal contre D, VAL, gain": {
+   "rapport": -2.698,
+   "fichier": -2.6984,
+   "accord": true
+  },
+  "test t DEV principal, gain moyen": {
+   "rapport": -12.702,
+   "fichier": -12.702,
+   "accord": true
+  },
+  "test t DEV principal, graines negatives": {
+   "rapport": 12,
+   "fichier": 12.0,
+   "accord": true
+  },
+  "test t VAL principal, graines negatives": {
+   "rapport": 12,
+   "fichier": 12.0,
+   "accord": true
+  },
+  "plancher apparie DEV, D": {
+   "rapport": 1.02736,
+   "fichier": 1.02736,
+   "accord": true
+  },
+  "plancher apparie DEV, Pcal": {
+   "rapport": 0.6723,
+   "fichier": 0.6723,
+   "accord": true
+  },
+  "plancher apparie DEV, Pord": {
+   "rapport": 0.605,
+   "fichier": 0.605,
+   "accord": true
+  },
+  "plancher apparie VAL, D": {
+   "rapport": 1.15843,
+   "fichier": 1.15843,
+   "accord": true
+  },
+  "profil Pord/D DEV a 30 min": {
+   "rapport": -22.48,
+   "fichier": -22.4802,
+   "accord": true
+  },
+  "profil Pord/D VAL a 30 min": {
+   "rapport": -23.494,
+   "fichier": -23.4942,
+   "accord": true
+  },
+  "profil Pcal/D DEV a 5 min": {
+   "rapport": 11.185,
+   "fichier": 11.1855,
+   "accord": true
+  },
+  "5a DEV 60-90-120, Pearson": {
+   "rapport": 0.2346,
+   "fichier": 0.2346,
+   "accord": true
+  },
+  "5a DEV, horizon 60 seul, Pearson": {
+   "rapport": 0.2504,
+   "fichier": 0.2504,
+   "accord": true
+  },
+  "5a VAL 60-90-120, Pearson": {
+   "rapport": 0.319,
+   "fichier": 0.319,
+   "accord": true
+  },
+  "5b kappa_I, Pcal/D, DEV": {
+   "rapport": -0.8622,
+   "fichier": -0.8622,
+   "accord": true
+  },
+  "5b kappa_I, Pord/D, DEV": {
+   "rapport": -0.5307,
+   "fichier": -0.5307,
+   "accord": true
+  },
+  "5b kappa_I, Pord/D, VAL": {
+   "rapport": -0.4365,
+   "fichier": -0.4365,
+   "accord": true
+  },
+  "controle croise D, ecart max": {
+   "rapport": 0.0,
+   "fichier": 0.0,
+   "accord": true
+  },
+  "controle croise Pcal, ecart max": {
+   "rapport": 0.0,
+   "fichier": 0.0,
+   "accord": true
+  },
+  "persistance, ecart a l etape 5": {
+   "rapport": 0.0,
+   "fichier": 0.0,
+   "accord": true
+  },
+  "plancher prior TRAIN Pcal, valeurs": {
+   "rapport": 5,
+   "fichier": 5.0,
+   "accord": true
+  },
+  "plancher prior TRAIN Pord, valeurs": {
+   "rapport": 5,
+   "fichier": 5.0,
+   "accord": true
+  },
+  "recalcul DEV, hors tolerance": {
+   "rapport": 0,
+   "fichier": 0.0,
+   "accord": true
+  },
+  "recalcul VAL, hors tolerance": {
+   "rapport": 0,
+   "fichier": 0.0,
+   "accord": true
+  },
+  "ajouts apres gel, lignes DEV du placebo": {
+   "rapport": 1584,
+   "fichier": 1584.0,
+   "accord": true
+  },
+  "5a DEV, fenetre 60-90-120": {
+   "source": "LIEN_INSULINE_6C.csv, analyse 5a, variable sensibilite_1U, horizon 60-90-120"
+  },
+  "5a DEV, 60-90-120": {
+   "pearson": 0.2346,
+   "spearman": 0.1316,
+   "p": 0.04001,
+   "n": 77
+  },
+  "5a VALIDATION, 60-90-120": {
+   "pearson": 0.319,
+   "spearman": 0.292,
+   "p": 0.000145,
+   "n": 137
+  }
+ },
+ "ecarts": [],
+ "verdict": "TOUS CONFORMES"
+}

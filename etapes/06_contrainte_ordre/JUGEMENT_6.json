@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-24T19:53:33",
+ "etape": "6",
+ "phase": "1",
+ "partition_de_reference": "TRAIN",
+ "rapport_de_poids_principal": 100.0,
+ "marge": 0.3,
+ "condition_1": {
+  "libelle": "part de sensibilite dans [0,5 ; 6] mmol/L/U > 50 %",
+  "seuil": 0.5,
+  "sans_contrainte": 0.2284,
+  "avec_contrainte": 1.0,
+  "remplie": true,
+  "manque": 0.0
+ },
+ "condition_2": {
+  "libelle": "part a une borne < 10 % pour kappa_I, kappa_M et SG",
+  "seuil": 0.1,
+  "sans_contrainte": {
+   "kappa_I": 0.1739,
+   "kappa_M": 0.2126,
+   "SG": 0.1983
+  },
+  "avec_contrainte": {
+   "kappa_I": 0.0,
+   "kappa_M": 0.0029,
+   "SG": 0.7845
+  },
+  "remplie": false,
+  "depassement": {
+   "kappa_I": 0.0,
+   "kappa_M": 0.0,
+   "SG": 0.6845
+  }
+ },
+ "part_ordre_respecte": {
+  "sans_contrainte": 0.0086,
+  "avec_contrainte": 0.0086
+ },
+ "defaut_ordre_median": {
+  "sans_contrainte": 1.3287,
+  "avec_contrainte": 0.0001
+ },
+ "part_ordre_par_tolerance": {
+  "sans_contrainte": {
+   "0": 0.0086,
+   "1e-06": 0.0086,
+   "0.0001": 0.0086,
+   "0.001": 0.0101,
+   "0.01": 0.0158
+  },
+  "avec_contrainte": {
+   "0": 0.0158,
+   "1e-06": 0.0172,
+   "0.0001": 0.4612,
+   "0.001": 1.0,
+   "0.01": 1.0
+  }
+ },
+ "defaut_ordre_maximal": {
+  "avec_contrainte": 0.0003
+ },
+ "sensibilite_par_poids": {
+  "r1": 0.9813,
+  "r10": 1.0
+ },
+ "bornes_par_poids": {
+  "r1": {
+   "kappa_I": 0.0,
+   "kappa_M": 0.0014,
+   "SG": 0.7385
+  },
+  "r10": {
+   "kappa_I": 0.0,
+   "kappa_M": 0.0029,
+   "SG": 0.796
+  }
+ },
+ "poids_manquants": [],
+ "verdict": "NO-GO",
+ "consequence": "phase 2 NON lancee : DECISION_6.md, livraison de la phase 1, arret",
+ "seuils_preenregistres": {
+  "GO": "part de sensibilite dans [0,5 ; 6] mmol/L/U > 50 % ET part a une borne < 10 % pour kappa_I, kappa_M et SG, simultanement",
+  "seuil_sensibilite": 0.5,
+  "seuil_borne": 0.1,
+  "partition_de_reference": "TRAIN, comme les chiffres de 3C repris par le mandat",
+  "NO_GO": "ecrire DECISION_6.md, livrer la phase 1, et S ARRETER. Ne pas lancer la phase 2.",
+  "non_renegociables": true
+ }
+}

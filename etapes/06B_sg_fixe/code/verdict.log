@@ -1,0 +1,226 @@
+﻿                                   grandeur  3C, sans contrainte  contraint, SG libre, r=1  contraint, SG libre, r=10  contraint, SG libre, r=100  contraint, SG fixe, r=1  contraint, SG fixe, r=10  contraint, SG fixe, r=100
+Part de sensibilite dans [0,5 ; 6] mmol/L/U             0.228448                  0.981322                   1.000000                    1.000000                 0.215517                  0.908046                   1.000000
+                Sensibilite a 1 U : mediane             0.226819                  1.094407                   1.824180                    1.901640                 0.461809                  0.858860                   0.866465
+                Sensibilite a 1 U : minimum             0.000643                  0.295995                   0.623979                    0.644396                 0.222223                  0.408469                   0.732152
+                Sensibilite a 1 U : maximum             3.153733                  3.153734                   3.788176                    3.808243                 1.109078                  1.153807                   1.157316
+    Part respectant l ordre, tolerance 1e-3             0.010057                  0.033046                   0.458333                    1.000000                 0.002874                  0.553161                   1.000000
+                   Defaut d ordre : mediane             1.328727                  0.148093                   0.001085                    0.000109                 0.149604                  0.000946                   0.000094
+                   Defaut d ordre : maximum             3.566813                  0.918808                   0.257665                    0.000345                 0.622626                  0.147588                   0.000261
+                     Reponse a 50 g, 60 min             0.512122                  1.720637                   2.490890                    2.763648                 1.961166                  2.875256                   2.993113
+                     Reponse a 50 g, 90 min             0.790795                  2.750458                   3.967642                    4.381469                 2.562046                  3.738690                   3.874016
+                    Reponse a 50 g, 120 min             0.948259                  3.474668                   4.921743                    5.448372                 2.628031                  3.766924                   3.924581
+                      Reponse a 1 U, 60 min            -0.038089                 -0.153110                  -0.298915                   -0.299891                -0.153395                 -0.299056                  -0.299906
+                      Reponse a 1 U, 90 min            -0.091352                 -0.387105                  -0.747197                   -0.759844                -0.314356                 -0.611534                  -0.615542
+                     Reponse a 1 U, 120 min            -0.145501                 -0.647191                  -1.219679                   -1.252983                -0.424910                 -0.811305                  -0.818111
+              Part des evenements : mediane             1.054443                  1.370337                   1.053348                    0.994513                 1.639582                  2.562983                   2.438209
+                             Gref : mediane             7.285983                 17.059389                  23.103405                   25.179032                 8.347246                  9.405056                   9.593211
+                                  Gref : q1             6.029617                 12.961710                  17.233535                   18.073391                 7.423234                  8.338691                   8.476765
+                                  Gref : q3             9.382381                 20.960062                  30.212464                   34.010508                 9.353230                 10.849058                  11.172240
+                  Gref : part dans [4 ; 16]             0.955460                  0.426724                   0.205460                    0.195402                 0.998563                  0.994253                   0.987069
+                Gref : part au-dessus de 16             0.038793                  0.573276                   0.794540                    0.804598                 0.001437                  0.005747                   0.012931
+                        kappa_I a une borne             0.173851                  0.000000                   0.000000                    0.000000                 0.000000                  0.000000                   0.000000
+                        kappa_M a une borne             0.212644                  0.001437                   0.002874                    0.002874                 0.002874                  0.004310                   0.004310
+                           Gref a une borne             0.000000                  0.000000                   0.001437                    0.012931                 0.000000                  0.000000                   0.000000
+                             SG a une borne             0.198276                  0.738506                   0.795977                    0.784483                 0.000000                  0.000000                   0.000000
+
+{
+ "date": "2026-12-25T00:17:46",
+ "etape": "6B",
+ "partition_de_reference": "TRAIN",
+ "SG_fixe": 0.02,
+ "parametres_estimes": [
+  "kappa_I",
+  "kappa_M",
+  "Gref"
+ ],
+ "regle_du_poids": "le poids principal est le PLUS FAIBLE des trois rapports qui satisfait la condition 1, evaluee sur TRAIN. Les conditions 2 a 5 sont ensuite jugees sur ce poids-la, et sur lui seul.",
+ "examen_condition_1": [
+  {
+   "rapport": 1.0,
+   "part_ordre_respecte_tol": 0.002874,
+   "condition_1": false
+  },
+  {
+   "rapport": 10.0,
+   "part_ordre_respecte_tol": 0.553161,
+   "condition_1": false
+  },
+  {
+   "rapport": 100.0,
+   "part_ordre_respecte_tol": 1.0,
+   "condition_1": true
+  }
+ ],
+ "poids_principal": 100.0,
+ "conditions": {
+  "1": {
+   "valeur": 1.0,
+   "seuil": 0.95,
+   "remplie": true,
+   "manque": 0.0
+  },
+  "2": {
+   "valeur": 1.0,
+   "seuil": 0.9,
+   "remplie": true,
+   "manque": 0.0
+  },
+  "3": {
+   "valeurs": {
+    "kappa_I": 0.0,
+    "kappa_M": 0.00431
+   },
+   "seuil": 0.1,
+   "remplie": true,
+   "depassement": {
+    "kappa_I": 0.0,
+    "kappa_M": 0.0
+   }
+  },
+  "4": {
+   "valeur": 0.0,
+   "seuil": 0.1,
+   "remplie": true,
+   "depassement": 0.0
+  },
+  "4bis": {
+   "mediane": 9.593211,
+   "mediane_dans": [
+    5.0,
+    12.0
+   ],
+   "mediane_ok": true,
+   "part_dans_4_16": 0.987069,
+   "seuil_part": 0.9,
+   "part_ok": true,
+   "remplie": true,
+   "ecart_mediane": 0.0,
+   "manque_part": 0.0
+  },
+  "5": {
+   "valeur": 3.924581,
+   "dans": [
+    1.7,
+    6.8
+   ],
+   "remplie": true,
+   "ecart": 0.0
+  }
+ },
+ "verdict": "GO",
+ "conditions_en_echec": [],
+ "autres_partitions": {
+  "DEV": {
+   "1": {
+    "valeur": 1.0,
+    "seuil": 0.95,
+    "remplie": true,
+    "manque": 0.0
+   },
+   "2": {
+    "valeur": 1.0,
+    "seuil": 0.9,
+    "remplie": true,
+    "manque": 0.0
+   },
+   "3": {
+    "valeurs": {
+     "kappa_I": 0.0,
+     "kappa_M": 0.012987
+    },
+    "seuil": 0.1,
+    "remplie": true,
+    "depassement": {
+     "kappa_I": 0.0,
+     "kappa_M": 0.0
+    }
+   },
+   "4": {
+    "valeur": 0.0,
+    "seuil": 0.1,
+    "remplie": true,
+    "depassement": 0.0
+   },
+   "4bis": {
+    "mediane": 9.914406,
+    "mediane_dans": [
+     5.0,
+     12.0
+    ],
+    "mediane_ok": true,
+    "part_dans_4_16": 1.0,
+    "seuil_part": 0.9,
+    "part_ok": true,
+    "remplie": true,
+    "ecart_mediane": 0.0,
+    "manque_part": 0.0
+   },
+   "5": {
+    "valeur": 4.533244,
+    "dans": [
+     1.7,
+     6.8
+    ],
+    "remplie": true,
+    "ecart": 0.0
+   }
+  },
+  "VALIDATION": {
+   "1": {
+    "valeur": 1.0,
+    "seuil": 0.95,
+    "remplie": true,
+    "manque": 0.0
+   },
+   "2": {
+    "valeur": 1.0,
+    "seuil": 0.9,
+    "remplie": true,
+    "manque": 0.0
+   },
+   "3": {
+    "valeurs": {
+     "kappa_I": 0.0,
+     "kappa_M": 0.0
+    },
+    "seuil": 0.1,
+    "remplie": true,
+    "depassement": {
+     "kappa_I": 0.0,
+     "kappa_M": 0.0
+    }
+   },
+   "4": {
+    "valeur": 0.0,
+    "seuil": 0.1,
+    "remplie": true,
+    "depassement": 0.0
+   },
+   "4bis": {
+    "mediane": 9.686279,
+    "mediane_dans": [
+     5.0,
+     12.0
+    ],
+    "mediane_ok": true,
+    "part_dans_4_16": 0.992701,
+    "seuil_part": 0.9,
+    "part_ok": true,
+    "remplie": true,
+    "ecart_mediane": 0.0,
+    "manque_part": 0.0
+   },
+   "5": {
+    "valeur": 4.382637,
+    "dans": [
+     1.7,
+     6.8
+    ],
+    "remplie": true,
+    "ecart": 0.0
+   }
+  }
+ },
+ "consequence": "un prior ordonne, plausible et sans deplacement est atteignable par recalibrage ; la phase 2 est A DECIDER, pas a lancer",
+ "verdict_phase_1_non_revise": "NO-GO"
+}

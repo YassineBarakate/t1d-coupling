@@ -1,0 +1,209 @@
+{
+ "seuil_somme": 46.051701859880914,
+ "aire_1U_t0": 2.5683161293991437,
+ "aire_1U_max": 3.974781469675241,
+ "age_du_max": 65.0,
+ "domaine": [
+  {
+   "kappa_I": 0.0085825,
+   "nom": "mediane du CSV",
+   "SG": 0.002,
+   "dose_a_t0": 2078.328218969765,
+   "dose_au_pire_moment": 1342.9175736299203,
+   "basal_seul_U_h": 368.30846820061555,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 0.0085825,
+   "nom": "mediane du CSV",
+   "SG": 0.04,
+   "dose_a_t0": 1871.4558196974374,
+   "dose_au_pire_moment": 1209.2463960237637,
+   "basal_seul_U_h": 331.64782153589096,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 0.03710495,
+   "nom": "95e centile du CSV",
+   "SG": 0.002,
+   "dose_a_t0": 480.7243222078997,
+   "dose_au_pire_moment": 310.62136118439156,
+   "basal_seul_U_h": 85.19099010595038,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 0.03710495,
+   "nom": "95e centile du CSV",
+   "SG": 0.04,
+   "dose_a_t0": 432.8740389773671,
+   "dose_au_pire_moment": 279.7027672554188,
+   "basal_seul_U_h": 76.71125896495707,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 0.116911,
+   "nom": "maximum du CSV",
+   "SG": 0.002,
+   "dose_a_t0": 152.5712032170455,
+   "dose_au_pire_moment": 98.58430836857771,
+   "basal_seul_U_h": 27.037724665187902,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 0.116911,
+   "nom": "maximum du CSV",
+   "SG": 0.04,
+   "dose_a_t0": 137.38458804178612,
+   "dose_au_pire_moment": 88.77143462868294,
+   "basal_seul_U_h": 24.346446684501746,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 0.3,
+   "nom": "0,3",
+   "SG": 0.002,
+   "dose_a_t0": 59.45750646436002,
+   "dose_au_pire_moment": 38.41863358559597,
+   "basal_seul_U_h": 10.53669142777261,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 0.3,
+   "nom": "0,3",
+   "SG": 0.04,
+   "dose_a_t0": 53.53923190851085,
+   "dose_au_pire_moment": 34.59452397957984,
+   "basal_seul_U_h": 9.487891427772613,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 1.0,
+   "nom": "borne haute de P5",
+   "SG": 0.002,
+   "dose_a_t0": 17.837251939308008,
+   "dose_au_pire_moment": 11.52559007567879,
+   "basal_seul_U_h": 3.161007428331783,
+   "taux_moyen_requis": 0.38376418216567426
+  },
+  {
+   "kappa_I": 1.0,
+   "nom": "borne haute de P5",
+   "SG": 0.04,
+   "dose_a_t0": 16.061769572553256,
+   "dose_au_pire_moment": 10.378357193873953,
+   "basal_seul_U_h": 2.8463674283317837,
+   "taux_moyen_requis": 0.38376418216567426
+  }
+ ],
+ "origines_reelles": {
+  "sujets": 773,
+  "origines": 77300,
+  "somme_max": 4.749644368284122,
+  "somme_max_q50_q99": [
+   1.1778943922456873,
+   3.314747772118209
+  ],
+  "ecart_recurrence": 2.1316282072803006e-14,
+  "ecart_log": 4.085620730620576e-14,
+  "float32_differents": 0,
+  "valeurs": 1932500
+ },
+ "enveloppe_CSV": {
+  "etats": 400000,
+  "actifs": 0,
+  "inactif_ecart_rec": 4.547473508864641e-13,
+  "inactif_ecart_log": 1.0800249583553523e-12,
+  "inactif_f32_differents": 0,
+  "inactif_f32_valeurs": 10000000,
+  "inactif_f32_ecart_rel": 0.0,
+  "actif_ecart_max": 0.0,
+  "avant_activation_ecart": 0.0,
+  "rec_contre_log": 9.094947017729282e-13
+ },
+ "boite_P5": {
+  "etats": 400000,
+  "actifs": 53832,
+  "inactif_ecart_rec": 3.126388037344441e-13,
+  "inactif_ecart_log": 8.526512829121202e-13,
+  "inactif_f32_differents": 0,
+  "inactif_f32_valeurs": 8654200,
+  "inactif_f32_ecart_rel": 0.0,
+  "actif_ecart_max": 62.27596313317834,
+  "avant_activation_ecart": 7.105427357601002e-15,
+  "rec_contre_log": 8.526512829121202e-13
+ },
+ "contre_DOP853": [
+  {
+   "kappa_I": 0.117,
+   "dose": 60.0,
+   "somme": 30.56928450820029,
+   "activation_min": null,
+   "original": 0.0035693164360033336,
+   "corrige": 0.0035693164360035556,
+   "Gp_120_ref": 0.4726125298090666,
+   "Gp_120_original": 0.47187549170172643,
+   "Gp_120_corrige": 0.4718754917017264
+  },
+  {
+   "kappa_I": 0.3,
+   "dose": 20.0,
+   "somme": 28.910648223285264,
+   "activation_min": null,
+   "original": 0.0031619883115894254,
+   "corrige": 0.0031619883115896474,
+   "Gp_120_ref": 0.4930930200071654,
+   "Gp_120_original": 0.49250007385025524,
+   "Gp_120_corrige": 0.4925000738502553
+  },
+  {
+   "kappa_I": 0.3,
+   "dose": 40.0,
+   "somme": 52.70825296830967,
+   "activation_min": 105.0,
+   "original": 0.722712953846056,
+   "corrige": 0.0037058736950348337,
+   "Gp_120_ref": 0.2753849696659427,
+   "Gp_120_original": 0.9980979235119988,
+   "Gp_120_corrige": 0.27466436276247536
+  },
+  {
+   "kappa_I": 1.0,
+   "dose": 8.0,
+   "somme": 45.9736179209021,
+   "activation_min": null,
+   "original": 0.0027815809715725504,
+   "corrige": 0.0027815809715724393,
+   "Gp_120_ref": 0.30510645935957176,
+   "Gp_120_original": 0.304717356256327,
+   "Gp_120_corrige": 0.304717356256327
+  },
+  {
+   "kappa_I": 1.0,
+   "dose": 15.0,
+   "somme": 73.73749012343059,
+   "activation_min": 75.0,
+   "original": 1.5959119979027414,
+   "corrige": 0.003289522704923664,
+   "Gp_120_ref": 0.19423411809568425,
+   "Gp_120_original": 1.7901461159984255,
+   "Gp_120_corrige": 0.19368946315900967
+  },
+  {
+   "kappa_I": 1.0,
+   "dose": 30.0,
+   "somme": 133.23150198599157,
+   "activation_min": 45.0,
+   "original": 1.5536793531736646,
+   "corrige": 0.0033804668685260553,
+   "Gp_120_ref": 0.10934346179979491,
+   "Gp_120_original": 1.6630228149734594,
+   "Gp_120_corrige": 0.10877404541183651
+  }
+ ],
+ "usage_homogene": {
+  "original": 1e-20,
+  "corrige": 5.380186160021145e-32,
+  "exact": 5.380186160021138e-32,
+  "log": 5.380186160021138e-32
+ }
+}

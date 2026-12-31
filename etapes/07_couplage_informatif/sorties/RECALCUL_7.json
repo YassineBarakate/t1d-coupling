@@ -1,0 +1,49 @@
+{
+ "quand": "2026-12-27T00:02:58",
+ "reseaux_rejoues": {
+  "D": [
+   397,
+   541
+  ],
+  "Pcal": [
+   659,
+   829
+  ],
+  "Pin": [
+   263,
+   727
+  ]
+ },
+ "controles": 1194,
+ "hors_tolerance": 0,
+ "pire_marge": 0.99651,
+ "regle": "tolerance fixee a la decimale d ecriture, comparaison sur la valeur BRUTE",
+ "verdicts_re_derives": {
+  "DEV": {
+   "non_inferiorite_etablie": true,
+   "borne_basse": 0.05007,
+   "marge": -1.1375,
+   "strictement_superieur": true,
+   "court_positif": true,
+   "court_separable_holm": false,
+   "court_atteint_seuil": false,
+   "gain_court": 4.58548,
+   "seuil": 5.6,
+   "court_succes": false
+  },
+  "VALIDATION": {
+   "non_inferiorite_etablie": true,
+   "borne_basse": 0.3096,
+   "marge": -1.1375,
+   "strictement_superieur": true,
+   "court_positif": true,
+   "court_separable_holm": false,
+   "court_atteint_seuil": false,
+   "gain_court": 4.95379,
+   "seuil": 5.6,
+   "court_succes": false
+  }
+ },
+ "verdict": "ACCORD",
+ "divergences": []
+}

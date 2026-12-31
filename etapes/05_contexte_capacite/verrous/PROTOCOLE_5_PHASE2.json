@@ -1,0 +1,182 @@
+{
+ "etape": "5",
+ "phase": "2",
+ "date": "2026-12-24T01:51:46",
+ "question": "Le prior physiologique calibre par sujet apporte-t-il quelque chose au meilleur regime trouve en phase 1, et son apport change-t-il entre les deux regimes ?",
+ "regimes": [
+  {
+   "nt": 12,
+   "w": 24,
+   "patch": 4,
+   "jetons": 3,
+   "lot": 2048,
+   "parametres_D": 17032,
+   "parametres_Pcal": 17040,
+   "rapport": 1.0005,
+   "role": "configuration de 3C"
+  },
+  {
+   "nt": 288,
+   "w": 64,
+   "patch": 12,
+   "jetons": 24,
+   "lot": 2048,
+   "parametres_D": 110303,
+   "parametres_Pcal": 108696,
+   "rapport": 1.0148,
+   "role": "cellule retenue en phase 1"
+  }
+ ],
+ "bras": {
+  "D": "sans prior, lambda = 0",
+  "Pcal": "prior calibre par sujet de 3C, lambda = 0.003",
+  "capacite": "les deux bras partagent la taille de patch et la capacite, a 5 % pres en nombre de parametres, comme en 3B"
+ },
+ "entrainement": {
+  "graines": [
+   149,
+   263,
+   397,
+   541,
+   659,
+   787
+  ],
+  "epoques": 25,
+  "optimiseur": "AdamW",
+  "weight_decay": 0.0001,
+  "planificateur": "cosinus de lr a 1e-5",
+  "gradient_clip": 5.0,
+  "taux": 0.003,
+  "reglage": "AUCUN : le taux de 3B est repris tel quel",
+  "fraction_memoire": 0.82,
+  "reutilisation": "les reseaux D deja entraines en phase 1 sont repris tels quels ; seuls les reseaux manquants sont entraines",
+  "deja_retenus": [
+   "D\\12_24\\149",
+   "D\\12_24\\263",
+   "D\\12_64\\149",
+   "D\\12_64\\263",
+   "D\\2016_24\\149",
+   "D\\2016_24\\263",
+   "D\\2016_24\\397",
+   "D\\2016_64\\149",
+   "D\\2016_64\\263",
+   "D\\2016_64\\397",
+   "D\\288_24\\149",
+   "D\\288_24\\263",
+   "D\\288_64\\149",
+   "D\\288_64\\263",
+   "D\\288_64\\397",
+   "D\\48_24\\149",
+   "D\\48_24\\263",
+   "D\\48_64\\149",
+   "D\\48_64\\263"
+  ]
+ },
+ "evaluation": {
+  "selection_epoque": "MARD 60/90/120 sur un sous-echantillon fixe de DEV, 1550 origines par sujet au plus",
+  "mesures_rapportees": "DEV complet, une fois par reseau",
+  "contraste_principal": "Pcal contre D a la cellule retenue, MARD moyen 60/90/120, bootstrap apparie par sujet, 5000 tirages, IC 95 %",
+  "contraste_secondaire": "le gain de Pcal change-t-il entre les deux regimes (difference des differences, memes tirages)",
+  "placebo_avant_tout": "le contraste placebo entre graines d un meme bras est calcule et ecrit AVANT la lecture du contraste Pcal contre D, comme en phase 1 ; si ce plancher de bruit depasse la moitie de l effet observe, le contraste est declare NON MESURABLE et rien n en est conclu",
+  "agregation": "MARD moyenne sur les graines par sujet, comme en 3B",
+  "lecture": "regles de 3B : BENEFICE si IC_bas > 0 et gain >= 1 %, EQUIVALENCE si IC dans +-1 %, PERTE si IC_haut < 0 et gain <= -1 %, INDETERMINE sinon",
+  "reference": "persistance, et nos propres bras ; aucune comparaison de rang avec un travail publie",
+  "VALIDATION": "fermee jusqu a la phase 3"
+ },
+ "phase1": {
+  "choix": {
+   "nt": 288,
+   "w": 64,
+   "patch": 12,
+   "jetons": 24,
+   "lot": 2048,
+   "MARD": 20.35361,
+   "s_epoque": 100.0,
+   "etendue_graines": 0.19753,
+   "graines": 3,
+   "parametres_D": 110303,
+   "parametres_Pcal": 108696
+  },
+  "meilleur_MARD": 20.35361,
+  "seuil": 20.65361,
+  "plancher_de_bruit_max": 0.56999,
+  "paires_non_separables": 23,
+  "paires_comparees": 28,
+  "la_regle_ne_departage_pas": {
+   "paires_non_separables": 23,
+   "paires_comparees": 28,
+   "plancher_de_bruit_max": 0.56999,
+   "consequence": "le critere de performance ne separe presque rien : le choix ne repose pas sur une superiorite demontree, mais sur la meilleure moyenne, la stabilite entre graines et le fait d avoir trois graines confirmees"
+  },
+  "lecture_A_moyenne_par_cellule": {
+   "nt": 48,
+   "w": 24,
+   "s_epoque": 63.9
+  },
+  "lecture_B_meilleur_MARD_toutes_graines": {
+   "nt": 2016,
+   "w": 24,
+   "s_epoque": 67.3
+  },
+  "cellules_confirmees": [
+   {
+    "nt": 2016,
+    "w": 64,
+    "graines": 3,
+    "MARD_moyen": 20.37622,
+    "MARD_min": 20.36627,
+    "MARD_max": 20.38489,
+    "etendue_graines": 0.01861,
+    "s_epoque": 103.1
+   },
+   {
+    "nt": 288,
+    "w": 64,
+    "graines": 3,
+    "MARD_moyen": 20.35361,
+    "MARD_min": 20.22836,
+    "MARD_max": 20.42589,
+    "etendue_graines": 0.19753,
+    "s_epoque": 100.0
+   },
+   {
+    "nt": 2016,
+    "w": 24,
+    "graines": 3,
+    "MARD_moyen": 20.40948,
+    "MARD_min": 20.15698,
+    "MARD_max": 20.72698,
+    "etendue_graines": 0.56999,
+    "s_epoque": 67.3
+   }
+  ],
+  "motif_de_la_retenue": "La regle 1.e ne departage pas : 22 paires sur 28 sont NON SEPARABLES, et ses deux lectures designent des cellules differentes (48/24 par la moyenne des cellules, 2016/24 par le meilleur MARD toutes graines ou en se limitant aux cellules confirmees). La cellule 288/64 est retenue sur trois motifs, declares comme tels et non comme une superiorite demontree : la meilleure moyenne (20,354), une etendue entre graines de 0,198 point contre 0,570 pour 2016/24, et trois graines confirmees. Decision de l utilisateur, apres lui avoir soumis les deux lectures.",
+  "regime_secondaire_documente": {
+   "nt": 2016,
+   "w": 24,
+   "motif": "reglage d une semaine de Karagoz, Breton et El Fathi (arXiv:2505.08821) : documente dans le rapport avec ses chiffres de criblage et son instabilite, non reentraine"
+  }
+ },
+ "code_sha256": {
+  "commun5.py": "95793dfa930cbdcb52c88f4686ac09c5bd69d220da568705030580300143eba0",
+  "acces5.py": "e7bb7ca23b57fe7d357350b30de24d06ea0519ae55f6d8fa5c5089451d208e41",
+  "pied.py": "3d7d527ea8373c2ee6ff729c124baed61eac945f4cb2a2ba59d617b77d015e00",
+  "c_series.py": "b250ff941d0b2e884446e62057765613e08f2516ce51e028b82a5d6b29bde763",
+  "d_plafond.py": "3f3648c4239ddfde55e4e4feba2683598afc4152a39391e638f5676464858abc",
+  "modeles5.py": "92558f1010df6cef39eba712ee28254b1f126cc024041716b12cb5c2852a20ae",
+  "e_tests.py": "674b0d25d19a434817dfab5d6727ae87598a71336fbe6924d9b70f99be8d86a3",
+  "f_cout.py": "f410a9db835ab4dac62f3b6f4b3002d92785a9738c4e1ebe5c1ef4e88490c684",
+  "g_criblage.py": "58a1b236bc25c383a4cff486075fd6fdf3f3564ff2c76118cbc4bbd89446fc6e",
+  "h_persistance.py": "441030e6ba4b5c24328f162fb931cb670410950470db4359d86fce1b19629b53",
+  "i_evaluer.py": "1d3ad9fc8c49d2f5501a96568d450864ffc54bc71e7a6d7550410d6cc296e17a",
+  "j_confirmation.py": "dc4e2eb070fef5a6ccb6d31c6a1f4e54b148dbf547bd3afe32b6c40211ab8a53",
+  "k_placebo.py": "6028d8517250dd30cbb6498377d173b8078b7d7da52a37989577e0e37b6174f8",
+  "l_phase2.py": "83a20041c8dceefb28eb6f5b377425798bf0bb8eff1963709d2abd2b0897c01d",
+  "m_contrastes.py": "f431093ebf8a51c1697482af05a73d6919bbca6357604f56e804406ca20b0f45",
+  "z_predictions.py": "fdcfd826e3de3f78ce50d9f2cd4deef3b106b65277084cbe536f3b0979f46010",
+  "z_recalcul.py": "21d38e58af76bac6a553457b63bc929ed0fcf84211704eb5be4c20de9407fbf6",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c"
+ },
+ "corrections_apres_verrou_phase1": "9e045ef21daef021f09d0990f4002c02e7e0edb095197d971b93091169b79202"
+}

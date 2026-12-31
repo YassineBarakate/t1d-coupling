@@ -1,0 +1,333 @@
+{
+ "source": "4A/SENSIBILITE.csv (type=jacobien), 4A/sorties/F_SENSIBILITE.json, 4A/sorties/G_IC_30.csv",
+ "derivee": "dGs / d log theta, en mmol/L par variation relative unite",
+ "agregation": "racine de la moyenne des carres sur les six scenarios de 4A, par horizon",
+ "seuil_mal_determine": 0.1,
+ "identifiabilite": {
+  "kappa_I": {
+   "poids_v8_plus_v9": 0.434026,
+   "bien_determine_structurel": false,
+   "estime_en_3C": true,
+   "ic_ferme_sur_30": 0.5
+  },
+  "kappa_M": {
+   "poids_v8_plus_v9": 0.078242,
+   "bien_determine_structurel": true,
+   "estime_en_3C": true,
+   "ic_ferme_sur_30": 0.433
+  },
+  "Gref": {
+   "poids_v8_plus_v9": 0.000111,
+   "bien_determine_structurel": true,
+   "estime_en_3C": true,
+   "ic_ferme_sur_30": 0.967
+  },
+  "SG": {
+   "poids_v8_plus_v9": 0.0001,
+   "bien_determine_structurel": true,
+   "estime_en_3C": true,
+   "ic_ferme_sur_30": 0.467
+  },
+  "ke": {
+   "poids_v8_plus_v9": 0.414445,
+   "bien_determine_structurel": false,
+   "estime_en_3C": false,
+   "ic_ferme_sur_30": null
+  },
+  "p2": {
+   "poids_v8_plus_v9": 0.805011,
+   "bien_determine_structurel": false,
+   "estime_en_3C": false,
+   "ic_ferme_sur_30": null
+  },
+  "tauI": {
+   "poids_v8_plus_v9": 0.196833,
+   "bien_determine_structurel": false,
+   "estime_en_3C": false,
+   "ic_ferme_sur_30": null
+  },
+  "tauG": {
+   "poids_v8_plus_v9": 0.070929,
+   "bien_determine_structurel": true,
+   "estime_en_3C": false,
+   "ic_ferme_sur_30": null
+  },
+  "tauC": {
+   "poids_v8_plus_v9": 0.000302,
+   "bien_determine_structurel": true,
+   "estime_en_3C": false,
+   "ic_ferme_sur_30": null
+  }
+ },
+ "parts_par_horizon": {
+  "population_3B": {
+   "5": {
+    "kappa_I": 9.7,
+    "kappa_M": 3.9,
+    "Gref": 30.47,
+    "SG": 18.16,
+    "ke": 9.38,
+    "p2": 2.25,
+    "tauI": 4.79,
+    "tauG": 1.56,
+    "tauC": 19.8
+   },
+   "10": {
+    "kappa_I": 10.07,
+    "kappa_M": 4.05,
+    "Gref": 31.6,
+    "SG": 18.61,
+    "ke": 9.75,
+    "p2": 2.31,
+    "tauI": 4.92,
+    "tauG": 1.91,
+    "tauC": 16.78
+   },
+   "15": {
+    "kappa_I": 10.38,
+    "kappa_M": 4.2,
+    "Gref": 32.52,
+    "SG": 18.91,
+    "ke": 10.06,
+    "p2": 2.34,
+    "tauI": 5.01,
+    "tauG": 2.39,
+    "tauC": 14.2
+   },
+   "30": {
+    "kappa_I": 11.03,
+    "kappa_M": 4.63,
+    "Gref": 34.38,
+    "SG": 19.17,
+    "ke": 10.69,
+    "p2": 2.35,
+    "tauI": 5.03,
+    "tauG": 3.88,
+    "tauC": 8.83
+   },
+   "60": {
+    "kappa_I": 11.79,
+    "kappa_M": 5.33,
+    "Gref": 36.06,
+    "SG": 18.3,
+    "ke": 11.42,
+    "p2": 2.34,
+    "tauI": 5.0,
+    "tauG": 5.39,
+    "tauC": 4.38
+   },
+   "90": {
+    "kappa_I": 12.35,
+    "kappa_M": 5.63,
+    "Gref": 37.18,
+    "SG": 16.98,
+    "ke": 12.01,
+    "p2": 2.5,
+    "tauI": 5.31,
+    "tauG": 5.24,
+    "tauC": 2.8
+   },
+   "120": {
+    "kappa_I": 12.86,
+    "kappa_M": 5.65,
+    "Gref": 38.84,
+    "SG": 15.83,
+    "ke": 12.6,
+    "p2": 2.49,
+    "tauI": 5.3,
+    "tauG": 4.41,
+    "tauC": 2.01
+   }
+  },
+  "reactif": {
+   "5": {
+    "kappa_I": 15.85,
+    "kappa_M": 8.71,
+    "Gref": 22.06,
+    "SG": 8.95,
+    "ke": 15.34,
+    "p2": 3.61,
+    "tauI": 7.68,
+    "tauG": 3.48,
+    "tauC": 14.32
+   },
+   "10": {
+    "kappa_I": 16.15,
+    "kappa_M": 8.89,
+    "Gref": 22.75,
+    "SG": 8.94,
+    "ke": 15.65,
+    "p2": 3.62,
+    "tauI": 7.72,
+    "tauG": 4.26,
+    "tauC": 12.01
+   },
+   "15": {
+    "kappa_I": 16.32,
+    "kappa_M": 9.07,
+    "Gref": 23.29,
+    "SG": 8.85,
+    "ke": 15.83,
+    "p2": 3.59,
+    "tauI": 7.67,
+    "tauG": 5.34,
+    "tauC": 10.05
+   },
+   "30": {
+    "kappa_I": 16.41,
+    "kappa_M": 9.73,
+    "Gref": 24.3,
+    "SG": 8.23,
+    "ke": 15.93,
+    "p2": 3.34,
+    "tauI": 7.17,
+    "tauG": 8.74,
+    "tauC": 6.15
+   },
+   "60": {
+    "kappa_I": 16.29,
+    "kappa_M": 11.14,
+    "Gref": 25.22,
+    "SG": 6.53,
+    "ke": 15.75,
+    "p2": 3.17,
+    "tauI": 6.74,
+    "tauG": 12.15,
+    "tauC": 3.01
+   },
+   "90": {
+    "kappa_I": 16.57,
+    "kappa_M": 11.84,
+    "Gref": 26.14,
+    "SG": 5.17,
+    "ke": 16.06,
+    "p2": 3.55,
+    "tauI": 7.48,
+    "tauG": 11.35,
+    "tauC": 1.83
+   },
+   "120": {
+    "kappa_I": 17.19,
+    "kappa_M": 12.0,
+    "Gref": 28.22,
+    "SG": 4.82,
+    "ke": 16.86,
+    "p2": 3.45,
+    "tauI": 7.33,
+    "tauG": 8.9,
+    "tauC": 1.23
+   }
+  }
+ },
+ "part_bien_determinee_population_3B": {
+  "5": 73.89,
+  "10": 72.95,
+  "15": 72.22,
+  "30": 70.89,
+  "60": 69.46,
+  "90": 67.83,
+  "120": 66.74
+ },
+ "dominant_population_3B": {
+  "5": "Gref",
+  "10": "Gref",
+  "15": "Gref",
+  "30": "Gref",
+  "60": "Gref",
+  "90": "Gref",
+  "120": "Gref"
+ },
+ "part_bien_determinee_reactif": {
+  "5": 57.52,
+  "10": 56.85,
+  "15": 56.6,
+  "30": 57.15,
+  "60": 58.05,
+  "90": 56.33,
+  "120": 55.17
+ },
+ "dominant_reactif": {
+  "5": "Gref",
+  "10": "Gref",
+  "15": "Gref",
+  "30": "Gref",
+  "60": "Gref",
+  "90": "Gref",
+  "120": "Gref"
+ },
+ "croisement_avec_le_gain_du_prior": {
+  "population_3B | DEV": {
+   "part_bien_determinee": {
+    "pearson": 0.8244,
+    "spearman": 0.6786
+   },
+   "part_tauC": {
+    "pearson": 0.9142,
+    "spearman": 0.6786
+   },
+   "part_kappa_I": {
+    "pearson": -0.8299,
+    "spearman": -0.6786
+   },
+   "part_SG": {
+    "pearson": 0.2768,
+    "spearman": -0.1071
+   }
+  },
+  "population_3B | VALIDATION": {
+   "part_bien_determinee": {
+    "pearson": 0.8317,
+    "spearman": 0.75
+   },
+   "part_tauC": {
+    "pearson": 0.9185,
+    "spearman": 0.75
+   },
+   "part_kappa_I": {
+    "pearson": -0.8369,
+    "spearman": -0.75
+   },
+   "part_SG": {
+    "pearson": 0.2895,
+    "spearman": 0.0714
+   }
+  },
+  "reactif | DEV": {
+   "part_bien_determinee": {
+    "pearson": 0.2679,
+    "spearman": -0.1429
+   },
+   "part_tauC": {
+    "pearson": 0.9181,
+    "spearman": 0.6786
+   },
+   "part_kappa_I": {
+    "pearson": -0.7078,
+    "spearman": -0.5
+   },
+   "part_SG": {
+    "pearson": 0.6937,
+    "spearman": 0.6786
+   }
+  },
+  "reactif | VALIDATION": {
+   "part_bien_determinee": {
+    "pearson": 0.2788,
+    "spearman": -0.0357
+   },
+   "part_tauC": {
+    "pearson": 0.9224,
+    "spearman": 0.75
+   },
+   "part_kappa_I": {
+    "pearson": -0.716,
+    "spearman": -0.5357
+   },
+   "part_SG": {
+    "pearson": 0.7026,
+    "spearman": 0.75
+   }
+  }
+ },
+ "avertissement_croisement": "correlation sur 7 points seulement, et surtout : le complement 2 montre que le gain apparent aux horizons courts n est PAS separable du bruit entre graines a ces horizons. La correlation porte donc sur un effet qui n est pas etabli ou il est le plus fort."
+}

@@ -1,0 +1,105 @@
+{
+ "regle": "plancher compare a la moitie de l effet observe, comme en phase 2",
+ "contraste_principal": "Pcal 288/64 contre D 288/64",
+ "effet_observe_pct": -2.30351,
+ "moitie_de_l_effet": 1.15176,
+ "verdict_preenregistre": {
+  "plancher": 1.09764,
+  "mesurable": "mesurable",
+  "lecture": "PERTE",
+  "temoin": "paires de graines"
+ },
+ "planchers": {
+  "DEV|apparie_3c3|D 12/24": {
+   "plancher": 1.94535,
+   "median": 1.04022,
+   "comparaisons": 10
+  },
+  "DEV|apparie_3c3|D 288/64": {
+   "plancher": 0.77011,
+   "median": 0.29287,
+   "comparaisons": 10
+  },
+  "DEV|apparie_3c3|Pcal 12/24": {
+   "plancher": 0.76217,
+   "median": 0.31483,
+   "comparaisons": 10
+  },
+  "DEV|apparie_3c3|Pcal 288/64": {
+   "plancher": 0.30789,
+   "median": 0.12635,
+   "comparaisons": 10
+  },
+  "DEV|paires|D 12/24": {
+   "plancher": 4.08638,
+   "median": 1.32688,
+   "comparaisons": 15
+  },
+  "DEV|paires|D 288/64": {
+   "plancher": 1.09764,
+   "median": 0.56271,
+   "comparaisons": 15
+  },
+  "DEV|paires|Pcal 12/24": {
+   "plancher": 1.24437,
+   "median": 0.56621,
+   "comparaisons": 15
+  },
+  "DEV|paires|Pcal 288/64": {
+   "plancher": 0.61021,
+   "median": 0.22881,
+   "comparaisons": 15
+  },
+  "VALIDATION|apparie_3c3|D 12/24": {
+   "plancher": 1.12673,
+   "median": 0.38902,
+   "comparaisons": 10
+  },
+  "VALIDATION|apparie_3c3|D 288/64": {
+   "plancher": 0.80283,
+   "median": 0.35384,
+   "comparaisons": 10
+  },
+  "VALIDATION|apparie_3c3|Pcal 12/24": {
+   "plancher": 0.79945,
+   "median": 0.35662,
+   "comparaisons": 10
+  },
+  "VALIDATION|apparie_3c3|Pcal 288/64": {
+   "plancher": 0.58581,
+   "median": 0.25747,
+   "comparaisons": 10
+  },
+  "VALIDATION|paires|D 12/24": {
+   "plancher": 1.80622,
+   "median": 0.71597,
+   "comparaisons": 15
+  },
+  "VALIDATION|paires|D 288/64": {
+   "plancher": 1.40008,
+   "median": 0.53029,
+   "comparaisons": 15
+  },
+  "VALIDATION|paires|Pcal 12/24": {
+   "plancher": 1.34117,
+   "median": 0.55165,
+   "comparaisons": 15
+  },
+  "VALIDATION|paires|Pcal 288/64": {
+   "plancher": 1.23737,
+   "median": 0.45646,
+   "comparaisons": 15
+  }
+ },
+ "si_temoin_paires": {
+  "plancher_retenu": 1.09764,
+  "mesurable": "mesurable",
+  "lecture": "PERTE"
+ },
+ "si_temoin_apparie_3c3": {
+  "plancher_retenu": 0.77011,
+  "mesurable": "mesurable",
+  "lecture": "PERTE"
+ },
+ "avertissement": "ce bloc est informatif : le verdict de l etape 5 reste celui de JUGEMENT_5.json, calcule avec le temoin par paires declare avant la lecture"
+}

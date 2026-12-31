@@ -1,0 +1,253 @@
+partition,base_terciles,stratification,cellule,horizon,graines,origines,degat_Pord_points,erreur_type_Pord,t_Pord,graines_defavorables_Pord,lisible_Pord,degat_Pcal_points,erreur_type_Pcal,t_Pcal,graines_defavorables_Pcal,lisible_Pcal,origines_pct,contribution_approchee_points
+DEV,par_sujet,tercile,X bas,5,12,273640,-0.0523,0.0421,-1.243,4,False,-0.1547,0.0413,-3.748,1,False,32.069,-0.0168
+DEV,par_sujet,tercile,X moyen,5,12,294881,-0.2171,0.0606,-3.583,2,False,-0.2907,0.0637,-4.563,2,False,34.559,-0.075
+DEV,par_sujet,tercile,X haut,5,12,284758,0.009,0.0393,0.229,8,False,-0.1681,0.0484,-3.475,2,False,33.372,0.003
+DEV,par_sujet,tercile,X bas,10,12,273640,0.2607,0.0452,5.765,12,True,-0.1371,0.0441,-3.108,2,False,32.069,0.0836
+DEV,par_sujet,tercile,X moyen,10,12,294881,0.0785,0.0935,0.84,7,False,-0.2907,0.0914,-3.18,1,False,34.559,0.0271
+DEV,par_sujet,tercile,X haut,10,12,284758,0.5664,0.0522,10.851,12,True,-0.135,0.0724,-1.867,5,False,33.372,0.189
+DEV,par_sujet,tercile,X bas,15,12,273640,0.6433,0.0619,10.386,12,True,-0.0924,0.0514,-1.8,4,False,32.069,0.2063
+DEV,par_sujet,tercile,X moyen,15,12,294881,0.6246,0.0925,6.75,12,True,-0.232,0.0796,-2.913,3,False,34.559,0.2159
+DEV,par_sujet,tercile,X haut,15,12,284758,1.3481,0.0857,15.732,12,True,-0.0364,0.0734,-0.496,5,False,33.372,0.4499
+DEV,par_sujet,tercile,X bas,30,12,273640,1.7601,0.0615,28.64,12,True,0.097,0.0526,1.844,9,False,32.069,0.5645
+DEV,par_sujet,tercile,X moyen,30,12,294881,1.9119,0.0902,21.185,12,True,0.083,0.1213,0.684,9,False,34.559,0.6607
+DEV,par_sujet,tercile,X haut,30,12,284758,3.3432,0.086,38.857,12,True,0.2359,0.0744,3.17,11,False,33.372,1.1157
+DEV,par_sujet,tercile,X bas,60,12,273640,2.73,0.0524,52.122,12,True,0.3315,0.0516,6.422,11,False,32.069,0.8755
+DEV,par_sujet,tercile,X moyen,60,12,294881,2.8714,0.0759,37.841,12,True,0.2236,0.1095,2.042,9,False,34.559,0.9923
+DEV,par_sujet,tercile,X haut,60,12,284758,4.6215,0.0804,57.505,12,True,0.5458,0.0804,6.789,11,False,33.372,1.5423
+DEV,par_sujet,tercile,X bas,90,12,273640,2.8461,0.0426,66.82,12,True,0.5463,0.053,10.314,12,True,32.069,0.9127
+DEV,par_sujet,tercile,X moyen,90,12,294881,2.7375,0.1161,23.586,12,True,0.2631,0.1244,2.116,9,False,34.559,0.946
+DEV,par_sujet,tercile,X haut,90,12,284758,3.8327,0.0687,55.801,12,True,0.6181,0.0715,8.639,12,True,33.372,1.2791
+DEV,par_sujet,tercile,X bas,120,12,273640,2.6953,0.0457,58.959,12,True,0.7074,0.0539,13.115,12,True,32.069,0.8644
+DEV,par_sujet,tercile,X moyen,120,12,294881,2.5111,0.0934,26.899,12,True,0.3881,0.1068,3.634,11,False,34.559,0.8678
+DEV,par_sujet,tercile,X haut,120,12,284758,3.0988,0.0513,60.393,12,True,0.6166,0.0589,10.472,12,True,33.372,1.0341
+DEV,par_sujet,croisement,X bas | hausse,5,12,10,-0.054,0.1729,-0.312,7,False,0.0687,0.1959,0.35,7,False,0.001,-0.0
+DEV,par_sujet,croisement,X bas | reste,5,12,273630,-0.0523,0.0421,-1.243,4,False,-0.1547,0.0413,-3.748,1,False,32.068,-0.0168
+DEV,par_sujet,croisement,X moyen | hausse,5,12,7,-0.1495,0.1413,-1.058,6,False,0.0449,0.1346,0.334,8,False,0.001,-0.0
+DEV,par_sujet,croisement,X moyen | reste,5,12,294874,-0.2171,0.0606,-3.582,2,False,-0.2907,0.0637,-4.563,2,False,34.558,-0.075
+DEV,par_sujet,croisement,X haut | hausse,5,12,4,0.1384,0.1735,0.798,7,False,0.049,0.1426,0.343,7,False,0.0,0.0
+DEV,par_sujet,croisement,X haut | reste,5,12,284754,0.009,0.0393,0.229,8,False,-0.1681,0.0484,-3.475,2,False,33.372,0.003
+DEV,par_sujet,croisement,X bas | hausse,10,12,113,-0.8881,0.3727,-2.383,3,False,-0.9479,0.4984,-1.902,6,False,0.013,-0.0001
+DEV,par_sujet,croisement,X bas | reste,10,12,273527,0.2612,0.0453,5.77,12,True,-0.1368,0.044,-3.11,2,False,32.056,0.0837
+DEV,par_sujet,croisement,X moyen | hausse,10,12,136,-0.4771,0.2844,-1.677,4,False,-0.9004,0.4593,-1.961,5,False,0.016,-0.0001
+DEV,par_sujet,croisement,X moyen | reste,10,12,294745,0.0786,0.0935,0.842,7,False,-0.2904,0.0914,-3.178,1,False,34.543,0.0272
+DEV,par_sujet,croisement,X haut | hausse,10,12,91,0.9762,0.3357,2.908,9,False,-0.5089,0.4753,-1.071,5,False,0.011,0.0001
+DEV,par_sujet,croisement,X haut | reste,10,12,284667,0.5664,0.0522,10.855,12,True,-0.1349,0.0723,-1.866,5,False,33.362,0.189
+DEV,par_sujet,croisement,X bas | hausse,15,12,1015,-0.7116,0.4151,-1.714,3,False,-1.1976,0.6556,-1.827,4,False,0.119,-0.0008
+DEV,par_sujet,croisement,X bas | reste,15,12,272625,0.648,0.0619,10.469,12,True,-0.0886,0.0501,-1.77,4,False,31.95,0.207
+DEV,par_sujet,croisement,X moyen | hausse,15,12,1059,-0.0736,0.3715,-0.198,6,False,-1.0675,0.6835,-1.562,5,False,0.124,-0.0001
+DEV,par_sujet,croisement,X moyen | reste,15,12,293822,0.6268,0.0926,6.767,12,True,-0.2282,0.079,-2.89,3,False,34.434,0.2158
+DEV,par_sujet,croisement,X haut | hausse,15,12,695,0.7451,0.3739,1.993,8,False,-1.1399,0.5736,-1.987,5,False,0.081,0.0006
+DEV,par_sujet,croisement,X haut | reste,15,12,284063,1.3493,0.0854,15.808,12,True,-0.0342,0.0727,-0.471,6,False,33.291,0.4492
+DEV,par_sujet,croisement,X bas | hausse,30,12,7713,-1.1636,0.4157,-2.799,3,False,-0.9993,0.5714,-1.749,3,False,0.904,-0.0105
+DEV,par_sujet,croisement,X bas | reste,30,12,265927,1.8401,0.0642,28.666,12,True,0.1282,0.045,2.85,10,False,31.165,0.5735
+DEV,par_sujet,croisement,X moyen | hausse,30,12,8410,-0.3265,0.3452,-0.946,6,False,-1.2154,0.5504,-2.208,3,False,0.986,-0.0032
+DEV,par_sujet,croisement,X moyen | reste,30,12,286471,1.9772,0.0895,22.099,12,True,0.1206,0.1215,0.992,10,False,33.573,0.6638
+DEV,par_sujet,croisement,X haut | hausse,30,12,6793,1.0509,0.3001,3.502,10,False,-1.2084,0.4499,-2.686,4,False,0.796,0.0084
+DEV,par_sujet,croisement,X haut | reste,30,12,277965,3.3865,0.0863,39.246,12,True,0.2676,0.0703,3.807,10,False,32.576,1.1032
+DEV,par_sujet,croisement,X bas | hausse,60,12,22353,-1.3404,0.3849,-3.482,2,False,-0.5945,0.531,-1.12,5,False,2.62,-0.0351
+DEV,par_sujet,croisement,X bas | reste,60,12,251287,3.085,0.0698,44.208,12,True,0.4076,0.048,8.493,12,True,29.45,0.9085
+DEV,par_sujet,croisement,X moyen | hausse,60,12,22682,-0.3272,0.3613,-0.906,7,False,-0.972,0.4663,-2.085,5,False,2.658,-0.0087
+DEV,par_sujet,croisement,X moyen | reste,60,12,272199,3.143,0.0895,35.128,12,True,0.3228,0.1136,2.842,9,False,31.9,1.0026
+DEV,par_sujet,croisement,X haut | hausse,60,12,22208,2.0035,0.3789,5.288,11,False,-1.1244,0.4998,-2.25,3,False,2.603,0.0521
+DEV,par_sujet,croisement,X haut | reste,60,12,262550,4.8175,0.0799,60.284,12,True,0.6707,0.0783,8.57,12,True,30.77,1.4823
+DEV,par_sujet,croisement,X bas | hausse,90,12,33109,-1.7358,0.3951,-4.394,1,False,-0.6188,0.4772,-1.297,5,False,3.88,-0.0674
+DEV,par_sujet,croisement,X bas | reste,90,12,240531,3.5096,0.0869,40.384,12,True,0.6905,0.0724,9.531,12,True,28.189,0.9893
+DEV,par_sujet,croisement,X moyen | hausse,90,12,31344,-0.6368,0.4271,-1.491,4,False,-0.753,0.5028,-1.498,4,False,3.673,-0.0234
+DEV,par_sujet,croisement,X moyen | reste,90,12,263537,3.1543,0.1455,21.685,12,True,0.3818,0.1317,2.898,9,False,30.885,0.9742
+DEV,par_sujet,croisement,X haut | hausse,90,12,31894,1.2369,0.443,2.792,10,False,-1.2575,0.5679,-2.214,3,False,3.738,0.0462
+DEV,par_sujet,croisement,X haut | reste,90,12,252864,4.1365,0.0697,59.331,12,True,0.8357,0.084,9.951,12,True,29.634,1.2258
+DEV,par_sujet,croisement,X bas | hausse,120,12,40880,-1.7675,0.297,-5.951,1,False,-0.549,0.3328,-1.65,4,False,4.791,-0.0847
+DEV,par_sujet,croisement,X bas | reste,120,12,232760,3.5431,0.0908,39.027,12,True,0.8923,0.0815,10.951,12,True,27.278,0.9665
+DEV,par_sujet,croisement,X moyen | hausse,120,12,36819,-0.6844,0.2748,-2.491,2,False,-0.745,0.3392,-2.197,4,False,4.315,-0.0295
+DEV,par_sujet,croisement,X moyen | reste,120,12,258062,2.9932,0.1135,26.366,12,True,0.5392,0.1128,4.779,11,False,30.244,0.9053
+DEV,par_sujet,croisement,X haut | hausse,120,12,37476,0.7803,0.3281,2.379,9,False,-1.2858,0.4399,-2.923,3,False,4.392,0.0343
+DEV,par_sujet,croisement,X haut | reste,120,12,247282,3.4472,0.0611,56.386,12,True,0.8847,0.0795,11.131,12,True,28.98,0.999
+DEV,global,tercile,X bas,5,12,284426,-0.1864,0.0581,-3.21,4,False,-0.2673,0.0569,-4.699,0,True,33.333,-0.0621
+DEV,global,tercile,X moyen,5,12,284426,-0.056,0.0367,-1.526,3,False,-0.1549,0.0421,-3.681,1,False,33.333,-0.0187
+DEV,global,tercile,X haut,5,12,284427,-0.0089,0.0388,-0.229,7,False,-0.1817,0.0492,-3.693,3,False,33.333,-0.003
+DEV,global,tercile,X bas,10,12,284426,0.1066,0.0762,1.398,8,False,-0.2514,0.062,-4.053,1,False,33.333,0.0355
+DEV,global,tercile,X moyen,10,12,284426,0.2539,0.0476,5.34,10,False,-0.1423,0.0581,-2.448,4,False,33.333,0.0846
+DEV,global,tercile,X haut,10,12,284427,0.5422,0.0551,9.84,12,True,-0.142,0.0709,-2.004,4,False,33.333,0.1807
+DEV,global,tercile,X bas,15,12,284426,0.5597,0.0877,6.379,11,False,-0.2053,0.0687,-2.988,2,False,33.333,0.1866
+DEV,global,tercile,X moyen,15,12,284426,0.6797,0.0684,9.936,12,True,-0.0822,0.0646,-1.272,5,False,33.333,0.2266
+DEV,global,tercile,X haut,15,12,284427,1.3799,0.0857,16.105,12,True,-0.0094,0.08,-0.118,5,False,33.333,0.46
+DEV,global,tercile,X bas,30,12,284426,1.7153,0.08,21.45,12,True,0.0896,0.0938,0.955,9,False,33.333,0.5718
+DEV,global,tercile,X moyen,30,12,284426,1.8648,0.0639,29.18,12,True,0.0912,0.064,1.425,9,False,33.333,0.6216
+DEV,global,tercile,X haut,30,12,284427,3.5062,0.0826,42.433,12,True,0.4148,0.0847,4.898,11,False,33.333,1.1687
+DEV,global,tercile,X bas,60,12,284426,2.6777,0.0811,33.014,12,True,0.2553,0.0913,2.796,10,False,33.333,0.8926
+DEV,global,tercile,X moyen,60,12,284426,2.8173,0.0571,49.317,12,True,0.315,0.0648,4.864,11,False,33.333,0.9391
+DEV,global,tercile,X haut,60,12,284427,4.8325,0.0752,64.291,12,True,0.821,0.0785,10.458,12,True,33.333,1.6108
+DEV,global,tercile,X bas,90,12,284426,2.8692,0.0968,29.645,12,True,0.362,0.0969,3.734,9,False,33.333,0.9564
+DEV,global,tercile,X moyen,90,12,284426,2.7336,0.0486,56.3,12,True,0.4936,0.0594,8.304,12,True,33.333,0.9112
+DEV,global,tercile,X haut,90,12,284427,3.9243,0.0708,55.413,12,True,0.8855,0.0822,10.771,12,True,33.333,1.3081
+DEV,global,tercile,X bas,120,12,284426,2.8399,0.1086,26.149,12,True,0.5342,0.0977,5.466,11,False,33.333,0.9466
+DEV,global,tercile,X moyen,120,12,284426,2.4824,0.0357,69.584,12,True,0.6105,0.0468,13.052,12,True,33.333,0.8275
+DEV,global,tercile,X haut,120,12,284427,3.0412,0.0537,56.603,12,True,0.7632,0.0702,10.866,12,True,33.333,1.0137
+DEV,global,croisement,X bas | hausse,5,12,11,-0.1276,0.2001,-0.638,6,False,0.0358,0.193,0.185,6,False,0.001,-0.0
+DEV,global,croisement,X bas | reste,5,12,284415,-0.1864,0.0581,-3.21,4,False,-0.2673,0.0569,-4.699,0,True,33.332,-0.0621
+DEV,global,croisement,X moyen | hausse,5,12,7,0.0786,0.0949,0.828,6,False,0.1262,0.0991,1.274,10,False,0.001,0.0
+DEV,global,croisement,X moyen | reste,5,12,284419,-0.056,0.0367,-1.526,3,False,-0.155,0.0421,-3.681,1,False,33.332,-0.0187
+DEV,global,croisement,X haut | hausse,5,12,3,-0.0845,0.1724,-0.49,6,False,-0.0377,0.1516,-0.249,5,False,0.0,-0.0
+DEV,global,croisement,X haut | reste,5,12,284424,-0.0089,0.0388,-0.229,7,False,-0.1817,0.0492,-3.693,3,False,33.333,-0.003
+DEV,global,croisement,X bas | hausse,10,12,146,-0.9806,0.3675,-2.668,3,False,-0.9579,0.5205,-1.84,6,False,0.017,-0.0002
+DEV,global,croisement,X bas | reste,10,12,284280,0.1068,0.0762,1.402,8,False,-0.2512,0.062,-4.054,1,False,33.316,0.0356
+DEV,global,croisement,X moyen | hausse,10,12,108,0.0178,0.3455,0.052,6,False,-0.5218,0.4218,-1.237,5,False,0.013,0.0
+DEV,global,croisement,X moyen | reste,10,12,284318,0.2539,0.0476,5.334,10,False,-0.1422,0.0581,-2.448,4,False,33.321,0.0846
+DEV,global,croisement,X haut | hausse,10,12,86,0.4119,0.2608,1.579,7,False,-0.5071,0.3967,-1.278,4,False,0.01,0.0
+DEV,global,croisement,X haut | reste,10,12,284341,0.5425,0.0551,9.849,12,True,-0.142,0.0709,-2.004,4,False,33.323,0.1808
+DEV,global,croisement,X bas | hausse,15,12,1172,-0.9075,0.3883,-2.337,2,False,-1.1532,0.6622,-1.742,4,False,0.137,-0.0012
+DEV,global,croisement,X bas | reste,15,12,283254,0.5644,0.088,6.413,11,False,-0.2019,0.068,-2.969,2,False,33.196,0.1874
+DEV,global,croisement,X moyen | hausse,15,12,949,-0.309,0.3821,-0.809,4,False,-0.9975,0.629,-1.586,5,False,0.111,-0.0003
+DEV,global,croisement,X moyen | reste,15,12,283477,0.6824,0.068,10.031,12,True,-0.0792,0.0634,-1.249,6,False,33.222,0.2267
+DEV,global,croisement,X haut | hausse,15,12,648,0.8048,0.3783,2.127,8,False,-0.8302,0.5635,-1.473,5,False,0.076,0.0006
+DEV,global,croisement,X haut | reste,15,12,283779,1.3805,0.0855,16.152,12,True,-0.0081,0.0793,-0.103,6,False,33.257,0.4591
+DEV,global,croisement,X bas | hausse,30,12,8181,-1.4962,0.401,-3.731,1,False,-1.0425,0.5543,-1.881,3,False,0.959,-0.0143
+DEV,global,croisement,X bas | reste,30,12,276245,1.8026,0.0832,21.662,12,True,0.117,0.0921,1.271,9,False,32.375,0.5836
+DEV,global,croisement,X moyen | hausse,30,12,8223,-0.7573,0.3488,-2.171,2,False,-1.146,0.5636,-2.033,4,False,0.964,-0.0073
+DEV,global,croisement,X moyen | reste,30,12,276203,1.9383,0.0651,29.777,12,True,0.1222,0.0565,2.163,10,False,32.37,0.6274
+DEV,global,croisement,X haut | hausse,30,12,6512,1.7774,0.289,6.15,12,True,-0.5567,0.423,-1.316,4,False,0.763,0.0136
+DEV,global,croisement,X haut | reste,30,12,277915,3.5283,0.0833,42.337,12,True,0.4318,0.081,5.333,11,False,32.57,1.1492
+DEV,global,croisement,X bas | hausse,60,12,22267,-2.2093,0.3913,-5.645,0,True,-0.6537,0.4928,-1.327,5,False,2.61,-0.0577
+DEV,global,croisement,X bas | reste,60,12,262159,3.1091,0.1066,29.176,12,True,0.3198,0.0882,3.625,11,False,30.724,0.9552
+DEV,global,croisement,X moyen | hausse,60,12,23499,-0.4267,0.3673,-1.162,6,False,-0.7558,0.5233,-1.444,5,False,2.754,-0.0118
+DEV,global,croisement,X moyen | reste,60,12,260927,3.1054,0.0666,46.644,12,True,0.3785,0.0587,6.445,11,False,30.579,0.9496
+DEV,global,croisement,X haut | hausse,60,12,21477,2.5058,0.3593,6.974,11,False,-0.4121,0.4815,-0.856,6,False,2.517,0.0631
+DEV,global,croisement,X haut | reste,60,12,262950,4.9986,0.0725,68.93,12,True,0.8953,0.07,12.785,12,True,30.816,1.5404
+DEV,global,croisement,X bas | hausse,90,12,32238,-2.6944,0.419,-6.431,0,True,-0.5136,0.4754,-1.08,4,False,3.778,-0.1018
+DEV,global,croisement,X bas | reste,90,12,252188,3.6569,0.1405,26.022,12,True,0.4605,0.0944,4.877,11,False,29.555,1.0808
+DEV,global,croisement,X moyen | hausse,90,12,32903,-0.8047,0.3995,-2.015,3,False,-0.7296,0.5137,-1.42,4,False,3.856,-0.031
+DEV,global,croisement,X moyen | reste,90,12,251523,3.2136,0.068,47.277,12,True,0.5951,0.0682,8.72,12,True,29.477,0.9473
+DEV,global,croisement,X haut | hausse,90,12,31206,1.5695,0.4303,3.647,11,False,-0.6506,0.5485,-1.186,4,False,3.657,0.0574
+DEV,global,croisement,X haut | reste,90,12,253221,4.1675,0.0687,60.649,12,True,1.0375,0.0794,13.065,12,True,29.676,1.2368
+DEV,global,croisement,X bas | hausse,120,12,39418,-2.7781,0.2954,-9.404,0,True,-0.4627,0.3186,-1.452,3,False,4.62,-0.1283
+DEV,global,croisement,X bas | reste,120,12,245008,3.8951,0.1446,26.939,12,True,0.6773,0.1043,6.492,11,False,28.714,1.1184
+DEV,global,croisement,X moyen | hausse,120,12,38704,-0.8622,0.2726,-3.163,1,False,-0.5859,0.3556,-1.648,4,False,4.536,-0.0391
+DEV,global,croisement,X moyen | reste,120,12,245722,3.0558,0.0613,49.827,12,True,0.7144,0.0673,10.618,12,True,28.797,0.88
+DEV,global,croisement,X haut | hausse,120,12,37053,0.9907,0.3209,3.088,10,False,-0.8768,0.4435,-1.977,4,False,4.342,0.043
+DEV,global,croisement,X haut | reste,120,12,247374,3.3142,0.0599,55.289,12,True,0.9689,0.0677,14.317,12,True,28.991,0.9608
+VALIDATION,par_sujet,tercile,X bas,5,12,494085,-0.1932,0.0641,-3.012,4,False,-0.2743,0.0626,-4.38,1,False,32.971,-0.0637
+VALIDATION,par_sujet,tercile,X moyen,5,12,504738,-0.0656,0.0472,-1.388,5,False,-0.1746,0.0517,-3.379,1,False,33.681,-0.0221
+VALIDATION,par_sujet,tercile,X haut,5,12,499741,0.0224,0.0458,0.489,9,False,-0.1692,0.0538,-3.147,2,False,33.348,0.0075
+VALIDATION,par_sujet,tercile,X bas,10,12,494085,0.1395,0.0754,1.851,9,False,-0.2313,0.0614,-3.767,1,False,32.971,0.046
+VALIDATION,par_sujet,tercile,X moyen,10,12,504738,0.3057,0.0481,6.349,12,True,-0.1286,0.0595,-2.161,4,False,33.681,0.103
+VALIDATION,par_sujet,tercile,X haut,10,12,499741,0.6503,0.0548,11.87,12,True,-0.0982,0.0748,-1.312,5,False,33.348,0.2169
+VALIDATION,par_sujet,tercile,X bas,15,12,494085,0.5928,0.0949,6.248,11,False,-0.1948,0.0761,-2.56,2,False,32.971,0.1954
+VALIDATION,par_sujet,tercile,X moyen,15,12,504738,0.7757,0.0693,11.192,12,True,-0.0734,0.0572,-1.283,4,False,33.681,0.2613
+VALIDATION,par_sujet,tercile,X haut,15,12,499741,1.4939,0.0874,17.094,12,True,0.0082,0.0691,0.118,7,False,33.348,0.4982
+VALIDATION,par_sujet,tercile,X bas,30,12,494085,1.7436,0.0997,17.496,12,True,0.1718,0.0985,1.744,9,False,32.971,0.5749
+VALIDATION,par_sujet,tercile,X moyen,30,12,504738,2.0188,0.0738,27.373,12,True,0.137,0.0626,2.19,9,False,33.681,0.68
+VALIDATION,par_sujet,tercile,X haut,30,12,499741,3.6387,0.0955,38.095,12,True,0.3772,0.0764,4.936,11,False,33.348,1.2134
+VALIDATION,par_sujet,tercile,X bas,60,12,494085,2.6787,0.1252,21.387,12,True,0.298,0.1118,2.666,10,False,32.971,0.8832
+VALIDATION,par_sujet,tercile,X moyen,60,12,504738,2.8754,0.0634,45.327,12,True,0.2852,0.0706,4.039,10,False,33.681,0.9685
+VALIDATION,par_sujet,tercile,X haut,60,12,499741,4.8251,0.082,58.81,12,True,0.7517,0.0855,8.792,12,True,33.348,1.6091
+VALIDATION,par_sujet,tercile,X bas,90,12,494085,2.7755,0.1283,21.637,12,True,0.3776,0.1059,3.566,11,False,32.971,0.9151
+VALIDATION,par_sujet,tercile,X moyen,90,12,504738,2.6964,0.0449,60.027,12,True,0.4325,0.0629,6.878,12,True,33.681,0.9082
+VALIDATION,par_sujet,tercile,X haut,90,12,499741,3.9111,0.0587,66.611,12,True,0.895,0.0806,11.111,12,True,33.348,1.3043
+VALIDATION,par_sujet,tercile,X bas,120,12,494085,2.6222,0.1413,18.565,12,True,0.5136,0.1345,3.818,10,False,32.971,0.8646
+VALIDATION,par_sujet,tercile,X moyen,120,12,504738,2.3914,0.0598,39.999,12,True,0.5603,0.0634,8.835,12,True,33.681,0.8055
+VALIDATION,par_sujet,tercile,X haut,120,12,499741,3.0814,0.0607,50.743,12,True,0.9149,0.0715,12.805,12,True,33.348,1.0276
+VALIDATION,par_sujet,croisement,X bas | hausse,5,12,29,0.317,0.1485,2.135,7,False,0.5067,0.1602,3.162,9,False,0.002,0.0
+VALIDATION,par_sujet,croisement,X bas | reste,5,12,494056,-0.1933,0.0641,-3.013,4,False,-0.2744,0.0626,-4.381,1,False,32.969,-0.0637
+VALIDATION,par_sujet,croisement,X moyen | hausse,5,12,37,-0.0924,0.0964,-0.958,4,False,0.2334,0.1239,1.883,9,False,0.002,-0.0
+VALIDATION,par_sujet,croisement,X moyen | reste,5,12,504701,-0.0656,0.0472,-1.389,5,False,-0.1747,0.0517,-3.381,1,False,33.679,-0.0221
+VALIDATION,par_sujet,croisement,X haut | hausse,5,12,25,-0.0332,0.1197,-0.277,6,False,-0.0679,0.1685,-0.403,4,False,0.002,-0.0
+VALIDATION,par_sujet,croisement,X haut | reste,5,12,499716,0.0224,0.0458,0.488,9,False,-0.1693,0.0538,-3.148,2,False,33.346,0.0075
+VALIDATION,par_sujet,croisement,X bas | hausse,10,12,315,-0.6542,0.3698,-1.769,3,False,-0.6837,0.5103,-1.34,4,False,0.021,-0.0001
+VALIDATION,par_sujet,croisement,X bas | reste,10,12,493770,0.1401,0.0753,1.862,9,False,-0.2308,0.0613,-3.765,1,False,32.95,0.0462
+VALIDATION,par_sujet,croisement,X moyen | hausse,10,12,365,-0.5804,0.2912,-1.993,2,False,-0.7295,0.4566,-1.598,4,False,0.024,-0.0001
+VALIDATION,par_sujet,croisement,X moyen | reste,10,12,504373,0.3063,0.048,6.379,12,True,-0.1284,0.0593,-2.166,4,False,33.657,0.1031
+VALIDATION,par_sujet,croisement,X haut | hausse,10,12,221,-0.1224,0.2898,-0.422,5,False,-0.6403,0.4457,-1.437,4,False,0.015,-0.0
+VALIDATION,par_sujet,croisement,X haut | reste,10,12,499520,0.6504,0.0548,11.877,12,True,-0.0981,0.0748,-1.312,5,False,33.333,0.2168
+VALIDATION,par_sujet,croisement,X bas | hausse,15,12,1984,-1.0729,0.4087,-2.625,2,False,-1.0788,0.6742,-1.6,5,False,0.132,-0.0014
+VALIDATION,par_sujet,croisement,X bas | reste,15,12,492101,0.5988,0.095,6.306,11,False,-0.1911,0.0757,-2.525,2,False,32.838,0.1966
+VALIDATION,par_sujet,croisement,X moyen | hausse,15,12,2064,-0.6734,0.3922,-1.717,3,False,-1.1782,0.6616,-1.781,5,False,0.138,-0.0009
+VALIDATION,par_sujet,croisement,X moyen | reste,15,12,502674,0.7816,0.0687,11.381,12,True,-0.0687,0.056,-1.227,5,False,33.544,0.2622
+VALIDATION,par_sujet,croisement,X haut | hausse,15,12,1355,0.577,0.3966,1.455,7,False,-0.8043,0.5821,-1.382,5,False,0.09,0.0005
+VALIDATION,par_sujet,croisement,X haut | reste,15,12,498386,1.4961,0.0872,17.163,12,True,0.0102,0.0685,0.149,7,False,33.258,0.4976
+VALIDATION,par_sujet,croisement,X bas | hausse,30,12,13901,-2.0028,0.4272,-4.689,1,False,-1.1965,0.5789,-2.067,3,False,0.928,-0.0186
+VALIDATION,par_sujet,croisement,X bas | reste,30,12,480184,1.8489,0.101,18.31,12,True,0.2099,0.0991,2.118,10,False,32.043,0.5924
+VALIDATION,par_sujet,croisement,X moyen | hausse,30,12,14972,-0.8579,0.3666,-2.34,3,False,-1.0129,0.5392,-1.878,4,False,0.999,-0.0086
+VALIDATION,par_sujet,croisement,X moyen | reste,30,12,489766,2.1009,0.0723,29.066,12,True,0.1738,0.0578,3.008,10,False,32.682,0.6866
+VALIDATION,par_sujet,croisement,X haut | hausse,30,12,12207,1.4484,0.3104,4.667,12,True,-0.6075,0.4222,-1.439,4,False,0.815,0.0118
+VALIDATION,par_sujet,croisement,X haut | reste,30,12,487534,3.6877,0.0956,38.563,12,True,0.3982,0.0737,5.403,11,False,32.533,1.1997
+VALIDATION,par_sujet,croisement,X bas | hausse,60,12,39483,-2.2589,0.3916,-5.768,0,True,-0.8148,0.5244,-1.554,5,False,2.635,-0.0595
+VALIDATION,par_sujet,croisement,X bas | reste,60,12,454602,3.1471,0.1436,21.91,12,True,0.3961,0.1157,3.423,11,False,30.336,0.9547
+VALIDATION,par_sujet,croisement,X moyen | hausse,60,12,40323,-0.6429,0.3608,-1.782,4,False,-0.6034,0.5183,-1.164,5,False,2.691,-0.0173
+VALIDATION,par_sujet,croisement,X moyen | reste,60,12,464415,3.1914,0.0669,47.7,12,True,0.3722,0.0645,5.767,11,False,30.991,0.989
+VALIDATION,par_sujet,croisement,X haut | hausse,60,12,38378,2.3671,0.3682,6.429,11,False,-0.2137,0.4875,-0.438,6,False,2.561,0.0606
+VALIDATION,par_sujet,croisement,X haut | reste,60,12,461363,5.0193,0.08,62.758,12,True,0.8177,0.0783,10.438,12,True,30.787,1.5453
+VALIDATION,par_sujet,croisement,X bas | hausse,90,12,58482,-2.512,0.4236,-5.93,0,True,-0.7369,0.4826,-1.527,4,False,3.903,-0.098
+VALIDATION,par_sujet,croisement,X bas | reste,90,12,435603,3.5882,0.1651,21.732,12,True,0.5363,0.1177,4.556,11,False,29.068,1.043
+VALIDATION,par_sujet,croisement,X moyen | hausse,90,12,55253,-0.9629,0.4223,-2.28,2,False,-0.6008,0.519,-1.158,4,False,3.687,-0.0355
+VALIDATION,par_sujet,croisement,X moyen | reste,90,12,449485,3.1852,0.0636,50.09,12,True,0.5753,0.0765,7.523,11,False,29.994,0.9554
+VALIDATION,par_sujet,croisement,X haut | hausse,90,12,54576,1.5534,0.4438,3.5,11,False,-0.177,0.5606,-0.316,6,False,3.642,0.0566
+VALIDATION,par_sujet,croisement,X haut | reste,90,12,445165,4.1922,0.0664,63.158,12,True,1.0028,0.0833,12.032,12,True,29.706,1.2453
+VALIDATION,par_sujet,croisement,X bas | hausse,120,12,71928,-2.5426,0.3094,-8.218,0,True,-0.6952,0.3228,-2.154,3,False,4.8,-0.122
+VALIDATION,par_sujet,croisement,X bas | reste,120,12,422157,3.6274,0.1801,20.143,12,True,0.7285,0.1547,4.708,11,False,28.171,1.0219
+VALIDATION,par_sujet,croisement,X moyen | hausse,120,12,64273,-0.9613,0.2971,-3.236,2,False,-0.5074,0.3511,-1.445,4,False,4.289,-0.0412
+VALIDATION,par_sujet,croisement,X moyen | reste,120,12,440465,2.9291,0.0886,33.057,12,True,0.728,0.0825,8.82,12,True,29.392,0.8609
+VALIDATION,par_sujet,croisement,X haut | hausse,120,12,63588,1.0696,0.35,3.056,9,False,-0.1268,0.4324,-0.293,6,False,4.243,0.0454
+VALIDATION,par_sujet,croisement,X haut | reste,120,12,436153,3.3989,0.0844,40.289,12,True,1.0437,0.0874,11.944,12,True,29.105,0.9892
+VALIDATION,global,tercile,X bas,5,12,499521,-0.1753,0.0617,-2.841,4,False,-0.2637,0.0616,-4.283,0,True,33.333,-0.0584
+VALIDATION,global,tercile,X moyen,5,12,499521,-0.0522,0.0438,-1.192,5,False,-0.166,0.0486,-3.412,1,False,33.333,-0.0174
+VALIDATION,global,tercile,X haut,5,12,499522,0.0503,0.0441,1.141,9,False,-0.1586,0.0523,-3.031,2,False,33.333,0.0168
+VALIDATION,global,tercile,X bas,10,12,499521,0.1633,0.0721,2.267,8,False,-0.2168,0.0571,-3.794,1,False,33.333,0.0544
+VALIDATION,global,tercile,X moyen,10,12,499521,0.315,0.044,7.159,12,True,-0.1235,0.0579,-2.133,4,False,33.333,0.105
+VALIDATION,global,tercile,X haut,10,12,499522,0.7368,0.0524,14.058,12,True,-0.0634,0.0749,-0.847,5,False,33.333,0.2456
+VALIDATION,global,tercile,X bas,15,12,499521,0.604,0.098,6.163,12,True,-0.1835,0.0768,-2.39,2,False,33.333,0.2013
+VALIDATION,global,tercile,X moyen,15,12,499521,0.7823,0.0665,11.755,12,True,-0.059,0.057,-1.035,4,False,33.333,0.2608
+VALIDATION,global,tercile,X haut,15,12,499522,1.6186,0.0796,20.331,12,True,0.0628,0.0687,0.913,7,False,33.333,0.5395
+VALIDATION,global,tercile,X bas,30,12,499521,1.7106,0.1008,16.965,12,True,0.1664,0.0901,1.847,9,False,33.333,0.5702
+VALIDATION,global,tercile,X moyen,30,12,499521,2.0576,0.0671,30.665,12,True,0.1999,0.0596,3.352,9,False,33.333,0.6859
+VALIDATION,global,tercile,X haut,30,12,499522,3.8913,0.0878,44.303,12,True,0.5254,0.0787,6.674,12,True,33.333,1.2971
+VALIDATION,global,tercile,X bas,60,12,499521,2.6225,0.1272,20.62,12,True,0.2449,0.1049,2.335,10,False,33.333,0.8742
+VALIDATION,global,tercile,X moyen,60,12,499521,3.0161,0.0581,51.906,12,True,0.4374,0.0615,7.113,12,True,33.333,1.0054
+VALIDATION,global,tercile,X haut,60,12,499522,5.1632,0.0793,65.134,12,True,0.9228,0.0908,10.16,12,True,33.333,1.7211
+VALIDATION,global,tercile,X bas,90,12,499521,2.5797,0.125,20.635,12,True,0.2992,0.1031,2.901,11,False,33.333,0.8599
+VALIDATION,global,tercile,X moyen,90,12,499521,2.8853,0.0373,77.437,12,True,0.5761,0.0543,10.615,12,True,33.333,0.9618
+VALIDATION,global,tercile,X haut,90,12,499522,4.3104,0.0569,75.72,12,True,1.1036,0.0815,13.537,12,True,33.333,1.4368
+VALIDATION,global,tercile,X bas,120,12,499521,2.5381,0.1473,17.229,12,True,0.4181,0.139,3.007,10,False,33.333,0.846
+VALIDATION,global,tercile,X moyen,120,12,499521,2.5669,0.0535,47.96,12,True,0.6584,0.0552,11.93,12,True,33.333,0.8556
+VALIDATION,global,tercile,X haut,120,12,499522,3.5631,0.0611,58.346,12,True,1.2258,0.0691,17.728,12,True,33.333,1.1877
+VALIDATION,global,croisement,X bas | hausse,5,12,50,0.0913,0.1227,0.744,7,False,0.2305,0.1111,2.076,9,False,0.003,0.0
+VALIDATION,global,croisement,X bas | reste,5,12,499471,-0.1753,0.0617,-2.842,4,False,-0.2638,0.0616,-4.285,0,True,33.33,-0.0584
+VALIDATION,global,croisement,X moyen | hausse,5,12,27,0.1774,0.1621,1.094,7,False,0.2693,0.1872,1.438,9,False,0.002,0.0
+VALIDATION,global,croisement,X moyen | reste,5,12,499494,-0.0522,0.0438,-1.193,5,False,-0.166,0.0486,-3.414,1,False,33.332,-0.0174
+VALIDATION,global,croisement,X haut | hausse,5,12,14,-0.8829,0.1183,-7.462,0,True,-0.4983,0.1415,-3.522,2,False,0.001,-0.0
+VALIDATION,global,croisement,X haut | reste,5,12,499508,0.0504,0.0441,1.142,9,False,-0.1585,0.0523,-3.03,2,False,33.332,0.0168
+VALIDATION,global,croisement,X bas | hausse,10,12,519,-0.9152,0.3671,-2.493,3,False,-0.9019,0.532,-1.695,4,False,0.035,-0.0003
+VALIDATION,global,croisement,X bas | reste,10,12,499002,0.1639,0.072,2.278,8,False,-0.2164,0.057,-3.794,1,False,33.299,0.0546
+VALIDATION,global,croisement,X moyen | hausse,10,12,199,-0.4706,0.2686,-1.752,4,False,-0.8088,0.4551,-1.777,4,False,0.013,-0.0001
+VALIDATION,global,croisement,X moyen | reste,10,12,499322,0.3152,0.0439,7.172,12,True,-0.1233,0.0578,-2.135,4,False,33.32,0.105
+VALIDATION,global,croisement,X haut | hausse,10,12,183,-0.3751,0.3029,-1.238,5,False,-0.7812,0.4141,-1.886,4,False,0.012,-0.0
+VALIDATION,global,croisement,X haut | reste,10,12,499339,0.7371,0.0524,14.069,12,True,-0.0633,0.0749,-0.846,5,False,33.321,0.2456
+VALIDATION,global,croisement,X bas | hausse,15,12,2704,-1.2117,0.41,-2.955,2,False,-1.065,0.6974,-1.527,5,False,0.18,-0.0022
+VALIDATION,global,croisement,X bas | reste,15,12,496817,0.6116,0.0979,6.247,12,True,-0.1792,0.0762,-2.35,3,False,33.153,0.2028
+VALIDATION,global,croisement,X moyen | hausse,15,12,1473,-0.7128,0.3934,-1.812,3,False,-1.2311,0.6726,-1.83,4,False,0.098,-0.0007
+VALIDATION,global,croisement,X moyen | reste,15,12,498048,0.7875,0.0661,11.906,12,True,-0.0552,0.056,-0.986,6,False,33.235,0.2617
+VALIDATION,global,croisement,X haut | hausse,15,12,1226,0.7921,0.3896,2.033,8,False,-0.5972,0.565,-1.057,5,False,0.082,0.0006
+VALIDATION,global,croisement,X haut | reste,15,12,498296,1.6189,0.0795,20.377,12,True,0.0636,0.0682,0.932,7,False,33.252,0.5383
+VALIDATION,global,croisement,X bas | hausse,30,12,16679,-2.136,0.4168,-5.125,1,False,-1.1607,0.5674,-2.046,3,False,1.113,-0.0238
+VALIDATION,global,croisement,X bas | reste,30,12,482842,1.8273,0.103,17.736,12,True,0.2068,0.0908,2.278,10,False,32.22,0.5888
+VALIDATION,global,croisement,X moyen | hausse,30,12,12668,-1.0098,0.3708,-2.723,2,False,-1.0447,0.5459,-1.914,4,False,0.845,-0.0085
+VALIDATION,global,croisement,X moyen | reste,30,12,486853,2.1489,0.0674,31.859,12,True,0.239,0.054,4.421,10,False,32.488,0.6981
+VALIDATION,global,croisement,X haut | hausse,30,12,11733,1.7818,0.2979,5.981,12,True,-0.4931,0.4167,-1.183,4,False,0.783,0.014
+VALIDATION,global,croisement,X haut | reste,30,12,487789,3.9151,0.0871,44.965,12,True,0.5352,0.073,7.334,12,True,32.55,1.2744
+VALIDATION,global,croisement,X bas | hausse,60,12,43412,-2.752,0.4056,-6.786,0,True,-0.7456,0.515,-1.448,5,False,2.897,-0.0797
+VALIDATION,global,croisement,X bas | reste,60,12,456109,3.2392,0.1478,21.92,12,True,0.3323,0.1076,3.09,11,False,30.436,0.9859
+VALIDATION,global,croisement,X moyen | hausse,60,12,37110,-0.7506,0.3595,-2.088,4,False,-0.7056,0.5238,-1.347,5,False,2.476,-0.0186
+VALIDATION,global,croisement,X moyen | reste,60,12,462411,3.3693,0.0652,51.683,12,True,0.5488,0.0559,9.82,12,True,30.857,1.0397
+VALIDATION,global,croisement,X haut | hausse,60,12,37662,2.637,0.3609,7.306,11,False,-0.0799,0.4847,-0.165,6,False,2.513,0.0663
+VALIDATION,global,croisement,X haut | reste,60,12,461860,5.3075,0.0735,72.162,12,True,0.9381,0.0774,12.12,12,True,30.82,1.6358
+VALIDATION,global,croisement,X bas | hausse,90,12,61135,-3.1136,0.4433,-7.023,0,True,-0.7759,0.4706,-1.649,4,False,4.08,-0.127
+VALIDATION,global,croisement,X bas | reste,90,12,438386,3.5647,0.1673,21.307,12,True,0.467,0.1157,4.036,11,False,29.254,1.0428
+VALIDATION,global,croisement,X moyen | hausse,90,12,52791,-1.1086,0.4004,-2.769,1,False,-0.7368,0.5109,-1.442,4,False,3.523,-0.0391
+VALIDATION,global,croisement,X moyen | reste,90,12,446730,3.4545,0.0569,60.702,12,True,0.76,0.0683,11.12,12,True,29.811,1.0298
+VALIDATION,global,croisement,X haut | hausse,90,12,54385,1.7425,0.4289,4.062,11,False,-0.2196,0.5546,-0.396,6,False,3.629,0.0632
+VALIDATION,global,croisement,X haut | reste,90,12,445137,4.5625,0.0586,77.87,12,True,1.1751,0.0733,16.031,12,True,29.704,1.3553
+VALIDATION,global,croisement,X bas | hausse,120,12,72970,-3.1363,0.3143,-9.98,0,True,-0.8488,0.3031,-2.801,3,False,4.869,-0.1527
+VALIDATION,global,croisement,X bas | reste,120,12,426551,3.7274,0.1887,19.748,12,True,0.6384,0.1629,3.919,10,False,28.464,1.061
+VALIDATION,global,croisement,X moyen | hausse,120,12,62620,-1.1972,0.2888,-4.146,1,False,-0.6012,0.349,-1.723,4,False,4.179,-0.05
+VALIDATION,global,croisement,X moyen | reste,120,12,436901,3.2178,0.0836,38.492,12,True,0.8611,0.0759,11.339,12,True,29.155,0.9381
+VALIDATION,global,croisement,X haut | hausse,120,12,64199,1.1502,0.3351,3.432,10,False,-0.16,0.4295,-0.373,6,False,4.284,0.0493
+VALIDATION,global,croisement,X haut | reste,120,12,435323,3.8767,0.0836,46.367,12,True,1.3452,0.0777,17.319,12,True,29.049,1.1262

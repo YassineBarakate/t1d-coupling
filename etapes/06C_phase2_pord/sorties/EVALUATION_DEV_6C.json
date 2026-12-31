@@ -1,0 +1,89 @@
+{
+ "quand": "2026-12-26T05:09:55",
+ "sujets": 77,
+ "origines": 853279,
+ "regime": [
+  288,
+  64
+ ],
+ "identite_fonctions": {
+  "metriques": {
+   "source": "etape 5, code/i_evaluer.py",
+   "lignes": 15,
+   "sha256_du_texte": "eb045b5d3055ef9e",
+   "identique": true
+  },
+  "contraste": {
+   "source": "etape 5, code/m_contrastes.py",
+   "lignes": 7,
+   "sha256_du_texte": "76bd05d95ac09126",
+   "identique": true
+  },
+  "lecture": {
+   "source": "etape 5, code/m_contrastes.py",
+   "lignes": 9,
+   "sha256_du_texte": "7d792fa6667cdac5",
+   "identique": true
+  }
+ },
+ "reseaux": {
+  "prior_Pcal": {
+   "origines": 853279,
+   "prior_min": 0.1,
+   "prior_max": 24.7508526,
+   "part_au_plancher_pct": 1e-05
+  },
+  "prior_Pord": {
+   "origines": 853279,
+   "prior_min": 0.1,
+   "prior_max": 40.6925011,
+   "part_au_plancher_pct": 1e-05
+  }
+ },
+ "controle_croise": {
+  "persistance": {
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "D": {
+   "graines": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787
+   ],
+   "ecart_max": 0.0,
+   "accord": true,
+   "par_graine": {
+    "149": 0.0,
+    "263": 0.0,
+    "397": 0.0,
+    "541": 0.0,
+    "659": 0.0,
+    "787": 0.0
+   }
+  },
+  "Pcal": {
+   "graines": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787
+   ],
+   "ecart_max": 0.0,
+   "accord": true,
+   "par_graine": {
+    "149": 0.0,
+    "263": 0.0,
+    "397": 0.0,
+    "541": 0.0,
+    "659": 0.0,
+    "787": 0.0
+   }
+  }
+ }
+}

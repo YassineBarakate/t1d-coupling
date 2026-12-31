@@ -1,0 +1,37 @@
+PASS tableau D AZT1D
+PASS tableau D BrisT1D
+PASS tableau D CTR3
+PASS tableau D DCLP3
+PASS tableau D DCLP5
+PASS tableau D Flair
+PASS tableau D HUPA-UCM
+PASS tableau D IOBP2
+PASS tableau D Loop
+PASS tableau D ReplaceBG
+PASS tableau D SIESTA
+PASS tableau D ShanghaiT1DM
+PASS F C0 etudes ouvertes
+PASS F C1 quatre entrees
+PASS F C2 pompe
+PASS F C3 CGM non interpole
+PASS F C4 >=14 jours valides
+PASS F C5 insuline plausible
+PASS F C6 sans doublon
+PASS G MARD
+PASS G MAE
+PASS G RMSE
+PASS G biais
+PASS G Loop
+PASS G ReplaceBG
+PASS G AZT1D
+PASS persistance recalculee sur 8 patients (ecart max 0.0e+00)
+PASS decoupage disjoint
+PASS B effectifs
+PASS etudes sans glucides 592
+PASS poids Loop 54
+  dose mediane par etude {'AZT1D': 37.4, 'BrisT1D': 43.7, 'CTR3': 86.1, 'DCLP3': 48.3, 'DCLP5': 34.9, 'Flair': 54.4, 'HUPA-UCM': 35.1, 'IOBP2': 49.6, 'Loop': 38.6, 'ReplaceBG': 41.4, 'SIESTA': 32.4, 'ShanghaiT1DM': 32.9}
+PASS pas de colonne identifiant ETUDES
+PASS pas de colonne identifiant ELIGIBILITE
+PASS pas de colonne identifiant COMPATIBILITE_MODELE
+mots AUDIT 1637
+ECHECS []

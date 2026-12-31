@@ -1,0 +1,4766 @@
+{
+ "quand": "2026-12-26T12:45:34",
+ "verdict": "ACCORD",
+ "pire_marge": 0.9997034967454965,
+ "nb_controles": 466,
+ "decimales": {
+  "MARD_par_sujet": 4,
+  "MARD_groupee": 4,
+  "MARD_D": 4,
+  "MARD_Pcal": 4,
+  "MARD_Pord": 4,
+  "gain_Pord_pct": 3,
+  "gain_Pcal_pct": 3,
+  "degat_Pord_points": 4,
+  "degat_Pcal_points": 4,
+  "part_sans_I_pct": 2,
+  "signe_change_sans_I_pct": 3,
+  "rapport_amplitude_Pord": 4,
+  "mauvais_sens_Pord_pct": 3,
+  "mouvement_complet_median": 4,
+  "contribution_sans_I_median": 4,
+  "alpha": 2
+ },
+ "a_ordre_des_etats": [
+  {
+   "slot": 0,
+   "claim": "S1",
+   "facteur_officiel": 1.0,
+   "alternative": "X",
+   "indiscernable": false,
+   "amplitude_de_l_effet": 1.8964674358111449,
+   "ecart_relatif_claim": 0.00028144776811694596,
+   "ecart_max_claim": 0.0005337565271155142,
+   "ecart_max_alternative": 6.223290584767582,
+   "rapport_alt_sur_claim": 11659.418234000825,
+   "claim_retenu": true
+  },
+  {
+   "slot": 1,
+   "claim": "S2",
+   "facteur_officiel": 1.0,
+   "alternative": "I",
+   "indiscernable": false,
+   "amplitude_de_l_effet": 2.237391749382536,
+   "ecart_relatif_claim": 0.00042458522457897076,
+   "ecart_max_claim": 0.0009499634783827204,
+   "ecart_max_alternative": 1.2018114781328135,
+   "rapport_alt_sur_claim": 1265.1133495982976,
+   "claim_retenu": true
+  },
+  {
+   "slot": 2,
+   "claim": "I",
+   "facteur_officiel": 1.0,
+   "alternative": "S1",
+   "indiscernable": false,
+   "amplitude_de_l_effet": 2.5632640585472366,
+   "ecart_relatif_claim": 0.001048702013405044,
+   "ecart_max_claim": 0.0026881001790872716,
+   "ecart_max_alternative": 1.6651222608181575,
+   "rapport_alt_sur_claim": 619.4420408035313,
+   "claim_retenu": true
+  },
+  {
+   "slot": 3,
+   "claim": "X",
+   "facteur_officiel": 0.05,
+   "alternative": "S2",
+   "indiscernable": false,
+   "amplitude_de_l_effet": 7.882860757338756,
+   "ecart_relatif_claim": 0.0007232834846758201,
+   "ecart_max_claim": 0.00570154299778225,
+   "ecart_max_alternative": 7.237204240740153,
+   "rapport_alt_sur_claim": 1269.3413420814743,
+   "claim_retenu": true
+  },
+  {
+   "slot": 4,
+   "claim": "Q1",
+   "facteur_officiel": 0.85,
+   "alternative": "Q1",
+   "indiscernable": true,
+   "amplitude_de_l_effet": 2.6905478503159426,
+   "ecart_relatif_claim": 0.0008364596478346647,
+   "ecart_max_claim": 0.0022505347073575876,
+   "ecart_max_alternative": 0.0022505347073575876,
+   "rapport_alt_sur_claim": 1.0,
+   "claim_retenu": true
+  },
+  {
+   "slot": 5,
+   "claim": "Q2",
+   "facteur_officiel": 0.85,
+   "alternative": "Q2",
+   "indiscernable": true,
+   "amplitude_de_l_effet": 4.371786991343972,
+   "ecart_relatif_claim": 0.0007981679424873332,
+   "ecart_max_claim": 0.0034894202278739073,
+   "ecart_max_alternative": 0.0034894202278739073,
+   "rapport_alt_sur_claim": 1.0,
+   "claim_retenu": true
+  }
+ ],
+ "controles": [
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|5|0.0|MARD_par_sujet",
+   "fichier": 2.77,
+   "recalcul": 2.770005,
+   "ecart": 4.864645676949664e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|5|0.0|MARD_groupee",
+   "fichier": 2.7382,
+   "recalcul": 2.738206,
+   "ecart": 5.609702579789655e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|10|0.0|MARD_par_sujet",
+   "fichier": 5.2193,
+   "recalcul": 5.21932,
+   "ecart": 1.9869919344550624e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|10|0.0|MARD_groupee",
+   "fichier": 5.1839,
+   "recalcul": 5.183893,
+   "ecart": 6.8783578504039156e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|15|0.0|MARD_par_sujet",
+   "fichier": 7.4612,
+   "recalcul": 7.461242,
+   "ecart": 4.199560622542009e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|15|0.0|MARD_groupee",
+   "fichier": 7.4151,
+   "recalcul": 7.415134,
+   "ecart": 3.383224249642325e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|30|0.0|MARD_par_sujet",
+   "fichier": 13.0687,
+   "recalcul": 13.068729,
+   "ecart": 2.8836979355517656e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|30|0.0|MARD_groupee",
+   "fichier": 13.0124,
+   "recalcul": 13.012399,
+   "ecart": 6.104928154115896e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|60|0.0|MARD_par_sujet",
+   "fichier": 21.1231,
+   "recalcul": 21.123134,
+   "ecart": 3.394762518738048e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|60|0.0|MARD_groupee",
+   "fichier": 21.0077,
+   "recalcul": 21.007673,
+   "ecart": 2.732169011210317e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|90|0.0|MARD_par_sujet",
+   "fichier": 26.3351,
+   "recalcul": 26.335068,
+   "ecart": 3.2361042290318665e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|90|0.0|MARD_groupee",
+   "fichier": 26.1082,
+   "recalcul": 26.108162,
+   "ecart": 3.841802836035413e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|120|0.0|MARD_par_sujet",
+   "fichier": 30.0246,
+   "recalcul": 30.024579,
+   "ecart": 2.0690860473848716e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|120|0.0|MARD_groupee",
+   "fichier": 29.6284,
+   "recalcul": 29.628351,
+   "ecart": 4.905552474809838e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|5|0.25|MARD_par_sujet",
+   "fichier": 2.5053,
+   "recalcul": 2.505293,
+   "ecart": 7.161173451564196e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|5|0.25|MARD_groupee",
+   "fichier": 2.4696,
+   "recalcul": 2.469595,
+   "ecart": 5.10951373478008e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|10|0.25|MARD_par_sujet",
+   "fichier": 4.8251,
+   "recalcul": 4.825089,
+   "ecart": 1.1171621762784412e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|10|0.25|MARD_groupee",
+   "fichier": 4.7839,
+   "recalcul": 4.783944,
+   "ecart": 4.36489131425688e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|15|0.25|MARD_par_sujet",
+   "fichier": 6.9973,
+   "recalcul": 6.997276,
+   "ecart": 2.369912306221522e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|15|0.25|MARD_groupee",
+   "fichier": 6.9464,
+   "recalcul": 6.946361,
+   "ecart": 3.931464648854188e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|30|0.25|MARD_par_sujet",
+   "fichier": 12.4347,
+   "recalcul": 12.434691,
+   "ecart": 9.33029577154798e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|30|0.25|MARD_groupee",
+   "fichier": 12.3711,
+   "recalcul": 12.371058,
+   "ecart": 4.1665132737733757e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|60|0.25|MARD_par_sujet",
+   "fichier": 19.9325,
+   "recalcul": 19.932492,
+   "ecart": 8.131003230715805e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|60|0.25|MARD_groupee",
+   "fichier": 19.8076,
+   "recalcul": 19.807553,
+   "ecart": 4.735817149992272e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|90|0.25|MARD_par_sujet",
+   "fichier": 24.4549,
+   "recalcul": 24.454937,
+   "ecart": 3.7049658097032534e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|90|0.25|MARD_groupee",
+   "fichier": 24.2112,
+   "recalcul": 24.211176,
+   "ecart": 2.3927615472985053e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|120|0.25|MARD_par_sujet",
+   "fichier": 27.4536,
+   "recalcul": 27.453631,
+   "ecart": 3.056383399169249e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|120|0.25|MARD_groupee",
+   "fichier": 27.0418,
+   "recalcul": 27.041804,
+   "ecart": 4.160193856961314e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|5|0.85|MARD_par_sujet",
+   "fichier": 2.1175,
+   "recalcul": 2.117508,
+   "ecart": 8.229171612139652e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|5|0.85|MARD_groupee",
+   "fichier": 2.0709,
+   "recalcul": 2.070872,
+   "ecart": 2.7993725458141938e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|10|0.85|MARD_par_sujet",
+   "fichier": 4.2416,
+   "recalcul": 4.241645,
+   "ecart": 4.4884831448932516e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|10|0.85|MARD_groupee",
+   "fichier": 4.1861,
+   "recalcul": 4.186077,
+   "ecart": 2.335375786177707e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|15|0.85|MARD_par_sujet",
+   "fichier": 6.3278,
+   "recalcul": 6.327754,
+   "ecart": 4.6418346065557614e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|15|0.85|MARD_groupee",
+   "fichier": 6.2648,
+   "recalcul": 6.264849,
+   "ecart": 4.899685402470766e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|30|0.85|MARD_par_sujet",
+   "fichier": 11.6807,
+   "recalcul": 11.680737,
+   "ecart": 3.698503355131777e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|30|0.85|MARD_groupee",
+   "fichier": 11.6049,
+   "recalcul": 11.604944,
+   "ecart": 4.3531892648829285e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|60|0.85|MARD_par_sujet",
+   "fichier": 18.7107,
+   "recalcul": 18.710659,
+   "ecart": 4.13359983362227e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|60|0.85|MARD_groupee",
+   "fichier": 18.5781,
+   "recalcul": 18.578134,
+   "ecart": 3.40729282619634e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|90|0.85|MARD_par_sujet",
+   "fichier": 22.4176,
+   "recalcul": 22.417558,
+   "ecart": 4.202972723987841e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|90|0.85|MARD_groupee",
+   "fichier": 22.169,
+   "recalcul": 22.168964,
+   "ecart": 3.5939593391987046e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|120|0.85|MARD_par_sujet",
+   "fichier": 24.5027,
+   "recalcul": 24.502729,
+   "ecart": 2.92092573630498e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|120|0.85|MARD_groupee",
+   "fichier": 24.1175,
+   "recalcul": 24.117537,
+   "ecart": 3.666492553477951e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|5|1.0|MARD_par_sujet",
+   "fichier": 2.1059,
+   "recalcul": 2.105919,
+   "ecart": 1.9243827173998085e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|5|1.0|MARD_groupee",
+   "fichier": 2.0569,
+   "recalcul": 2.056931,
+   "ecart": 3.0792636219967306e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|10|1.0|MARD_par_sujet",
+   "fichier": 4.2033,
+   "recalcul": 4.203284,
+   "ecart": 1.5730904926236633e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|10|1.0|MARD_groupee",
+   "fichier": 4.1441,
+   "recalcul": 4.144074,
+   "ecart": 2.576220738337298e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|15|1.0|MARD_par_sujet",
+   "fichier": 6.2806,
+   "recalcul": 6.280589,
+   "ecart": 1.062628123271736e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|15|1.0|MARD_groupee",
+   "fichier": 6.2158,
+   "recalcul": 6.215756,
+   "ecart": 4.394823845554896e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|30|1.0|MARD_par_sujet",
+   "fichier": 11.6779,
+   "recalcul": 11.677857,
+   "ecart": 4.3142503711735e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|30|1.0|MARD_groupee",
+   "fichier": 11.6022,
+   "recalcul": 11.602162,
+   "ecart": 3.774612164697544e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|60|1.0|MARD_par_sujet",
+   "fichier": 18.7961,
+   "recalcul": 18.796117,
+   "ecart": 1.6622964288615094e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|60|1.0|MARD_groupee",
+   "fichier": 18.6656,
+   "recalcul": 18.665634,
+   "ecart": 3.354655989440403e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|90|1.0|MARD_par_sujet",
+   "fichier": 22.5307,
+   "recalcul": 22.530715,
+   "ecart": 1.5107818843063114e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|90|1.0|MARD_groupee",
+   "fichier": 22.2901,
+   "recalcul": 22.290058,
+   "ecart": 4.1729091307729504e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|120|1.0|MARD_par_sujet",
+   "fichier": 24.6251,
+   "recalcul": 24.625083,
+   "ecart": 1.729614765366705e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pcal|120|1.0|MARD_groupee",
+   "fichier": 24.2652,
+   "recalcul": 24.26525,
+   "ecart": 4.9889992613572076e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|5|0.0|MARD_par_sujet",
+   "fichier": 2.77,
+   "recalcul": 2.770005,
+   "ecart": 4.864645676949664e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|5|0.0|MARD_groupee",
+   "fichier": 2.7382,
+   "recalcul": 2.738206,
+   "ecart": 5.609702579789655e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|10|0.0|MARD_par_sujet",
+   "fichier": 5.2193,
+   "recalcul": 5.21932,
+   "ecart": 1.9869919344550624e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|10|0.0|MARD_groupee",
+   "fichier": 5.1839,
+   "recalcul": 5.183893,
+   "ecart": 6.8783578504039156e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|15|0.0|MARD_par_sujet",
+   "fichier": 7.4612,
+   "recalcul": 7.461242,
+   "ecart": 4.199560622542009e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|15|0.0|MARD_groupee",
+   "fichier": 7.4151,
+   "recalcul": 7.415134,
+   "ecart": 3.383224249642325e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|30|0.0|MARD_par_sujet",
+   "fichier": 13.0687,
+   "recalcul": 13.068729,
+   "ecart": 2.8836979355517656e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|30|0.0|MARD_groupee",
+   "fichier": 13.0124,
+   "recalcul": 13.012399,
+   "ecart": 6.104928154115896e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|60|0.0|MARD_par_sujet",
+   "fichier": 21.1231,
+   "recalcul": 21.123134,
+   "ecart": 3.394762518738048e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|60|0.0|MARD_groupee",
+   "fichier": 21.0077,
+   "recalcul": 21.007673,
+   "ecart": 2.732169011210317e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|90|0.0|MARD_par_sujet",
+   "fichier": 26.3351,
+   "recalcul": 26.335068,
+   "ecart": 3.2361042290318665e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|90|0.0|MARD_groupee",
+   "fichier": 26.1082,
+   "recalcul": 26.108162,
+   "ecart": 3.841802836035413e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|120|0.0|MARD_par_sujet",
+   "fichier": 30.0246,
+   "recalcul": 30.024579,
+   "ecart": 2.0690860473848716e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|120|0.0|MARD_groupee",
+   "fichier": 29.6284,
+   "recalcul": 29.628351,
+   "ecart": 4.905552474809838e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|5|0.25|MARD_par_sujet",
+   "fichier": 2.517,
+   "recalcul": 2.516996,
+   "ecart": 3.5497221766433995e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|5|0.25|MARD_groupee",
+   "fichier": 2.4805,
+   "recalcul": 2.480543,
+   "ecart": 4.279271474949553e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|10|0.25|MARD_par_sujet",
+   "fichier": 4.885,
+   "recalcul": 4.884993,
+   "ecart": 7.473236103727743e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|10|0.25|MARD_groupee",
+   "fichier": 4.8389,
+   "recalcul": 4.838855,
+   "ecart": 4.4934160566612036e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|15|0.25|MARD_par_sujet",
+   "fichier": 7.1078,
+   "recalcul": 7.107767,
+   "ecart": 3.305556033339485e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|15|0.25|MARD_groupee",
+   "fichier": 7.0451,
+   "recalcul": 7.045101,
+   "ecart": 9.877648565748132e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|30|0.25|MARD_par_sujet",
+   "fichier": 12.5099,
+   "recalcul": 12.509872,
+   "ecart": 2.7693330928002524e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|30|0.25|MARD_groupee",
+   "fichier": 12.405,
+   "recalcul": 12.404977,
+   "ecart": 2.258086270856552e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|60|0.25|MARD_par_sujet",
+   "fichier": 19.3841,
+   "recalcul": 19.384055,
+   "ecart": 4.503189226667814e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|60|0.25|MARD_groupee",
+   "fichier": 19.1892,
+   "recalcul": 19.189202,
+   "ecart": 2.1392201645653586e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|90|0.25|MARD_par_sujet",
+   "fichier": 23.4254,
+   "recalcul": 23.425386,
+   "ecart": 1.434041058701041e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|90|0.25|MARD_groupee",
+   "fichier": 23.1157,
+   "recalcul": 23.115737,
+   "ecart": 3.696187538793083e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|120|0.25|MARD_par_sujet",
+   "fichier": 26.2485,
+   "recalcul": 26.248472,
+   "ecart": 2.7754874075469615e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|120|0.25|MARD_groupee",
+   "fichier": 25.7911,
+   "recalcul": 25.791074,
+   "ecart": 2.646891647373195e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|5|0.85|MARD_par_sujet",
+   "fichier": 2.3559,
+   "recalcul": 2.355945,
+   "ecart": 4.5467327960402315e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|5|0.85|MARD_groupee",
+   "fichier": 2.3102,
+   "recalcul": 2.310154,
+   "ecart": 4.61799885571601e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|10|0.85|MARD_par_sujet",
+   "fichier": 5.3719,
+   "recalcul": 5.371923,
+   "ecart": 2.3484542358787053e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|10|0.85|MARD_groupee",
+   "fichier": 5.311,
+   "recalcul": 5.310976,
+   "ecart": 2.4429512023083078e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|15|0.85|MARD_par_sujet",
+   "fichier": 8.5931,
+   "recalcul": 8.59305,
+   "ecart": 4.9737846261166396e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|15|0.85|MARD_groupee",
+   "fichier": 8.5068,
+   "recalcul": 8.506757,
+   "ecart": 4.3059532311318094e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|30|0.85|MARD_par_sujet",
+   "fichier": 16.6443,
+   "recalcul": 16.64428,
+   "ecart": 1.964335280391083e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|30|0.85|MARD_groupee",
+   "fichier": 16.4674,
+   "recalcul": 16.467364,
+   "ecart": 3.6379220354376685e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|60|0.85|MARD_par_sujet",
+   "fichier": 24.4507,
+   "recalcul": 24.45069,
+   "ecart": 1.0227788390437809e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|60|0.85|MARD_groupee",
+   "fichier": 24.1188,
+   "recalcul": 24.118772,
+   "ecart": 2.752107346992716e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|90|0.85|MARD_par_sujet",
+   "fichier": 26.9471,
+   "recalcul": 26.9471,
+   "ecart": 1.498775503705474e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|90|0.85|MARD_groupee",
+   "fichier": 26.5276,
+   "recalcul": 26.527567,
+   "ecart": 3.3388150768587366e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|120|0.85|MARD_par_sujet",
+   "fichier": 27.9624,
+   "recalcul": 27.962361,
+   "ecart": 3.919664539964174e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|120|0.85|MARD_groupee",
+   "fichier": 27.4867,
+   "recalcul": 27.486698,
+   "ecart": 2.1891898356329875e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|5|1.0|MARD_par_sujet",
+   "fichier": 2.4279,
+   "recalcul": 2.427915,
+   "ecart": 1.4894997208969585e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|5|1.0|MARD_groupee",
+   "fichier": 2.3807,
+   "recalcul": 2.380738,
+   "ecart": 3.81586140441037e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|10|1.0|MARD_par_sujet",
+   "fichier": 5.7095,
+   "recalcul": 5.709525,
+   "ecart": 2.514655963814505e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|10|1.0|MARD_groupee",
+   "fichier": 5.6466,
+   "recalcul": 5.646644,
+   "ecart": 4.3700355131015556e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|15|1.0|MARD_par_sujet",
+   "fichier": 9.2909,
+   "recalcul": 9.290895,
+   "ecart": 4.764477285590374e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|15|1.0|MARD_groupee",
+   "fichier": 9.2019,
+   "recalcul": 9.201938,
+   "ecart": 3.811789495244966e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|30|1.0|MARD_par_sujet",
+   "fichier": 18.3503,
+   "recalcul": 18.350301,
+   "ecart": 1.2606000048265287e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|30|1.0|MARD_groupee",
+   "fichier": 18.1646,
+   "recalcul": 18.164609,
+   "ecart": 8.687106419102975e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|60|1.0|MARD_par_sujet",
+   "fichier": 27.0359,
+   "recalcul": 27.03589,
+   "ecart": 9.694665696002858e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|60|1.0|MARD_groupee",
+   "fichier": 26.6933,
+   "recalcul": 26.693255,
+   "ecart": 4.5394313872293424e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|90|1.0|MARD_par_sujet",
+   "fichier": 29.6464,
+   "recalcul": 29.646369,
+   "ecart": 3.108372230897771e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|90|1.0|MARD_groupee",
+   "fichier": 29.2373,
+   "recalcul": 29.237257,
+   "ecart": 4.3380220144939585e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|120|1.0|MARD_par_sujet",
+   "fichier": 30.5716,
+   "recalcul": 30.571558,
+   "ecart": 4.178436907054106e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "DEV",
+   "quoi": "Pord|120|1.0|MARD_groupee",
+   "fichier": 30.1456,
+   "recalcul": 30.145557,
+   "ecart": 4.2601048257040475e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|0.0|MARD_par_sujet",
+   "fichier": 2.8215,
+   "recalcul": 2.82151,
+   "ecart": 1.0376506977216593e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|0.0|MARD_groupee",
+   "fichier": 2.7824,
+   "recalcul": 2.782414,
+   "ecart": 1.4347083559407281e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|0.0|MARD_par_sujet",
+   "fichier": 5.315,
+   "recalcul": 5.314953,
+   "ecart": 4.729818187509949e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|0.0|MARD_groupee",
+   "fichier": 5.2666,
+   "recalcul": 5.266644,
+   "ecart": 4.4334867360440455e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|0.0|MARD_par_sujet",
+   "fichier": 7.5858,
+   "recalcul": 7.5858,
+   "ecart": 3.0879426837771007e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|0.0|MARD_groupee",
+   "fichier": 7.5365,
+   "recalcul": 7.53646,
+   "ecart": 3.961874351787742e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|0.0|MARD_par_sujet",
+   "fichier": 13.3387,
+   "recalcul": 13.338713,
+   "ecart": 1.2760543787848633e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|0.0|MARD_groupee",
+   "fichier": 13.2462,
+   "recalcul": 13.246182,
+   "ecart": 1.8496325585815043e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|0.0|MARD_par_sujet",
+   "fichier": 21.6904,
+   "recalcul": 21.690403,
+   "ecart": 3.361950938085556e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|0.0|MARD_groupee",
+   "fichier": 21.4355,
+   "recalcul": 21.435476,
+   "ecart": 2.350370743542385e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|0.0|MARD_par_sujet",
+   "fichier": 27.0918,
+   "recalcul": 27.091829,
+   "ecart": 2.9214732013116418e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|0.0|MARD_groupee",
+   "fichier": 26.6142,
+   "recalcul": 26.614177,
+   "ecart": 2.3475659673977134e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|0.0|MARD_par_sujet",
+   "fichier": 30.832,
+   "recalcul": 30.831953,
+   "ecart": 4.677853752355077e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|0.0|MARD_groupee",
+   "fichier": 30.1273,
+   "recalcul": 30.127327,
+   "ecart": 2.676024932668497e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|0.25|MARD_par_sujet",
+   "fichier": 2.5493,
+   "recalcul": 2.549311,
+   "ecart": 1.137491844049876e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|0.25|MARD_groupee",
+   "fichier": 2.51,
+   "recalcul": 2.509986,
+   "ecart": 1.3690953572620401e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|0.25|MARD_par_sujet",
+   "fichier": 4.9065,
+   "recalcul": 4.906472,
+   "ecart": 2.7866506097318222e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|0.25|MARD_groupee",
+   "fichier": 4.8602,
+   "recalcul": 4.860183,
+   "ecart": 1.6795589007578826e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|0.25|MARD_par_sujet",
+   "fichier": 7.1009,
+   "recalcul": 7.100927,
+   "ecart": 2.6542956587327637e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|0.25|MARD_groupee",
+   "fichier": 7.0568,
+   "recalcul": 7.056778,
+   "ecart": 2.198821578325294e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|0.25|MARD_par_sujet",
+   "fichier": 12.6537,
+   "recalcul": 12.653664,
+   "ecart": 3.621272129628039e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|0.25|MARD_groupee",
+   "fichier": 12.5729,
+   "recalcul": 12.572857,
+   "ecart": 4.2903323116405545e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|0.25|MARD_par_sujet",
+   "fichier": 20.3797,
+   "recalcul": 20.379659,
+   "ecart": 4.067550825936905e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|0.25|MARD_groupee",
+   "fichier": 20.1507,
+   "recalcul": 20.150734,
+   "ecart": 3.369038756417808e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|0.25|MARD_par_sujet",
+   "fichier": 25.0275,
+   "recalcul": 25.027479,
+   "ecart": 2.1014615747105836e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|0.25|MARD_groupee",
+   "fichier": 24.5923,
+   "recalcul": 24.592301,
+   "ecart": 1.4363732887545666e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|0.25|MARD_par_sujet",
+   "fichier": 28.0413,
+   "recalcul": 28.04132,
+   "ecart": 2.025989921605742e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|0.25|MARD_groupee",
+   "fichier": 27.4078,
+   "recalcul": 27.407841,
+   "ecart": 4.090949467183691e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|0.85|MARD_par_sujet",
+   "fichier": 2.1508,
+   "recalcul": 2.150817,
+   "ecart": 1.72010057579719e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|0.85|MARD_groupee",
+   "fichier": 2.1049,
+   "recalcul": 2.104889,
+   "ecart": 1.0948848999436933e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|0.85|MARD_par_sujet",
+   "fichier": 4.307,
+   "recalcul": 4.306986,
+   "ecart": 1.4096162531451739e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|0.85|MARD_groupee",
+   "fichier": 4.2537,
+   "recalcul": 4.25367,
+   "ecart": 2.950394208767193e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|0.85|MARD_par_sujet",
+   "fichier": 6.4125,
+   "recalcul": 6.412499,
+   "ecart": 5.974351218185348e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|0.85|MARD_groupee",
+   "fichier": 6.363,
+   "recalcul": 6.363004,
+   "ecart": 4.4511992109974585e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|0.85|MARD_par_sujet",
+   "fichier": 11.8558,
+   "recalcul": 11.855795,
+   "ecart": 4.7646877092688555e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|0.85|MARD_groupee",
+   "fichier": 11.7718,
+   "recalcul": 11.7718,
+   "ecart": 1.450935087632388e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|0.85|MARD_par_sujet",
+   "fichier": 19.039,
+   "recalcul": 19.039026,
+   "ecart": 2.5673992816166447e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|0.85|MARD_groupee",
+   "fichier": 18.7958,
+   "recalcul": 18.795829,
+   "ecart": 2.9184128059966952e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|0.85|MARD_par_sujet",
+   "fichier": 22.7803,
+   "recalcul": 22.780276,
+   "ecart": 2.415789215604036e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|0.85|MARD_groupee",
+   "fichier": 22.3491,
+   "recalcul": 22.349066,
+   "ecart": 3.3757985150373315e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|0.85|MARD_par_sujet",
+   "fichier": 24.8592,
+   "recalcul": 24.859228,
+   "ecart": 2.8114239871257496e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|0.85|MARD_groupee",
+   "fichier": 24.2702,
+   "recalcul": 24.270234,
+   "ecart": 3.4348269952744204e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|1.0|MARD_par_sujet",
+   "fichier": 2.1391,
+   "recalcul": 2.139056,
+   "ecart": 4.381261230701483e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|1.0|MARD_groupee",
+   "fichier": 2.0903,
+   "recalcul": 2.090301,
+   "ecart": 6.203444171681838e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|1.0|MARD_par_sujet",
+   "fichier": 4.2692,
+   "recalcul": 4.269207,
+   "ecart": 6.741141087118763e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|1.0|MARD_groupee",
+   "fichier": 4.2117,
+   "recalcul": 4.211676,
+   "ecart": 2.4081101168249575e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|1.0|MARD_par_sujet",
+   "fichier": 6.3702,
+   "recalcul": 6.370178,
+   "ecart": 2.2025915947132546e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|1.0|MARD_groupee",
+   "fichier": 6.3152,
+   "recalcul": 6.315172,
+   "ecart": 2.7751757536442767e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|1.0|MARD_par_sujet",
+   "fichier": 11.8624,
+   "recalcul": 11.862406,
+   "ecart": 6.253163117975191e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|1.0|MARD_groupee",
+   "fichier": 11.7697,
+   "recalcul": 11.769729,
+   "ecart": 2.9235277702710505e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|1.0|MARD_par_sujet",
+   "fichier": 19.1335,
+   "recalcul": 19.13349,
+   "ecart": 9.507584771029087e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|1.0|MARD_groupee",
+   "fichier": 18.8712,
+   "recalcul": 18.871171,
+   "ecart": 2.884224251431533e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|1.0|MARD_par_sujet",
+   "fichier": 22.907,
+   "recalcul": 22.90696,
+   "ecart": 4.0266310051606524e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|1.0|MARD_groupee",
+   "fichier": 22.4507,
+   "recalcul": 22.450748,
+   "ecart": 4.760961092742377e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|1.0|MARD_par_sujet",
+   "fichier": 25.0111,
+   "recalcul": 25.011104,
+   "ecart": 3.6402310499283885e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|1.0|MARD_groupee",
+   "fichier": 24.4,
+   "recalcul": 24.399972,
+   "ecart": 2.750850596555665e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|0.0|MARD_par_sujet",
+   "fichier": 2.8215,
+   "recalcul": 2.82151,
+   "ecart": 1.0376506977216593e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|0.0|MARD_groupee",
+   "fichier": 2.7824,
+   "recalcul": 2.782414,
+   "ecart": 1.4347083559407281e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|0.0|MARD_par_sujet",
+   "fichier": 5.315,
+   "recalcul": 5.314953,
+   "ecart": 4.729818187509949e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|0.0|MARD_groupee",
+   "fichier": 5.2666,
+   "recalcul": 5.266644,
+   "ecart": 4.4334867360440455e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|0.0|MARD_par_sujet",
+   "fichier": 7.5858,
+   "recalcul": 7.5858,
+   "ecart": 3.0879426837771007e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|0.0|MARD_groupee",
+   "fichier": 7.5365,
+   "recalcul": 7.53646,
+   "ecart": 3.961874351787742e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|0.0|MARD_par_sujet",
+   "fichier": 13.3387,
+   "recalcul": 13.338713,
+   "ecart": 1.2760543787848633e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|0.0|MARD_groupee",
+   "fichier": 13.2462,
+   "recalcul": 13.246182,
+   "ecart": 1.8496325585815043e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|0.0|MARD_par_sujet",
+   "fichier": 21.6904,
+   "recalcul": 21.690403,
+   "ecart": 3.361950938085556e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|0.0|MARD_groupee",
+   "fichier": 21.4355,
+   "recalcul": 21.435476,
+   "ecart": 2.350370743542385e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|0.0|MARD_par_sujet",
+   "fichier": 27.0918,
+   "recalcul": 27.091829,
+   "ecart": 2.9214732013116418e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|0.0|MARD_groupee",
+   "fichier": 26.6142,
+   "recalcul": 26.614177,
+   "ecart": 2.3475659673977134e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|0.0|MARD_par_sujet",
+   "fichier": 30.832,
+   "recalcul": 30.831953,
+   "ecart": 4.677853752355077e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|0.0|MARD_groupee",
+   "fichier": 30.1273,
+   "recalcul": 30.127327,
+   "ecart": 2.676024932668497e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|0.25|MARD_par_sujet",
+   "fichier": 2.5621,
+   "recalcul": 2.562079,
+   "ecart": 2.069799389969873e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|0.25|MARD_groupee",
+   "fichier": 2.5216,
+   "recalcul": 2.521584,
+   "ecart": 1.6410741751737845e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|0.25|MARD_par_sujet",
+   "fichier": 4.9702,
+   "recalcul": 4.970198,
+   "ecart": 2.128269489531931e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|0.25|MARD_groupee",
+   "fichier": 4.9168,
+   "recalcul": 4.916831,
+   "ecart": 3.134319765152327e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|0.25|MARD_par_sujet",
+   "fichier": 7.2198,
+   "recalcul": 7.219754,
+   "ecart": 4.587014361501218e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|0.25|MARD_groupee",
+   "fichier": 7.1618,
+   "recalcul": 7.161753,
+   "ecart": 4.726768678331439e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|0.25|MARD_par_sujet",
+   "fichier": 12.7509,
+   "recalcul": 12.750937,
+   "ecart": 3.669438706133121e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|0.25|MARD_groupee",
+   "fichier": 12.6393,
+   "recalcul": 12.639344,
+   "ecart": 4.392559445065558e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|0.25|MARD_par_sujet",
+   "fichier": 19.8614,
+   "recalcul": 19.861431,
+   "ecart": 3.050053387099183e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|0.25|MARD_groupee",
+   "fichier": 19.6015,
+   "recalcul": 19.601484,
+   "ecart": 1.612307914911071e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|0.25|MARD_par_sujet",
+   "fichier": 24.0349,
+   "recalcul": 24.034868,
+   "ecart": 3.2198694547957984e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|0.25|MARD_groupee",
+   "fichier": 23.5889,
+   "recalcul": 23.588854,
+   "ecart": 4.602754237126305e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|0.25|MARD_par_sujet",
+   "fichier": 26.8815,
+   "recalcul": 26.881527,
+   "ecart": 2.6828780647747408e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|0.25|MARD_groupee",
+   "fichier": 26.2604,
+   "recalcul": 26.260448,
+   "ecart": 4.7535730988812475e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|0.85|MARD_par_sujet",
+   "fichier": 2.4022,
+   "recalcul": 2.402183,
+   "ecart": 1.7085806580663387e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|0.85|MARD_groupee",
+   "fichier": 2.3452,
+   "recalcul": 2.345202,
+   "ecart": 1.6200199106641833e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|0.85|MARD_par_sujet",
+   "fichier": 5.4882,
+   "recalcul": 5.48821,
+   "ecart": 1.0159652163110877e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|0.85|MARD_groupee",
+   "fichier": 5.3863,
+   "recalcul": 5.38632,
+   "ecart": 1.9653092482307954e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|0.85|MARD_par_sujet",
+   "fichier": 8.7697,
+   "recalcul": 8.769718,
+   "ecart": 1.8120547258249076e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|0.85|MARD_groupee",
+   "fichier": 8.6238,
+   "recalcul": 8.623794,
+   "ecart": 5.933251220113789e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|0.85|MARD_par_sujet",
+   "fichier": 16.9643,
+   "recalcul": 16.964292,
+   "ecart": 8.118237172283216e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|0.85|MARD_groupee",
+   "fichier": 16.6746,
+   "recalcul": 16.674582,
+   "ecart": 1.844684441820732e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|0.85|MARD_par_sujet",
+   "fichier": 24.8423,
+   "recalcul": 24.842347,
+   "ecart": 4.672543112604899e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|0.85|MARD_groupee",
+   "fichier": 24.3504,
+   "recalcul": 24.350397,
+   "ecart": 2.7414996282004722e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|0.85|MARD_par_sujet",
+   "fichier": 27.3155,
+   "recalcul": 27.315462,
+   "ecart": 3.8318996960384766e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|0.85|MARD_groupee",
+   "fichier": 26.7357,
+   "recalcul": 26.735671,
+   "ecart": 2.8847072364612814e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|0.85|MARD_par_sujet",
+   "fichier": 28.325,
+   "recalcul": 28.324964,
+   "ecart": 3.6418924299397304e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|0.85|MARD_groupee",
+   "fichier": 27.7305,
+   "recalcul": 27.730492,
+   "ecart": 7.987991683222617e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|1.0|MARD_par_sujet",
+   "fichier": 2.4777,
+   "recalcul": 2.477674,
+   "ecart": 2.6376043610554234e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|1.0|MARD_groupee",
+   "fichier": 2.4155,
+   "recalcul": 2.415525,
+   "ecart": 2.4573436844477214e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|1.0|MARD_par_sujet",
+   "fichier": 5.8402,
+   "recalcul": 5.840171,
+   "ecart": 2.8967047926542477e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|1.0|MARD_groupee",
+   "fichier": 5.7234,
+   "recalcul": 5.723427,
+   "ecart": 2.7151018868742938e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|1.0|MARD_par_sujet",
+   "fichier": 9.4946,
+   "recalcul": 9.494646,
+   "ecart": 4.621198871923582e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|1.0|MARD_groupee",
+   "fichier": 9.3231,
+   "recalcul": 9.323061,
+   "ecart": 3.916463156805605e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|1.0|MARD_par_sujet",
+   "fichier": 18.7174,
+   "recalcul": 18.717396,
+   "ecart": 3.894747234056695e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|1.0|MARD_groupee",
+   "fichier": 18.3761,
+   "recalcul": 18.376081,
+   "ecart": 1.8941402363026327e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|1.0|MARD_par_sujet",
+   "fichier": 27.4605,
+   "recalcul": 27.460484,
+   "ecart": 1.602114909715624e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|1.0|MARD_groupee",
+   "fichier": 26.8934,
+   "recalcul": 26.89341,
+   "ecart": 1.0210212593619872e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|1.0|MARD_par_sujet",
+   "fichier": 30.0333,
+   "recalcul": 30.0333,
+   "ecart": 2.0918469090247527e-07,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|1.0|MARD_groupee",
+   "fichier": 29.3928,
+   "recalcul": 29.39276,
+   "ecart": 4.0117654684479476e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|1.0|MARD_par_sujet",
+   "fichier": 30.9477,
+   "recalcul": 30.947687,
+   "ecart": 1.2971033559239231e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "b",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|1.0|MARD_groupee",
+   "fichier": 30.3291,
+   "recalcul": 30.32911,
+   "ecart": 1.027879853765512e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|5|0",
+   "fichier": 0.95,
+   "recalcul": 0.95,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|5|1",
+   "fichier": 0.95,
+   "recalcul": 0.95,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|5|2",
+   "fichier": 2.1053,
+   "recalcul": 2.1053,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|5|3",
+   "fichier": 2.1384,
+   "recalcul": 2.1384,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|5|4",
+   "fichier": 2.1384,
+   "recalcul": 2.1384,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|10|0",
+   "fichier": 1.05,
+   "recalcul": 1.05,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|10|1",
+   "fichier": 1.05,
+   "recalcul": 1.05,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|10|2",
+   "fichier": 4.2013,
+   "recalcul": 4.2013,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|10|3",
+   "fichier": 4.2678,
+   "recalcul": 4.2678,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|10|4",
+   "fichier": 4.2678,
+   "recalcul": 4.2678,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|15|0",
+   "fichier": 1.05,
+   "recalcul": 1.05,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|15|1",
+   "fichier": 1.05,
+   "recalcul": 1.05,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|15|2",
+   "fichier": 6.2765,
+   "recalcul": 6.2765,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|15|3",
+   "fichier": 6.3684,
+   "recalcul": 6.3684,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|15|4",
+   "fichier": 6.3684,
+   "recalcul": 6.3684,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|30|0",
+   "fichier": 0.95,
+   "recalcul": 0.95,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|30|1",
+   "fichier": 0.9,
+   "recalcul": 0.9,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|30|2",
+   "fichier": 11.6705,
+   "recalcul": 11.6705,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|30|3",
+   "fichier": 11.8511,
+   "recalcul": 11.8511,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|30|4",
+   "fichier": 11.8488,
+   "recalcul": 11.8488,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|60|0",
+   "fichier": 0.85,
+   "recalcul": 0.85,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|60|1",
+   "fichier": 0.85,
+   "recalcul": 0.85,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|60|2",
+   "fichier": 18.7107,
+   "recalcul": 18.7107,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|60|3",
+   "fichier": 19.039,
+   "recalcul": 19.039,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|60|4",
+   "fichier": 19.039,
+   "recalcul": 19.039,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|90|0",
+   "fichier": 0.85,
+   "recalcul": 0.85,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|90|1",
+   "fichier": 0.85,
+   "recalcul": 0.85,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|90|2",
+   "fichier": 22.4176,
+   "recalcul": 22.4176,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|90|3",
+   "fichier": 22.7803,
+   "recalcul": 22.7803,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|90|4",
+   "fichier": 22.7803,
+   "recalcul": 22.7803,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|120|0",
+   "fichier": 0.85,
+   "recalcul": 0.85,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|120|1",
+   "fichier": 0.85,
+   "recalcul": 0.85,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|120|2",
+   "fichier": 24.5027,
+   "recalcul": 24.5027,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|120|3",
+   "fichier": 24.8592,
+   "recalcul": 24.8592,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|120|4",
+   "fichier": 24.8592,
+   "recalcul": 24.8592,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|-1|0",
+   "fichier": 0.85,
+   "recalcul": 0.85,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|-1|1",
+   "fichier": 0.85,
+   "recalcul": 0.85,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|-1|2",
+   "fichier": 21.877,
+   "recalcul": 21.877,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|-1|3",
+   "fichier": 22.2262,
+   "recalcul": 22.2262,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pcal|-1|4",
+   "fichier": 22.2262,
+   "recalcul": 22.2262,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|5|0",
+   "fichier": 0.7,
+   "recalcul": 0.7,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|5|1",
+   "fichier": 0.7,
+   "recalcul": 0.7,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|5|2",
+   "fichier": 2.3273,
+   "recalcul": 2.3273,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|5|3",
+   "fichier": 2.371,
+   "recalcul": 2.371,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|5|4",
+   "fichier": 2.371,
+   "recalcul": 2.371,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|10|0",
+   "fichier": 0.35,
+   "recalcul": 0.35,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|10|1",
+   "fichier": 0.35,
+   "recalcul": 0.35,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|10|2",
+   "fichier": 4.846,
+   "recalcul": 4.846,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|10|3",
+   "fichier": 4.9314,
+   "recalcul": 4.9314,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|10|4",
+   "fichier": 4.9314,
+   "recalcul": 4.9314,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|15|0",
+   "fichier": 0.25,
+   "recalcul": 0.25,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|15|1",
+   "fichier": 0.25,
+   "recalcul": 0.25,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|15|2",
+   "fichier": 7.1078,
+   "recalcul": 7.1078,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|15|3",
+   "fichier": 7.2198,
+   "recalcul": 7.2198,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|15|4",
+   "fichier": 7.2198,
+   "recalcul": 7.2198,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|30|0",
+   "fichier": 0.2,
+   "recalcul": 0.2,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|30|1",
+   "fichier": 0.2,
+   "recalcul": 0.2,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|30|2",
+   "fichier": 12.4841,
+   "recalcul": 12.4841,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|30|3",
+   "fichier": 12.7276,
+   "recalcul": 12.7276,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|30|4",
+   "fichier": 12.7276,
+   "recalcul": 12.7276,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|60|0",
+   "fichier": 0.3,
+   "recalcul": 0.3,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|60|1",
+   "fichier": 0.3,
+   "recalcul": 0.3,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|60|2",
+   "fichier": 19.3452,
+   "recalcul": 19.3452,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|60|3",
+   "fichier": 19.8079,
+   "recalcul": 19.8079,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|60|4",
+   "fichier": 19.8079,
+   "recalcul": 19.8079,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|90|0",
+   "fichier": 0.4,
+   "recalcul": 0.4,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|90|1",
+   "fichier": 0.4,
+   "recalcul": 0.4,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|90|2",
+   "fichier": 22.9564,
+   "recalcul": 22.9564,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|90|3",
+   "fichier": 23.4783,
+   "recalcul": 23.4783,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|90|4",
+   "fichier": 23.4783,
+   "recalcul": 23.4783,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|120|0",
+   "fichier": 0.5,
+   "recalcul": 0.5,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|120|1",
+   "fichier": 0.5,
+   "recalcul": 0.5,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|120|2",
+   "fichier": 25.0695,
+   "recalcul": 25.0695,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|120|3",
+   "fichier": 25.5506,
+   "recalcul": 25.5506,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|120|4",
+   "fichier": 25.5506,
+   "recalcul": 25.5506,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|-1|0",
+   "fichier": 0.4,
+   "recalcul": 0.4,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|-1|1",
+   "fichier": 0.4,
+   "recalcul": 0.4,
+   "ecart": 0.0,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|-1|2",
+   "fichier": 22.5775,
+   "recalcul": 22.5775,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|-1|3",
+   "fichier": 23.0761,
+   "recalcul": 23.0761,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "c",
+   "partition": "-",
+   "quoi": "Pord|-1|4",
+   "fichier": 23.0761,
+   "recalcul": 23.0761,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|5|mouvement_complet_median",
+   "fichier": 0.0982,
+   "recalcul": 0.098242,
+   "ecart": 4.207981022592844e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|5|contribution_sans_I_median",
+   "fichier": 0.0109,
+   "recalcul": 0.010934,
+   "ecart": 3.4309609320180845e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|5|part_sans_I_pct",
+   "fichier": 11.13,
+   "recalcul": 11.129966,
+   "ecart": 3.4479683279187157e-05,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|5|signe_change_sans_I_pct",
+   "fichier": 4.417,
+   "recalcul": 4.416844,
+   "ecart": 0.00015627127821016273,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|10|mouvement_complet_median",
+   "fichier": 0.1612,
+   "recalcul": 0.16118,
+   "ecart": 1.9955546881611497e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|10|contribution_sans_I_median",
+   "fichier": 0.0364,
+   "recalcul": 0.036431,
+   "ecart": 3.1379731920896936e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|10|part_sans_I_pct",
+   "fichier": 22.6,
+   "recalcul": 22.60291,
+   "ecart": 0.0029095943806503044,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|10|signe_change_sans_I_pct",
+   "fichier": 9.026,
+   "recalcul": 9.026356,
+   "ecart": 0.0003559750093469205,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|15|mouvement_complet_median",
+   "fichier": 0.2107,
+   "recalcul": 0.21071,
+   "ecart": 9.8199538182131e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|15|contribution_sans_I_median",
+   "fichier": 0.0693,
+   "recalcul": 0.069261,
+   "ecart": 3.8568025663682226e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|15|part_sans_I_pct",
+   "fichier": 32.87,
+   "recalcul": 32.870529,
+   "ecart": 0.0005287629767423141,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|15|signe_change_sans_I_pct",
+   "fichier": 13.044,
+   "recalcul": 13.044151,
+   "ecart": 0.0001508580429128159,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|30|mouvement_complet_median",
+   "fichier": 0.3466,
+   "recalcul": 0.34663,
+   "ecart": 3.028564545592971e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|30|contribution_sans_I_median",
+   "fichier": 0.1804,
+   "recalcul": 0.18039,
+   "ecart": 1.0199548488798449e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|30|part_sans_I_pct",
+   "fichier": 52.04,
+   "recalcul": 52.040981,
+   "ecart": 0.0009808149364687324,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|30|signe_change_sans_I_pct",
+   "fichier": 20.372,
+   "recalcul": 20.371883,
+   "ecart": 0.0001169465087045296,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|60|mouvement_complet_median",
+   "fichier": 0.6149,
+   "recalcul": 0.614929,
+   "ecart": 2.935277201876474e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|60|contribution_sans_I_median",
+   "fichier": 0.3814,
+   "recalcul": 0.381365,
+   "ecart": 3.534019107825914e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|60|part_sans_I_pct",
+   "fichier": 62.02,
+   "recalcul": 62.017638,
+   "ecart": 0.0023620242258530766,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|60|signe_change_sans_I_pct",
+   "fichier": 24.428,
+   "recalcul": 24.428001,
+   "ecart": 6.891063755176674e-07,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|90|mouvement_complet_median",
+   "fichier": 0.8518,
+   "recalcul": 0.851794,
+   "ecart": 6.315649757060449e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|90|contribution_sans_I_median",
+   "fichier": 0.5231,
+   "recalcul": 0.523075,
+   "ecart": 2.5347103364325996e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|90|part_sans_I_pct",
+   "fichier": 61.41,
+   "recalcul": 61.408609,
+   "ecart": 0.001391024970743615,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|90|signe_change_sans_I_pct",
+   "fichier": 24.567,
+   "recalcul": 24.566525,
+   "ecart": 0.0004748657824720226,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|120|mouvement_complet_median",
+   "fichier": 1.0481,
+   "recalcul": 1.048076,
+   "ecart": 2.36336146557381e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|120|contribution_sans_I_median",
+   "fichier": 0.6039,
+   "recalcul": 0.603913,
+   "ecart": 1.3220711017836173e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|120|part_sans_I_pct",
+   "fichier": 57.62,
+   "recalcul": 57.621109,
+   "ecart": 0.0011085451552119707,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pcal|120|signe_change_sans_I_pct",
+   "fichier": 23.335,
+   "recalcul": 23.335158,
+   "ecart": 0.00015766824215646125,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|5|mouvement_complet_median",
+   "fichier": 0.1244,
+   "recalcul": 0.124394,
+   "ecart": 5.6288515239283354e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|5|contribution_sans_I_median",
+   "fichier": 0.1168,
+   "recalcul": 0.116778,
+   "ecart": 2.1707103770016167e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|5|part_sans_I_pct",
+   "fichier": 93.88,
+   "recalcul": 93.877474,
+   "ecart": 0.0025264310035311155,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|5|signe_change_sans_I_pct",
+   "fichier": 29.192,
+   "recalcul": 29.191507,
+   "ecart": 0.0004928845078779887,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|10|mouvement_complet_median",
+   "fichier": 0.2793,
+   "recalcul": 0.279262,
+   "ecart": 3.812269131209245e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|10|contribution_sans_I_median",
+   "fichier": 0.3807,
+   "recalcul": 0.380687,
+   "ecart": 1.3358726902390483e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|10|part_sans_I_pct",
+   "fichier": 136.32,
+   "recalcul": 136.318872,
+   "ecart": 0.0011279284290708347,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|10|signe_change_sans_I_pct",
+   "fichier": 39.934,
+   "recalcul": 39.933715,
+   "ecart": 0.00028547052018979,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|15|mouvement_complet_median",
+   "fichier": 0.4555,
+   "recalcul": 0.455548,
+   "ecart": 4.7755850476560724e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|15|contribution_sans_I_median",
+   "fichier": 0.704,
+   "recalcul": 0.704016,
+   "ecart": 1.6158805810517762e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|15|part_sans_I_pct",
+   "fichier": 154.54,
+   "recalcul": 154.542778,
+   "ecart": 0.0027783946515853586,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|15|signe_change_sans_I_pct",
+   "fichier": 43.41,
+   "recalcul": 43.4096,
+   "ecart": 0.0004000918808486631,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|30|mouvement_complet_median",
+   "fichier": 0.9652,
+   "recalcul": 0.96523,
+   "ecart": 3.005789142418447e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|30|contribution_sans_I_median",
+   "fichier": 1.6696,
+   "recalcul": 1.669605,
+   "ecart": 5.30972516754602e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|30|part_sans_I_pct",
+   "fichier": 172.97,
+   "recalcul": 172.974857,
+   "ecart": 0.004856727159278762,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|30|signe_change_sans_I_pct",
+   "fichier": 45.647,
+   "recalcul": 45.6465,
+   "ecart": 0.0004998517483727483,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|60|mouvement_complet_median",
+   "fichier": 1.5771,
+   "recalcul": 1.577067,
+   "ecart": 3.3162182433210674e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|60|contribution_sans_I_median",
+   "fichier": 2.8823,
+   "recalcul": 2.882254,
+   "ecart": 4.62766148530136e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|60|part_sans_I_pct",
+   "fichier": 182.76,
+   "recalcul": 182.760404,
+   "ecart": 0.00040395179260599434,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|60|signe_change_sans_I_pct",
+   "fichier": 45.515,
+   "recalcul": 45.514539,
+   "ecart": 0.00046137898623754836,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|90|mouvement_complet_median",
+   "fichier": 1.8434,
+   "recalcul": 1.843429,
+   "ecart": 2.8698841954444276e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|90|contribution_sans_I_median",
+   "fichier": 3.2103,
+   "recalcul": 3.210284,
+   "ecart": 1.5505070169119506e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|90|part_sans_I_pct",
+   "fichier": 174.15,
+   "recalcul": 174.147473,
+   "ecart": 0.002527035814409828,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|90|signe_change_sans_I_pct",
+   "fichier": 43.427,
+   "recalcul": 43.427296,
+   "ecart": 0.0002963473846193665,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|120|mouvement_complet_median",
+   "fichier": 1.9765,
+   "recalcul": 1.976493,
+   "ecart": 7.424136139855264e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|120|contribution_sans_I_median",
+   "fichier": 2.9815,
+   "recalcul": 2.981516,
+   "ecart": 1.5573566182869314e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|120|part_sans_I_pct",
+   "fichier": 150.85,
+   "recalcul": 150.848812,
+   "ecart": 0.0011878174872492764,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "DEV",
+   "quoi": "Pord|120|signe_change_sans_I_pct",
+   "fichier": 39.226,
+   "recalcul": 39.226443,
+   "ecart": 0.0004429336711666565,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|mouvement_complet_median",
+   "fichier": 0.0959,
+   "recalcul": 0.095884,
+   "ecart": 1.5732919634761644e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|contribution_sans_I_median",
+   "fichier": 0.0107,
+   "recalcul": 0.010736,
+   "ecart": 3.589260686880265e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|part_sans_I_pct",
+   "fichier": 11.2,
+   "recalcul": 11.19672,
+   "ecart": 0.0032803151422822197,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|5|signe_change_sans_I_pct",
+   "fichier": 4.419,
+   "recalcul": 4.418964,
+   "ecart": 3.624536556223745e-05,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|mouvement_complet_median",
+   "fichier": 0.1569,
+   "recalcul": 0.156902,
+   "ecart": 2.334750518501183e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|contribution_sans_I_median",
+   "fichier": 0.0357,
+   "recalcul": 0.035731,
+   "ecart": 3.087334988222806e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|part_sans_I_pct",
+   "fichier": 22.77,
+   "recalcul": 22.772684,
+   "ecart": 0.002684298608979674,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|10|signe_change_sans_I_pct",
+   "fichier": 8.99,
+   "recalcul": 8.98974,
+   "ecart": 0.00026048937516343074,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|mouvement_complet_median",
+   "fichier": 0.205,
+   "recalcul": 0.205022,
+   "ecart": 2.2018749640556612e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|contribution_sans_I_median",
+   "fichier": 0.0678,
+   "recalcul": 0.067838,
+   "ecart": 3.8010824414763666e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|part_sans_I_pct",
+   "fichier": 33.09,
+   "recalcul": 33.088159,
+   "ecart": 0.0018413533650303293,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|15|signe_change_sans_I_pct",
+   "fichier": 13.045,
+   "recalcul": 13.044822,
+   "ecart": 0.0001784241447140289,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|mouvement_complet_median",
+   "fichier": 0.3367,
+   "recalcul": 0.336728,
+   "ecart": 2.7757981532872122e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|contribution_sans_I_median",
+   "fichier": 0.1759,
+   "recalcul": 0.175935,
+   "ecart": 3.4611664381623e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|part_sans_I_pct",
+   "fichier": 52.25,
+   "recalcul": 52.248324,
+   "ecart": 0.00167550219296686,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|30|signe_change_sans_I_pct",
+   "fichier": 20.466,
+   "recalcul": 20.466126,
+   "ecart": 0.0001262381853557315,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|mouvement_complet_median",
+   "fichier": 0.597,
+   "recalcul": 0.597039,
+   "ecart": 3.8589576123015945e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|contribution_sans_I_median",
+   "fichier": 0.3698,
+   "recalcul": 0.369765,
+   "ecart": 3.49061842980225e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|part_sans_I_pct",
+   "fichier": 61.93,
+   "recalcul": 61.933198,
+   "ecart": 0.0031983345034021227,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|60|signe_change_sans_I_pct",
+   "fichier": 24.463,
+   "recalcul": 24.463486,
+   "ecart": 0.00048637762550995944,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|mouvement_complet_median",
+   "fichier": 0.8239,
+   "recalcul": 0.823911,
+   "ecart": 1.0574326505197185e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|contribution_sans_I_median",
+   "fichier": 0.5043,
+   "recalcul": 0.504295,
+   "ecart": 4.950065585207497e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|part_sans_I_pct",
+   "fichier": 61.21,
+   "recalcul": 61.207498,
+   "ecart": 0.002501801952952576,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|90|signe_change_sans_I_pct",
+   "fichier": 24.537,
+   "recalcul": 24.53669,
+   "ecart": 0.0003102089733921787,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|mouvement_complet_median",
+   "fichier": 1.0095,
+   "recalcul": 1.009545,
+   "ecart": 4.4751640483120525e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|contribution_sans_I_median",
+   "fichier": 0.5774,
+   "recalcul": 0.577361,
+   "ecart": 3.878397447787396e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|part_sans_I_pct",
+   "fichier": 57.19,
+   "recalcul": 57.190255,
+   "ecart": 0.00025482400117482484,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pcal|120|signe_change_sans_I_pct",
+   "fichier": 23.269,
+   "recalcul": 23.269343,
+   "ecart": 0.0003431845420038826,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|mouvement_complet_median",
+   "fichier": 0.1216,
+   "recalcul": 0.121621,
+   "ecart": 2.054611738959433e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|contribution_sans_I_median",
+   "fichier": 0.116,
+   "recalcul": 0.116043,
+   "ecart": 4.2574698701267066e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|part_sans_I_pct",
+   "fichier": 95.41,
+   "recalcul": 95.413627,
+   "ecart": 0.0036273871814529457,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|5|signe_change_sans_I_pct",
+   "fichier": 30.005,
+   "recalcul": 30.004591,
+   "ecart": 0.00040893815679510226,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|mouvement_complet_median",
+   "fichier": 0.2737,
+   "recalcul": 0.273738,
+   "ecart": 3.804417269598348e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|contribution_sans_I_median",
+   "fichier": 0.3788,
+   "recalcul": 0.378752,
+   "ecart": 4.8297820809395375e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|part_sans_I_pct",
+   "fichier": 138.36,
+   "recalcul": 138.362829,
+   "ecart": 0.002829077657736434,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|10|signe_change_sans_I_pct",
+   "fichier": 40.1,
+   "recalcul": 40.099856,
+   "ecart": 0.0001444049103014322,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|mouvement_complet_median",
+   "fichier": 0.4481,
+   "recalcul": 0.448126,
+   "ecart": 2.6337926668673628e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|contribution_sans_I_median",
+   "fichier": 0.7016,
+   "recalcul": 0.701572,
+   "ecart": 2.7731019560217618e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|part_sans_I_pct",
+   "fichier": 156.56,
+   "recalcul": 156.556803,
+   "ecart": 0.0031967943725419445,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|15|signe_change_sans_I_pct",
+   "fichier": 43.252,
+   "recalcul": 43.252007,
+   "ecart": 6.587639902022602e-06,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|mouvement_complet_median",
+   "fichier": 0.9488,
+   "recalcul": 0.948754,
+   "ecart": 4.558787072117543e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|contribution_sans_I_median",
+   "fichier": 1.6727,
+   "recalcul": 1.67273,
+   "ecart": 2.9868098867735782e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|part_sans_I_pct",
+   "fichier": 176.31,
+   "recalcul": 176.307994,
+   "ecart": 0.0020064124098269076,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|30|signe_change_sans_I_pct",
+   "fichier": 45.286,
+   "recalcul": 45.286421,
+   "ecart": 0.0004208669099199369,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|mouvement_complet_median",
+   "fichier": 1.5489,
+   "recalcul": 1.548906,
+   "ecart": 5.624632259282336e-06,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|contribution_sans_I_median",
+   "fichier": 2.9191,
+   "recalcul": 2.919072,
+   "ecart": 2.833326424545035e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|part_sans_I_pct",
+   "fichier": 188.46,
+   "recalcul": 188.460266,
+   "ecart": 0.00026641738094212997,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|60|signe_change_sans_I_pct",
+   "fichier": 45.27,
+   "recalcul": 45.269538,
+   "ecart": 0.00046196225186889706,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|mouvement_complet_median",
+   "fichier": 1.8081,
+   "recalcul": 1.808067,
+   "ecart": 3.334218051387339e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|contribution_sans_I_median",
+   "fichier": 3.2787,
+   "recalcul": 3.278686,
+   "ecart": 1.3585690678663553e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|part_sans_I_pct",
+   "fichier": 181.34,
+   "recalcul": 181.33659,
+   "ecart": 0.0034104373457637394,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|90|signe_change_sans_I_pct",
+   "fichier": 43.467,
+   "recalcul": 43.46748,
+   "ecart": 0.0004795337403038502,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|mouvement_complet_median",
+   "fichier": 1.9451,
+   "recalcul": 1.945066,
+   "ecart": 3.404320929512039e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|contribution_sans_I_median",
+   "fichier": 3.0566,
+   "recalcul": 3.056565,
+   "ecart": 3.453376819972931e-05,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|part_sans_I_pct",
+   "fichier": 157.14,
+   "recalcul": 157.144567,
+   "ecart": 0.004566515113623382,
+   "tolerance": 0.005,
+   "hors": false
+  },
+  {
+   "controle": "d",
+   "partition": "VALIDATION",
+   "quoi": "Pord|120|signe_change_sans_I_pct",
+   "fichier": 39.454,
+   "recalcul": 39.454171,
+   "ecart": 0.00017079283900756081,
+   "tolerance": 0.0005,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "bornes_tercile_X",
+   "fichier": 0.13257591426372528,
+   "recalcul": 0.13257591426372528,
+   "ecart": 0.0,
+   "tolerance": 1e-09,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "bornes_tercile_X",
+   "fichier": 0.23645751178264618,
+   "recalcul": 0.23645751178264618,
+   "ecart": 0.0,
+   "tolerance": 1e-09,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "labels_tercile_global",
+   "fichier": 0.0,
+   "recalcul": 0.0,
+   "ecart": 0.0,
+   "tolerance": 0.5,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "labels_tercile_par_sujet",
+   "fichier": 0.0,
+   "recalcul": 0.0,
+   "ecart": 0.0,
+   "tolerance": 0.5,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|5|X bas",
+   "fichier": 1.8036018872707515,
+   "recalcul": 1.803602,
+   "ecart": 6.661338147750939e-16,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|5|X moyen",
+   "fichier": 1.847121903815706,
+   "recalcul": 1.847122,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|5|X haut",
+   "fichier": 1.9689021064522105,
+   "recalcul": 1.968902,
+   "ecart": 4.440892098500626e-16,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|10|X bas",
+   "fichier": 3.7886665781618576,
+   "recalcul": 3.788667,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|10|X moyen",
+   "fichier": 4.000400815441925,
+   "recalcul": 4.000401,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|10|X haut",
+   "fichier": 4.390449437344081,
+   "recalcul": 4.390449,
+   "ecart": 1.7763568394002505e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|15|X bas",
+   "fichier": 5.878653766656337,
+   "recalcul": 5.878654,
+   "ecart": 8.881784197001252e-16,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|15|X moyen",
+   "fichier": 6.4325226772550685,
+   "recalcul": 6.432523,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|15|X haut",
+   "fichier": 7.240400405532724,
+   "recalcul": 7.2404,
+   "ecart": 1.7763568394002505e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|30|X bas",
+   "fichier": 11.140894584740463,
+   "recalcul": 11.140895,
+   "ecart": 1.7763568394002505e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|30|X moyen",
+   "fichier": 12.27807392310742,
+   "recalcul": 12.278074,
+   "ecart": 1.7763568394002505e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|30|X haut",
+   "fichier": 14.65914878307894,
+   "recalcul": 14.659149,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|60|X bas",
+   "fichier": 18.168031206338043,
+   "recalcul": 18.168031,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|60|X moyen",
+   "fichier": 19.79650095939958,
+   "recalcul": 19.796501,
+   "ecart": 3.552713678800501e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|60|X haut",
+   "fichier": 23.21659847875114,
+   "recalcul": 23.216598,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|90|X bas",
+   "fichier": 21.81904793727414,
+   "recalcul": 21.819048,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|90|X moyen",
+   "fichier": 23.340082932333285,
+   "recalcul": 23.340083,
+   "ecart": 1.0658141036401503e-14,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|90|X haut",
+   "fichier": 26.588938320309303,
+   "recalcul": 26.588938,
+   "ecart": 7.105427357601002e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|120|X bas",
+   "fichier": 23.90063140014258,
+   "recalcul": 23.900631,
+   "ecart": 3.552713678800501e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|120|X moyen",
+   "fichier": 25.482337036497196,
+   "recalcul": 25.482337,
+   "ecart": 7.105427357601002e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "DEV",
+   "quoi": "MARD_Pord|149|120|X haut",
+   "fichier": 28.328658445601985,
+   "recalcul": 28.328658,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "bornes_tercile_X",
+   "fichier": 0.13941387832164764,
+   "recalcul": 0.13941387832164764,
+   "ecart": 0.0,
+   "tolerance": 1e-09,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "bornes_tercile_X",
+   "fichier": 0.24026088416576385,
+   "recalcul": 0.24026088416576385,
+   "ecart": 0.0,
+   "tolerance": 1e-09,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "labels_tercile_global",
+   "fichier": 0.0,
+   "recalcul": 0.0,
+   "ecart": 0.0,
+   "tolerance": 0.5,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "labels_tercile_par_sujet",
+   "fichier": 0.0,
+   "recalcul": 0.0,
+   "ecart": 0.0,
+   "tolerance": 0.5,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|5|X bas",
+   "fichier": 1.8539944357747498,
+   "recalcul": 1.853994,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|5|X moyen",
+   "fichier": 1.8459572356490173,
+   "recalcul": 1.845957,
+   "ecart": 2.220446049250313e-16,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|5|X haut",
+   "fichier": 2.0340183438538273,
+   "recalcul": 2.034018,
+   "ecart": 8.881784197001252e-16,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|10|X bas",
+   "fichier": 3.9085223557935933,
+   "recalcul": 3.908522,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|10|X moyen",
+   "fichier": 3.989730070816198,
+   "recalcul": 3.98973,
+   "ecart": 8.881784197001252e-16,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|10|X haut",
+   "fichier": 4.554286683291682,
+   "recalcul": 4.554287,
+   "ecart": 1.7763568394002505e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|15|X bas",
+   "fichier": 6.079518937122577,
+   "recalcul": 6.079519,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|15|X moyen",
+   "fichier": 6.333344674787143,
+   "recalcul": 6.333345,
+   "ecart": 8.881784197001252e-16,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|15|X haut",
+   "fichier": 7.479295323960607,
+   "recalcul": 7.479295,
+   "ecart": 1.7763568394002505e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|30|X bas",
+   "fichier": 11.265296234370048,
+   "recalcul": 11.265296,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|30|X moyen",
+   "fichier": 12.361132678127728,
+   "recalcul": 12.361133,
+   "ecart": 1.7763568394002505e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|30|X haut",
+   "fichier": 15.096114479494151,
+   "recalcul": 15.096114,
+   "ecart": 1.7763568394002505e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|60|X bas",
+   "fichier": 18.228068082472646,
+   "recalcul": 18.228068,
+   "ecart": 3.552713678800501e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|60|X moyen",
+   "fichier": 20.023901644359334,
+   "recalcul": 20.023902,
+   "ecart": 3.552713678800501e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|60|X haut",
+   "fichier": 23.735807743105923,
+   "recalcul": 23.735808,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|90|X bas",
+   "fichier": 21.929920856713856,
+   "recalcul": 21.929921,
+   "ecart": 7.105427357601002e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|90|X moyen",
+   "fichier": 23.616333962876823,
+   "recalcul": 23.616334,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|90|X haut",
+   "fichier": 26.964154318907156,
+   "recalcul": 26.964154,
+   "ecart": 7.105427357601002e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|120|X bas",
+   "fichier": 24.335903882529326,
+   "recalcul": 24.335904,
+   "ecart": 0.0,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|120|X moyen",
+   "fichier": 25.450833765621578,
+   "recalcul": 25.450834,
+   "ecart": 3.552713678800501e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  },
+  {
+   "controle": "e",
+   "partition": "VALIDATION",
+   "quoi": "MARD_Pord|149|120|X haut",
+   "fichier": 28.605128496504722,
+   "recalcul": 28.605128,
+   "ecart": 3.552713678800501e-15,
+   "tolerance": 5e-05,
+   "hors": false
+  }
+ ]
+}

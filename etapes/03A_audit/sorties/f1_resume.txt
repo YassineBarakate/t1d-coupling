@@ -1,0 +1,61 @@
+              critere etude  patients  jours_calendaires  jours_CGM70  jours_valides  communs_avec_test
+   C0 etudes ouvertes TOTAL      1643             443169       374064         226007                160
+    C1 quatre entrees TOTAL       972             342497       291666         226007                 95
+             C2 pompe TOTAL       965             341925       291103         225609                 94
+ C3 CGM non interpole TOTAL       955             341800       290990         225508                 93
+C4 >=14 jours valides TOTAL       941             338588       288384         225441                 90
+C5 insuline plausible TOTAL       913             328488       279700         221937                 89
+      C6 sans doublon TOTAL       911             328139       279371         221870                 88
+        critere     etude  patients  jours_calendaires  jours_CGM70  jours_valides  communs_avec_test
+C6 sans doublon     AZT1D        17                727          710            454                  0
+C6 sans doublon  HUPA-UCM         1                 15           14             14                  0
+C6 sans doublon      Loop       713             267270       239511         186970                 73
+C6 sans doublon ReplaceBG       180              60127        39136          34432                 15
+C6 sans doublon     TOTAL       911             328139       279371         221870                 88
+perdus par C5 28
+                                             pat   jours  comm
+s         classe            ages part                         
+AZT1D     pompe automatique >=18 TRAIN        14     375     0
+                                 VALIDATION    3      79     0
+HUPA-UCM  basal programme   >=18 TRAIN         1      14     0
+Loop      pompe automatique <18  TRAIN       235   52144    24
+                                 VALIDATION   42   10127     0
+                            >=18 TRAIN       371  104228    49
+                                 VALIDATION   65   20471     0
+ReplaceBG basal programme   >=18 TRAIN       148   28089    15
+                                 VALIDATION   26    5604     0
+          inconnu           >=18 TRAIN         5     640     0
+                                 VALIDATION    1      99     0
+            origines  origines_4   j_bBC    grille
+part                                              
+TRAIN       59798425    46388960  185490  79306060
+VALIDATION  11403182     9120266   36380  14945066
+train origines 1/30min plafonnees {500: 387000, 1000: 772102, 2000: 1507914, 4000: 2910357} part Loop 0.85
+variante >=28 jours 887
+E4: jours valides>0 par etude/classe
+                                pat   q4  q4_14  elig
+s            classe                                  
+AZT1D        pompe automatique   21   21     19    17
+BrisT1D      basal programme      3    0      0     0
+             inconnu             14    0      0     0
+             pompe automatique    1    0      0     0
+CTR3         pompe automatique   27    0      0     0
+DCLP3        pompe automatique  101    0      0     0
+DCLP5        basal programme     10    0      0     0
+             pompe automatique   80    0      0     0
+Flair        pompe automatique  102    0      0     0
+HUPA-UCM     basal programme     12   11      1     1
+             injections           8    7      3     0
+IOBP2        pompe automatique  299    0      0     0
+Loop         pompe automatique  761  750    741   713
+ReplaceBG    basal programme    182  177    174   174
+             inconnu              6    6      6     6
+SIESTA       basal programme      5    0      0     0
+ShanghaiT1DM basal programme      6    0      0     0
+             injections           5    0      0     0
+poids present            size  sum
+s                   
+AZT1D        17    0
+HUPA-UCM      1    1
+Loop        713  659
+ReplaceBG   180  180

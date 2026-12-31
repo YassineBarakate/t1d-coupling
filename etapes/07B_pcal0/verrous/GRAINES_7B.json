@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-27T15:23:39",
+ "etape": "7B",
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "ordre": "celui du verrou de 6C : les 6 graines de l etape 5 (149, 263, 397, 541, 659, 787) puis les 6 ajoutees en 6C (101, 647, 673, 727, 829, 983). Le mandat les donnait triees en les presentant comme l ordre employe depuis 6C ; le mandant a reconnu l erreur le 2026-12-27 et demande l ordre du verrou, pour que ce fichier soit comparable aux precedents. Sans consequence : les tests sont apparies par graine.",
+ "emploi": {
+  "Pcal0": {
+   "graines": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787,
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ],
+   "entrainements": 12,
+   "role": "Pcal a lambda = 0"
+  },
+  "D": {
+   "graines": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787,
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ],
+   "entrainements": 0,
+   "role": "repris de 6C, non reentraine"
+  },
+  "Pcal": {
+   "graines": [
+    149,
+    263,
+    397,
+    541,
+    659,
+    787,
+    101,
+    647,
+    673,
+    727,
+    829,
+    983
+   ],
+   "entrainements": 0,
+   "role": "repris de 6C, non reentraine"
+  }
+ },
+ "graines_6C_sha256": "64bdd72a938c550d2662c381816e9a65d0dba03f502be6aeab5bdf349a31da83"
+}

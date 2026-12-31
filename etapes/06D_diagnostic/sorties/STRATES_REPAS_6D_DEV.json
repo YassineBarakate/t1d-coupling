@@ -1,0 +1,427 @@
+{
+ "quand": "2026-12-26T06:42:00",
+ "partition": "DEV",
+ "statut": "EXPLORATOIRE, rien n est preenregistre",
+ "correction_au_mandat": "le prior ne voit aucun evenement futur : u est le basal du pas k-1, tenu constant sur 24 pas, et les seuls repas presents sont ceux deja en absorption dans l etat de cascade z. La stratification FUTUR mesure la difficulte de la fenetre ; la stratification PASSE interroge l hypothese.",
+ "graines": [
+  149,
+  397,
+  101
+ ],
+ "lecture": {
+  "futur|Pcal": {
+   "5": {
+    "avec repas": {
+     "gain": -0.725,
+     "etendue_graines": 7.17,
+     "origines": 14141
+    },
+    "intermediaire": {
+     "gain": 0.349,
+     "etendue_graines": 3.023,
+     "origines": 329752
+    },
+    "sans repas": {
+     "gain": 9.299,
+     "etendue_graines": 19.83,
+     "origines": 509386
+    }
+   },
+   "10": {
+    "avec repas": {
+     "gain": -0.651,
+     "etendue_graines": 3.414,
+     "origines": 26349
+    },
+    "intermediaire": {
+     "gain": -1.42,
+     "etendue_graines": 2.11,
+     "origines": 317544
+    },
+    "sans repas": {
+     "gain": 3.387,
+     "etendue_graines": 18.36,
+     "origines": 509386
+    }
+   },
+   "15": {
+    "avec repas": {
+     "gain": -1.416,
+     "etendue_graines": 4.822,
+     "origines": 38387
+    },
+    "intermediaire": {
+     "gain": -2.126,
+     "etendue_graines": 1.376,
+     "origines": 305506
+    },
+    "sans repas": {
+     "gain": -1.757,
+     "etendue_graines": 3.527,
+     "origines": 509386
+    }
+   },
+   "30": {
+    "avec repas": {
+     "gain": -1.49,
+     "etendue_graines": 3.852,
+     "origines": 73563
+    },
+    "intermediaire": {
+     "gain": -2.803,
+     "etendue_graines": 1.411,
+     "origines": 270330
+    },
+    "sans repas": {
+     "gain": -4.674,
+     "etendue_graines": 2.655,
+     "origines": 509386
+    }
+   },
+   "60": {
+    "avec repas": {
+     "gain": -1.026,
+     "etendue_graines": 3.444,
+     "origines": 139491
+    },
+    "intermediaire": {
+     "gain": -3.114,
+     "etendue_graines": 0.59,
+     "origines": 204402
+    },
+    "sans repas": {
+     "gain": -4.051,
+     "etendue_graines": 0.414,
+     "origines": 509386
+    }
+   },
+   "90": {
+    "avec repas": {
+     "gain": -0.789,
+     "etendue_graines": 2.178,
+     "origines": 199514
+    },
+    "intermediaire": {
+     "gain": -3.256,
+     "etendue_graines": 0.948,
+     "origines": 144379
+    },
+    "sans repas": {
+     "gain": -3.482,
+     "etendue_graines": 3.052,
+     "origines": 509386
+    }
+   },
+   "120": {
+    "avec repas": {
+     "gain": -0.888,
+     "etendue_graines": 2.511,
+     "origines": 253762
+    },
+    "intermediaire": {
+     "gain": -3.773,
+     "etendue_graines": 1.384,
+     "origines": 90131
+    },
+    "sans repas": {
+     "gain": -2.806,
+     "etendue_graines": 4.078,
+     "origines": 509386
+    }
+   }
+  },
+  "futur|Pord": {
+   "5": {
+    "avec repas": {
+     "gain": -3.66,
+     "etendue_graines": 4.886,
+     "origines": 14141
+    },
+    "intermediaire": {
+     "gain": -4.093,
+     "etendue_graines": 5.435,
+     "origines": 329752
+    },
+    "sans repas": {
+     "gain": 6.456,
+     "etendue_graines": 23.711,
+     "origines": 509386
+    }
+   },
+   "10": {
+    "avec repas": {
+     "gain": -7.423,
+     "etendue_graines": 3.323,
+     "origines": 26349
+    },
+    "intermediaire": {
+     "gain": -10.417,
+     "etendue_graines": 4.391,
+     "origines": 317544
+    },
+    "sans repas": {
+     "gain": -6.155,
+     "etendue_graines": 16.649,
+     "origines": 509386
+    }
+   },
+   "15": {
+    "avec repas": {
+     "gain": -11.081,
+     "etendue_graines": 0.257,
+     "origines": 38387
+    },
+    "intermediaire": {
+     "gain": -14.45,
+     "etendue_graines": 1.49,
+     "origines": 305506
+    },
+    "sans repas": {
+     "gain": -20.224,
+     "etendue_graines": 5.297,
+     "origines": 509386
+    }
+   },
+   "30": {
+    "avec repas": {
+     "gain": -14.089,
+     "etendue_graines": 2.802,
+     "origines": 73563
+    },
+    "intermediaire": {
+     "gain": -18.945,
+     "etendue_graines": 2.232,
+     "origines": 270330
+    },
+    "sans repas": {
+     "gain": -27.894,
+     "etendue_graines": 3.781,
+     "origines": 509386
+    }
+   },
+   "60": {
+    "avec repas": {
+     "gain": -11.355,
+     "etendue_graines": 3.067,
+     "origines": 139491
+    },
+    "intermediaire": {
+     "gain": -15.971,
+     "etendue_graines": 1.573,
+     "origines": 204402
+    },
+    "sans repas": {
+     "gain": -26.342,
+     "etendue_graines": 0.603,
+     "origines": 509386
+    }
+   },
+   "90": {
+    "avec repas": {
+     "gain": -7.994,
+     "etendue_graines": 2.218,
+     "origines": 199514
+    },
+    "intermediaire": {
+     "gain": -10.959,
+     "etendue_graines": 1.143,
+     "origines": 144379
+    },
+    "sans repas": {
+     "gain": -19.999,
+     "etendue_graines": 2.826,
+     "origines": 509386
+    }
+   },
+   "120": {
+    "avec repas": {
+     "gain": -6.423,
+     "etendue_graines": 1.381,
+     "origines": 253762
+    },
+    "intermediaire": {
+     "gain": -7.465,
+     "etendue_graines": 0.547,
+     "origines": 90131
+    },
+    "sans repas": {
+     "gain": -15.064,
+     "etendue_graines": 2.463,
+     "origines": 509386
+    }
+   }
+  },
+  "passe|Pcal": {
+   "5": {
+    "repas passe": {
+     "gain": -0.423,
+     "etendue_graines": 6.361,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": 8.776,
+     "etendue_graines": 17.982,
+     "origines": 602181
+    }
+   },
+   "10": {
+    "repas passe": {
+     "gain": -2.665,
+     "etendue_graines": 2.004,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": 3.442,
+     "etendue_graines": 16.219,
+     "origines": 602181
+    }
+   },
+   "15": {
+    "repas passe": {
+     "gain": -2.95,
+     "etendue_graines": 3.28,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -1.272,
+     "etendue_graines": 2.682,
+     "origines": 602181
+    }
+   },
+   "30": {
+    "repas passe": {
+     "gain": -3.298,
+     "etendue_graines": 2.681,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -4.008,
+     "etendue_graines": 2.194,
+     "origines": 602181
+    }
+   },
+   "60": {
+    "repas passe": {
+     "gain": -3.263,
+     "etendue_graines": 1.624,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -3.245,
+     "etendue_graines": 0.557,
+     "origines": 602181
+    }
+   },
+   "90": {
+    "repas passe": {
+     "gain": -3.115,
+     "etendue_graines": 1.128,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -2.652,
+     "etendue_graines": 3.103,
+     "origines": 602181
+    }
+   },
+   "120": {
+    "repas passe": {
+     "gain": -2.951,
+     "etendue_graines": 0.938,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -2.003,
+     "etendue_graines": 4.474,
+     "origines": 602181
+    }
+   }
+  },
+  "passe|Pord": {
+   "5": {
+    "repas passe": {
+     "gain": -6.74,
+     "etendue_graines": 4.273,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": 6.412,
+     "etendue_graines": 21.61,
+     "origines": 602181
+    }
+   },
+   "10": {
+    "repas passe": {
+     "gain": -15.135,
+     "etendue_graines": 1.817,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -4.884,
+     "etendue_graines": 15.622,
+     "origines": 602181
+    }
+   },
+   "15": {
+    "repas passe": {
+     "gain": -19.234,
+     "etendue_graines": 1.778,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -17.58,
+     "etendue_graines": 5.567,
+     "origines": 602181
+    }
+   },
+   "30": {
+    "repas passe": {
+     "gain": -22.676,
+     "etendue_graines": 3.323,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -24.529,
+     "etendue_graines": 3.117,
+     "origines": 602181
+    }
+   },
+   "60": {
+    "repas passe": {
+     "gain": -17.293,
+     "etendue_graines": 2.0,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -22.629,
+     "etendue_graines": 0.438,
+     "origines": 602181
+    }
+   },
+   "90": {
+    "repas passe": {
+     "gain": -10.935,
+     "etendue_graines": 1.166,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -16.993,
+     "etendue_graines": 2.588,
+     "origines": 602181
+    }
+   },
+   "120": {
+    "repas passe": {
+     "gain": -7.539,
+     "etendue_graines": 0.32,
+     "origines": 251098
+    },
+    "sans repas passe": {
+     "gain": -12.818,
+     "etendue_graines": 2.485,
+     "origines": 602181
+    }
+   }
+  }
+ }
+}

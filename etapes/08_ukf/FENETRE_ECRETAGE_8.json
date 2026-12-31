@@ -1,0 +1,221 @@
+{
+ "quand": "2026-12-28T23:28:24",
+ "point_retenu": {
+  "sigma_G": 0.15,
+  "sigma_z": 0.16,
+  "R": 0.00025676
+ },
+ "premisse_du_mandat": {
+  "ecrit": "« memes 100 000 origines » pour le diagnostic TRAIN",
+  "reel": "le diagnostic d ecretage d ECRETAGE_8.json porte sur 3 000 origines (eb_ecretage8.N_DIAG), graine GRAINE_8 + 2 ; les 100 000 origines, graine GRAINE_8, sont celles de la GRILLE de reglage",
+  "consequence": "la troisieme difference listee par le mandat est « 3 000 contre 853 279 » et non « 100 000 contre 853 279 » ; les quatre configurations ci-dessous couvrent les deux lectures"
+ },
+ "configurations": {
+  "A": {
+   "quoi": "reproduit ECRETAGE_8.json : controle de reprise",
+   "origines": 3000,
+   "graine": 20261230,
+   "fenetre": 144,
+   "sujets": 689,
+   "contraint": {
+    "MARD_par_horizon": [
+     1.899017,
+     4.00223,
+     6.148999,
+     11.587151,
+     18.465181,
+     22.267352,
+     24.819831
+    ],
+    "MARD_long": 21.850788,
+    "MARD_5": 1.899017,
+    "part_sigma_ecretes": 0.21130106,
+    "origines": 3000,
+    "etats_negatifs": 0,
+    "Gp_negatif": 0,
+    "nonfini": 0
+   },
+   "libre": {
+    "MARD_par_horizon": [
+     1.869445,
+     3.943872,
+     6.056139,
+     11.515887,
+     18.609384,
+     22.584337,
+     25.208244
+    ],
+    "MARD_long": 22.133988,
+    "MARD_5": 1.869445,
+    "part_sigma_ecretes": 0.0,
+    "origines": 3000,
+    "etats_negatifs": 773,
+    "Gp_negatif": 0,
+    "nonfini": 0
+   },
+   "contrainte_vaut_points": 0.2832,
+   "duree_min": 0.49
+  },
+  "B": {
+   "quoi": "isole la FENETRE, toutes choses egales par ailleurs",
+   "origines": 3000,
+   "graine": 20261230,
+   "fenetre": 288,
+   "sujets": 689,
+   "contraint": {
+    "MARD_par_horizon": [
+     1.899017,
+     4.00223,
+     6.148999,
+     11.587152,
+     18.465182,
+     22.267353,
+     24.819834
+    ],
+    "MARD_long": 21.85079,
+    "MARD_5": 1.899017,
+    "part_sigma_ecretes": 0.20903227,
+    "origines": 3000,
+    "etats_negatifs": 0,
+    "Gp_negatif": 0,
+    "nonfini": 0
+   },
+   "libre": {
+    "MARD_par_horizon": [
+     1.869444,
+     3.943871,
+     6.056139,
+     11.515889,
+     18.609391,
+     22.584346,
+     25.20826
+    ],
+    "MARD_long": 22.133999,
+    "MARD_5": 1.869444,
+    "part_sigma_ecretes": 0.0,
+    "origines": 3000,
+    "etats_negatifs": 773,
+    "Gp_negatif": 0,
+    "nonfini": 0
+   },
+   "contrainte_vaut_points": 0.283209,
+   "duree_min": 0.29
+  },
+  "C": {
+   "quoi": "isole le NOMBRE D ORIGINES, avec A",
+   "origines": 100000,
+   "graine": 20261228,
+   "fenetre": 144,
+   "sujets": 691,
+   "contraint": {
+    "MARD_par_horizon": [
+     1.901318,
+     3.99939,
+     6.129832,
+     11.641123,
+     18.879602,
+     22.775982,
+     24.855389
+    ],
+    "MARD_long": 22.170324,
+    "MARD_5": 1.901318,
+    "part_sigma_ecretes": 0.21145974,
+    "origines": 100000,
+    "etats_negatifs": 0,
+    "Gp_negatif": 0,
+    "nonfini": 0
+   },
+   "libre": {
+    "MARD_par_horizon": [
+     1.876517,
+     3.945612,
+     6.052861,
+     11.543815,
+     18.954134,
+     23.029493,
+     25.140669
+    ],
+    "MARD_long": 22.374766,
+    "MARD_5": 1.876517,
+    "part_sigma_ecretes": 0.0,
+    "origines": 100000,
+    "etats_negatifs": 24371,
+    "Gp_negatif": 0,
+    "nonfini": 0
+   },
+   "contrainte_vaut_points": 0.204442,
+   "duree_min": 4.98
+  },
+  "D": {
+   "quoi": "la configuration demandee par 8-bis ; ne differe de DEV que par la POPULATION",
+   "origines": 100000,
+   "graine": 20261228,
+   "fenetre": 288,
+   "sujets": 691,
+   "contraint": {
+    "MARD_par_horizon": [
+     1.901318,
+     3.99939,
+     6.129832,
+     11.641124,
+     18.879602,
+     22.775982,
+     24.85539
+    ],
+    "MARD_long": 22.170325,
+    "MARD_5": 1.901318,
+    "part_sigma_ecretes": 0.20874934,
+    "origines": 100000,
+    "etats_negatifs": 0,
+    "Gp_negatif": 0,
+    "nonfini": 0
+   },
+   "libre": {
+    "MARD_par_horizon": [
+     1.876517,
+     3.945612,
+     6.052861,
+     11.543816,
+     18.954135,
+     23.029501,
+     25.140673
+    ],
+    "MARD_long": 22.37477,
+    "MARD_5": 1.876517,
+    "part_sigma_ecretes": 0.0,
+    "origines": 100000,
+    "etats_negatifs": 24371,
+    "Gp_negatif": 0,
+    "nonfini": 0
+   },
+   "contrainte_vaut_points": 0.204445,
+   "duree_min": 10.1
+  }
+ },
+ "controle_de_reprise": {
+  "attendu": 0.2832,
+  "obtenu": 0.2832,
+  "ecart": 0.0,
+  "tolerance": 1e-06,
+  "accord": true,
+  "quoi": "A rejoue exactement ECRETAGE_8.json : meme point, memes 3 000 origines, meme graine, meme fenetre. S il ne le redonne pas, la decomposition qui suit ne vaut rien."
+ },
+ "decomposition": {
+  "depart_TRAIN_3000_W144": 0.2832,
+  "effet_de_la_fenetre": 9e-06,
+  "effet_du_nombre_d_origines": -0.078758,
+  "fenetre_et_origines_ensemble": -0.078755,
+  "arrivee_TRAIN_100000_W288": 0.204445,
+  "arrivee_DEV": 0.066609,
+  "reste_attribuable_a_la_population": -0.137836,
+  "ecart_total_a_expliquer": -0.216591
+ },
+ "parts": {
+  "fenetre": -0.0,
+  "origines": 0.3636,
+  "population": 0.6364
+ },
+ "verdict": "la POPULATION explique l essentiel",
+ "gouverne_le_rapport": "le chiffre DEV (0,066609 point) ; le chiffre TRAIN devient un diagnostic",
+ "duree_min": 15.86
+}

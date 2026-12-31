@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-26T14:04:01",
+ "etape": 7,
+ "mesure_avant": "tout entrainement",
+ "contexte": {
+  "D": 23,
+  "Pcal": 23,
+  "Pin": 48
+ },
+ "parametres": {
+  "D": 110303,
+  "Pcal": 108696,
+  "Pin": 114503
+ },
+ "ecart_a_D_pct": {
+  "D": 0.0,
+  "Pcal": -1.457,
+  "Pin": 3.808
+ },
+ "plafond_5_pct": 115818.15000000001,
+ "Pin_tient": true,
+ "detail": "l encodeur est identique au bit pour les trois bras (94 336 parametres) ; l ecart de Pin vient entierement des 25 colonnes supplementaires de la premiere couche de la tete, soit 25 x 168 = 4 200 parametres",
+ "largeur_ajustee": false
+}

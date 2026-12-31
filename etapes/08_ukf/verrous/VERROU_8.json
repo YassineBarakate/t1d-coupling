@@ -1,0 +1,467 @@
+{
+ "quand": "2026-12-28T22:50:27",
+ "nature": "verrou de CLOTURE : il scelle ce qui a ete fait, il ne preenregistre rien",
+ "verrous_de_prevision": {
+  "REGLAGE_PREVU_8": "e450ea181eb3b57ff0d542b86240e607e13f1b0de0f0ca746d370d528987fde9",
+  "CONTRASTES_PREVUS_8": "97ac6838b4663a6eb22abf3f9042322276a32584a1181752b4fbda52ba4b958d",
+  "PROTOCOLE_8": "d5eb6f4a6e306cd8f2588f4fe1b0357c5a632f691b21eaad0e3625e40a1f3bf3"
+ },
+ "couple_retenu": {
+  "sigma_G": 0.15,
+  "sigma_z": 0.16,
+  "R": 0.00025676,
+  "MARD_long_TRAIN": 22.157907,
+  "critere": "MARD sur la fenetre 60-90-120, sous-echantillon de 100000 origines de TRAIN stratifiees par sujet, fenetre 144 pas",
+  "bords_restants": [
+   "R bas"
+  ],
+  "R_au_plancher_de_quantification": true,
+  "plancher_de_quantification": 0.00025676
+ },
+ "regle_de_bord": {
+  "etages": [
+   {
+    "etage": 1,
+    "nom": "grille_initiale",
+    "points": 50,
+    "points_calcules": 50,
+    "sigma_G": [
+     0.075,
+     0.15,
+     0.3,
+     0.6,
+     1.2
+    ],
+    "sigma_z": [
+     0.005,
+     0.01,
+     0.02,
+     0.04,
+     0.08
+    ],
+    "R": [
+     0.001129,
+     0.009024
+    ],
+    "retenu": {
+     "sigma_G": 0.15,
+     "sigma_z": 0.08,
+     "R": 0.001129,
+     "MARD_long": 22.18057
+    },
+    "bords": [
+     "sigma_z haut",
+     "R bas"
+    ],
+    "bords_physiques": [],
+    "bords_de_grille": [
+     "sigma_z haut",
+     "R bas"
+    ],
+    "controle_de_reprise": null
+   },
+   {
+    "etage": 2,
+    "nom": "grille_etendue",
+    "points": 90,
+    "points_calcules": 41,
+    "sigma_G": [
+     0.075,
+     0.15,
+     0.3,
+     0.6,
+     1.2
+    ],
+    "sigma_z": [
+     0.005,
+     0.01,
+     0.02,
+     0.04,
+     0.08,
+     0.16
+    ],
+    "R": [
+     0.00025676,
+     0.001129,
+     0.009024
+    ],
+    "retenu": {
+     "sigma_G": 0.15,
+     "sigma_z": 0.16,
+     "R": 0.00025676,
+     "MARD_long": 22.157907
+    },
+    "bords": [
+     "sigma_z haut",
+     "R bas"
+    ],
+    "bords_physiques": [
+     "R bas"
+    ],
+    "bords_de_grille": [
+     "sigma_z haut"
+    ],
+    "controle_de_reprise": {
+     "point": [
+      0.15,
+      0.08,
+      0.001129
+     ],
+     "ecarts": {
+      "MARD_5": 0.0,
+      "MARD_10": 0.0,
+      "MARD_15": 0.0,
+      "MARD_30": 0.0,
+      "MARD_60": 0.0,
+      "MARD_90": 0.0,
+      "MARD_120": 0.0,
+      "MARD_long": 0.0,
+      "part_sigma_ecretes": 0.0
+     },
+     "ecart_max": 0.0,
+     "tolerance": 1e-09,
+     "accord": true
+    }
+   },
+   {
+    "etage": 3,
+    "nom": "grille_etendue3",
+    "points": 105,
+    "points_calcules": 16,
+    "sigma_G": [
+     0.075,
+     0.15,
+     0.3,
+     0.6,
+     1.2
+    ],
+    "sigma_z": [
+     0.005,
+     0.01,
+     0.02,
+     0.04,
+     0.08,
+     0.16,
+     0.32
+    ],
+    "R": [
+     0.00025676,
+     0.001129,
+     0.009024
+    ],
+    "retenu": {
+     "sigma_G": 0.15,
+     "sigma_z": 0.16,
+     "R": 0.00025676,
+     "MARD_long": 22.157907
+    },
+    "bords": [
+     "R bas"
+    ],
+    "bords_physiques": [
+     "R bas"
+    ],
+    "bords_de_grille": [],
+    "controle_de_reprise": {
+     "point": [
+      0.15,
+      0.16,
+      0.00025676
+     ],
+     "ecarts": {
+      "MARD_5": 0.0,
+      "MARD_10": 0.0,
+      "MARD_15": 0.0,
+      "MARD_30": 0.0,
+      "MARD_60": 0.0,
+      "MARD_90": 0.0,
+      "MARD_120": 0.0,
+      "MARD_long": 0.0,
+      "part_sigma_ecretes": 0.0
+     },
+     "ecart_max": 0.0,
+     "tolerance": 1e-09,
+     "accord": true
+    }
+   }
+  ],
+  "nombre_d_etages": 3,
+  "epuisee": true,
+  "verdict": "regle de bord EPUISEE : le point retenu n est plus a aucun bord de grille ; le seul bord restant est la borne physique de R.",
+  "bords_de_grille_restants": [],
+  "retournement_de_sigma_z": {
+   "au_dela_de": 0.16,
+   "degradation_par_R": {
+    "2.567600e-04": 0.178274,
+    "1.129000e-03": 0.176731,
+    "9.024000e-03": 0.169991
+   },
+   "lecture": "MARD_long remonte a chacun des trois niveaux de R au-dela de sigma_z = 0.16 : l optimum est INTERIEUR sur cet axe, et le bord n est plus touche."
+  },
+  "note": "la regle du verrou etend tout axe dont le point retenu touche un bord. Elle a ete appliquee trois fois. Elle s arrete parce que le seul bord restant, R bas, est la borne physique de quantification du capteur, et non une limite de grille."
+ },
+ "ecarts_a_la_lettre_des_verrous": {
+  "nombre": 3,
+  "resume": [
+   "ajout 2 du mandant, regle d'extension de l'axe R",
+   "ajout 2 du mandant, axe sigma_z",
+   "ajout 2 du mandant, axe R a l etage 3"
+  ],
+  "fichier": "CORRECTIONS_APRES_VERROU_8.json",
+  "fichiers_du_verrou_intacts": true
+ },
+ "mesure_sur_DEV": {
+  "partition": "DEV",
+  "sujets": 77,
+  "origines": 853279,
+  "fenetre": 288,
+  "controle_de_validite": {
+   "MARD_5": 1.880515,
+   "seuil_5": 2.1059,
+   "MARD_10": 3.939264,
+   "seuil_10": 4.2033,
+   "passe": true
+  },
+  "MARD_60_90_120": {
+   "Phi": 21.983971478,
+   "UKF": 21.872549673,
+   "D": 20.329747368,
+   "UKF_contraint": 21.872549673,
+   "UKF_g0": 21.872549063,
+   "UKF_libre": 21.93915886,
+   "UKF_libre_g0": 21.939158431,
+   "persistance": 25.827593633
+  },
+  "variante_principale": {
+   "laquelle": "UKF",
+   "autre": "UKF_libre",
+   "MARD_long": {
+    "UKF": 21.87255,
+    "UKF_g0": 21.872549,
+    "UKF_libre": 21.939159,
+    "UKF_libre_g0": 21.939158,
+    "Phi": 21.983971
+   },
+   "ecart": 0.066609,
+   "pourquoi": "celle des deux qui a le MARD_long le plus bas sur DEV, contrainte ou non : la revendication est une borne superieure sur ce qu un filtre peut faire, donc elle se calcule avec le meilleur concurrent"
+  },
+  "part_comblee": {
+   "f": 0.067356,
+   "pct": 6.736,
+   "formule": "f = (MARD_Phi - MARD_UKF) / (MARD_Phi - MARD_D) sur 60-90-120",
+   "points_gagnes": 0.111421806,
+   "ecart_Phi_D": 1.654224111,
+   "intervalle": {
+    "bas": 0.02709,
+    "haut": 0.067356,
+    "par_variante": {
+     "UKF_contraint": {
+      "MARD_long": 21.872549673,
+      "f": 0.067356,
+      "lecture": "B"
+     },
+     "UKF_libre": {
+      "MARD_long": 21.93915886,
+      "f": 0.02709,
+      "lecture": "B"
+     }
+    },
+    "lectures": [
+     "B"
+    ],
+    "meme_lecture": true,
+    "distance_au_seuil_B": 0.832644,
+    "rapport_contrainte_sur_effet": {
+     "contrainte_vaut_points": 0.066609187,
+     "effet_mesure_points": 0.111421806,
+     "rapport": 0.5978,
+     "f_deplace_de": 0.040266,
+     "estimation_du_mandant_sur_TRAIN": {
+      "contrainte": 0.088,
+      "effet": 0.019355,
+      "rapport": 4.6
+     }
+    },
+    "pourquoi": "la contrainte de positivite vaut, sur DEV, 0.5978 fois l effet que l etape mesure : un f unique serait un artefact de ce choix d implementation, donc f est rapporte comme l intervalle que les deux variantes delimitent"
+   }
+  },
+  "lecture": {
+   "laquelle": "B",
+   "texte": "0 < f < 0,90 : l UKF est entre Phi et D, encore moins bon que D -> le filtrage ameliore le predicteur mecaniste sans combler l ecart. L article rapporte tau avec les deux denominateurs.",
+   "attendue_par_le_mandant": "B",
+   "concorde": true,
+   "dementi_f_superieur_a_un_demi": false
+  },
+  "anomalie_30_min": {
+   "gain_pct": 2.48526,
+   "IC95": [
+    1.48564,
+    3.29163
+   ],
+   "persiste": false,
+   "provisoire_TRAIN": {
+    "valeur": -0.35,
+    "mesure_au_point": "point retenu de la grille INITIALE (0.15, 0.08, 1.129e-03), que les etages 2 et 3 ont depuis deplace : a comparer avec prudence"
+   }
+  },
+  "ecretage": {
+   "part_points_ecretes": 0.212599342,
+   "part_origines_touchees": 1.0,
+   "points_ecretes_apres_propagation": 0
+  },
+  "divergence": {
+   "etats_non_finis": 0,
+   "part": 0.0,
+   "Gp_hors_de_0_a_50": 2,
+   "part_Gp_hors": 2.344e-06,
+   "definition": "non fini, ou Gp posterieur hors de ]0 ; 50.0] mmol/L"
+  }
+ },
+ "controle_de_fenetre": {
+  "meme_tete": true,
+  "meme_ordre": true,
+  "verdict": "CLASSEMENT STABLE",
+  "origines": 20000,
+  "graine": 20261229,
+  "note": "doubler la fenetre de 144 a 288 pas ne change ni le classement ni les MARD elles-memes ; le reglage a donc ete fait a 144 et mesure a 288, comme convenu"
+ },
+ "contrainte_de_positivite": {
+  "TRAIN_au_point_retenu": {
+   "part_points_ecretes": 0.21130106,
+   "part_par_etat": {
+    "Gp": 0.00069921,
+    "S1": 0.02658946,
+    "S2": 0.02524837,
+    "I": 0.05700926,
+    "X_sur_kI": 0.01758197,
+    "Q1_sur_Ag": 0.04696174,
+    "Q2_sur_Ag": 0.04119812,
+    "Gs": 0.00038508
+   },
+   "ecretage_apres_propagation": {
+    "Gp": 0.0,
+    "S1": 0.0,
+    "S2": 0.0,
+    "I": 0.0,
+    "X_sur_kI": 0.0,
+    "Q1_sur_Ag": 0.0,
+    "Q2_sur_Ag": 0.0,
+    "Gs": 0.0
+   },
+   "MARD_long_contraint": 21.850788,
+   "MARD_long_libre": 22.133988,
+   "vaut_points": 0.2832,
+   "part_etats_negatifs_sans_contrainte": 0.257667
+  },
+  "DEV": {
+   "MARD_long_contraint": 21.872549673,
+   "MARD_long_libre": 21.93915886,
+   "vaut_points": 0.066609
+  },
+  "les_deux_variantes_rapportees": true,
+  "intervalle_de_f": {
+   "bas": 0.02709,
+   "haut": 0.067356,
+   "par_variante": {
+    "UKF_contraint": {
+     "MARD_long": 21.872549673,
+     "f": 0.067356,
+     "lecture": "B"
+    },
+    "UKF_libre": {
+     "MARD_long": 21.93915886,
+     "f": 0.02709,
+     "lecture": "B"
+    }
+   },
+   "lectures": [
+    "B"
+   ],
+   "meme_lecture": true,
+   "distance_au_seuil_B": 0.832644,
+   "rapport_contrainte_sur_effet": {
+    "contrainte_vaut_points": 0.066609187,
+    "effet_mesure_points": 0.111421806,
+    "rapport": 0.5978,
+    "f_deplace_de": 0.040266,
+    "estimation_du_mandant_sur_TRAIN": {
+     "contrainte": 0.088,
+     "effet": 0.019355,
+     "rapport": 4.6
+    }
+   },
+   "pourquoi": "la contrainte de positivite vaut, sur DEV, 0.5978 fois l effet que l etape mesure : un f unique serait un artefact de ce choix d implementation, donc f est rapporte comme l intervalle que les deux variantes delimitent"
+  }
+ },
+ "recalcul": {
+  "controles": 498,
+  "hors_tolerance": 0,
+  "pire_marge": 0.999139,
+  "verdict": "ACCORD",
+  "filtre_independant": {
+   "Gp": 5.329070518200751e-15,
+   "S1": 2.042810365310288e-14,
+   "S2": 6.217248937900877e-15,
+   "I": 1.2212453270876722e-15,
+   "X_sur_kI": 2.7755575615628914e-15,
+   "Q1_sur_Ag": 2.8421709430404007e-13,
+   "Q2_sur_Ag": 3.979039320256561e-13,
+   "Gs": 0.0
+  },
+  "contre_DOP853": {
+   "origines": 12,
+   "ecart_max": 0.00034603820388312556,
+   "ecart_median": 3.86566574772651e-05,
+   "tolerance": 0.001,
+   "accord": true,
+   "note": "DOP853 rtol 1e-11 atol 1e-12 sur official_rhs a huit etats, depuis l etat du filtre, sur 120 min, avec une Kinetics ou SG est celui du sujet. L ecart attendu est celui de la quadrature GL5 de Phi, mesure a 1,24e-04 mmol/L en 4A.",
+   "erreur_de_controle_corrigee": {
+    "quoi": "la premiere version passait core.K a official_rhs, donc SG = 0,02 au lieu du SG du sujet (0,002 a 0,013 sur l echantillon tire)",
+    "ecart_mesure_avec_l_erreur": "4,384 mmol/L au maximum, 0,850 median",
+    "ecart_apres_correction": "2,89e-04 mmol/L au maximum, 2,03e-05 median (echantillon de diagnostic a 8 origines)",
+    "balayage_de_la_conversion_du_basal": "x60 (U/h, convention de official_rhs : u/60) donne 2,89e-04 ; x12, x5 et x1 donnent 1,2e-01 a 1,5e-01 ; x300 donne 4,6e-01. Le facteur 60 est donc confirme par la mesure, pas suppose.",
+    "portee": "erreur du SCRIPT DE CONTROLE, pas du filtre ni du prior : aucun chiffre de RESULTATS_UKF_8.csv, CONTRASTES_8.csv ou JUGEMENT_DEV_8.json n en depend."
+   }
+  }
+ },
+ "validation": {
+  "ouverte": false,
+  "lue": false,
+  "note": "VALIDATION n a pas ete ouverte a l etape 8. La garde `garde_validation_8` refuse la partition sans condition, et aucun verrou ne l ouvre. Une ouverture serait la SEPTIEME du projet."
+ },
+ "code_sha256": {
+  "a_controle8.py": "ccd49dd45b8a07ae4e7ea6386e263ef5e856ae5c280b30acd8546f203bdeb166",
+  "b_verifier8.py": "2d82c054efb38f9373c31a17bde0f7a86308cb76089353d9cb766501cd4329cb",
+  "c_sanite8.py": "47a3b80288de26de89dc09dfb04ea16f08d3ec4363766415fb8e68c0c8de05a0",
+  "commun8.py": "fbe2c419e9e766081a19a93a63e0b6849fe921fc11a1d2156453df02dcda3c80",
+  "d_verrous8.py": "b21e84692e6c26ff3cb4ac78a601dbd98691e3126801e4a09011b5bdd3a882c6",
+  "e_grille8.py": "4b92cdfb153159196fb7d9551c28d48754b6355bddebf623b96b7293f67c8906",
+  "ea_fenetre8.py": "7485a16ad0a30df8d25ca12c98de00665b5cb5d367512f59d1f585cd8b48f0bb",
+  "eb_ecretage8.py": "97d23ffbfcc3001c1ebe11f42cce87d9c5830aa2cb0349c67434cf5dccc2e54d",
+  "ec_correction8.py": "9952d41815e26db65ff253740a661ba3ef52d67397159f2aff3d011c405dc1c4",
+  "f_ukf_dev8.py": "81bbe8663369a3443a2f750fcc9243370a715c782fe3a62f8c276e93091e5ae3",
+  "g_contrastes8.py": "30ef41f215168e63455848b86d0c34c1dfca5ca104d31bc07ea09c23b2577981",
+  "h_verrou_final8.py": "509ea361b9b31b78e752aed613d5c068a6d375a2c264d4e5671da6b593575f6e",
+  "serie8.py": "128e5f673a2d9a65dd736efdf2b212a753d5e35c111e01f9a497c4981439f0ac",
+  "ukf8.py": "8abb35bad38f0d250243ab5a4b6421311e8aa7ed89dc0a102b014c7d7eb66be0",
+  "z_recalcul8.py": "452b48f3aae1e15c23c941549da9244d479f08198648e45cd81f01b3bbb85f9f",
+  "zz_integrite8.py": "d40bd7bb82dc344ab6a61b941eb38d73f0d6c31d9dc8ee7eebe7d9def70cfd75"
+ },
+ "livrables_sha256": {
+  "RESULTATS_UKF_8.csv": "5025b480027ee462d321f04649ce774a7fccf68801fcd6c194c1a1e54b840722",
+  "CONTRASTES_8.csv": "0d2774600bdd85f3f8e54ae517a208052c8831de33a8b64b2ef6974cc0a1d65b",
+  "TAU_SENSIBILITE_8.csv": "7c3511a948c768a92f704f0cdf6ee251f9028b0a82c09b4f546c73060cd58e17",
+  "REGLAGE_Q_8.json": "ee09112acc851cf45a2686f3b8a49c934a6797c9fc23abdb14afc258322a5c66",
+  "DIAGNOSTIC_FILTRE_8.json": "c0c1eb229aea70335b11a5b2a16f5771a10673c9a868c52ca38a9cea73f47843",
+  "ECRETAGE_8.json": "9c3ae558359d182608d0e97ed67b477c1cb03e3279b3dc07a98ba8eaf5026912",
+  "CORRECTIONS_APRES_VERROU_8.json": "4883a76363e219b52b00072bf4f2836fbb740ce4bd1f3983223fd50ecd3dab36"
+ },
+ "sorties_sha256": {
+  "CONTROLE_MANDAT_8.json": "fdfc698073d7aeb413132454a7be00366374decf62b8f6c38674499b1626bd1e",
+  "VERIFICATION_8.json": "2473ea79665eb64a1da9506a2752f3fdeca04106a1c39c723f6340b927d5d93c",
+  "SANITE_8.json": "1b7d07b5ab57d8d8e694280b6dd94a926a722c4d3a6a93715c0f1f544cc685eb",
+  "CONTROLE_FENETRE_8.json": "48814f8c71aaae52140bdd96d68ebc6380f9e8faaeebed3e13de04700785b1fe",
+  "JUGEMENT_DEV_8.json": "f79abcd5affbd038d51c049460ee40d39890365d528d3b6454bb49abb68b2ae5",
+  "RECALCUL_8.json": "0c37abf175ce461319d3ef58ae47c146049f82ed34b33754a857979ffe2bad9a"
+ }
+}

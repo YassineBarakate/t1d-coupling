@@ -1,0 +1,332 @@
+{
+ "DEV | cellule retenue": {
+  "5": {
+   "reel_sujets_ameliores_pct": 98.7,
+   "reel_ecart_a_50": 98.7,
+   "placebo_paires_max": 100.0,
+   "placebo_paires_median": 81.82,
+   "placebo_apparie_max": 97.4,
+   "placebo_apparie_median": 78.57,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "10": {
+   "reel_sujets_ameliores_pct": 93.51,
+   "reel_ecart_a_50": 93.51,
+   "placebo_paires_max": 97.4,
+   "placebo_paires_median": 81.82,
+   "placebo_apparie_max": 97.4,
+   "placebo_apparie_median": 76.62,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "15": {
+   "reel_sujets_ameliores_pct": 75.32,
+   "reel_ecart_a_50": 75.32,
+   "placebo_paires_max": 94.81,
+   "placebo_paires_median": 75.33,
+   "placebo_apparie_max": 97.4,
+   "placebo_apparie_median": 70.13,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "30": {
+   "reel_sujets_ameliores_pct": 29.87,
+   "reel_ecart_a_50": 70.13,
+   "placebo_paires_max": 94.81,
+   "placebo_paires_median": 66.23,
+   "placebo_apparie_max": 93.51,
+   "placebo_apparie_median": 70.78,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "60": {
+   "reel_sujets_ameliores_pct": 23.38,
+   "reel_ecart_a_50": 76.62,
+   "placebo_paires_max": 90.91,
+   "placebo_paires_median": 62.34,
+   "placebo_apparie_max": 85.71,
+   "placebo_apparie_median": 64.94,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "90": {
+   "reel_sujets_ameliores_pct": 22.08,
+   "reel_ecart_a_50": 77.92,
+   "placebo_paires_max": 87.01,
+   "placebo_paires_median": 60.39,
+   "placebo_apparie_max": 89.61,
+   "placebo_apparie_median": 65.59,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "120": {
+   "reel_sujets_ameliores_pct": 25.97,
+   "reel_ecart_a_50": 74.03,
+   "placebo_paires_max": 75.32,
+   "placebo_paires_median": 59.09,
+   "placebo_apparie_max": 74.03,
+   "placebo_apparie_median": 60.39,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "60-90-120": {
+   "reel_sujets_ameliores_pct": 22.08,
+   "reel_ecart_a_50": 77.92,
+   "placebo_paires_max": 85.71,
+   "placebo_paires_median": 61.69,
+   "placebo_apparie_max": 85.71,
+   "placebo_apparie_median": 65.59,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  }
+ },
+ "DEV | configuration de 3C": {
+  "5": {
+   "reel_sujets_ameliores_pct": 71.43,
+   "reel_ecart_a_50": 71.43,
+   "placebo_paires_max": 100.0,
+   "placebo_paires_median": 96.1,
+   "placebo_apparie_max": 100.0,
+   "placebo_apparie_median": 90.26,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "10": {
+   "reel_sujets_ameliores_pct": 92.21,
+   "reel_ecart_a_50": 92.21,
+   "placebo_paires_max": 100.0,
+   "placebo_paires_median": 92.21,
+   "placebo_apparie_max": 100.0,
+   "placebo_apparie_median": 85.06,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "15": {
+   "reel_sujets_ameliores_pct": 68.83,
+   "reel_ecart_a_50": 68.83,
+   "placebo_paires_max": 98.7,
+   "placebo_paires_median": 86.36,
+   "placebo_apparie_max": 98.7,
+   "placebo_apparie_median": 81.17,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "30": {
+   "reel_sujets_ameliores_pct": 45.45,
+   "reel_ecart_a_50": 54.55,
+   "placebo_paires_max": 94.81,
+   "placebo_paires_median": 81.17,
+   "placebo_apparie_max": 96.1,
+   "placebo_apparie_median": 77.27,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "60": {
+   "reel_sujets_ameliores_pct": 40.26,
+   "reel_ecart_a_50": 59.74,
+   "placebo_paires_max": 94.81,
+   "placebo_paires_median": 80.52,
+   "placebo_apparie_max": 94.81,
+   "placebo_apparie_median": 74.67,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "90": {
+   "reel_sujets_ameliores_pct": 48.05,
+   "reel_ecart_a_50": 51.95,
+   "placebo_paires_max": 88.31,
+   "placebo_paires_median": 70.78,
+   "placebo_apparie_max": 83.12,
+   "placebo_apparie_median": 72.08,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "120": {
+   "reel_sujets_ameliores_pct": 46.75,
+   "reel_ecart_a_50": 53.25,
+   "placebo_paires_max": 83.12,
+   "placebo_paires_median": 67.53,
+   "placebo_apparie_max": 84.42,
+   "placebo_apparie_median": 68.18,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "60-90-120": {
+   "reel_sujets_ameliores_pct": 48.05,
+   "reel_ecart_a_50": 51.95,
+   "placebo_paires_max": 92.21,
+   "placebo_paires_median": 74.03,
+   "placebo_apparie_max": 85.71,
+   "placebo_apparie_median": 73.38,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  }
+ },
+ "VALIDATION | cellule retenue": {
+  "5": {
+   "reel_sujets_ameliores_pct": 97.08,
+   "reel_ecart_a_50": 97.08,
+   "placebo_paires_max": 99.27,
+   "placebo_paires_median": 81.02,
+   "placebo_apparie_max": 98.54,
+   "placebo_apparie_median": 77.0,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "10": {
+   "reel_sujets_ameliores_pct": 91.97,
+   "reel_ecart_a_50": 91.97,
+   "placebo_paires_max": 96.35,
+   "placebo_paires_median": 78.47,
+   "placebo_apparie_max": 94.16,
+   "placebo_apparie_median": 78.83,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "15": {
+   "reel_sujets_ameliores_pct": 70.8,
+   "reel_ecart_a_50": 70.8,
+   "placebo_paires_max": 96.35,
+   "placebo_paires_median": 77.37,
+   "placebo_apparie_max": 94.16,
+   "placebo_apparie_median": 75.55,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "30": {
+   "reel_sujets_ameliores_pct": 28.47,
+   "reel_ecart_a_50": 71.53,
+   "placebo_paires_max": 92.7,
+   "placebo_paires_median": 70.07,
+   "placebo_apparie_max": 91.97,
+   "placebo_apparie_median": 69.71,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "60": {
+   "reel_sujets_ameliores_pct": 21.9,
+   "reel_ecart_a_50": 78.1,
+   "placebo_paires_max": 89.05,
+   "placebo_paires_median": 62.77,
+   "placebo_apparie_max": 90.51,
+   "placebo_apparie_median": 63.5,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "90": {
+   "reel_sujets_ameliores_pct": 27.01,
+   "reel_ecart_a_50": 72.99,
+   "placebo_paires_max": 89.78,
+   "placebo_paires_median": 62.04,
+   "placebo_apparie_max": 83.94,
+   "placebo_apparie_median": 63.5,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "120": {
+   "reel_sujets_ameliores_pct": 29.2,
+   "reel_ecart_a_50": 70.8,
+   "placebo_paires_max": 76.64,
+   "placebo_paires_median": 60.58,
+   "placebo_apparie_max": 75.91,
+   "placebo_apparie_median": 58.39,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "60-90-120": {
+   "reel_sujets_ameliores_pct": 27.74,
+   "reel_ecart_a_50": 72.26,
+   "placebo_paires_max": 89.78,
+   "placebo_paires_median": 60.58,
+   "placebo_apparie_max": 86.86,
+   "placebo_apparie_median": 60.95,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  }
+ },
+ "VALIDATION | configuration de 3C": {
+  "5": {
+   "reel_sujets_ameliores_pct": 71.53,
+   "reel_ecart_a_50": 71.53,
+   "placebo_paires_max": 100.0,
+   "placebo_paires_median": 93.8,
+   "placebo_apparie_max": 100.0,
+   "placebo_apparie_median": 91.24,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "10": {
+   "reel_sujets_ameliores_pct": 81.02,
+   "reel_ecart_a_50": 81.02,
+   "placebo_paires_max": 98.54,
+   "placebo_paires_median": 90.51,
+   "placebo_apparie_max": 98.54,
+   "placebo_apparie_median": 84.31,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "15": {
+   "reel_sujets_ameliores_pct": 64.23,
+   "reel_ecart_a_50": 64.23,
+   "placebo_paires_max": 98.54,
+   "placebo_paires_median": 85.03,
+   "placebo_apparie_max": 97.81,
+   "placebo_apparie_median": 75.55,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "30": {
+   "reel_sujets_ameliores_pct": 41.61,
+   "reel_ecart_a_50": 58.39,
+   "placebo_paires_max": 94.89,
+   "placebo_paires_median": 84.31,
+   "placebo_apparie_max": 95.62,
+   "placebo_apparie_median": 76.64,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "60": {
+   "reel_sujets_ameliores_pct": 42.34,
+   "reel_ecart_a_50": 57.66,
+   "placebo_paires_max": 94.89,
+   "placebo_paires_median": 77.73,
+   "placebo_apparie_max": 93.43,
+   "placebo_apparie_median": 75.55,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "90": {
+   "reel_sujets_ameliores_pct": 46.72,
+   "reel_ecart_a_50": 53.28,
+   "placebo_paires_max": 87.59,
+   "placebo_paires_median": 70.8,
+   "placebo_apparie_max": 83.94,
+   "placebo_apparie_median": 70.07,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "120": {
+   "reel_sujets_ameliores_pct": 46.72,
+   "reel_ecart_a_50": 53.28,
+   "placebo_paires_max": 83.94,
+   "placebo_paires_median": 66.42,
+   "placebo_apparie_max": 90.51,
+   "placebo_apparie_median": 64.23,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  },
+  "60-90-120": {
+   "reel_sujets_ameliores_pct": 47.45,
+   "reel_ecart_a_50": 52.55,
+   "placebo_paires_max": 95.62,
+   "placebo_paires_median": 72.99,
+   "placebo_apparie_max": 91.24,
+   "placebo_apparie_median": 71.9,
+   "reel_depasse_tous_les_placebos": false,
+   "placebos": 50
+  }
+ },
+ "lecture": "un contraste placebo ne differe de zero que par l initialisation ; si son ecart a 50 % atteint celui du contraste reel, la part de sujets ameliores ne distingue pas le prior du bruit, et la constance du signe ne prouve rien de plus que le plancher",
+ "avertissement": "aucun verdict preenregistre n est modifie : JUGEMENT_5.json et CONTRASTES_5.csv restent tels quels"
+}

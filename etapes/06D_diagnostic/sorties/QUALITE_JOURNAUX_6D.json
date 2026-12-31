@@ -1,0 +1,106 @@
+{
+ "quand": "2026-12-26T06:36:28",
+ "statut": "mesure prealable, exploratoire",
+ "definition": {
+  "hausse": "y(t+120) - y(t) > 3.0 mmol/L",
+  "repas": "glucides > 0 dans (t-60 ; t+120]",
+  "source": "etape 1, code etape1.py, champ strates, mot pour mot"
+ },
+ "reference_etape_1": {
+  "mesure": "714 hausses sans repas note sur 1 395, soit 51,18 %, sur SELECT (T1D-UOM)",
+  "source": "T1D_V6_ETAPES_1_2/RAPPORT_ETAPE_1.md, tableau des strates et ligne de synthese",
+  "note": "le mandat 6D annonce \"de 9 a 47 %\" ; ce chiffre n a pas ete retrouve pour cette grandeur. Les deux valeurs voisines du rapport de l etape 1 sont 51,18 % (hausses sans repas, global) et \"32 a 81 % des bolus saisis sans repas proche\""
+ },
+ "par_partition": {
+  "DEV|tous": {
+   "sujets_avec_hausses": 77,
+   "sujets": 77,
+   "hausses": 972598,
+   "hausses_sans_repas": 469189,
+   "part_globale_pct": 48.241,
+   "par_sujet": {
+    "mediane": 46.67,
+    "q10": 30.01,
+    "q90": 67.62,
+    "min": 9.24,
+    "max": 97.8
+   },
+   "candidats": 7005186
+  },
+  "DEV|origines": {
+   "sujets_avec_hausses": 77,
+   "sujets": 77,
+   "hausses": 115175,
+   "hausses_sans_repas": 47068,
+   "part_globale_pct": 40.867,
+   "par_sujet": {
+    "mediane": 37.53,
+    "q10": 20.0,
+    "q90": 63.89,
+    "min": 0.0,
+    "max": 100.0
+   },
+   "candidats": 853279
+  },
+  "TRAIN|tous": {
+   "sujets_avec_hausses": 696,
+   "sujets": 696,
+   "hausses": 8118080,
+   "hausses_sans_repas": 3912991,
+   "part_globale_pct": 48.201,
+   "par_sujet": {
+    "mediane": 45.29,
+    "q10": 23.64,
+    "q90": 73.68,
+    "min": 7.91,
+    "max": 96.61
+   },
+   "candidats": 57519431
+  },
+  "TRAIN|origines": {
+   "sujets_avec_hausses": 690,
+   "sujets": 696,
+   "hausses": 125651,
+   "hausses_sans_repas": 44596,
+   "part_globale_pct": 35.492,
+   "par_sujet": {
+    "mediane": 30.84,
+    "q10": 15.04,
+    "q90": 56.1,
+    "min": 3.9,
+    "max": 100.0
+   },
+   "candidats": 885890
+  },
+  "VALIDATION|tous": {
+   "sujets_avec_hausses": 137,
+   "sujets": 137,
+   "hausses": 1711886,
+   "hausses_sans_repas": 796629,
+   "part_globale_pct": 46.535,
+   "par_sujet": {
+    "mediane": 43.85,
+    "q10": 25.2,
+    "q90": 70.87,
+    "min": 10.78,
+    "max": 93.07
+   },
+   "candidats": 12307012
+  },
+  "VALIDATION|origines": {
+   "sujets_avec_hausses": 137,
+   "sujets": 137,
+   "hausses": 199789,
+   "hausses_sans_repas": 77002,
+   "part_globale_pct": 38.542,
+   "par_sujet": {
+    "mediane": 32.9,
+    "q10": 19.08,
+    "q90": 63.93,
+    "min": 7.83,
+    "max": 93.9
+   },
+   "candidats": 1498564
+  }
+ }
+}

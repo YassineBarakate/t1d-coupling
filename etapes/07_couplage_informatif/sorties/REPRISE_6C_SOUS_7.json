@@ -1,0 +1,74 @@
+{
+ "quand": "2026-12-26T14:02:27",
+ "verdict": "REGIME INCHANGE",
+ "regle": "mandat 7, §6 : si ce controle echoue, arreter avant d entrainer",
+ "compare": "obs, phys, les 7 MARD du sous-echantillon de DEV, et DEV_long, a l epoque 1, contre fini.json de 6C",
+ "reseaux": [
+  {
+   "bras": "D",
+   "graine": 149,
+   "obs_6C": 0.09924084693193436,
+   "obs_7": 0.09924084693193436,
+   "ecart_obs": 0.0,
+   "phys_6C": 0.0,
+   "phys_7": 0.0,
+   "ecart_phys": 0.0,
+   "DEV_6C": [
+    2.5621,
+    4.147,
+    6.1082,
+    10.8852,
+    17.263,
+    21.1409,
+    23.2059
+   ],
+   "DEV_7": [
+    2.5621,
+    4.147,
+    6.1082,
+    10.8852,
+    17.263,
+    21.1409,
+    23.2059
+   ],
+   "ecart_DEV": 0.0,
+   "DEV_long_6C": 20.53662630565625,
+   "DEV_long_7": 20.53662630565625,
+   "ecart_DEV_long": 0.0,
+   "identique": true
+  },
+  {
+   "bras": "Pcal",
+   "graine": 149,
+   "obs_6C": 0.09948467463254929,
+   "obs_7": 0.09948467463254929,
+   "ecart_obs": 0.0,
+   "phys_6C": 0.26548898220062256,
+   "phys_7": 0.26548898220062256,
+   "ecart_phys": 0.0,
+   "DEV_6C": [
+    1.9403,
+    3.9002,
+    5.9132,
+    11.0366,
+    17.5526,
+    21.4894,
+    23.9126
+   ],
+   "DEV_7": [
+    1.9403,
+    3.9002,
+    5.9132,
+    11.0366,
+    17.5526,
+    21.4894,
+    23.9126
+   ],
+   "ecart_DEV": 0.0,
+   "DEV_long_6C": 20.98484002101628,
+   "DEV_long_7": 20.98484002101628,
+   "ecart_DEV_long": 0.0,
+   "identique": true
+  }
+ ]
+}

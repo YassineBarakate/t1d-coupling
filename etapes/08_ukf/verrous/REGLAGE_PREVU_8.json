@@ -1,0 +1,373 @@
+{
+ "date": "2026-12-28T14:41:02",
+ "etape": "8",
+ "ecrit_avant": "tout balayage",
+ "objet": "UKF a huit etats : la seule chose qui change par rapport a Phi est l etat a l origine",
+ "grille": {
+  "sigma_G": [
+   0.075,
+   0.15,
+   0.3,
+   0.6,
+   1.2
+  ],
+  "sigma_z": [
+   0.005,
+   0.01,
+   0.02,
+   0.04,
+   0.08
+  ],
+  "R": [
+   0.001129,
+   0.009024
+  ],
+  "points": 50,
+  "echelle": "logarithmique de raison 2 sur les trois axes",
+  "centre": "le couple provisoire (0,30 ; 0,020) de SANITE_8, au centre des deux axes de Q",
+  "liste": [
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.005,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.01,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.02,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.04,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.08,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.005,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.01,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.02,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.04,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.08,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.005,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.01,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.02,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.04,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.08,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.005,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.01,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.02,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.04,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.08,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.005,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.01,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.02,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.04,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.08,
+    "R": 0.001129
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.005,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.01,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.02,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.04,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.075,
+    "sigma_z": 0.08,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.005,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.01,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.02,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.04,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.15,
+    "sigma_z": 0.08,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.005,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.01,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.02,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.04,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.3,
+    "sigma_z": 0.08,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.005,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.01,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.02,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.04,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 0.6,
+    "sigma_z": 0.08,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.005,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.01,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.02,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.04,
+    "R": 0.009024
+   },
+   {
+    "sigma_G": 1.2,
+    "sigma_z": 0.08,
+    "R": 0.009024
+   }
+  ],
+  "R_axe_de_la_grille": "CHANGEMENT du mandant le 2026-12-28 contre la proposition de l assistant, qui proposait d estimer R puis de l adopter. Motif : R est un reglage, pas une constante de la nature, et un facteur 8 separe les deux estimateurs. Regle avec Q, il ne se discute plus.",
+  "R_origine": {
+   "1.129e-03": "MAD x 1,4826 / sqrt(6) de la difference seconde, 3 309 370 triplets de TRAIN, graine 20261228 (a_controle8)",
+   "9.024e-03": "ecart-type / sqrt(6) des memes triplets"
+  }
+ },
+ "critere": "MARD par sujet sur la fenetre 60-90-120, SUR TRAIN SEULEMENT. Il donne au filtre sa meilleure chance sur la grandeur meme ou il est compare : c est voulu, le mandat veut une reference forte et non commode.",
+ "sous_echantillon": {
+  "origines": 100000,
+  "parmi": 885890,
+  "regle": "stratifie par sujet, part proportionnelle, au moins une origine par sujet",
+  "graine": 20261228,
+  "environ_par_sujet": 144.9
+ },
+ "fenetres": {
+  "grille": 144,
+  "DEV": 288,
+  "pourquoi": "CHANGEMENT du mandant : la grille a 144 pas, l evaluation finale de DEV a 288. 288 est exactement ce que voient les reseaux, ce qui retire a un rapporteur la phrase « votre filtre a vu moins de donnees que votre reseau ». Le partage est justifie par la mesure : le Gp posterieur a 144 et a 288 pas differe d au plus 1,5e-04 mmol/L.",
+  "controle": "au couple retenu, verifier sur 20 000 origines de TRAIN que le classement ne change pas a W = 288"
+ },
+ "filtre": {
+  "etats": [
+   "Gp",
+   "S1",
+   "S2",
+   "I",
+   "X_sur_kI",
+   "Q1_sur_Ag",
+   "Q2_sur_Ag",
+   "Gs"
+  ],
+  "points_sigma": 17,
+  "alpha": 1.0,
+  "beta": 2.0,
+  "kappa": 0.0,
+  "pourquoi_alpha": "alpha = 1 donne lambda = 0, wm[0] = 0 et TOUS les poids de covariance positifs, donc P semi-definie positive par construction. alpha = 1e-3, le choix « scaled UKF » de la litterature, donne wm[0] = -1e6 et rend P indefinie : essaye le 2026-12-28, Cholesky echoue des le premier lot.",
+  "forme": "Joseph : P = (I-KH) P (I-KH)^T + K R K^T. Jamais P - K S K^T.",
+  "P0_diagonale": [
+   25.0,
+   4.0,
+   4.0,
+   4.0,
+   0.04000000000000001,
+   10000.0,
+   10000.0,
+   25.0
+  ],
+  "P0_pourquoi": "diffus, pour que la trace DESCENDE vers son plateau au lieu d y monter, et pour que le plateau ne depende pas de l initialisation",
+  "Q": "diagonale, DEUX scalaires : sigma_G^2 sur Gp et Gs, (sigma_z * SS)^2 sur les six etats de cascade",
+  "SS": [
+   1.0,
+   1.0,
+   1.0,
+   0.1,
+   50.0,
+   50.0
+  ],
+  "positivite": "ecretage a zero des huit etats sur les points sigma, avant et apres propagation",
+  "ancrage": "le Gs DU FILTRE, choix du mandant : Gs est l un des huit etats, et garder g0 reviendrait a remplacer un etat du filtre par la mesure brute. La variante ancree sur g0 est rapportee a cote. Le choix honnete est aussi le legerement moins bon : 1,9894 contre 1,9842 a 5 min sur TRAIN."
+ },
+ "regle_de_bord": {
+  "code": "def bord_de_grille(sg, sz, r):\n    \"\"\"Quels axes du couple retenu touchent un BORD de la grille. Vide = optimum interieur.\n\n    Le mandant (ajout 2) : un point de bord n'est pas un optimum, c'est la limite de la grille. On\n    etend d'un cran dans cette direction, on relance, et on consigne les deux grilles.\n    \"\"\"\n    b = []\n    if sg == min(GRILLE_SG): b.append('sigma_G bas')\n    if sg == max(GRILLE_SG): b.append('sigma_G haut')\n    if sz == min(GRILLE_SZ): b.append('sigma_z bas')\n    if sz == max(GRILLE_SZ): b.append('sigma_z haut')\n    if r == min(GRILLE_R): b.append('R bas')\n    if r == max(GRILLE_R): b.append('R haut')\n    return b\n",
+  "consigne": "ajout 2 du mandant : un point de bord n est pas un optimum mais la limite de la grille. Etendre d un cran dans cette direction, relancer, consigner LES DEUX grilles. Ne jamais retenir un point de bord en silence."
+ },
+ "ecretage": {
+  "consigne": "ajout 1 du mandant : l ecretage biaise la moyenne et la covariance reconstruites. DIAGNOSTIC_FILTRE_8.json doit porter la part d origines ou au moins un point sigma a ete ecrete, la part de points sigma ecretes, et quels etats sont concernes.",
+  "seuil_d_alerte": "au-dessus de quelques pour cent : prevenir le mandant AVANT de rapporter le verdict"
+ },
+ "anomalie_30_min": {
+  "constat": "au couple provisoire sur TRAIN, l UKF est a -0,35 % sous Phi a 30 min, seul horizon negatif (11,9366 contre 11,8951)",
+  "consigne": "ajout 3 du mandant : si elle persiste au couple retenu, ne pas la lisser ; la rapporter et dire si elle tient sur DEV"
+ },
+ "controle_de_validite": {
+  "regle": "§5 du mandat : aux horizons courts l erreur est dominee par l etat present, que le filtre estime mieux que quatre points. L UKF DOIT battre Phi a 5 et a 10 minutes sur DEV.",
+  "seuils_DEV": {
+   "h5": 2.1059,
+   "h10": 4.2033
+  },
+  "si_echec": "ARRETER et le dire au mandant avant de rapporter quoi que ce soit aux horizons longs : ce ne serait pas un resultat mais le signe d un filtre mal implemente ou mal regle"
+ },
+ "preuves_deja_faites": {
+  "un_pas_est_phi": 8.881784197001252e-15,
+  "convention_des_entrees": 2.550603251528187e-08,
+  "cout_mesure": {
+   "12": 0.042,
+   "24": 0.077,
+   "48": 0.154,
+   "96": 0.298,
+   "144": 0.44,
+   "288": 0.918
+  }
+ },
+ "validation": "FERMEE, sans condition. Aucun verrou de cette etape ne l ouvre. Une ouverture serait la SEPTIEME du projet et demande l accord ecrit du mandant."
+}

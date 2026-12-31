@@ -1,0 +1,178 @@
+{
+ "facteurs": {
+  "4A": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recale_A": [
+   2.793270814281012,
+   2.1293721707696776,
+   2.816723442530668,
+   2.0582670917215755
+  ],
+  "recale_B": [
+   2.0321308751851848,
+   2.024039636737944,
+   5.000036442632706,
+   2.2538820294133024
+  ]
+ },
+ "30|4A": {
+  "sujets": 30,
+  "fermes": {
+   "kappa_I": 15,
+   "kappa_M": 13,
+   "Gref": 29,
+   "SG": 14
+  },
+  "ouverts_haut": {
+   "kappa_I": 0,
+   "kappa_M": 0,
+   "Gref": 0,
+   "SG": 0
+  },
+  "tous_fermes": 4,
+  "sens_basse": 23,
+  "excluent_0p5": 13,
+  "borne_excluent": [
+   6,
+   6
+  ],
+  "limite_haute_med_borne_interieur": [
+   0.0055244188096692445,
+   0.023866637100001854
+  ]
+ },
+ "30|recale_A": {
+  "sujets": 30,
+  "fermes": {
+   "kappa_I": 5,
+   "kappa_M": 5,
+   "Gref": 26,
+   "SG": 5
+  },
+  "ouverts_haut": {
+   "kappa_I": 0,
+   "kappa_M": 0,
+   "Gref": 0,
+   "SG": 0
+  },
+  "tous_fermes": 0,
+  "sens_basse": 23,
+  "excluent_0p5": 7,
+  "borne_excluent": [
+   4,
+   6
+  ],
+  "limite_haute_med_borne_interieur": [
+   0.009477473635220302,
+   0.03141675269220205
+  ]
+ },
+ "30|recale_B": {
+  "sujets": 30,
+  "fermes": {
+   "kappa_I": 8,
+   "kappa_M": 7,
+   "Gref": 24,
+   "SG": 4
+  },
+  "ouverts_haut": {
+   "kappa_I": 0,
+   "kappa_M": 0,
+   "Gref": 0,
+   "SG": 0
+  },
+  "tous_fermes": 0,
+  "sens_basse": 23,
+  "excluent_0p5": 8,
+  "borne_excluent": [
+   5,
+   6
+  ],
+  "limite_haute_med_borne_interieur": [
+   0.008008909190001273,
+   0.028653253032816038
+  ]
+ },
+ "annexe|4A": {
+  "sujets": 150,
+  "fermes": {
+   "kappa_I": 58,
+   "kappa_M": 59,
+   "Gref": 146,
+   "SG": 75
+  },
+  "ouverts_haut": {
+   "kappa_I": 0,
+   "kappa_M": 0,
+   "Gref": 0,
+   "SG": 0
+  },
+  "tous_fermes": 10,
+  "sens_basse": 120,
+  "excluent_0p5": 64,
+  "borne_excluent": [
+   19,
+   22
+  ],
+  "limite_haute_med_borne_interieur": [
+   0.009676385355765139,
+   0.021124225610237767
+  ]
+ },
+ "annexe|recale_A": {
+  "sujets": 150,
+  "fermes": {
+   "kappa_I": 23,
+   "kappa_M": 35,
+   "Gref": 136,
+   "SG": 43
+  },
+  "ouverts_haut": {
+   "kappa_I": 0,
+   "kappa_M": 0,
+   "Gref": 0,
+   "SG": 2
+  },
+  "tous_fermes": 2,
+  "sens_basse": 120,
+  "excluent_0p5": 26,
+  "borne_excluent": [
+   8,
+   22
+  ],
+  "limite_haute_med_borne_interieur": [
+   0.017045131611571125,
+   0.029859862537361982
+  ]
+ },
+ "annexe|recale_B": {
+  "sujets": 150,
+  "fermes": {
+   "kappa_I": 38,
+   "kappa_M": 36,
+   "Gref": 119,
+   "SG": 40
+  },
+  "ouverts_haut": {
+   "kappa_I": 0,
+   "kappa_M": 0,
+   "Gref": 0,
+   "SG": 2
+  },
+  "tous_fermes": 4,
+  "sens_basse": 120,
+  "excluent_0p5": 42,
+  "borne_excluent": [
+   14,
+   22
+  ],
+  "limite_haute_med_borne_interieur": [
+   0.014308614562473659,
+   0.02637188590146142
+  ]
+ }
+}

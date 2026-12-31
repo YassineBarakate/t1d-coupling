@@ -1,0 +1,157 @@
+{
+ "quand": "2026-12-28T00:29:21",
+ "formule": "part de lambda = (MARD_Pcal - X) / exces ; part du couplage = (X - MARD_D) / exces, ou X est la MARD de Pcal0 sur 60-90-120 et l exces est la CONSTANTE declaree",
+ "troncature": "AUCUNE : une part negative ou superieure a 100 % est un resultat",
+ "IC_principal": {
+  "nom": "(i) denominateur fixe",
+  "formule": "part_lambda(s) = (Pcal_s - X_s) / exces, l exces restant la constante declaree ; IC 95 % de Student sur les 12 valeurs",
+  "porte_le_verdict": true,
+  "pourquoi": "arbitrage du mandant du 2026-12-27, CONTRE la proposition de l assistant. L IC vient alors de la seule dispersion de Pcal0 entre graines, qui est ce qu on veut mesurer. Par graine les deux parts sommentyes a (Pcal_s - D_s)/exces, qui ne vaut 1 qu en moyenne : exact et sans consequence, puisque c est l estimation ponctuelle que l article rapporte et que le partage par graine n a aucun usage."
+ },
+ "IC_secondaire": {
+  "nom": "(ii) denominateur apparie",
+  "formule": "part_lambda(s) = (Pcal_s - X_s) / (Pcal_s - D_s)",
+  "porte_le_verdict": false,
+  "pourquoi_ecarte": "PROBLEME DE FIELLER : le denominateur traverse zero. Sur DEV, les douze Pcal_s - D_s valent de -0.029329 (graine 829) a +0.850500 (graine 101), soit 11 positifs et 1 negatif, et un rapport de 29 entre la plus grande et la valeur absolue de la plus petite. Simulation verifiee par l assistant : un Pcal0 ameliorant chaque graine de 0,2313 point, donc de part exactement 0,500, donne par (ii) une moyenne de -0,195, un ecart-type de 2,427 et un IC 95 % de [-1,74 ; +1,35]. Une seule graine suffit a rendre l IC inutilisable.",
+  "rapporte": "les 12 valeurs par graine sont ecrites dans PARTAGE_LAMBDA_7B.json, pour que l outlier de la graine 829 soit lisible et non masque dans une moyenne"
+ },
+ "regle_de_lecture": {
+  "code": "def lecture_du_partage(part_lambda):\n    \"\"\"A / C / B / D, par la part de lambda seule. Ecrite AVANT tout calcul de contraste.\"\"\"\n    if part_lambda < 0 or part_lambda > 1:\n        return 'D'\n    if part_lambda < .25:\n        return 'A'\n    if part_lambda <= .75:\n        return 'C'\n    return 'B'\n",
+  "source": "verrous\\CONTRASTES_PREVUS_7B.json"
+ },
+ "partitions": {
+  "DEV": {
+   "controle": {
+    "MARD_D": 20.329747368,
+    "MARD_Pcal": 20.792250618,
+    "MARD_Pcal0": 20.629710763,
+    "exces_recalcule": 0.46250325,
+    "exces_du_verrou": 0.46250325,
+    "ecart": -3e-11,
+    "concorde": true
+   },
+   "exces_en_points": 0.46250325,
+   "ponctuel": {
+    "part_lambda": 0.351435,
+    "part_couplage": 0.648565,
+    "somme": 0.999999999942,
+    "points_lambda": 0.162539854,
+    "points_couplage": 0.299963395
+   },
+   "IC_i_denominateur_fixe": {
+    "porte_le_verdict": true,
+    "moyenne": 0.351435,
+    "ecart_type": 0.259549,
+    "IC95": [
+     0.186525,
+     0.516345
+    ],
+    "par_graine": {
+     "101": 0.589707,
+     "149": 0.285272,
+     "263": 0.588795,
+     "397": 0.505261,
+     "541": 0.195315,
+     "647": 0.909953,
+     "659": -0.014675,
+     "673": 0.394787,
+     "727": 0.112791,
+     "787": 0.172376,
+     "829": 0.157389,
+     "983": 0.320249
+    },
+    "note": "la moyenne des douze vaut exactement la part ponctuelle, par linearite"
+   },
+   "IC_ii_denominateur_apparie": {
+    "porte_le_verdict": false,
+    "moyenne": 0.102537,
+    "ecart_type": 0.835459,
+    "IC95": [
+     -0.428288,
+     0.633362
+    ],
+    "par_graine": {
+     "101": 0.353855,
+     "149": 0.37863,
+     "263": 0.449303,
+     "397": 0.647331,
+     "541": 0.155223,
+     "647": 0.494834,
+     "659": -0.012458,
+     "673": 0.548754,
+     "727": 0.134761,
+     "787": 0.218269,
+     "829": -2.481986,
+     "983": 0.343927
+    },
+    "denominateur_par_graine": {
+     "101": 0.770772,
+     "149": 0.348464,
+     "263": 0.606093,
+     "397": 0.360997,
+     "541": 0.581961,
+     "647": 0.8505,
+     "659": 0.54482,
+     "673": 0.332736,
+     "727": 0.387103,
+     "787": 0.365258,
+     "829": -0.029329,
+     "983": 0.430662
+    },
+    "denominateurs_negatifs": [
+     "829"
+    ],
+    "pourquoi_ecarte": "PROBLEME DE FIELLER : le denominateur traverse zero. Sur DEV, les douze Pcal_s - D_s valent de -0.029329 (graine 829) a +0.850500 (graine 101), soit 11 positifs et 1 negatif, et un rapport de 29 entre la plus grande et la valeur absolue de la plus petite. Simulation verifiee par l assistant : un Pcal0 ameliorant chaque graine de 0,2313 point, donc de part exactement 0,500, donne par (ii) une moyenne de -0,195, un ecart-type de 2,427 et un IC 95 % de [-1,74 ; +1,35]. Une seule graine suffit a rendre l IC inutilisable."
+   },
+   "MARD_par_graine": {
+    "D": {
+     "101": 20.219036016,
+     "149": 20.406575148,
+     "263": 20.228356331,
+     "397": 20.425888909,
+     "541": 20.204119409,
+     "647": 20.10361022,
+     "659": 20.275301794,
+     "673": 20.442910147,
+     "727": 20.318246007,
+     "787": 20.342827668,
+     "829": 20.671714089,
+     "983": 20.318382675
+    },
+    "Pcal": {
+     "101": 20.989808357,
+     "149": 20.755039021,
+     "263": 20.834449801,
+     "397": 20.786886381,
+     "541": 20.786080423,
+     "647": 20.954109798,
+     "659": 20.820122146,
+     "673": 20.77564605,
+     "727": 20.70534899,
+     "787": 20.708086144,
+     "829": 20.642385562,
+     "983": 20.749044739
+    },
+    "Pcal0": {
+     "101": 20.717066984,
+     "149": 20.623099983,
+     "263": 20.562130241,
+     "397": 20.55320135,
+     "541": 20.695746479,
+     "647": 20.533253668,
+     "659": 20.826909306,
+     "673": 20.593055941,
+     "727": 20.653182602,
+     "787": 20.628361594,
+     "829": 20.569592581,
+     "983": 20.60092843
+    }
+   },
+   "lecture": {
+    "laquelle": "C",
+    "texte": "part entre 25 et 75 % -> les deux contribuent ; l article rapporte le partage avec son IC",
+    "decidee_par": "la part de lambda ponctuelle, et elle seule"
+   }
+  }
+ }
+}

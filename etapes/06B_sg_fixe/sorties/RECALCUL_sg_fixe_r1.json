@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-25T00:05:55",
+ "etiquette": "sg_fixe_r1",
+ "source": "r1",
+ "partition": "TRAIN",
+ "sujets": 696,
+ "solveur": "RK45 rtol 1e-10 atol 1e-12, grille 5 min, rhs reecrit dans f_recalcul6b.py ; le chemin de mesure emploie DOP853 rtol 1e-11 atol 1e-12 et reference_solution",
+ "comparaison": "valeurs par sujet du CSV du chemin de mesure, a grille egale",
+ "recalcul": {
+  "part_sensibilite_dans_0p5_6": 0.215517241,
+  "mediane_sensibilite_1U": 0.461809329,
+  "mediane_glucides_50g_a_120min": 2.628031178,
+  "mediane_insuline_1U_a_120min": -0.424909566,
+  "part_a_la_borne": {
+   "kappa_I": 0.0,
+   "kappa_M": 0.002873563,
+   "Gref": 0.0,
+   "SG": 0.0
+  }
+ },
+ "chemin_de_mesure": {
+  "part_sensibilite_dans_0p5_6": 0.215517241,
+  "mediane_sensibilite_1U": 0.461809329,
+  "mediane_glucides_50g_a_120min": 2.628031178,
+  "mediane_insuline_1U_a_120min": -0.424909567,
+  "part_a_la_borne": {
+   "kappa_I": 0.0,
+   "kappa_M": 0.002873563,
+   "Gref": 0.0,
+   "SG": 0.0
+  }
+ },
+ "ecart_par_sujet": {
+  "sensibilite_1U": {
+   "mediane": 2.363e-10,
+   "maximum": 6.11e-10,
+   "au_dessus_de_1e_9": 0
+  },
+  "glucides_50g_a_120min": {
+   "mediane": 2.69e-10,
+   "maximum": 7.387e-10,
+   "au_dessus_de_1e_9": 0
+  },
+  "insuline_1U_a_120min": {
+   "mediane": 2.505e-10,
+   "maximum": 5.482e-10,
+   "au_dessus_de_1e_9": 0
+  },
+  "parametres_identiques": true
+ },
+ "grille_fine": {
+  "pas_min": 1.0,
+  "part_sensibilite_dans_0p5_6": 0.215517241,
+  "mediane_sensibilite_1U": 0.461902735,
+  "gain_median_du_maximum": 5.3604e-05,
+  "gain_maximal": 0.000422155
+ },
+ "ecarts": {
+  "part_sensibilite_dans_0p5_6": 0.0,
+  "mediane_sensibilite_1U": 0.0,
+  "mediane_glucides_50g_a_120min": 0.0,
+  "mediane_insuline_1U_a_120min": 9.999999717180685e-10,
+  "borne_kappa_I": 0.0,
+  "borne_kappa_M": 0.0,
+  "borne_Gref": 0.0,
+  "borne_SG": 0.0
+ },
+ "ecart_maximal": 9.999999717180685e-10,
+ "ecart_maximal_par_sujet": 7.387e-10,
+ "seuil": 1e-06,
+ "verdict": "ACCORD"
+}

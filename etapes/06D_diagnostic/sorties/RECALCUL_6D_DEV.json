@@ -1,0 +1,45 @@
+{
+ "quand": "2026-12-26T07:04:08",
+ "partition": "DEV",
+ "lignes": 101,
+ "lignes_hors_tolerance": 0,
+ "critere": "ecart compare a la precision d ecriture de chaque colonne",
+ "par_quoi": {
+  "MARD par strate, une graine contre la moyenne des trois": {
+   "lignes": 35,
+   "pire_marge": 0.6483,
+   "hors": 0
+  },
+  "gain_pct": {
+   "lignes": 16,
+   "pire_marge": 0.9528,
+   "hors": 0
+  },
+  "hausses_sans_repas_tous": {
+   "lignes": 12,
+   "pire_marge": 0.0,
+   "hors": 0
+  },
+  "hausses_tous": {
+   "lignes": 12,
+   "pire_marge": 0.0,
+   "hors": 0
+  },
+  "hors_atteinte_pct": {
+   "lignes": 7,
+   "pire_marge": 0.8875,
+   "hors": 0
+  },
+  "part_sans_repas_tous_pct": {
+   "lignes": 12,
+   "pire_marge": 0.8781,
+   "hors": 0
+  },
+  "strates concordantes sur 20000 origines": {
+   "lignes": 7,
+   "pire_marge": 0.0,
+   "hors": 0
+  }
+ },
+ "verdict": "ACCORD"
+}

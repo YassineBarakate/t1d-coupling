@@ -1,0 +1,287 @@
+{
+ "quand": "2026-12-28T20:57:01",
+ "etape": "8",
+ "corrections": [
+  {
+   "piece": "ajout 2 du mandant, regle d'extension de l'axe R",
+   "lettre_du_verrou": "R bas -> r = [min(r) / 8] + r, soit 1.411250e-04",
+   "applique": "R bas -> r = [2.567564e-04] + r, le plancher de quantification",
+   "code_avant": "        if 'R bas' in b: r = [min(r) / 8] + r\n        if 'R haut' in b: r = r + [max(r) * 8]",
+   "code_apres": "        if 'R haut' in b: r = r + [max(r) * 8]\n        if 'R bas' in b:\n            # la correction : R est-il materiel, et jusqu'ou peut-il descendre\n            niveaux, ecart = mard_par_R(j['grille_initiale']['courbe'],\n                                        reg['sigma_G'], reg['sigma_z'])\n            materiel = ecart >= SEUIL_R\n            ...\n            if materiel:\n                assert R_PLANCHER > min(r) / 8, 'le plancher doit tronquer le pas de la regle'\n                r = [R_PLANCHER] + r",
+   "fichier": "code/e_grille8.py",
+   "fichier_du_verrou_touche": false,
+   "pourquoi_ce_fichier": "e_grille8.py ne figure pas dans code_sha256 du verrou ; bord_de_grille de commun8.py n est PAS modifiee, et bords_sur_axes la reproduit a l identique sur les axes du verrou — assertion en tete du balayage.",
+   "raison_du_mandant": "la regle de bord a ete ecrite pour les axes continus balayes en log, sigma_G et sigma_z. R porte deux estimateurs egalement fondes, donc tout point retenu y est structurellement a un bord ; ce bord ne signale pas une grille trop etroite.",
+   "raison_physique": "min(R)/8 = 1.411250e-04 est sous la variance de quantification 2.567564e-04 = (1 mg/dL)^2 / 12 avec 1 mmol/L = 18,0156 mg/dL. R y affirmerait que la mesure est plus precise que le nombre que le capteur ecrit : une specification impossible, pas un reglage genereux.",
+   "condition_posee_avant_de_voir": {
+    "regle": "si l ecart de MARD_long entre les deux niveaux de R au couple retenu est < 0.08 point, R est immateriel et ne s etend pas ; sinon il s etend une fois, au plancher",
+    "seuil_pourquoi": "0.165 point deplace f de 0.10, la demi-bande de la lecture C du verrou ; 0.08 garde une marge pour le passage de TRAIN a DEV",
+    "MARD_long_par_R": {
+     "1.129000e-03": 22.18057,
+     "9.024000e-03": 22.306745
+    },
+    "ecart_points": 0.126175,
+    "seuil": 0.08,
+    "materiel": true,
+    "branche": "4 : R materiel, extension UNE fois au plancher"
+   },
+   "dernier_pas_tronque": {
+    "pas_de_la_regle": 8.0,
+    "rapport_reel": 4.3972,
+    "commentaire": "le plancher est a 4,40x sous la MAD, le pas de 8 de la regle saute par-dessus : dernier pas tronque par une borne physique"
+   },
+   "qui": "arbitre par le mandant le 2026-12-28, qui ecrit : « C est mon erreur de mandat, pas la tienne. »"
+  },
+  {
+   "piece": "ajout 2 du mandant, axe sigma_z",
+   "lettre_du_verrou": "sigma_z haut -> sz = sz + [max(sz) * 2], soit 0.16",
+   "applique": "identique, 0.16, puis 0.32 a l etage 3",
+   "code_avant": null,
+   "code_apres": null,
+   "fichier": null,
+   "fichier_du_verrou_touche": false,
+   "raison_du_mandant": "la, le bord est un vrai bord de grille et la regle s applique pleinement",
+   "suite": "le point retenu touchait encore sigma_z haut a l etage 2 : la regle a donc ete appliquee une seconde fois, sans arbitrage, jusqu a 0.32. L axe s y retourne et l optimum est interieur a 0.16. Voir epuisement_de_la_regle."
+  },
+  {
+   "piece": "ajout 2 du mandant, axe R a l etage 3",
+   "lettre_du_verrou": "R bas -> r = [min(r) / 8] + r, soit 3.209455e-05",
+   "applique": "AUCUNE extension",
+   "code_avant": null,
+   "code_apres": null,
+   "fichier": "code/e_grille8.py",
+   "fichier_du_verrou_touche": false,
+   "raison_du_mandant": "« etends R UNE fois, au plancher 2.5676e-04, et pas plus bas. » R etant deja au plancher a l etage 3, ce bord est une borne PHYSIQUE et non un bord de grille : il ne demande pas un etage de plus.",
+   "consequence": "f_ukf_dev8.py refuse DEV si le point retenu touche un bord qui ne soit pas cette borne : le seul bord restant est « R bas », donc il passe. Aucun autre bord n a ete declare immateriel."
+  }
+ ],
+ "epuisement_de_la_regle": {
+  "etages": [
+   {
+    "etage": 1,
+    "nom": "grille_initiale",
+    "points": 50,
+    "points_calcules": 50,
+    "sigma_G": [
+     0.075,
+     0.15,
+     0.3,
+     0.6,
+     1.2
+    ],
+    "sigma_z": [
+     0.005,
+     0.01,
+     0.02,
+     0.04,
+     0.08
+    ],
+    "R": [
+     0.001129,
+     0.009024
+    ],
+    "retenu": {
+     "sigma_G": 0.15,
+     "sigma_z": 0.08,
+     "R": 0.001129,
+     "MARD_long": 22.18057
+    },
+    "bords": [
+     "sigma_z haut",
+     "R bas"
+    ],
+    "bords_physiques": [],
+    "bords_de_grille": [
+     "sigma_z haut",
+     "R bas"
+    ],
+    "controle_de_reprise": null
+   },
+   {
+    "etage": 2,
+    "nom": "grille_etendue",
+    "points": 90,
+    "points_calcules": 41,
+    "sigma_G": [
+     0.075,
+     0.15,
+     0.3,
+     0.6,
+     1.2
+    ],
+    "sigma_z": [
+     0.005,
+     0.01,
+     0.02,
+     0.04,
+     0.08,
+     0.16
+    ],
+    "R": [
+     0.00025676,
+     0.001129,
+     0.009024
+    ],
+    "retenu": {
+     "sigma_G": 0.15,
+     "sigma_z": 0.16,
+     "R": 0.00025676,
+     "MARD_long": 22.157907
+    },
+    "bords": [
+     "sigma_z haut",
+     "R bas"
+    ],
+    "bords_physiques": [
+     "R bas"
+    ],
+    "bords_de_grille": [
+     "sigma_z haut"
+    ],
+    "controle_de_reprise": {
+     "point": [
+      0.15,
+      0.08,
+      0.001129
+     ],
+     "ecarts": {
+      "MARD_5": 0.0,
+      "MARD_10": 0.0,
+      "MARD_15": 0.0,
+      "MARD_30": 0.0,
+      "MARD_60": 0.0,
+      "MARD_90": 0.0,
+      "MARD_120": 0.0,
+      "MARD_long": 0.0,
+      "part_sigma_ecretes": 0.0
+     },
+     "ecart_max": 0.0,
+     "tolerance": 1e-09,
+     "accord": true
+    }
+   },
+   {
+    "etage": 3,
+    "nom": "grille_etendue3",
+    "points": 105,
+    "points_calcules": 16,
+    "sigma_G": [
+     0.075,
+     0.15,
+     0.3,
+     0.6,
+     1.2
+    ],
+    "sigma_z": [
+     0.005,
+     0.01,
+     0.02,
+     0.04,
+     0.08,
+     0.16,
+     0.32
+    ],
+    "R": [
+     0.00025676,
+     0.001129,
+     0.009024
+    ],
+    "retenu": {
+     "sigma_G": 0.15,
+     "sigma_z": 0.16,
+     "R": 0.00025676,
+     "MARD_long": 22.157907
+    },
+    "bords": [
+     "R bas"
+    ],
+    "bords_physiques": [
+     "R bas"
+    ],
+    "bords_de_grille": [],
+    "controle_de_reprise": {
+     "point": [
+      0.15,
+      0.16,
+      0.00025676
+     ],
+     "ecarts": {
+      "MARD_5": 0.0,
+      "MARD_10": 0.0,
+      "MARD_15": 0.0,
+      "MARD_30": 0.0,
+      "MARD_60": 0.0,
+      "MARD_90": 0.0,
+      "MARD_120": 0.0,
+      "MARD_long": 0.0,
+      "part_sigma_ecretes": 0.0
+     },
+     "ecart_max": 0.0,
+     "tolerance": 1e-09,
+     "accord": true
+    }
+   }
+  ],
+  "bords_de_grille_restants": [],
+  "epuisee": true,
+  "retournement_de_sigma_z": {
+   "au_dela_de": 0.16,
+   "degradation_par_R": {
+    "2.567600e-04": 0.178274,
+    "1.129000e-03": 0.176731,
+    "9.024000e-03": 0.169991
+   },
+   "lecture": "MARD_long remonte a chacun des trois niveaux de R au-dela de sigma_z = 0.16 : l optimum est INTERIEUR sur cet axe, et le bord n est plus touche."
+  },
+  "verdict": "regle de bord EPUISEE : le point retenu n est plus a aucun bord de grille ; le seul bord restant est la borne physique de R."
+ },
+ "grille_initiale_retenue": {
+  "sigma_G": 0.15,
+  "sigma_z": 0.08,
+  "R": 0.001129,
+  "MARD_long": 22.18057,
+  "bords": [
+   "sigma_z haut",
+   "R bas"
+  ],
+  "interieur": false
+ },
+ "hashes_du_verrou": {
+  "commun8.py": {
+   "verrou": "fbe2c419e9e766081a19a93a63e0b6849fe921fc11a1d2156453df02dcda3c80",
+   "actuel": "fbe2c419e9e766081a19a93a63e0b6849fe921fc11a1d2156453df02dcda3c80",
+   "intact": true
+  },
+  "ukf8.py": {
+   "verrou": "8abb35bad38f0d250243ab5a4b6421311e8aa7ed89dc0a102b014c7d7eb66be0",
+   "actuel": "8abb35bad38f0d250243ab5a4b6421311e8aa7ed89dc0a102b014c7d7eb66be0",
+   "intact": true
+  },
+  "serie8.py": {
+   "verrou": "128e5f673a2d9a65dd736efdf2b212a753d5e35c111e01f9a497c4981439f0ac",
+   "actuel": "128e5f673a2d9a65dd736efdf2b212a753d5e35c111e01f9a497c4981439f0ac",
+   "intact": true
+  },
+  "a_controle8.py": {
+   "verrou": "ccd49dd45b8a07ae4e7ea6386e263ef5e856ae5c280b30acd8546f203bdeb166",
+   "actuel": "ccd49dd45b8a07ae4e7ea6386e263ef5e856ae5c280b30acd8546f203bdeb166",
+   "intact": true
+  },
+  "b_verifier8.py": {
+   "verrou": "2d82c054efb38f9373c31a17bde0f7a86308cb76089353d9cb766501cd4329cb",
+   "actuel": "2d82c054efb38f9373c31a17bde0f7a86308cb76089353d9cb766501cd4329cb",
+   "intact": true
+  },
+  "c_sanite8.py": {
+   "verrou": "47a3b80288de26de89dc09dfb04ea16f08d3ec4363766415fb8e68c0c8de05a0",
+   "actuel": "47a3b80288de26de89dc09dfb04ea16f08d3ec4363766415fb8e68c0c8de05a0",
+   "intact": true
+  },
+  "d_verrous8.py": {
+   "verrou": "b21e84692e6c26ff3cb4ac78a601dbd98691e3126801e4a09011b5bdd3a882c6",
+   "actuel": "b21e84692e6c26ff3cb4ac78a601dbd98691e3126801e4a09011b5bdd3a882c6",
+   "intact": true
+  }
+ },
+ "fichiers_du_verrou_intacts": true
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-25T11:44:12",
+ "source": "T1D_V6_ETAPE_5\\code\\modeles5.py",
+ "sha256_source": "92558f1010df6cef39eba712ee28254b1f126cc024041716b12cb5c2852a20ae",
+ "destination": "T1D_V6_ETAPE_6C\\code\\modeles6c.py",
+ "sha256_destination": "e2d48c10dfe4e9154e0033e8b15cf380feabed8cbb6455bd28a4fee7f889cb81",
+ "substitutions": [
+  {
+   "vieux": "from commun5 import *",
+   "neuf": "from commun6c import *"
+  },
+  {
+   "vieux": "LAM = {'D': 0., 'Pcal': .003}",
+   "neuf": "LAM = {'D': 0., 'Pcal': .003, 'Pord': .003}       # Pord au MEME lambda que Pcal"
+  },
+  {
+   "vieux": "BRAS = ('D', 'Pcal')",
+   "neuf": "BRAS = ('D', 'Pcal', 'Pord')"
+  },
+  {
+   "vieux": "    def __init__(s, part, nt, avec_q=False, sel=None, serie_gpu=True):\n        p = pop(); N = normes()",
+   "neuf": "    def __init__(s, part, nt, avec_q=False, sel=None, serie_gpu=True, bras='Pcal'):\n        garde_validation_6c(part)\n        p = pop(); N = normes()"
+  },
+  {
+   "vieux": "        th = np.load(C3 / 'donnees_privees' / f'{part}_CAL' / 'theta_PCAL.npy')[s.pat]",
+   "neuf": "        th = np.load(theta(bras, part))[s.pat]      # 3C pour D et Pcal, 6B r=100 pour Pord"
+  },
+  {
+   "vieux": "    \"\"\"Variables aux origines RETENUES (masque retenu.npy).\"\"\"\n    a = np.load",
+   "neuf": "    \"\"\"Variables aux origines RETENUES (masque retenu.npy).\"\"\"\n    garde_validation_6c(part)\n    a = np.load"
+  }
+ ],
+ "lignes_retirees": 15,
+ "lignes_ajoutees": 13,
+ "diff": [
+  "--- modeles5.py",
+  "+++ modeles6c.py",
+  "@@ -1,10 +1,6 @@",
+  "-\"\"\"Bras D et Pcal, encodeur Crossformer a contexte et capacite variables.",
+  "-",
+  "-Trois differences avec 3B/3C, et trois seulement :",
+  "-  1. La fenetre n'est plus materialisee : elle est prelevee dans la serie du sujet par index (gather).",
+  "-  2. La taille de patch et la largeur sont des parametres ; a nt = 12, patch = 4 et w = 24 redonnent",
+  "-     exactement l'encodeur de 3B/3C.",
+  "-  3. Le masque de validite est fourni au reseau : un patch dont aucun glucose n'est valide est ecarte de",
+  "-     l'attention temporelle sur les canaux derives du glucose (0, 1, 2), comme le fait models_g2.Encoder.",
+  "-     Les canaux d'evenements (3, 4, 5) sont continus par construction et ne sont jamais ecartes.",
+  "-Perte, horizons, optimiseur, planificateur, budget et taux sont ceux de 3C.",
+  "+\"\"\"Bras D, Pcal et Pord. DERIVE de l'etape 5 par code\\\\a_deriver_modeles.py : ne pas editer a la main.",
+  "+",
+  "+Quatre substitutions sur modeles5.py, et quatre seulement : le module commun (racine d'ecriture 6C),",
+  "+l'ajout du bras Pord au MEME lambda que Pcal, la source du prior par sujet passee en argument du jeu,",
+  "+et la garde de VALIDATION. Tout le reste — encodeur, tete, perte, horizons, optimiseur, planificateur,",
+  "+budget, taux, lot, selection d'epoque et reprise — est celui de l'etape 5, au caractere pres.",
+  "@@ -12 +8 @@",
+  "-from commun5 import *",
+  "+from commun6c import *",
+  "@@ -24,2 +20,2 @@",
+  "-LAM = {'D': 0., 'Pcal': .003}",
+  "-BRAS = ('D', 'Pcal')",
+  "+LAM = {'D': 0., 'Pcal': .003, 'Pord': .003}       # Pord au MEME lambda que Pcal",
+  "+BRAS = ('D', 'Pcal', 'Pord')",
+  "@@ -114,0 +111 @@",
+  "+    garde_validation_6c(part)",
+  "@@ -153 +150,2 @@",
+  "-    def __init__(s, part, nt, avec_q=False, sel=None, serie_gpu=True):",
+  "+    def __init__(s, part, nt, avec_q=False, sel=None, serie_gpu=True, bras='Pcal'):",
+  "+        garde_validation_6c(part)",
+  "@@ -168 +166 @@",
+  "-        th = np.load(C3 / 'donnees_privees' / f'{part}_CAL' / 'theta_PCAL.npy')[s.pat]",
+  "+        th = np.load(theta(bras, part))[s.pat]      # 3C pour D et Pcal, 6B r=100 pour Pord"
+ ]
+}

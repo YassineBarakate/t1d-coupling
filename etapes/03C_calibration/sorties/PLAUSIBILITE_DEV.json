@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-22T22:49:13",
+ "partition": "DEV",
+ "patients": 77,
+ "protocole": "reference_solution depuis Gp=Gs=9 mmol/L, basal constant au debit median du patient, cascades vides ; ecart a la trajectoire sans evenement",
+ "distributions": {
+  "sensibilite_1U": {
+   "n": 77,
+   "min": 0.001,
+   "q1": 0.0439,
+   "mediane": 0.2246,
+   "q3": 0.4216,
+   "max": 1.6087
+  },
+  "repas_10g": {
+   "n": 77,
+   "min": 0.0016,
+   "q1": 0.0875,
+   "mediane": 0.2331,
+   "q3": 0.4751,
+   "max": 9.3657
+  },
+  "evenements_60g_6U": {
+   "n": 77,
+   "min": 0.0046,
+   "q1": 0.498,
+   "mediane": 0.9719,
+   "q3": 1.8805,
+   "max": 46.1005
+  },
+  "derive_120min": {
+   "n": 77,
+   "min": 0.0039,
+   "q1": 0.463,
+   "mediane": 0.9097,
+   "q3": 1.8678,
+   "max": 3.3066
+  },
+  "part_evenements": {
+   "n": 77,
+   "min": 0.002,
+   "q1": 0.4532,
+   "mediane": 1.1709,
+   "q3": 3.724,
+   "max": 146.5257
+  },
+  "sensibilite_1U_brut": {
+   "n": 77,
+   "min": 0.0,
+   "q1": 1.5497,
+   "mediane": 2.0438,
+   "q3": 2.7576,
+   "max": 4.0042
+  },
+  "repas_10g_brut": {
+   "n": 77,
+   "min": 0.0,
+   "q1": 0.0,
+   "mediane": 0.0,
+   "q3": 0.289,
+   "max": 8.3688
+  }
+ },
+ "part_sensibilite_dans_0p5_6": 0.2208,
+ "bornes_sensibilite": [
+  0.5,
+  6.0
+ ],
+ "population_3B": {
+  "sensibilite_1U": 0.1799,
+  "repas_10g": 0.1267,
+  "evenements_60g_6U": 0.1627,
+  "derive_120min": 1.0612,
+  "part_evenements": 0.1533
+ },
+ "mediane_part_evenements": 1.1709,
+ "seuil_inerte": 0.25,
+ "verdict_inerte": false,
+ "secondes": 1.3
+}

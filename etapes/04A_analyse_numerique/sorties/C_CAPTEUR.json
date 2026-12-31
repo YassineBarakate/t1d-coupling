@@ -1,0 +1,9 @@
+{
+ "affine_max_rtol1e11": 4.547473508864641e-12,
+ "affine_max_rtol1e13": 6.039613253960852e-14,
+ "affine_max_tauC_nominal": 4.5066173015584354e-12,
+ "reel_max": 0.005658582119863809,
+ "reel_mediane": 0.0003875559914128246,
+ "ecart_somme_poids_1": 2.220446049250313e-16,
+ "plus_petit_poids_non_nul": 2.7116105431436973e-11
+}

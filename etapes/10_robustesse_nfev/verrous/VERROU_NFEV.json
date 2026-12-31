@@ -1,0 +1,132 @@
+{
+ "quand": "2026-12-30T15:44:42",
+ "objet": "relance de la calibration 3C avec max_nfev = 300 au lieu de 55",
+ "nature": "verrou de CLOTURE : il scelle ce qui a ete fait, il ne preenregistre rien",
+ "la_seule_chose_changee": {
+  "avant": "max_nfev=55",
+  "apres": "max_nfev=NFEV",
+  "occurrences_dans_l_original": 1,
+  "diff": [
+   "+NFEV = 55                       # SEULE chose que ce dossier fait varier : 55 puis 300",
+   "-                      max_nfev=55, ftol=1e-9, gtol=1e-8, xtol=1e-9)",
+   "+                      max_nfev=NFEV, ftol=1e-9, gtol=1e-8, xtol=1e-9)"
+  ],
+  "reste_identique": true
+ },
+ "reponse": {
+  "MARD_long_DEV": {
+   "55": 21.983971,
+   "300": 21.983971
+  },
+  "difference": 0.0,
+  "sujets_dont_theta_change_de_plus_de_1_pct": 0,
+  "theta_identiques_au_bit_pres": true,
+  "status_non_positifs": {
+   "retenu": {
+    "TRAIN|55": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "TRAIN|300": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "DEV|55": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "DEV|300": {
+     "PCAL": 0,
+     "M": 0
+    }
+   },
+   "au_moins_un_depart": {
+    "TRAIN|55": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "TRAIN|300": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "DEV|55": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "DEV|300": {
+     "PCAL": 0,
+     "M": 0
+    }
+   },
+   "replis": {
+    "TRAIN|55": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "TRAIN|300": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "DEV|55": {
+     "PCAL": 0,
+     "M": 0
+    },
+    "DEV|300": {
+     "PCAL": 0,
+     "M": 0
+    }
+   }
+  },
+  "pourquoi": "le budget de 55 n etait pas contraignant : nfev median 9 a 10 pour PCAL, maximum 22 sur TRAIN et 16 sur DEV, et AUCUN sujet au plafond. Porter le budget a 300 ne peut donc rien changer, et ne change rien."
+ },
+ "controle_a_reponse_connue": {
+  "copie_contre_3C": "theta_PCAL.npy et theta_M.npy reproduits a 0,000e+00 sur TRAIN et DEV au budget 55",
+  "MARD_contre_publie": {
+   "publie": 21.984,
+   "recalcule": 21.983971478211828,
+   "ecart": 2.8522e-05,
+   "source": "TABLEAU_MARD.csv, prior nu Pcal, DEV, 60-90-120",
+   "accord": true
+  }
+ },
+ "partitions": {
+  "calibrees": [
+   "TRAIN",
+   "DEV"
+  ],
+  "evaluee": "DEV",
+  "VALIDATION": "NON OUVERTE, ni calibree ni evaluee"
+ },
+ "ecriture": {
+  "dossier": "T1D_V6_NFEV300",
+  "hors_de_ce_dossier": "rien",
+  "sources_3C": "lecture seule ; le __main__ de b_calibration.py n a jamais ete execute, seules ses fonctions ont ete importees"
+ },
+ "fichiers_sha256": {
+  "CALIBRATION_DEV_nfev300.csv": "2d1d2877086f768b94d44ef317aa3553c977860e3ddd37cc643c2ee29257afa1",
+  "CALIBRATION_DEV_nfev55.csv": "f2943842d4cbe8641d48ad83c68cdefe9e313bbf52361ab8523e21669740e88a",
+  "CALIBRATION_TRAIN_nfev300.csv": "487a0478678cb0b74b5b11f4a96714cc83103fd9b2241cadc62149c1c662e185",
+  "CALIBRATION_TRAIN_nfev55.csv": "35a0935e767f2a7f3f4f1513da7dff75a9e012769685615cb6c98462fe806562",
+  "code\\a_copie.py": "1a4e3cd016134cfab1ed8b4b8af83cdac9a7a3696bc24e941b79b96710c52058",
+  "code\\b_calibration_nfev.py": "e46bcd9bd8a0b4e1c5555b4739a6776ae80091d4e04548a77fe78ba80f5ed30e",
+  "code\\b_pilote.py": "d324307e8391220d1c3fe53d3aa586919eb22c23cc1d4a18b19263b25a11086e",
+  "code\\c_evaluer.py": "6258c38a533d5cdb5faaa7f80e9572f3fc39300a4986ec6a9adae6cd8e8e88ec",
+  "code\\d_verrou.py": "e2d370cd52c4d646fd7e11ee478c6f5b4b3e317f043b6811cf7a190d4fef0c8a",
+  "donnees_privees\\nfev300\\DEV_CAL\\theta_M.npy": "d49e65d0cf134ac6112ed50258f91370a4c5dca9bca7d73cc07537c5299e1678",
+  "donnees_privees\\nfev300\\DEV_CAL\\theta_PCAL.npy": "19f85509ab68a452d2b54c229fc9112ea7fa405fe6937db08e30fb48bc2df7be",
+  "donnees_privees\\nfev300\\TRAIN_CAL\\theta_M.npy": "5d1cdef206e2804947f55d94c7237e82d08b6fb54653ab400e99017ee24b9d22",
+  "donnees_privees\\nfev300\\TRAIN_CAL\\theta_PCAL.npy": "6ccb426803ed63f89232cec24b1e6717e3729d4c6aeef59d13c7862c8ae13773",
+  "donnees_privees\\nfev55\\DEV_CAL\\theta_M.npy": "d49e65d0cf134ac6112ed50258f91370a4c5dca9bca7d73cc07537c5299e1678",
+  "donnees_privees\\nfev55\\DEV_CAL\\theta_PCAL.npy": "19f85509ab68a452d2b54c229fc9112ea7fa405fe6937db08e30fb48bc2df7be",
+  "donnees_privees\\nfev55\\TRAIN_CAL\\theta_M.npy": "5d1cdef206e2804947f55d94c7237e82d08b6fb54653ab400e99017ee24b9d22",
+  "donnees_privees\\nfev55\\TRAIN_CAL\\theta_PCAL.npy": "6ccb426803ed63f89232cec24b1e6717e3729d4c6aeef59d13c7862c8ae13773",
+  "RESULTATS_NFEV.csv": "86d03342e57bec4f8e7831ad6bc2cdfb2b71ed356643607de524883dd5563b18",
+  "sorties\\CALIBRATION_DEV_nfev300.json": "0dc7acb286971a47ffadb8ea74aababa480ed110c921a4b1cd24ffa7668e307e",
+  "sorties\\CALIBRATION_DEV_nfev55.json": "6c17a6bc4ead44066e3e4ea32eabfff5d85dc3a6fc6703f39a305094e7fd0b4f",
+  "sorties\\CALIBRATION_TRAIN_nfev300.json": "61abbec8896534105d4223efb7393450043b4f6f8ac2c72e7856aeddd0191f4c",
+  "sorties\\CALIBRATION_TRAIN_nfev55.json": "d2dfb72c81b189fd165ddde05891747fa3434ba66386f5f1aec640b60c133dff",
+  "sorties\\COMPARAISON_NFEV.json": "600153795805080f1f22a97e26474e4772051d0bbab529cb6dae365e6b066cf6",
+  "sorties\\COPIE.json": "cbed47f2a71635fa57127c53afd4cca61103b6acc12c44c71a1d19d1a8d1cdd8",
+  "sorties\\PILOTE.json": "33d7b726c3efdf3509ed08b9588d20ea1e8e5dd5ad5a281f3e6e2c9e5493407e"
+ }
+}

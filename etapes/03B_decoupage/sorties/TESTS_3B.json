@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-22T18:19:32",
+ "tests": {
+  "causalite : futur et ligne insuline t modifies": {
+   "resultat": "PASS",
+   "ecart_max": 0,
+   "origines": 18
+  },
+  "la ligne t-5 est bien utilisee": {
+   "resultat": "PASS"
+  },
+  "unites : cascade 5 min = cascade 1 min du projet (U/min, U, g)": {
+   "resultat": "PASS",
+   "ecart_max": 2.8421709430404007e-13
+  },
+  "unites : 180,156 mg/dL = 10 mmol/L": {
+   "resultat": "PASS"
+  },
+  "solveur de reference : prior plasma et capteur (mmol/L)": {
+   "resultat": "PASS",
+   "plasma_max": 6.47561633497773e-05,
+   "capteur_max": 0.00033862262159267686,
+   "cas": 16
+  },
+  "parametres a 5 % pres": {
+   "resultat": "PASS",
+   "D": 17032,
+   "S": 17040,
+   "P0": 17040,
+   "P": 17040
+  },
+  "initialisation : encodeur identique, S=P0=P": {
+   "resultat": "PASS"
+  },
+  "positivite, poids x20 et entrees x5": {
+   "resultat": "PASS"
+  },
+  "ancrage : plasma a t et capteur parti de la mesure": {
+   "resultat": "PASS",
+   "plasma": 0.0,
+   "capteur_vs_solveur": 1.1901590823981678e-13
+  },
+  "gradients : autodiff = differences finies, aucun nul": {
+   "resultat": "PASS",
+   "ecart_relatif_max": 1.328286906198894e-08
+  },
+  "reprise : identique au bit pres": {
+   "resultat": "PASS"
+  },
+  "patients : TRAIN, DEV, VALIDATION disjoints ; DEV et VALIDATION absents de TEST": {
+   "resultat": "PASS"
+  },
+  "patients communs : derniere cible 24 h avant la fin": {
+   "resultat": "PASS",
+   "marge_pas": 506
+  },
+  "scelles : VALIDATION, etudes reservees, TEST": {
+   "resultat": "PASS"
+  }
+ }
+}

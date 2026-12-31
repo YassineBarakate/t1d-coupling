@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-25T11:47:02",
+ "etape": "6C",
+ "objet": "phase 2 : un prior physiologiquement correct change-t-il la prevision ?",
+ "ecrit_avant": "tout entrainement de l etape 6C ; aucun reseau Pord n existe a cette date",
+ "heritage": {
+  "regime": "etape 5, cellule retenue, inchange : contexte 24 h, 288 pas, patch 12, 24 jetons, largeur 64, lot 2048, 25 epoques, taux 0,003",
+  "decoupage": "DECOUPAGE_3B_LOCK : TRAIN 696, DEV 77, VALIDATION 137",
+  "donnees": "series preparees de l etape 5, lues en place et jamais recopiees",
+  "normes": "NORMES.json de l etape 5, apprises sur TRAIN hors DEV, copiees a l identique",
+  "prior_Pord": "etape 6B, poids r = 100, theta_SGFIXE.npy, les trois partitions",
+  "reseaux_repris": "les 12 reseaux D et Pcal du regime, empreintes verifiees contre OUVERTURE_VALIDATION_5.json"
+ },
+ "bras": {
+  "D": {
+   "lam": 0.0,
+   "prior_TRAIN": "T1D_V6_ETAPE_3C\\donnees_privees\\TRAIN_CAL\\theta_PCAL.npy",
+   "role": "sans physique"
+  },
+  "Pcal": {
+   "lam": 0.003,
+   "prior_TRAIN": "T1D_V6_ETAPE_3C\\donnees_privees\\TRAIN_CAL\\theta_PCAL.npy",
+   "role": "prior de 3C, non contraint"
+  },
+  "Pord": {
+   "lam": 0.003,
+   "prior_TRAIN": "T1D_V6_ETAPE_6B\\donnees_privees\\r100\\TRAIN_CAL\\theta_SGFIXE.npy",
+   "role": "prior contraint de 6B, SG fixe, r = 100"
+  }
+ },
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "graines_sha256": "64bdd72a938c550d2662c381816e9a65d0dba03f502be6aeab5bdf349a31da83",
+ "contrastes_sha256": "ef9dd58774c7b6016ecc3a23cf24968754ef9fa58a317db55dc26b31555a85d5",
+ "coupes_placebo": 462,
+ "derivation_du_code": [
+  {
+   "vieux": "from commun5 import *",
+   "neuf": "from commun6c import *"
+  },
+  {
+   "vieux": "LAM = {'D': 0., 'Pcal': .003}",
+   "neuf": "LAM = {'D': 0., 'Pcal': .003, 'Pord': .003}       # Pord au MEME lambda que Pcal"
+  },
+  {
+   "vieux": "BRAS = ('D', 'Pcal')",
+   "neuf": "BRAS = ('D', 'Pcal', 'Pord')"
+  },
+  {
+   "vieux": "    def __init__(s, part, nt, avec_q=False, sel=None, serie_gpu=True):\n        p = pop(); N = normes()",
+   "neuf": "    def __init__(s, part, nt, avec_q=False, sel=None, serie_gpu=True, bras='Pcal'):\n        garde_validation_6c(part)\n        p = pop(); N = normes()"
+  },
+  {
+   "vieux": "        th = np.load(C3 / 'donnees_privees' / f'{part}_CAL' / 'theta_PCAL.npy')[s.pat]",
+   "neuf": "        th = np.load(theta(bras, part))[s.pat]      # 3C pour D et Pcal, 6B r=100 pour Pord"
+  },
+  {
+   "vieux": "    \"\"\"Variables aux origines RETENUES (masque retenu.npy).\"\"\"\n    a = np.load",
+   "neuf": "    \"\"\"Variables aux origines RETENUES (masque retenu.npy).\"\"\"\n    garde_validation_6c(part)\n    a = np.load"
+  }
+ ],
+ "controle_du_mandat": [
+  {
+   "grandeur": "ordre respecte a 1e-3, 3C",
+   "mandat": 0.0101,
+   "mesure": 0.010057,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "ordre respecte a 1e-3, Pord",
+   "mandat": 1.0,
+   "mesure": 1.0,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "sensibilite dans [0,5 ; 6], 3C",
+   "mandat": 0.2284,
+   "mesure": 0.228448,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "sensibilite dans [0,5 ; 6], Pord",
+   "mandat": 1.0,
+   "mesure": 1.0,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "reponse a 50 g, 120 min, 3C",
+   "mandat": 0.95,
+   "mesure": 0.948259,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "reponse a 50 g, 120 min, Pord",
+   "mandat": 3.93,
+   "mesure": 3.924581,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "Gref median, 3C",
+   "mandat": 7.286,
+   "mesure": 7.285983,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "Gref median, Pord",
+   "mandat": 9.593,
+   "mesure": 9.593211,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "part des evenements, 3C",
+   "mandat": 1.054,
+   "mesure": 1.054443,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "part des evenements, Pord",
+   "mandat": 2.438,
+   "mesure": 2.438209,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "kappa_I a une borne, 3C",
+   "mandat": 0.1739,
+   "mesure": 0.173851,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "kappa_M a une borne, 3C",
+   "mandat": 0.2126,
+   "mesure": 0.212644,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "SG a une borne, 3C",
+   "mandat": 0.1983,
+   "mesure": 0.198276,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "kappa_I a une borne, Pord",
+   "mandat": 0.0,
+   "mesure": 0.0,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "kappa_M a une borne, Pord",
+   "mandat": 0.0043,
+   "mesure": 0.00431,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "ecart-type du contraste par graine, VALIDATION, 60-90-120 (points relatifs)",
+   "mandat": 0.85,
+   "mesure": 0.8502,
+   "source": "VALIDATION_5.csv, recalcul par graine",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "deplacement vise, VALIDATION, 60-90-120 (points relatifs)",
+   "mandat": 2.94,
+   "mesure": 2.9354,
+   "source": "PROFIL_HORIZON_5.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "effet detectable a 80 %, 12 graines (points relatifs)",
+   "mandat": 0.76,
+   "mesure": 0.7554,
+   "source": "calcul : (t_0.975,11 + t_0.80,11) x 0.8502 / sqrt(12)",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "correlation kappa_I / gain, DEV",
+   "mandat": -0.83,
+   "mesure": -0.83,
+   "source": "COMPLEMENTS_5.md, complement 3",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "correlation kappa_I / gain, VALIDATION",
+   "mandat": -0.837,
+   "mesure": -0.837,
+   "source": "COMPLEMENTS_5.md, complement 3",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "bascule du profil",
+   "mandat": "15 a 30 min",
+   "mesure": "+1,80 % a 15 min, -2,30 % a 30 min (DEV)",
+   "source": "PROFIL_HORIZON_5.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "reponse a 1 U, 120 min, Pord",
+   "mandat": -0.818,
+   "mesure": -0.818111,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  },
+  {
+   "grandeur": "sensibilite mediane, Pord",
+   "mandat": 0.867,
+   "mesure": 0.866465,
+   "source": "PLAUSIBILITE_SG_FIXE_6B.csv",
+   "verdict": "confirme"
+  }
+ ],
+ "ecarts_au_mandat": [
+  {
+   "piece": "§2, \"Les 12 graines neuves sont tirees\"",
+   "constat": "le tableau du meme §2 donne 6 entrainements neufs pour D et 6 pour Pcal, et le total annonce est 24 ; douze graines neuves en donneraient 36",
+   "decision": "six graines neuves, partagees par les trois bras ; 24 entrainements neufs",
+   "consigne_dans": "GRAINES_6C.json, champ ecart_au_mandat"
+  },
+  {
+   "piece": "§2, \"de l ordre de 11 heures\"",
+   "constat": "les douze reseaux du meme regime a l etape 5 ont pris 2 518,6 s en mediane ; 24 entrainements neufs valent donc environ 16,8 h, et non 11 h",
+   "decision": "le cout reel est mesure sur un controle avant d engager la campagne, et rapporte",
+   "consigne_dans": "sorties\\REPRISE_ETAPE_5.json et sorties\\CONTROLE_PORD.json"
+  },
+  {
+   "piece": "§1, \"110 303 parametres\"",
+   "constat": "c est le nombre du bras D ; les bras a prior en ont 108 696, la tete physique differant de la tete directe. Ecart de 1,46 %, sous les 5 % exiges en 3B",
+   "decision": "les deux nombres sont rapportes ; Pord a exactement la capacite de Pcal",
+   "consigne_dans": "sorties\\REPRISE_ETAPE_5.json, champ parametres_par_bras"
+  },
+  {
+   "piece": "§2, lambda du bras Pord",
+   "constat": "le mandat ne le donne pas",
+   "decision": "lambda = 0,003, celui de Pcal, pour que le contraste principal ne differe que par le contenu du prior",
+   "consigne_dans": "GRAINES_6C.json, champ lambda_motif"
+  },
+  {
+   "piece": "§6, reentrainement avant VALIDATION",
+   "constat": "le mandat ne le precise pas ; l etape 5 n a pas reentraine, ses poids ne dependant que de TRAIN (OUVERTURE_VALIDATION_5.json, champ reentrainement)",
+   "decision": "aucun reentrainement, comme a l etape 5, pour que la comparaison reste valide",
+   "consigne_dans": "CONTRASTES_PREVUS_6C.json, champ reentrainement_avant_validation"
+  }
+ ],
+ "code_sha256": {
+  "a_deriver_modeles.py": "2be0fd29477593d7a2f4b1a352926b913d925ee285c295dca88caaf29816438a",
+  "acces5.py": "e7bb7ca23b57fe7d357350b30de24d06ea0519ae55f6d8fa5c5089451d208e41",
+  "b_graines.py": "7451fcf297511e055f658506cfedf597cb006dcb5d93bed7ce4aa4af664d7d64",
+  "c_contrastes_prevus.py": "7da3e9d67b36f0ef61dfd111bf42a58a1a68769637fbfd5905940717f77c51e4",
+  "commun5.py": "95793dfa930cbdcb52c88f4686ac09c5bd69d220da568705030580300143eba0",
+  "commun6c.py": "b8aad231f5c7e2df191595cdbb715a8153dd54bb7178bdd19b024116854f775e",
+  "d_reprise5.py": "05c049eb9198218648c798c44c317addaa3a1a8d07327355fd0640e699001369",
+  "e_verrou_protocole.py": "67b3babd4d0dc800b315ff2b5a7873814f2698f17d072493d6a3f288504563db",
+  "h_persistance.py": "eaa597ffba9ec8c3201d146eb8300f60144c0671959e94f18b42d7c08c08936b",
+  "i_evaluer.py": "714cad0b39d5875f93ff83e6b684eaadb61651e7dd5c8fe918eafd6338e92e96",
+  "k_placebo.py": "e6b97ed2608423a41910d472afe31822cff5dd8e549ba54ff5c07473832f94ce",
+  "m_contrastes.py": "8dd334d3712d044c12a90ceb83f0d416fc3626e0d5daee41f70442088c419c0f",
+  "modeles5.py": "92558f1010df6cef39eba712ee28254b1f126cc024041716b12cb5c2852a20ae",
+  "modeles6c.py": "e2d48c10dfe4e9154e0033e8b15cf380feabed8cbb6455bd28a4fee7f889cb81",
+  "n_validation.py": "d0f8d068ec6c2255f869df4414ce1802522cd5762000f0460afd1f70b859e6f1",
+  "o_placebo_apparie.py": "06184a630356a0e24988be79656e6a99f6428f44859e1d8a1bf5b630b299ee91",
+  "p_profil_horizon.py": "5357b8f4c2b2855334db8d3434a8e453c36b647fd71c1519e20c2cb7049dd548",
+  "pied.py": "3d7d527ea8373c2ee6ff729c124baed61eac945f4cb2a2ba59d617b77d015e00",
+  "q_lien_4a.py": "208b609f0d5b1483c2e2959737b8c6512a88a642f58908533b6ceeb7bff0a451",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+  "z_predictions.py": "fdcfd826e3de3f78ce50d9f2cd4deef3b106b65277084cbe536f3b0979f46010",
+  "z_recalcul.py": "810e52a23614fabdb87bbcf9f1f868a8200b9bc8f5342597fb09b7f9222768f0"
+ },
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ],
+ "validation": "fermee ; la garde est commun6c.garde_validation_6c, et elle ne cede qu a l existence de verrous\\VERROU_6C.json"
+}

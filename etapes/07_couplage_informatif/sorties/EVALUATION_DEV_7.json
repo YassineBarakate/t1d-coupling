@@ -1,0 +1,148 @@
+{
+ "quand": "2026-12-26T23:16:09",
+ "sujets": 77,
+ "origines": 853279,
+ "regime": [
+  288,
+  64
+ ],
+ "graines": [
+  101,
+  149,
+  263,
+  397,
+  541,
+  647,
+  659,
+  673,
+  727,
+  787,
+  829,
+  983
+ ],
+ "identite_fonctions": {
+  "metriques": {
+   "source": "etape 5, code/i_evaluer.py",
+   "lignes": 15,
+   "sha256_du_texte": "eb045b5d3055ef9e",
+   "identique": true
+  },
+  "contraste": {
+   "source": "etape 5, code/m_contrastes.py",
+   "lignes": 7,
+   "sha256_du_texte": "76bd05d95ac09126",
+   "identique": true
+  },
+  "lecture": {
+   "source": "etape 5, code/m_contrastes.py",
+   "lignes": 9,
+   "sha256_du_texte": "7d792fa6667cdac5",
+   "identique": true
+  }
+ },
+ "reseaux": {
+  "contexte_Pcal": {
+   "origines": 853279,
+   "colonnes": 23,
+   "prior_min": 0.1,
+   "prior_max": 24.7508526,
+   "part_au_plancher_pct": 1e-05
+  },
+  "contexte_Pin": {
+   "origines": 853279,
+   "colonnes": 48,
+   "prior_min": 0.1,
+   "prior_max": 24.7508526,
+   "part_au_plancher_pct": 1e-05
+  },
+  "coincidence_des_deux_jeux": {
+   "ecarts": {
+    "y": 0.0,
+    "g0": 0.0,
+    "pat": 0.0,
+    "prior": 0.0
+   },
+   "accord": true,
+   "colonnes_Pcal": 23,
+   "colonnes_Pin": 48,
+   "colonnes_ajoutees": 25
+  }
+ },
+ "controle_croise": {
+  "persistance_etape_5": {
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "persistance_6C": {
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "D": {
+   "graines": [
+    101,
+    149,
+    263,
+    397,
+    541,
+    647,
+    659,
+    673,
+    727,
+    787,
+    829,
+    983
+   ],
+   "ecart_max": 0.0,
+   "accord": true,
+   "par_graine": {
+    "101": 0.0,
+    "149": 0.0,
+    "263": 0.0,
+    "397": 0.0,
+    "541": 0.0,
+    "647": 0.0,
+    "659": 0.0,
+    "673": 0.0,
+    "727": 0.0,
+    "787": 0.0,
+    "829": 0.0,
+    "983": 0.0
+   },
+   "compare": "MARD par sujet, sujet par sujet, contre 6C"
+  },
+  "Pcal": {
+   "graines": [
+    101,
+    149,
+    263,
+    397,
+    541,
+    647,
+    659,
+    673,
+    727,
+    787,
+    829,
+    983
+   ],
+   "ecart_max": 0.0,
+   "accord": true,
+   "par_graine": {
+    "101": 0.0,
+    "149": 0.0,
+    "263": 0.0,
+    "397": 0.0,
+    "541": 0.0,
+    "647": 0.0,
+    "659": 0.0,
+    "673": 0.0,
+    "727": 0.0,
+    "787": 0.0,
+    "829": 0.0,
+    "983": 0.0
+   },
+   "compare": "MARD par sujet, sujet par sujet, contre 6C"
+  }
+ },
+ "reseaux_6C_intacts": 24
+}

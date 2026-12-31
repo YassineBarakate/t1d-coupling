@@ -1,0 +1,1633 @@
+partition,regime,nt,largeur,contraste,temoin,bras,horizon,groupe_a,groupe_b,sujets_ameliores_pct,ecart_a_50
+DEV,cellule retenue,288,64,placebo,paires,D,5,149,263,85.71,85.71
+DEV,cellule retenue,288,64,placebo,paires,D,5,149,397,100.0,100.0
+DEV,cellule retenue,288,64,placebo,paires,D,5,149,541,96.1,96.1
+DEV,cellule retenue,288,64,placebo,paires,D,5,149,659,98.7,98.7
+DEV,cellule retenue,288,64,placebo,paires,D,5,149,787,100.0,100.0
+DEV,cellule retenue,288,64,placebo,paires,D,5,263,397,63.64,63.64
+DEV,cellule retenue,288,64,placebo,paires,D,5,263,541,81.82,81.82
+DEV,cellule retenue,288,64,placebo,paires,D,5,263,659,74.03,74.03
+DEV,cellule retenue,288,64,placebo,paires,D,5,263,787,77.92,77.92
+DEV,cellule retenue,288,64,placebo,paires,D,5,397,541,84.42,84.42
+DEV,cellule retenue,288,64,placebo,paires,D,5,397,659,77.92,77.92
+DEV,cellule retenue,288,64,placebo,paires,D,5,397,787,81.82,81.82
+DEV,cellule retenue,288,64,placebo,paires,D,5,541,659,20.78,79.22
+DEV,cellule retenue,288,64,placebo,paires,D,5,541,787,20.78,79.22
+DEV,cellule retenue,288,64,placebo,paires,D,5,659,787,53.25,53.25
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-263-397,541-659-787,89.61,89.61
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-263-541,397-659-787,63.64,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-263-659,397-541-787,93.51,93.51
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-263-787,397-541-659,94.81,94.81
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-397-541,263-659-787,54.55,54.55
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-397-659,263-541-787,89.61,89.61
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-397-787,263-541-659,88.31,88.31
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-541-659,263-397-787,36.36,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-541-787,263-397-659,37.66,62.34
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-659-787,263-397-541,88.31,88.31
+DEV,cellule retenue,288,64,placebo,paires,D,10,149,263,97.4,97.4
+DEV,cellule retenue,288,64,placebo,paires,D,10,149,397,97.4,97.4
+DEV,cellule retenue,288,64,placebo,paires,D,10,149,541,97.4,97.4
+DEV,cellule retenue,288,64,placebo,paires,D,10,149,659,97.4,97.4
+DEV,cellule retenue,288,64,placebo,paires,D,10,149,787,96.1,96.1
+DEV,cellule retenue,288,64,placebo,paires,D,10,263,397,20.78,79.22
+DEV,cellule retenue,288,64,placebo,paires,D,10,263,541,77.92,77.92
+DEV,cellule retenue,288,64,placebo,paires,D,10,263,659,25.97,74.03
+DEV,cellule retenue,288,64,placebo,paires,D,10,263,787,80.52,80.52
+DEV,cellule retenue,288,64,placebo,paires,D,10,397,541,85.71,85.71
+DEV,cellule retenue,288,64,placebo,paires,D,10,397,659,42.86,57.14
+DEV,cellule retenue,288,64,placebo,paires,D,10,397,787,90.91,90.91
+DEV,cellule retenue,288,64,placebo,paires,D,10,541,659,14.29,85.71
+DEV,cellule retenue,288,64,placebo,paires,D,10,541,787,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,D,10,659,787,90.91,90.91
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-263-397,541-659-787,92.21,92.21
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-263-541,397-659-787,70.13,70.13
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-263-659,397-541-787,97.4,97.4
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-263-787,397-541-659,53.25,53.25
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-397-541,263-659-787,92.21,92.21
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-397-659,263-541-787,93.51,93.51
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-397-787,263-541-659,76.62,76.62
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-541-659,263-397-787,92.21,92.21
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-541-787,263-397-659,23.38,76.62
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-659-787,263-397-541,75.32,75.32
+DEV,cellule retenue,288,64,placebo,paires,D,15,149,263,89.61,89.61
+DEV,cellule retenue,288,64,placebo,paires,D,15,149,397,54.55,54.55
+DEV,cellule retenue,288,64,placebo,paires,D,15,149,541,74.03,74.03
+DEV,cellule retenue,288,64,placebo,paires,D,15,149,659,92.21,92.21
+DEV,cellule retenue,288,64,placebo,paires,D,15,149,787,92.21,92.21
+DEV,cellule retenue,288,64,placebo,paires,D,15,263,397,10.39,89.61
+DEV,cellule retenue,288,64,placebo,paires,D,15,263,541,27.27,72.73
+DEV,cellule retenue,288,64,placebo,paires,D,15,263,659,62.34,62.34
+DEV,cellule retenue,288,64,placebo,paires,D,15,263,787,72.73,72.73
+DEV,cellule retenue,288,64,placebo,paires,D,15,397,541,68.83,68.83
+DEV,cellule retenue,288,64,placebo,paires,D,15,397,659,94.81,94.81
+DEV,cellule retenue,288,64,placebo,paires,D,15,397,787,92.21,92.21
+DEV,cellule retenue,288,64,placebo,paires,D,15,541,659,77.92,77.92
+DEV,cellule retenue,288,64,placebo,paires,D,15,541,787,83.12,83.12
+DEV,cellule retenue,288,64,placebo,paires,D,15,659,787,51.95,51.95
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-263-397,541-659-787,97.4,97.4
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-263-541,397-659-787,77.92,77.92
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-263-659,397-541-787,42.86,57.14
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-263-787,397-541-659,35.06,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-397-541,263-659-787,94.81,94.81
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-397-659,263-541-787,85.71,85.71
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-397-787,263-541-659,76.62,76.62
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-541-659,263-397-787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-541-787,263-397-659,55.84,55.84
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-659-787,263-397-541,22.08,77.92
+DEV,cellule retenue,288,64,placebo,paires,D,30,149,263,79.22,79.22
+DEV,cellule retenue,288,64,placebo,paires,D,30,149,397,77.92,77.92
+DEV,cellule retenue,288,64,placebo,paires,D,30,149,541,76.62,76.62
+DEV,cellule retenue,288,64,placebo,paires,D,30,149,659,85.71,85.71
+DEV,cellule retenue,288,64,placebo,paires,D,30,149,787,94.81,94.81
+DEV,cellule retenue,288,64,placebo,paires,D,30,263,397,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,D,30,263,541,45.45,54.55
+DEV,cellule retenue,288,64,placebo,paires,D,30,263,659,53.25,53.25
+DEV,cellule retenue,288,64,placebo,paires,D,30,263,787,89.61,89.61
+DEV,cellule retenue,288,64,placebo,paires,D,30,397,541,51.95,51.95
+DEV,cellule retenue,288,64,placebo,paires,D,30,397,659,58.44,58.44
+DEV,cellule retenue,288,64,placebo,paires,D,30,397,787,94.81,94.81
+DEV,cellule retenue,288,64,placebo,paires,D,30,541,659,55.84,55.84
+DEV,cellule retenue,288,64,placebo,paires,D,30,541,787,74.03,74.03
+DEV,cellule retenue,288,64,placebo,paires,D,30,659,787,83.12,83.12
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-263-397,541-659-787,93.51,93.51
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-263-541,397-659-787,84.42,84.42
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-263-659,397-541-787,83.12,83.12
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-263-787,397-541-659,45.45,54.55
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-397-541,263-659-787,84.42,84.42
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-397-659,263-541-787,88.31,88.31
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-397-787,263-541-659,45.45,54.55
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-541-659,263-397-787,80.52,80.52
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-541-787,263-397-659,48.05,51.95
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-659-787,263-397-541,42.86,57.14
+DEV,cellule retenue,288,64,placebo,paires,D,60,149,263,61.04,61.04
+DEV,cellule retenue,288,64,placebo,paires,D,60,149,397,63.64,63.64
+DEV,cellule retenue,288,64,placebo,paires,D,60,149,541,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,D,60,149,659,76.62,76.62
+DEV,cellule retenue,288,64,placebo,paires,D,60,149,787,90.91,90.91
+DEV,cellule retenue,288,64,placebo,paires,D,60,263,397,45.45,54.55
+DEV,cellule retenue,288,64,placebo,paires,D,60,263,541,42.86,57.14
+DEV,cellule retenue,288,64,placebo,paires,D,60,263,659,62.34,62.34
+DEV,cellule retenue,288,64,placebo,paires,D,60,263,787,88.31,88.31
+DEV,cellule retenue,288,64,placebo,paires,D,60,397,541,51.95,51.95
+DEV,cellule retenue,288,64,placebo,paires,D,60,397,659,70.13,70.13
+DEV,cellule retenue,288,64,placebo,paires,D,60,397,787,88.31,88.31
+DEV,cellule retenue,288,64,placebo,paires,D,60,541,659,67.53,67.53
+DEV,cellule retenue,288,64,placebo,paires,D,60,541,787,84.42,84.42
+DEV,cellule retenue,288,64,placebo,paires,D,60,659,787,63.64,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-263-397,541-659-787,85.71,85.71
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-263-541,397-659-787,83.12,83.12
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-263-659,397-541-787,59.74,59.74
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-263-787,397-541-659,45.45,54.55
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-397-541,263-659-787,81.82,81.82
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-397-659,263-541-787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-397-787,263-541-659,42.86,57.14
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-541-659,263-397-787,68.83,68.83
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-541-787,263-397-659,49.35,50.65
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-659-787,263-397-541,15.58,84.42
+DEV,cellule retenue,288,64,placebo,paires,D,90,149,263,46.75,53.25
+DEV,cellule retenue,288,64,placebo,paires,D,90,149,397,64.94,64.94
+DEV,cellule retenue,288,64,placebo,paires,D,90,149,541,50.65,50.65
+DEV,cellule retenue,288,64,placebo,paires,D,90,149,659,59.74,59.74
+DEV,cellule retenue,288,64,placebo,paires,D,90,149,787,81.82,81.82
+DEV,cellule retenue,288,64,placebo,paires,D,90,263,397,66.23,66.23
+DEV,cellule retenue,288,64,placebo,paires,D,90,263,541,50.65,50.65
+DEV,cellule retenue,288,64,placebo,paires,D,90,263,659,58.44,58.44
+DEV,cellule retenue,288,64,placebo,paires,D,90,263,787,84.42,84.42
+DEV,cellule retenue,288,64,placebo,paires,D,90,397,541,38.96,61.04
+DEV,cellule retenue,288,64,placebo,paires,D,90,397,659,51.95,51.95
+DEV,cellule retenue,288,64,placebo,paires,D,90,397,787,76.62,76.62
+DEV,cellule retenue,288,64,placebo,paires,D,90,541,659,58.44,58.44
+DEV,cellule retenue,288,64,placebo,paires,D,90,541,787,87.01,87.01
+DEV,cellule retenue,288,64,placebo,paires,D,90,659,787,68.83,68.83
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-263-397,541-659-787,81.82,81.82
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-263-541,397-659-787,88.31,88.31
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-263-659,397-541-787,67.53,67.53
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-263-787,397-541-659,37.66,62.34
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-397-541,263-659-787,80.52,80.52
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-397-659,263-541-787,58.44,58.44
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-397-787,263-541-659,23.38,76.62
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-541-659,263-397-787,81.82,81.82
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-541-787,263-397-659,35.06,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-659-787,263-397-541,10.39,89.61
+DEV,cellule retenue,288,64,placebo,paires,D,120,149,263,38.96,61.04
+DEV,cellule retenue,288,64,placebo,paires,D,120,149,397,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,D,120,149,541,40.26,59.74
+DEV,cellule retenue,288,64,placebo,paires,D,120,149,659,44.16,55.84
+DEV,cellule retenue,288,64,placebo,paires,D,120,149,787,68.83,68.83
+DEV,cellule retenue,288,64,placebo,paires,D,120,263,397,58.44,58.44
+DEV,cellule retenue,288,64,placebo,paires,D,120,263,541,46.75,53.25
+DEV,cellule retenue,288,64,placebo,paires,D,120,263,659,59.74,59.74
+DEV,cellule retenue,288,64,placebo,paires,D,120,263,787,74.03,74.03
+DEV,cellule retenue,288,64,placebo,paires,D,120,397,541,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,D,120,397,659,33.77,66.23
+DEV,cellule retenue,288,64,placebo,paires,D,120,397,787,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,D,120,541,659,51.95,51.95
+DEV,cellule retenue,288,64,placebo,paires,D,120,541,787,72.73,72.73
+DEV,cellule retenue,288,64,placebo,paires,D,120,659,787,64.94,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-263-397,541-659-787,61.04,61.04
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-263-541,397-659-787,67.53,67.53
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-263-659,397-541-787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-263-787,397-541-659,42.86,57.14
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-397-541,263-659-787,53.25,53.25
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-397-659,263-541-787,50.65,50.65
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-397-787,263-541-659,25.97,74.03
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-541-659,263-397-787,63.64,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-541-787,263-397-659,38.96,61.04
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-659-787,263-397-541,36.36,63.64
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,149,263,49.35,50.65
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,149,397,62.34,62.34
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,149,541,53.25,53.25
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,149,659,59.74,59.74
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,149,787,81.82,81.82
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,263,397,63.64,63.64
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,263,541,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,263,659,55.84,55.84
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,263,787,84.42,84.42
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,397,541,37.66,62.34
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,397,659,46.75,53.25
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,397,787,77.92,77.92
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,541,659,61.04,61.04
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,541,787,85.71,85.71
+DEV,cellule retenue,288,64,placebo,paires,D,60-90-120,659,787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-263-397,541-659-787,79.22,79.22
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-263-541,397-659-787,85.71,85.71
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-263-659,397-541-787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-263-787,397-541-659,38.96,61.04
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-397-541,263-659-787,74.03,74.03
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-397-659,263-541-787,58.44,58.44
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-397-787,263-541-659,24.68,75.32
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-541-659,263-397-787,68.83,68.83
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-541-787,263-397-659,37.66,62.34
+DEV,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-659-787,263-397-541,15.58,84.42
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,149,263,55.84,55.84
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,149,397,97.4,97.4
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,149,541,55.84,55.84
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,149,659,93.51,93.51
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,149,787,32.47,67.53
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,263,397,87.01,87.01
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,263,541,40.26,59.74
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,263,659,89.61,89.61
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,263,787,27.27,72.73
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,397,541,1.3,98.7
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,397,659,53.25,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,397,787,3.9,96.1
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,541,659,94.81,94.81
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,541,787,25.97,74.03
+DEV,cellule retenue,288,64,placebo,paires,Pcal,5,659,787,3.9,96.1
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-263-397,541-659-787,36.36,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-263-541,397-659-787,93.51,93.51
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-263-659,397-541-787,35.06,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-263-787,397-541-659,93.51,93.51
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-397-541,263-659-787,48.05,51.95
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-397-659,263-541-787,6.49,93.51
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-397-787,263-541-659,68.83,68.83
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-541-659,263-397-787,44.16,55.84
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-541-787,263-397-659,97.4,97.4
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-659-787,263-397-541,66.23,66.23
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,149,263,18.18,81.82
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,149,397,64.94,64.94
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,149,541,24.68,75.32
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,149,659,36.36,63.64
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,149,787,16.88,83.12
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,263,397,88.31,88.31
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,263,541,63.64,63.64
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,263,659,81.82,81.82
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,263,787,35.06,64.94
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,397,541,14.29,85.71
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,397,659,33.77,66.23
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,397,787,10.39,89.61
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,541,659,63.64,63.64
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,541,787,25.97,74.03
+DEV,cellule retenue,288,64,placebo,paires,Pcal,10,659,787,14.29,85.71
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-263-397,541-659-787,18.18,81.82
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-263-541,397-659-787,55.84,55.84
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-263-659,397-541-787,33.77,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-263-787,397-541-659,81.82,81.82
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-397-541,263-659-787,25.97,74.03
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-397-659,263-541-787,7.79,92.21
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-397-787,263-541-659,38.96,61.04
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-541-659,263-397-787,22.08,77.92
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-541-787,263-397-659,70.13,70.13
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-659-787,263-397-541,51.95,51.95
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,149,263,20.78,79.22
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,149,397,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,149,541,23.38,76.62
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,149,659,46.75,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,149,787,20.78,79.22
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,263,397,80.52,80.52
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,263,541,64.94,64.94
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,263,659,74.03,74.03
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,263,787,38.96,61.04
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,397,541,20.78,79.22
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,397,659,38.96,61.04
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,397,787,19.48,80.52
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,541,659,62.34,62.34
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,541,787,38.96,61.04
+DEV,cellule retenue,288,64,placebo,paires,Pcal,15,659,787,14.29,85.71
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-263-397,541-659-787,32.47,67.53
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-263-541,397-659-787,57.14,57.14
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-263-659,397-541-787,35.06,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-263-787,397-541-659,80.52,80.52
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-397-541,263-659-787,33.77,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-397-659,263-541-787,9.09,90.91
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-397-787,263-541-659,36.36,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-541-659,263-397-787,22.08,77.92
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-541-787,263-397-659,72.73,72.73
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-659-787,263-397-541,48.05,51.95
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,149,263,37.66,62.34
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,149,397,62.34,62.34
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,149,541,28.57,71.43
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,149,659,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,149,787,37.66,62.34
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,263,397,68.83,68.83
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,263,541,55.84,55.84
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,263,659,72.73,72.73
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,263,787,48.05,51.95
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,397,541,22.08,77.92
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,397,659,49.35,50.65
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,397,787,36.36,63.64
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,541,659,68.83,68.83
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,541,787,46.75,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,30,659,787,14.29,85.71
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-263-397,541-659-787,45.45,54.55
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-263-541,397-659-787,64.94,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-263-659,397-541-787,33.77,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-263-787,397-541-659,76.62,76.62
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-397-541,263-659-787,46.75,53.25
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-397-659,263-541-787,16.88,83.12
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-397-787,263-541-659,51.95,51.95
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-541-659,263-397-787,24.68,75.32
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-541-787,263-397-659,80.52,80.52
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-659-787,263-397-541,44.16,55.84
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,149,263,37.66,62.34
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,149,397,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,149,541,51.95,51.95
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,149,659,61.04,61.04
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,149,787,38.96,61.04
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,263,397,64.94,64.94
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,263,541,67.53,67.53
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,263,659,76.62,76.62
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,263,787,46.75,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,397,541,61.04,61.04
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,397,659,55.84,55.84
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,397,787,37.66,62.34
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,541,659,50.65,50.65
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,541,787,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60,659,787,31.17,68.83
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-263-397,541-659-787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-263-541,397-659-787,54.55,54.55
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-263-659,397-541-787,49.35,50.65
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-263-787,397-541-659,74.03,74.03
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-397-541,263-659-787,42.86,57.14
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-397-659,263-541-787,32.47,67.53
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-397-787,263-541-659,63.64,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-541-659,263-397-787,28.57,71.43
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-541-787,263-397-659,55.84,55.84
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-659-787,263-397-541,53.25,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,149,263,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,149,397,63.64,63.64
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,149,541,51.95,51.95
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,149,659,66.23,66.23
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,149,787,45.45,54.55
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,263,397,74.03,74.03
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,263,541,63.64,63.64
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,263,659,75.32,75.32
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,263,787,50.65,50.65
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,397,541,58.44,58.44
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,397,659,53.25,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,397,787,32.47,67.53
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,541,659,46.75,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,541,787,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,Pcal,90,659,787,37.66,62.34
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-263-397,541-659-787,63.64,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-263-541,397-659-787,54.55,54.55
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-263-659,397-541-787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-263-787,397-541-659,67.53,67.53
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-397-541,263-659-787,41.56,58.44
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-397-659,263-541-787,46.75,53.25
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-397-787,263-541-659,57.14,57.14
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-541-659,263-397-787,33.77,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-541-787,263-397-659,48.05,51.95
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-659-787,263-397-541,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,149,263,40.26,59.74
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,149,397,62.34,62.34
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,149,541,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,149,659,72.73,72.73
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,149,787,49.35,50.65
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,263,397,75.32,75.32
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,263,541,66.23,66.23
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,263,659,67.53,67.53
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,263,787,50.65,50.65
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,397,541,45.45,54.55
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,397,659,54.55,54.55
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,397,787,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,541,659,53.25,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,541,787,41.56,58.44
+DEV,cellule retenue,288,64,placebo,paires,Pcal,120,659,787,35.06,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-263-397,541-659-787,58.44,58.44
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-263-541,397-659-787,64.94,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-263-659,397-541-787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-263-787,397-541-659,68.83,68.83
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-397-541,263-659-787,40.26,59.74
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-397-659,263-541-787,41.56,58.44
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-397-787,263-541-659,51.95,51.95
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-541-659,263-397-787,40.26,59.74
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-541-787,263-397-659,58.44,58.44
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-659-787,263-397-541,53.25,53.25
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,263,38.96,61.04
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,397,63.64,63.64
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,541,55.84,55.84
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,659,68.83,68.83
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,787,42.86,57.14
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,263,397,79.22,79.22
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,263,541,66.23,66.23
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,263,659,79.22,79.22
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,263,787,50.65,50.65
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,397,541,54.55,54.55
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,397,659,57.14,57.14
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,397,787,33.77,66.23
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,541,659,54.55,54.55
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,541,787,40.26,59.74
+DEV,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,659,787,32.47,67.53
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-263-397,541-659-787,64.94,64.94
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-263-541,397-659-787,58.44,58.44
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-263-659,397-541-787,66.23,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-263-787,397-541-659,67.53,67.53
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-397-541,263-659-787,38.96,61.04
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-397-659,263-541-787,36.36,63.64
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-397-787,263-541-659,59.74,59.74
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-541-659,263-397-787,33.77,66.23
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-541-787,263-397-659,54.55,54.55
+DEV,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-659-787,263-397-541,55.84,55.84
+DEV,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,5,Pcal 6 graines,D 6 graines,98.7,98.7
+DEV,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,10,Pcal 6 graines,D 6 graines,93.51,93.51
+DEV,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,15,Pcal 6 graines,D 6 graines,75.32,75.32
+DEV,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,30,Pcal 6 graines,D 6 graines,29.87,70.13
+DEV,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,60,Pcal 6 graines,D 6 graines,23.38,76.62
+DEV,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,90,Pcal 6 graines,D 6 graines,22.08,77.92
+DEV,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,120,Pcal 6 graines,D 6 graines,25.97,74.03
+DEV,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,60-90-120,Pcal 6 graines,D 6 graines,22.08,77.92
+DEV,configuration de 3C,12,24,placebo,paires,D,5,149,263,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,D,5,149,397,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,paires,D,5,149,541,2.6,97.4
+DEV,configuration de 3C,12,24,placebo,paires,D,5,149,659,2.6,97.4
+DEV,configuration de 3C,12,24,placebo,paires,D,5,149,787,1.3,98.7
+DEV,configuration de 3C,12,24,placebo,paires,D,5,263,397,89.61,89.61
+DEV,configuration de 3C,12,24,placebo,paires,D,5,263,541,5.19,94.81
+DEV,configuration de 3C,12,24,placebo,paires,D,5,263,659,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,paires,D,5,263,787,0.0,100.0
+DEV,configuration de 3C,12,24,placebo,paires,D,5,397,541,0.0,100.0
+DEV,configuration de 3C,12,24,placebo,paires,D,5,397,659,1.3,98.7
+DEV,configuration de 3C,12,24,placebo,paires,D,5,397,787,0.0,100.0
+DEV,configuration de 3C,12,24,placebo,paires,D,5,541,659,51.95,51.95
+DEV,configuration de 3C,12,24,placebo,paires,D,5,541,787,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,paires,D,5,659,787,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-263-397,541-659-787,0.0,100.0
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-263-541,397-659-787,41.56,58.44
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-263-659,397-541-787,29.87,70.13
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-263-787,397-541-659,76.62,76.62
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-397-541,263-659-787,5.19,94.81
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-397-659,263-541-787,2.6,97.4
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-397-787,263-541-659,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-541-659,263-397-787,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-541-787,263-397-659,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-659-787,263-397-541,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,paires,D,10,149,263,9.09,90.91
+DEV,configuration de 3C,12,24,placebo,paires,D,10,149,397,77.92,77.92
+DEV,configuration de 3C,12,24,placebo,paires,D,10,149,541,2.6,97.4
+DEV,configuration de 3C,12,24,placebo,paires,D,10,149,659,0.0,100.0
+DEV,configuration de 3C,12,24,placebo,paires,D,10,149,787,2.6,97.4
+DEV,configuration de 3C,12,24,placebo,paires,D,10,263,397,89.61,89.61
+DEV,configuration de 3C,12,24,placebo,paires,D,10,263,541,5.19,94.81
+DEV,configuration de 3C,12,24,placebo,paires,D,10,263,659,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,paires,D,10,263,787,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,paires,D,10,397,541,2.6,97.4
+DEV,configuration de 3C,12,24,placebo,paires,D,10,397,659,1.3,98.7
+DEV,configuration de 3C,12,24,placebo,paires,D,10,397,787,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,paires,D,10,541,659,14.29,85.71
+DEV,configuration de 3C,12,24,placebo,paires,D,10,541,787,58.44,58.44
+DEV,configuration de 3C,12,24,placebo,paires,D,10,659,787,93.51,93.51
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-263-397,541-659-787,0.0,100.0
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-263-541,397-659-787,46.75,53.25
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-263-659,397-541-787,75.32,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-263-787,397-541-659,33.77,66.23
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-397-541,263-659-787,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-397-659,263-541-787,6.49,93.51
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-397-787,263-541-659,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-541-659,263-397-787,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-541-787,263-397-659,80.52,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-659-787,263-397-541,89.61,89.61
+DEV,configuration de 3C,12,24,placebo,paires,D,15,149,263,1.3,98.7
+DEV,configuration de 3C,12,24,placebo,paires,D,15,149,397,74.03,74.03
+DEV,configuration de 3C,12,24,placebo,paires,D,15,149,541,6.49,93.51
+DEV,configuration de 3C,12,24,placebo,paires,D,15,149,659,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,paires,D,15,149,787,14.29,85.71
+DEV,configuration de 3C,12,24,placebo,paires,D,15,263,397,97.4,97.4
+DEV,configuration de 3C,12,24,placebo,paires,D,15,263,541,28.57,71.43
+DEV,configuration de 3C,12,24,placebo,paires,D,15,263,659,12.99,87.01
+DEV,configuration de 3C,12,24,placebo,paires,D,15,263,787,44.16,55.84
+DEV,configuration de 3C,12,24,placebo,paires,D,15,397,541,9.09,90.91
+DEV,configuration de 3C,12,24,placebo,paires,D,15,397,659,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,paires,D,15,397,787,12.99,87.01
+DEV,configuration de 3C,12,24,placebo,paires,D,15,541,659,20.78,79.22
+DEV,configuration de 3C,12,24,placebo,paires,D,15,541,787,79.22,79.22
+DEV,configuration de 3C,12,24,placebo,paires,D,15,659,787,92.21,92.21
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-263-397,541-659-787,9.09,90.91
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-263-541,397-659-787,45.45,54.55
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-263-659,397-541-787,80.52,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-263-787,397-541-659,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-397-541,263-659-787,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-397-659,263-541-787,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-397-787,263-541-659,1.3,98.7
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-541-659,263-397-787,88.31,88.31
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-541-787,263-397-659,50.65,50.65
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-659-787,263-397-541,72.73,72.73
+DEV,configuration de 3C,12,24,placebo,paires,D,30,149,263,5.19,94.81
+DEV,configuration de 3C,12,24,placebo,paires,D,30,149,397,24.68,75.32
+DEV,configuration de 3C,12,24,placebo,paires,D,30,149,541,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,paires,D,30,149,659,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,paires,D,30,149,787,11.69,88.31
+DEV,configuration de 3C,12,24,placebo,paires,D,30,263,397,70.13,70.13
+DEV,configuration de 3C,12,24,placebo,paires,D,30,263,541,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,D,30,263,659,12.99,87.01
+DEV,configuration de 3C,12,24,placebo,paires,D,30,263,787,32.47,67.53
+DEV,configuration de 3C,12,24,placebo,paires,D,30,397,541,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,paires,D,30,397,659,10.39,89.61
+DEV,configuration de 3C,12,24,placebo,paires,D,30,397,787,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,D,30,541,659,20.78,79.22
+DEV,configuration de 3C,12,24,placebo,paires,D,30,541,787,67.53,67.53
+DEV,configuration de 3C,12,24,placebo,paires,D,30,659,787,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-263-397,541-659-787,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-263-541,397-659-787,24.68,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-263-659,397-541-787,38.96,61.04
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-263-787,397-541-659,5.19,94.81
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-397-541,263-659-787,9.09,90.91
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-397-659,263-541-787,10.39,89.61
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-397-787,263-541-659,6.49,93.51
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-541-659,263-397-787,70.13,70.13
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-541-787,263-397-659,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-659-787,263-397-541,57.14,57.14
+DEV,configuration de 3C,12,24,placebo,paires,D,60,149,263,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,D,60,149,397,37.66,62.34
+DEV,configuration de 3C,12,24,placebo,paires,D,60,149,541,5.19,94.81
+DEV,configuration de 3C,12,24,placebo,paires,D,60,149,659,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,paires,D,60,149,787,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,D,60,263,397,64.94,64.94
+DEV,configuration de 3C,12,24,placebo,paires,D,60,263,541,28.57,71.43
+DEV,configuration de 3C,12,24,placebo,paires,D,60,263,659,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,paires,D,60,263,787,32.47,67.53
+DEV,configuration de 3C,12,24,placebo,paires,D,60,397,541,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,paires,D,60,397,659,12.99,87.01
+DEV,configuration de 3C,12,24,placebo,paires,D,60,397,787,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,paires,D,60,541,659,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,D,60,541,787,54.55,54.55
+DEV,configuration de 3C,12,24,placebo,paires,D,60,659,787,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-263-397,541-659-787,5.19,94.81
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-263-541,397-659-787,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-263-659,397-541-787,48.05,51.95
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-263-787,397-541-659,11.69,88.31
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-397-541,263-659-787,10.39,89.61
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-397-659,263-541-787,24.68,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-397-787,263-541-659,10.39,89.61
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-541-659,263-397-787,62.34,62.34
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-541-787,263-397-659,32.47,67.53
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-659-787,263-397-541,62.34,62.34
+DEV,configuration de 3C,12,24,placebo,paires,D,90,149,263,29.87,70.13
+DEV,configuration de 3C,12,24,placebo,paires,D,90,149,397,29.87,70.13
+DEV,configuration de 3C,12,24,placebo,paires,D,90,149,541,20.78,79.22
+DEV,configuration de 3C,12,24,placebo,paires,D,90,149,659,11.69,88.31
+DEV,configuration de 3C,12,24,placebo,paires,D,90,149,787,22.08,77.92
+DEV,configuration de 3C,12,24,placebo,paires,D,90,263,397,55.84,55.84
+DEV,configuration de 3C,12,24,placebo,paires,D,90,263,541,51.95,51.95
+DEV,configuration de 3C,12,24,placebo,paires,D,90,263,659,15.58,84.42
+DEV,configuration de 3C,12,24,placebo,paires,D,90,263,787,31.17,68.83
+DEV,configuration de 3C,12,24,placebo,paires,D,90,397,541,33.77,66.23
+DEV,configuration de 3C,12,24,placebo,paires,D,90,397,659,20.78,79.22
+DEV,configuration de 3C,12,24,placebo,paires,D,90,397,787,29.87,70.13
+DEV,configuration de 3C,12,24,placebo,paires,D,90,541,659,20.78,79.22
+DEV,configuration de 3C,12,24,placebo,paires,D,90,541,787,36.36,63.64
+DEV,configuration de 3C,12,24,placebo,paires,D,90,659,787,75.32,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-263-397,541-659-787,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-263-541,397-659-787,23.38,76.62
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-263-659,397-541-787,51.95,51.95
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-263-787,397-541-659,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-397-541,263-659-787,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-397-659,263-541-787,40.26,59.74
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-397-787,263-541-659,23.38,76.62
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-541-659,263-397-787,48.05,51.95
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-541-787,263-397-659,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-659-787,263-397-541,62.34,62.34
+DEV,configuration de 3C,12,24,placebo,paires,D,120,149,263,36.36,63.64
+DEV,configuration de 3C,12,24,placebo,paires,D,120,149,397,45.45,54.55
+DEV,configuration de 3C,12,24,placebo,paires,D,120,149,541,28.57,71.43
+DEV,configuration de 3C,12,24,placebo,paires,D,120,149,659,23.38,76.62
+DEV,configuration de 3C,12,24,placebo,paires,D,120,149,787,29.87,70.13
+DEV,configuration de 3C,12,24,placebo,paires,D,120,263,397,50.65,50.65
+DEV,configuration de 3C,12,24,placebo,paires,D,120,263,541,51.95,51.95
+DEV,configuration de 3C,12,24,placebo,paires,D,120,263,659,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,paires,D,120,263,787,45.45,54.55
+DEV,configuration de 3C,12,24,placebo,paires,D,120,397,541,35.06,64.94
+DEV,configuration de 3C,12,24,placebo,paires,D,120,397,659,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,paires,D,120,397,787,40.26,59.74
+DEV,configuration de 3C,12,24,placebo,paires,D,120,541,659,31.17,68.83
+DEV,configuration de 3C,12,24,placebo,paires,D,120,541,787,45.45,54.55
+DEV,configuration de 3C,12,24,placebo,paires,D,120,659,787,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-263-397,541-659-787,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-263-541,397-659-787,36.36,63.64
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-263-659,397-541-787,57.14,57.14
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-263-787,397-541-659,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-397-541,263-659-787,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-397-659,263-541-787,48.05,51.95
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-397-787,263-541-659,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-541-659,263-397-787,64.94,64.94
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-541-787,263-397-659,36.36,63.64
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-659-787,263-397-541,67.53,67.53
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,263,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,397,37.66,62.34
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,541,15.58,84.42
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,659,11.69,88.31
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,787,22.08,77.92
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,263,397,57.14,57.14
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,263,541,45.45,54.55
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,263,659,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,263,787,36.36,63.64
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,397,541,28.57,71.43
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,397,659,16.88,83.12
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,397,787,29.87,70.13
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,541,659,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,541,787,49.35,50.65
+DEV,configuration de 3C,12,24,placebo,paires,D,60-90-120,659,787,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-263-397,541-659-787,14.29,85.71
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-263-541,397-659-787,31.17,68.83
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-263-659,397-541-787,53.25,53.25
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-263-787,397-541-659,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-397-541,263-659-787,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-397-659,263-541-787,40.26,59.74
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-397-787,263-541-659,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-541-659,263-397-787,61.04,61.04
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-541-787,263-397-659,33.77,66.23
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-659-787,263-397-541,67.53,67.53
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,149,263,97.4,97.4
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,149,397,100.0,100.0
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,149,541,84.42,84.42
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,149,659,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,149,787,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,263,397,89.61,89.61
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,263,541,0.0,100.0
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,263,659,46.75,53.25
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,263,787,20.78,79.22
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,397,541,1.3,98.7
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,397,659,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,397,787,11.69,88.31
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,541,659,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,541,787,67.53,67.53
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,5,659,787,16.88,83.12
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-263-397,541-659-787,28.57,71.43
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-263-541,397-659-787,94.81,94.81
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-263-659,397-541-787,71.43,71.43
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-263-787,397-541-659,88.31,88.31
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-397-541,263-659-787,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-397-659,263-541-787,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-397-787,263-541-659,75.32,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-541-659,263-397-787,93.51,93.51
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-541-787,263-397-659,98.7,98.7
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-659-787,263-397-541,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,149,263,84.42,84.42
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,149,397,92.21,92.21
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,149,541,55.84,55.84
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,149,659,87.01,87.01
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,149,787,94.81,94.81
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,263,397,92.21,92.21
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,263,541,3.9,96.1
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,263,659,49.35,50.65
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,263,787,50.65,50.65
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,397,541,2.6,97.4
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,397,659,35.06,64.94
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,397,787,41.56,58.44
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,541,659,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,541,787,94.81,94.81
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,10,659,787,58.44,58.44
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-263-397,541-659-787,35.06,64.94
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-263-541,397-659-787,94.81,94.81
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-263-659,397-541-787,68.83,68.83
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-263-787,397-541-659,59.74,59.74
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-397-541,263-659-787,94.81,94.81
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-397-659,263-541-787,37.66,62.34
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-397-787,263-541-659,42.86,57.14
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-541-659,263-397-787,92.21,92.21
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-541-787,263-397-659,89.61,89.61
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-659-787,263-397-541,61.04,61.04
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,149,263,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,149,397,93.51,93.51
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,149,541,55.84,55.84
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,149,659,77.92,77.92
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,149,787,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,263,397,89.61,89.61
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,263,541,7.79,92.21
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,263,659,48.05,51.95
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,263,787,58.44,58.44
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,397,541,2.6,97.4
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,397,659,35.06,64.94
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,397,787,45.45,54.55
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,541,659,84.42,84.42
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,541,787,94.81,94.81
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,15,659,787,63.64,63.64
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-263-397,541-659-787,41.56,58.44
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-263-541,397-659-787,94.81,94.81
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-263-659,397-541-787,70.13,70.13
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-263-787,397-541-659,50.65,50.65
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-397-541,263-659-787,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-397-659,263-541-787,51.95,51.95
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-397-787,263-541-659,31.17,68.83
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-541-659,263-397-787,89.61,89.61
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-541-787,263-397-659,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-659-787,263-397-541,55.84,55.84
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,149,263,92.21,92.21
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,149,397,90.91,90.91
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,149,541,68.83,68.83
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,149,659,80.52,80.52
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,149,787,88.31,88.31
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,263,397,84.42,84.42
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,263,541,9.09,90.91
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,263,659,48.05,51.95
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,263,787,59.74,59.74
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,397,541,6.49,93.51
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,397,659,32.47,67.53
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,397,787,23.38,76.62
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,541,659,70.13,70.13
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,541,787,88.31,88.31
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,30,659,787,50.65,50.65
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-263-397,541-659-787,35.06,64.94
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-263-541,397-659-787,96.1,96.1
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-263-659,397-541-787,66.23,66.23
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-263-787,397-541-659,68.83,68.83
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-397-541,263-659-787,89.61,89.61
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-397-659,263-541-787,45.45,54.55
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-397-787,263-541-659,37.66,62.34
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-541-659,263-397-787,79.22,79.22
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-541-787,263-397-659,94.81,94.81
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-659-787,263-397-541,70.13,70.13
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,149,263,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,149,397,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,149,541,59.74,59.74
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,149,659,62.34,62.34
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,149,787,80.52,80.52
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,263,397,68.83,68.83
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,263,541,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,263,659,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,263,787,42.86,57.14
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,397,541,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,397,659,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,397,787,22.08,77.92
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,541,659,53.25,53.25
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,541,787,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60,659,787,77.92,77.92
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-263-397,541-659-787,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-263-541,397-659-787,77.92,77.92
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-263-659,397-541-787,76.62,76.62
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-263-787,397-541-659,46.75,53.25
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-397-541,263-659-787,66.23,66.23
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-397-659,263-541-787,59.74,59.74
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-397-787,263-541-659,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-541-659,263-397-787,84.42,84.42
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-541-787,263-397-659,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-659-787,263-397-541,81.82,81.82
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,149,263,77.92,77.92
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,149,397,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,149,541,51.95,51.95
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,149,659,53.25,53.25
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,149,787,71.43,71.43
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,263,397,50.65,50.65
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,263,541,33.77,66.23
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,263,659,22.08,77.92
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,263,787,41.56,58.44
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,397,541,22.08,77.92
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,397,659,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,397,787,35.06,64.94
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,541,659,53.25,53.25
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,541,787,71.43,71.43
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,90,659,787,79.22,79.22
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-263-397,541-659-787,24.68,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-263-541,397-659-787,71.43,71.43
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-263-659,397-541-787,68.83,68.83
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-263-787,397-541-659,37.66,62.34
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-397-541,263-659-787,61.04,61.04
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-397-659,263-541-787,66.23,66.23
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-397-787,263-541-659,29.87,70.13
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-541-659,263-397-787,80.52,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-541-787,263-397-659,75.32,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-659-787,263-397-541,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,149,263,75.32,75.32
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,149,397,79.22,79.22
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,149,541,57.14,57.14
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,149,659,61.04,61.04
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,149,787,79.22,79.22
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,263,397,66.23,66.23
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,263,541,36.36,63.64
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,263,659,31.17,68.83
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,263,787,59.74,59.74
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,397,541,16.88,83.12
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,397,659,20.78,79.22
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,397,787,38.96,61.04
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,541,659,53.25,53.25
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,541,787,70.13,70.13
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,120,659,787,77.92,77.92
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-263-397,541-659-787,31.17,68.83
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-263-541,397-659-787,80.52,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-263-659,397-541-787,75.32,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-263-787,397-541-659,46.75,53.25
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-397-541,263-659-787,59.74,59.74
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-397-659,263-541-787,51.95,51.95
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-397-787,263-541-659,23.38,76.62
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-541-659,263-397-787,84.42,84.42
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-541-787,263-397-659,75.32,75.32
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-659-787,263-397-541,67.53,67.53
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,263,80.52,80.52
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,397,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,541,54.55,54.55
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,659,58.44,58.44
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,787,74.03,74.03
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,263,397,64.94,64.94
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,263,541,32.47,67.53
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,263,659,19.48,80.52
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,263,787,48.05,51.95
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,397,541,18.18,81.82
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,397,659,14.29,85.71
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,397,787,31.17,68.83
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,541,659,55.84,55.84
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,541,787,79.22,79.22
+DEV,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,659,787,83.12,83.12
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-263-397,541-659-787,27.27,72.73
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-263-541,397-659-787,79.22,79.22
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-263-659,397-541-787,77.92,77.92
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-263-787,397-541-659,41.56,58.44
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-397-541,263-659-787,62.34,62.34
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-397-659,263-541-787,62.34,62.34
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-397-787,263-541-659,25.97,74.03
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-541-659,263-397-787,80.52,80.52
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-541-787,263-397-659,79.22,79.22
+DEV,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-659-787,263-397-541,85.71,85.71
+DEV,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,5,Pcal 6 graines,D 6 graines,71.43,71.43
+DEV,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,10,Pcal 6 graines,D 6 graines,92.21,92.21
+DEV,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,15,Pcal 6 graines,D 6 graines,68.83,68.83
+DEV,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,30,Pcal 6 graines,D 6 graines,45.45,54.55
+DEV,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,60,Pcal 6 graines,D 6 graines,40.26,59.74
+DEV,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,90,Pcal 6 graines,D 6 graines,48.05,51.95
+DEV,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,120,Pcal 6 graines,D 6 graines,46.75,53.25
+DEV,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,60-90-120,Pcal 6 graines,D 6 graines,48.05,51.95
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,149,263,90.51,90.51
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,149,397,97.81,97.81
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,149,541,96.35,96.35
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,149,659,99.27,99.27
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,149,787,97.81,97.81
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,263,397,59.85,59.85
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,263,541,79.56,79.56
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,263,659,79.56,79.56
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,263,787,77.37,77.37
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,397,541,85.4,85.4
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,397,659,79.56,79.56
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,397,787,82.48,82.48
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,541,659,29.2,70.8
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,541,787,24.09,75.91
+VALIDATION,cellule retenue,288,64,placebo,paires,D,5,659,787,54.01,54.01
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-263-397,541-659-787,94.89,94.89
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-263-541,397-659-787,71.53,71.53
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-263-659,397-541-787,89.05,89.05
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-263-787,397-541-659,96.35,96.35
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-397-541,263-659-787,59.85,59.85
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-397-659,263-541-787,89.05,89.05
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-397-787,263-541-659,91.24,91.24
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-541-659,263-397-787,37.23,62.77
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-541-787,263-397-659,40.15,59.85
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,5,149-659-787,263-397-541,82.48,82.48
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,149,263,96.35,96.35
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,149,397,94.89,94.89
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,149,541,95.62,95.62
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,149,659,94.16,94.16
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,149,787,94.89,94.89
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,263,397,29.2,70.8
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,263,541,70.8,70.8
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,263,659,26.28,73.72
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,263,787,81.75,81.75
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,397,541,75.18,75.18
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,397,659,48.91,51.09
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,397,787,88.32,88.32
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,541,659,18.98,81.02
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,541,787,64.23,64.23
+VALIDATION,cellule retenue,288,64,placebo,paires,D,10,659,787,86.86,86.86
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-263-397,541-659-787,90.51,90.51
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-263-541,397-659-787,72.26,72.26
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-263-659,397-541-787,94.16,94.16
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-263-787,397-541-659,56.93,56.93
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-397-541,263-659-787,83.94,83.94
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-397-659,263-541-787,89.78,89.78
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-397-787,263-541-659,71.53,71.53
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-541-659,263-397-787,86.13,86.13
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-541-787,263-397-659,24.82,75.18
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,10,149-659-787,263-397-541,79.56,79.56
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,149,263,82.48,82.48
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,149,397,46.72,53.28
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,149,541,72.26,72.26
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,149,659,86.86,86.86
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,149,787,88.32,88.32
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,263,397,5.84,94.16
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,263,541,19.71,80.29
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,263,659,61.31,61.31
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,263,787,67.88,67.88
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,397,541,76.64,76.64
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,397,659,92.7,92.7
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,397,787,96.35,96.35
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,541,659,78.1,78.1
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,541,787,82.48,82.48
+VALIDATION,cellule retenue,288,64,placebo,paires,D,15,659,787,59.12,59.12
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-263-397,541-659-787,94.16,94.16
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-263-541,397-659-787,77.37,77.37
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-263-659,397-541-787,40.15,59.85
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-263-787,397-541-659,32.12,67.88
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-397-541,263-659-787,93.43,93.43
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-397-659,263-541-787,82.48,82.48
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-397-787,263-541-659,75.91,75.91
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-541-659,263-397-787,62.77,62.77
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-541-787,263-397-659,56.93,56.93
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,15,149-659-787,263-397-541,19.71,80.29
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,149,263,81.75,81.75
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,149,397,75.18,75.18
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,149,541,66.42,66.42
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,149,659,81.75,81.75
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,149,787,92.7,92.7
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,263,397,32.85,67.15
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,263,541,33.58,66.42
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,263,659,52.55,52.55
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,263,787,89.78,89.78
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,397,541,44.53,55.47
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,397,659,64.96,64.96
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,397,787,91.97,91.97
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,541,659,65.69,65.69
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,541,787,85.4,85.4
+VALIDATION,cellule retenue,288,64,placebo,paires,D,30,659,787,78.83,78.83
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-263-397,541-659-787,91.97,91.97
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-263-541,397-659-787,89.05,89.05
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-263-659,397-541-787,76.64,76.64
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-263-787,397-541-659,37.96,62.04
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-397-541,263-659-787,84.67,84.67
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-397-659,263-541-787,86.86,86.86
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-397-787,263-541-659,45.26,54.74
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-541-659,263-397-787,81.75,81.75
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-541-787,263-397-659,44.53,55.47
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,30,149-659-787,263-397-541,32.85,67.15
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,149,263,62.77,62.77
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,149,397,57.66,57.66
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,149,541,51.09,51.09
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,149,659,74.45,74.45
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,149,787,81.75,81.75
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,263,397,37.96,62.04
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,263,541,37.23,62.77
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,263,659,59.85,59.85
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,263,787,77.37,77.37
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,397,541,35.04,64.96
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,397,659,71.53,71.53
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,397,787,87.59,87.59
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,541,659,78.1,78.1
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,541,787,89.05,89.05
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60,659,787,69.34,69.34
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-263-397,541-659-787,74.45,74.45
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-263-541,397-659-787,83.21,83.21
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-263-659,397-541-787,56.93,56.93
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-263-787,397-541-659,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-397-541,263-659-787,90.51,90.51
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-397-659,263-541-787,67.15,67.15
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-397-787,263-541-659,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-541-659,263-397-787,74.45,74.45
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-541-787,263-397-659,45.99,54.01
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60,149-659-787,263-397-541,18.98,81.02
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,149,263,43.07,56.93
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,149,397,54.01,54.01
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,149,541,37.96,62.04
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,149,659,54.01,54.01
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,149,787,78.83,78.83
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,263,397,54.74,54.74
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,263,541,42.34,57.66
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,263,659,56.2,56.2
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,263,787,83.21,83.21
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,397,541,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,397,659,59.12,59.12
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,397,787,78.1,78.1
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,541,659,66.42,66.42
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,541,787,89.78,89.78
+VALIDATION,cellule retenue,288,64,placebo,paires,D,90,659,787,75.18,75.18
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-263-397,541-659-787,73.72,73.72
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-263-541,397-659-787,83.21,83.21
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-263-659,397-541-787,64.96,64.96
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-263-787,397-541-659,32.12,67.88
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-397-541,263-659-787,83.21,83.21
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-397-659,263-541-787,58.39,58.39
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-397-787,263-541-659,16.79,83.21
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-541-659,263-397-787,74.45,74.45
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-541-787,263-397-659,35.77,64.23
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,90,149-659-787,263-397-541,16.06,83.94
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,149,263,40.88,59.12
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,149,397,48.18,51.82
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,149,541,33.58,66.42
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,149,659,47.45,52.55
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,149,787,63.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,263,397,60.58,60.58
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,263,541,46.72,53.28
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,263,659,54.01,54.01
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,263,787,72.99,72.99
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,397,541,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,397,659,43.8,56.2
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,397,787,63.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,541,659,54.74,54.74
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,541,787,76.64,76.64
+VALIDATION,cellule retenue,288,64,placebo,paires,D,120,659,787,67.15,67.15
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-263-397,541-659-787,56.2,56.2
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-263-541,397-659-787,64.96,64.96
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-263-659,397-541-787,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-263-787,397-541-659,41.61,58.39
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-397-541,263-659-787,49.64,50.36
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-397-659,263-541-787,46.72,53.28
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-397-787,263-541-659,24.09,75.91
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-541-659,263-397-787,58.39,58.39
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-541-787,263-397-659,40.15,59.85
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,120,149-659-787,263-397-541,27.74,72.26
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,149,263,47.45,52.55
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,149,397,52.55,52.55
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,149,541,41.61,58.39
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,149,659,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,149,787,78.1,78.1
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,263,397,51.09,51.09
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,263,541,43.07,56.93
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,263,659,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,263,787,81.75,81.75
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,397,541,29.2,70.8
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,397,659,58.39,58.39
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,397,787,77.37,77.37
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,541,659,70.07,70.07
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,541,787,89.78,89.78
+VALIDATION,cellule retenue,288,64,placebo,paires,D,60-90-120,659,787,72.99,72.99
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-263-397,541-659-787,71.53,71.53
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-263-541,397-659-787,80.29,80.29
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-263-659,397-541-787,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-263-787,397-541-659,34.31,65.69
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-397-541,263-659-787,78.83,78.83
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-397-659,263-541-787,56.93,56.93
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-397-787,263-541-659,24.09,75.91
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-541-659,263-397-787,72.26,72.26
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-541-787,263-397-659,40.88,59.12
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,D,60-90-120,149-659-787,263-397-541,13.14,86.86
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,149,263,52.55,52.55
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,149,397,94.16,94.16
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,149,541,51.09,51.09
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,149,659,86.13,86.13
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,149,787,27.01,72.99
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,263,397,91.97,91.97
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,263,541,51.09,51.09
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,263,659,86.13,86.13
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,263,787,24.82,75.18
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,397,541,4.38,95.62
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,397,659,51.82,51.82
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,397,787,2.19,97.81
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,541,659,91.97,91.97
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,541,787,20.44,79.56
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,5,659,787,5.11,94.89
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-263-397,541-659-787,32.12,67.88
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-263-541,397-659-787,91.24,91.24
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-263-659,397-541-787,38.69,61.31
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-263-787,397-541-659,91.97,91.97
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-397-541,263-659-787,39.42,60.58
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-397-659,263-541-787,8.03,91.97
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-397-787,263-541-659,57.66,57.66
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-541-659,263-397-787,37.96,62.04
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-541-787,263-397-659,98.54,98.54
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,5,149-659-787,263-397-541,70.07,70.07
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,149,263,21.17,78.83
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,149,397,66.42,66.42
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,149,541,28.47,71.53
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,149,659,35.77,64.23
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,149,787,15.33,84.67
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,263,397,91.24,91.24
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,263,541,73.72,73.72
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,263,659,75.91,75.91
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,263,787,35.04,64.96
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,397,541,8.03,91.97
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,397,659,25.55,74.45
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,397,787,8.03,91.97
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,541,659,62.77,62.77
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,541,787,21.9,78.1
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,10,659,787,11.68,88.32
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-263-397,541-659-787,13.14,86.86
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-263-541,397-659-787,51.09,51.09
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-263-659,397-541-787,40.88,59.12
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-263-787,397-541-659,83.94,83.94
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-397-541,263-659-787,13.87,86.13
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-397-659,263-541-787,8.03,91.97
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-397-787,263-541-659,21.9,78.1
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-541-659,263-397-787,22.63,77.37
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-541-787,263-397-659,70.07,70.07
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,10,149-659-787,263-397-541,60.58,60.58
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,149,263,18.25,81.75
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,149,397,60.58,60.58
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,149,541,24.09,75.91
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,149,659,35.04,64.96
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,149,787,21.17,78.83
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,263,397,84.67,84.67
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,263,541,69.34,69.34
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,263,659,71.53,71.53
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,263,787,35.04,64.96
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,397,541,10.95,89.05
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,397,659,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,397,787,16.79,83.21
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,541,659,57.66,57.66
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,541,787,28.47,71.53
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,15,659,787,13.14,86.86
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-263-397,541-659-787,23.36,76.64
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-263-541,397-659-787,45.99,54.01
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-263-659,397-541-787,40.88,59.12
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-263-787,397-541-659,81.02,81.02
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-397-541,263-659-787,24.82,75.18
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-397-659,263-541-787,10.22,89.78
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-397-787,263-541-659,31.39,68.61
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-541-659,263-397-787,21.17,78.83
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-541-787,263-397-659,71.53,71.53
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,15,149-659-787,263-397-541,54.74,54.74
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,149,263,29.93,70.07
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,149,397,70.07,70.07
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,149,541,32.12,67.88
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,149,659,52.55,52.55
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,149,787,29.93,70.07
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,263,397,76.64,76.64
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,263,541,56.2,56.2
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,263,659,70.07,70.07
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,263,787,40.15,59.85
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,397,541,11.68,88.32
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,397,659,45.99,54.01
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,397,787,28.47,71.53
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,541,659,66.42,66.42
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,541,787,38.69,61.31
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,30,659,787,13.87,86.13
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-263-397,541-659-787,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-263-541,397-659-787,59.85,59.85
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-263-659,397-541-787,38.69,61.31
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-263-787,397-541-659,75.91,75.91
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-397-541,263-659-787,43.8,56.2
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-397-659,263-541-787,14.6,85.4
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-397-787,263-541-659,50.36,50.36
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-541-659,263-397-787,27.74,72.26
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-541-787,263-397-659,85.4,85.4
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,30,149-659-787,263-397-541,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,149,263,41.61,58.39
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,149,397,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,149,541,54.74,54.74
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,149,659,59.12,59.12
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,149,787,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,263,397,70.07,70.07
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,263,541,61.31,61.31
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,263,659,68.61,68.61
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,263,787,45.26,54.74
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,397,541,54.74,54.74
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,397,659,51.82,51.82
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,397,787,37.96,62.04
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,541,659,47.45,52.55
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,541,787,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60,659,787,26.28,73.72
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-263-397,541-659-787,57.66,57.66
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-263-541,397-659-787,47.45,52.55
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-263-659,397-541-787,51.82,51.82
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-263-787,397-541-659,70.8,70.8
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-397-541,263-659-787,43.8,56.2
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-397-659,263-541-787,32.85,67.15
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-397-787,263-541-659,56.93,56.93
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-541-659,263-397-787,31.39,68.61
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-541-787,263-397-659,58.39,58.39
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60,149-659-787,263-397-541,56.2,56.2
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,149,263,38.69,61.31
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,149,397,65.69,65.69
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,149,541,63.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,149,659,61.31,61.31
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,149,787,44.53,55.47
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,263,397,73.72,73.72
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,263,541,64.23,64.23
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,263,659,72.26,72.26
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,263,787,46.72,53.28
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,397,541,54.01,54.01
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,397,659,45.99,54.01
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,397,787,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,541,659,40.15,59.85
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,541,787,37.96,62.04
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,90,659,787,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-263-397,541-659-787,62.04,62.04
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-263-541,397-659-787,48.18,51.82
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-263-659,397-541-787,59.85,59.85
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-263-787,397-541-659,66.42,66.42
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-397-541,263-659-787,40.88,59.12
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-397-659,263-541-787,43.07,56.93
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-397-787,263-541-659,56.93,56.93
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-541-659,263-397-787,37.23,62.77
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-541-787,263-397-659,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,90,149-659-787,263-397-541,60.58,60.58
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,149,263,46.72,53.28
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,149,397,67.15,67.15
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,149,541,60.58,60.58
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,149,659,72.26,72.26
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,149,787,43.8,56.2
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,263,397,64.96,64.96
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,263,541,62.77,62.77
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,263,659,67.88,67.88
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,263,787,43.8,56.2
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,397,541,44.53,55.47
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,397,659,46.72,53.28
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,397,787,36.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,541,659,50.36,50.36
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,541,787,43.07,56.93
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,120,659,787,37.23,62.77
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-263-397,541-659-787,54.74,54.74
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-263-541,397-659-787,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-263-659,397-541-787,61.31,61.31
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-263-787,397-541-659,68.61,68.61
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-397-541,263-659-787,42.34,57.66
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-397-659,263-541-787,33.58,66.42
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-397-787,263-541-659,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-541-659,263-397-787,45.26,54.74
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-541-787,263-397-659,59.85,59.85
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,120,149-659-787,263-397-541,58.39,58.39
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,263,39.42,60.58
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,397,61.31,61.31
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,541,60.58,60.58
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,659,63.5,63.5
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,149,787,40.15,59.85
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,263,397,73.72,73.72
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,263,541,64.23,64.23
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,263,659,75.18,75.18
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,263,787,45.26,54.74
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,397,541,51.09,51.09
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,397,659,53.28,53.28
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,397,787,31.39,68.61
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,541,659,46.72,53.28
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,541,787,39.42,60.58
+VALIDATION,cellule retenue,288,64,placebo,paires,Pcal,60-90-120,659,787,33.58,66.42
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-263-397,541-659-787,56.2,56.2
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-263-541,397-659-787,51.09,51.09
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-263-659,397-541-787,56.93,56.93
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-263-787,397-541-659,68.61,68.61
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-397-541,263-659-787,40.88,59.12
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-397-659,263-541-787,35.77,64.23
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-397-787,263-541-659,55.47,55.47
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-541-659,263-397-787,37.23,62.77
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-541-787,263-397-659,58.39,58.39
+VALIDATION,cellule retenue,288,64,placebo,apparie_3c3,Pcal,60-90-120,149-659-787,263-397-541,57.66,57.66
+VALIDATION,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,5,Pcal 6 graines,D 6 graines,97.08,97.08
+VALIDATION,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,10,Pcal 6 graines,D 6 graines,91.97,91.97
+VALIDATION,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,15,Pcal 6 graines,D 6 graines,70.8,70.8
+VALIDATION,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,30,Pcal 6 graines,D 6 graines,28.47,71.53
+VALIDATION,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,60,Pcal 6 graines,D 6 graines,21.9,78.1
+VALIDATION,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,90,Pcal 6 graines,D 6 graines,27.01,72.99
+VALIDATION,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,120,Pcal 6 graines,D 6 graines,29.2,70.8
+VALIDATION,cellule retenue,288,64,reel,Pcal contre D,Pcal-D,60-90-120,Pcal 6 graines,D 6 graines,27.74,72.26
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,149,263,13.14,86.86
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,149,397,86.86,86.86
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,149,541,2.92,97.08
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,149,659,5.11,94.89
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,149,787,0.73,99.27
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,263,397,94.16,94.16
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,263,541,5.11,94.89
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,263,659,7.3,92.7
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,263,787,0.73,99.27
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,397,541,0.0,100.0
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,397,659,2.19,97.81
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,397,787,1.46,98.54
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,541,659,62.77,62.77
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,541,787,6.57,93.43
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,5,659,787,5.84,94.16
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-263-397,541-659-787,0.0,100.0
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-263-541,397-659-787,42.34,57.66
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-263-659,397-541-787,27.01,72.99
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-263-787,397-541-659,76.64,76.64
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-397-541,263-659-787,2.19,97.81
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-397-659,263-541-787,0.0,100.0
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-397-787,263-541-659,5.11,94.89
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-541-659,263-397-787,88.32,88.32
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-541-787,263-397-659,94.16,94.16
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,5,149-659-787,263-397-541,94.89,94.89
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,149,263,5.84,94.16
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,149,397,81.02,81.02
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,149,541,2.19,97.81
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,149,659,2.92,97.08
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,149,787,3.65,96.35
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,263,397,93.43,93.43
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,263,541,9.49,90.51
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,263,659,8.03,91.97
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,263,787,15.33,84.67
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,397,541,3.65,96.35
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,397,659,1.46,98.54
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,397,787,4.38,95.62
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,541,659,15.33,84.67
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,541,787,59.12,59.12
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,10,659,787,89.78,89.78
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-263-397,541-659-787,1.46,98.54
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-263-541,397-659-787,48.18,51.82
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-263-659,397-541-787,68.61,68.61
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-263-787,397-541-659,35.77,64.23
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-397-541,263-659-787,2.92,97.08
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-397-659,263-541-787,3.65,96.35
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-397-787,263-541-659,2.92,97.08
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-541-659,263-397-787,91.97,91.97
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-541-787,263-397-659,87.59,87.59
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,10,149-659-787,263-397-541,89.05,89.05
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,149,263,2.92,97.08
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,149,397,68.61,68.61
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,149,541,1.46,98.54
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,149,659,4.38,95.62
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,149,787,8.03,91.97
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,263,397,90.51,90.51
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,263,541,17.52,82.48
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,263,659,13.87,86.13
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,263,787,44.53,55.47
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,397,541,9.49,90.51
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,397,659,8.03,91.97
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,397,787,8.03,91.97
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,541,659,17.52,82.48
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,541,787,74.45,74.45
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,15,659,787,91.24,91.24
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-263-397,541-659-787,5.84,94.16
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-263-541,397-659-787,41.61,58.39
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-263-659,397-541-787,68.61,68.61
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-263-787,397-541-659,12.41,87.59
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-397-541,263-659-787,6.57,93.43
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-397-659,263-541-787,5.11,94.89
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-397-787,263-541-659,2.19,97.81
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-541-659,263-397-787,87.59,87.59
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-541-787,263-397-659,51.09,51.09
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,15,149-659-787,263-397-541,75.18,75.18
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,149,263,5.11,94.89
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,149,397,29.93,70.07
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,149,541,5.11,94.89
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,149,659,5.84,94.16
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,149,787,12.41,87.59
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,263,397,76.64,76.64
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,263,541,17.52,82.48
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,263,659,14.6,85.4
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,263,787,42.34,57.66
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,397,541,12.41,87.59
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,397,659,8.76,91.24
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,397,787,12.41,87.59
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,541,659,19.71,80.29
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,541,787,70.8,70.8
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,30,659,787,89.05,89.05
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-263-397,541-659-787,5.84,94.16
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-263-541,397-659-787,25.55,74.45
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-263-659,397-541-787,38.69,61.31
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-263-787,397-541-659,8.76,91.24
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-397-541,263-659-787,7.3,92.7
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-397-659,263-541-787,8.03,91.97
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-397-787,263-541-659,4.38,95.62
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-541-659,263-397-787,72.99,72.99
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-541-787,263-397-659,21.17,78.83
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,30,149-659-787,263-397-541,54.01,54.01
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,149,263,17.52,82.48
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,149,397,40.88,59.12
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,149,541,5.11,94.89
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,149,659,7.3,92.7
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,149,787,18.25,81.75
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,263,397,67.88,67.88
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,263,541,27.01,72.99
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,263,659,15.33,84.67
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,263,787,31.39,68.61
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,397,541,22.63,77.37
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,397,659,14.6,85.4
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,397,787,21.9,78.1
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,541,659,15.33,84.67
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,541,787,51.82,51.82
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60,659,787,76.64,76.64
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-263-397,541-659-787,6.57,93.43
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-263-541,397-659-787,27.01,72.99
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-263-659,397-541-787,48.91,51.09
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-263-787,397-541-659,14.6,85.4
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-397-541,263-659-787,9.49,90.51
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-397-659,263-541-787,18.25,81.75
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-397-787,263-541-659,6.57,93.43
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-541-659,263-397-787,58.39,58.39
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-541-787,263-397-659,33.58,66.42
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60,149-659-787,263-397-541,61.31,61.31
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,149,263,18.98,81.02
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,149,397,27.74,72.26
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,149,541,20.44,79.56
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,149,659,12.41,87.59
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,149,787,23.36,76.64
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,263,397,67.15,67.15
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,263,541,44.53,55.47
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,263,659,15.33,84.67
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,263,787,35.77,64.23
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,397,541,32.85,67.15
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,397,659,19.71,80.29
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,397,787,30.66,69.34
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,541,659,25.55,74.45
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,541,787,46.72,53.28
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,90,659,787,78.83,78.83
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-263-397,541-659-787,16.06,83.94
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-263-541,397-659-787,27.74,72.26
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-263-659,397-541-787,49.64,50.36
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-263-787,397-541-659,21.9,78.1
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-397-541,263-659-787,18.25,81.75
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-397-659,263-541-787,29.93,70.07
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-397-787,263-541-659,19.71,80.29
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-541-659,263-397-787,56.2,56.2
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-541-787,263-397-659,32.85,67.15
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,90,149-659-787,263-397-541,65.69,65.69
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,149,263,32.85,67.15
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,149,397,43.8,56.2
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,149,541,16.79,83.21
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,149,659,16.79,83.21
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,149,787,36.5,63.5
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,263,397,62.04,62.04
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,263,541,46.72,53.28
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,263,659,16.06,83.94
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,263,787,51.82,51.82
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,397,541,33.58,66.42
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,397,659,16.79,83.21
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,397,787,45.99,54.01
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,541,659,35.77,64.23
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,541,787,58.39,58.39
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,120,659,787,83.94,83.94
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-263-397,541-659-787,15.33,84.67
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-263-541,397-659-787,39.42,60.58
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-263-659,397-541-787,64.23,64.23
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-263-787,397-541-659,20.44,79.56
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-397-541,263-659-787,26.28,73.72
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-397-659,263-541-787,46.72,53.28
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-397-787,263-541-659,9.49,90.51
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-541-659,263-397-787,64.23,64.23
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-541-787,263-397-659,43.8,56.2
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,120,149-659-787,263-397-541,59.85,59.85
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,263,18.98,81.02
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,397,38.69,61.31
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,541,4.38,95.62
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,659,10.22,89.78
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,149,787,20.44,79.56
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,263,397,68.61,68.61
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,263,541,40.88,59.12
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,263,659,14.6,85.4
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,263,787,39.42,60.58
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,397,541,28.47,71.53
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,397,659,13.87,86.13
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,397,787,26.28,73.72
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,541,659,27.74,72.26
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,541,787,51.82,51.82
+VALIDATION,configuration de 3C,12,24,placebo,paires,D,60-90-120,659,787,84.67,84.67
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-263-397,541-659-787,10.95,89.05
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-263-541,397-659-787,32.12,67.88
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-263-659,397-541-787,52.55,52.55
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-263-787,397-541-659,18.98,81.02
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-397-541,263-659-787,14.6,85.4
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-397-659,263-541-787,32.12,67.88
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-397-787,263-541-659,8.76,91.24
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-541-659,263-397-787,59.12,59.12
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-541-787,263-397-659,35.04,64.96
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,D,60-90-120,149-659-787,263-397-541,64.23,64.23
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,149,263,94.16,94.16
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,149,397,97.08,97.08
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,149,541,81.75,81.75
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,149,659,90.51,90.51
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,149,787,95.62,95.62
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,263,397,93.43,93.43
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,263,541,0.73,99.27
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,263,659,45.26,54.74
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,263,787,23.36,76.64
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,397,541,2.19,97.81
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,397,659,21.17,78.83
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,397,787,10.22,89.78
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,541,659,92.7,92.7
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,541,787,77.37,77.37
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,5,659,787,27.74,72.26
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-263-397,541-659-787,28.47,71.53
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-263-541,397-659-787,98.54,98.54
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-263-659,397-541-787,77.37,77.37
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-263-787,397-541-659,87.59,87.59
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-397-541,263-659-787,94.89,94.89
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-397-659,263-541-787,27.01,72.99
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-397-787,263-541-659,67.88,67.88
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-541-659,263-397-787,95.62,95.62
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-541-787,263-397-659,96.35,96.35
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,5,149-659-787,263-397-541,81.02,81.02
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,149,263,80.29,80.29
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,149,397,90.51,90.51
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,149,541,48.91,51.09
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,149,659,75.18,75.18
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,149,787,92.7,92.7
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,263,397,91.24,91.24
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,263,541,9.49,90.51
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,263,659,43.8,56.2
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,263,787,49.64,50.36
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,397,541,5.84,94.16
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,397,659,27.01,72.99
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,397,787,37.23,62.77
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,541,659,85.4,85.4
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,541,787,91.97,91.97
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,10,659,787,56.93,56.93
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-263-397,541-659-787,38.69,61.31
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-263-541,397-659-787,91.97,91.97
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-263-659,397-541-787,70.8,70.8
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-263-787,397-541-659,56.93,56.93
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-397-541,263-659-787,90.51,90.51
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-397-659,263-541-787,40.88,59.12
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-397-787,263-541-659,33.58,66.42
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-541-659,263-397-787,89.78,89.78
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-541-787,263-397-659,81.02,81.02
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,10,149-659-787,263-397-541,59.12,59.12
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,149,263,82.48,82.48
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,149,397,83.94,83.94
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,149,541,45.99,54.01
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,149,659,72.99,72.99
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,149,787,93.43,93.43
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,263,397,89.05,89.05
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,263,541,7.3,92.7
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,263,659,37.96,62.04
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,263,787,56.2,56.2
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,397,541,6.57,93.43
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,397,659,29.2,70.8
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,397,787,44.53,55.47
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,541,659,77.37,77.37
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,541,787,92.7,92.7
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,15,659,787,62.04,62.04
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-263-397,541-659-787,41.61,58.39
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-263-541,397-659-787,91.97,91.97
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-263-659,397-541-787,70.8,70.8
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-263-787,397-541-659,50.36,50.36
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-397-541,263-659-787,91.24,91.24
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-397-659,263-541-787,51.82,51.82
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-397-787,263-541-659,32.85,67.15
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-541-659,263-397-787,88.32,88.32
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-541-787,263-397-659,75.91,75.91
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,15,149-659-787,263-397-541,62.04,62.04
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,149,263,90.51,90.51
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,149,397,94.16,94.16
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,149,541,59.12,59.12
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,149,659,71.53,71.53
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,149,787,89.78,89.78
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,263,397,83.21,83.21
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,263,541,10.95,89.05
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,263,659,40.88,59.12
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,263,787,51.09,51.09
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,397,541,5.11,94.89
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,397,659,32.12,67.88
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,397,787,24.82,75.18
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,541,659,68.61,68.61
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,541,787,88.32,88.32
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,30,659,787,59.85,59.85
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-263-397,541-659-787,37.23,62.77
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-263-541,397-659-787,92.7,92.7
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-263-659,397-541-787,68.61,68.61
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-263-787,397-541-659,58.39,58.39
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-397-541,263-659-787,78.83,78.83
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-397-659,263-541-787,48.91,51.09
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-397-787,263-541-659,35.77,64.23
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-541-659,263-397-787,81.02,81.02
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-541-787,263-397-659,90.51,90.51
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,30,149-659-787,263-397-541,65.69,65.69
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,149,263,81.75,81.75
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,149,397,89.78,89.78
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,149,541,53.28,53.28
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,149,659,64.96,64.96
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,149,787,78.83,78.83
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,263,397,68.61,68.61
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,263,541,24.09,75.91
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,263,659,29.93,70.07
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,263,787,47.45,52.55
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,397,541,17.52,82.48
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,397,659,18.25,81.75
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,397,787,21.9,78.1
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,541,659,61.31,61.31
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,541,787,79.56,79.56
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60,659,787,70.8,70.8
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-263-397,541-659-787,27.74,72.26
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-263-541,397-659-787,83.94,83.94
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-263-659,397-541-787,77.37,77.37
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-263-787,397-541-659,45.26,54.74
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-397-541,263-659-787,72.26,72.26
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-397-659,263-541-787,59.12,59.12
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-397-787,263-541-659,26.28,73.72
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-541-659,263-397-787,82.48,82.48
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-541-787,263-397-659,86.13,86.13
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60,149-659-787,263-397-541,85.4,85.4
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,149,263,75.18,75.18
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,149,397,74.45,74.45
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,149,541,42.34,57.66
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,149,659,55.47,55.47
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,149,787,71.53,71.53
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,263,397,54.01,54.01
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,263,541,32.12,67.88
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,263,659,29.2,70.8
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,263,787,49.64,50.36
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,397,541,22.63,77.37
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,397,659,19.71,80.29
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,397,787,37.96,62.04
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,541,659,56.93,56.93
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,541,787,70.8,70.8
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,90,659,787,70.8,70.8
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-263-397,541-659-787,24.82,75.18
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-263-541,397-659-787,69.34,69.34
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-263-659,397-541-787,64.96,64.96
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-263-787,397-541-659,37.96,62.04
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-397-541,263-659-787,70.07,70.07
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-397-659,263-541-787,59.12,59.12
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-397-787,263-541-659,32.12,67.88
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-541-659,263-397-787,80.29,80.29
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-541-787,263-397-659,78.83,78.83
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,90,149-659-787,263-397-541,81.02,81.02
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,149,263,67.88,67.88
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,149,397,72.26,72.26
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,149,541,40.15,59.85
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,149,659,58.39,58.39
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,149,787,70.07,70.07
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,263,397,61.31,61.31
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,263,541,29.2,70.8
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,263,659,33.58,66.42
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,263,787,56.2,56.2
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,397,541,20.44,79.56
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,397,659,28.47,71.53
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,397,787,34.31,65.69
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,541,659,59.85,59.85
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,541,787,73.72,73.72
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,120,659,787,72.26,72.26
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-263-397,541-659-787,35.04,64.96
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-263-541,397-659-787,75.91,75.91
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-263-659,397-541-787,63.5,63.5
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-263-787,397-541-659,40.15,59.85
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-397-541,263-659-787,59.12,59.12
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-397-659,263-541-787,44.53,55.47
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-397-787,263-541-659,31.39,68.61
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-541-659,263-397-787,81.02,81.02
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-541-787,263-397-659,72.26,72.26
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,120,149-659-787,263-397-541,62.04,62.04
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,263,76.64,76.64
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,397,81.75,81.75
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,541,42.34,57.66
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,659,56.93,56.93
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,149,787,73.72,73.72
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,263,397,63.5,63.5
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,263,541,29.2,70.8
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,263,659,28.47,71.53
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,263,787,51.09,51.09
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,397,541,19.71,80.29
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,397,659,16.79,83.21
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,397,787,29.2,70.8
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,541,659,62.04,62.04
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,541,787,78.83,78.83
+VALIDATION,configuration de 3C,12,24,placebo,paires,Pcal,60-90-120,659,787,73.72,73.72
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-263-397,541-659-787,24.82,75.18
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-263-541,397-659-787,77.37,77.37
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-263-659,397-541-787,68.61,68.61
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-263-787,397-541-659,39.42,60.58
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-397-541,263-659-787,69.34,69.34
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-397-659,263-541-787,56.2,56.2
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-397-787,263-541-659,25.55,74.45
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-541-659,263-397-787,84.67,84.67
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-541-787,263-397-659,81.02,81.02
+VALIDATION,configuration de 3C,12,24,placebo,apparie_3c3,Pcal,60-90-120,149-659-787,263-397-541,83.21,83.21
+VALIDATION,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,5,Pcal 6 graines,D 6 graines,71.53,71.53
+VALIDATION,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,10,Pcal 6 graines,D 6 graines,81.02,81.02
+VALIDATION,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,15,Pcal 6 graines,D 6 graines,64.23,64.23
+VALIDATION,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,30,Pcal 6 graines,D 6 graines,41.61,58.39
+VALIDATION,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,60,Pcal 6 graines,D 6 graines,42.34,57.66
+VALIDATION,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,90,Pcal 6 graines,D 6 graines,46.72,53.28
+VALIDATION,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,120,Pcal 6 graines,D 6 graines,46.72,53.28
+VALIDATION,configuration de 3C,12,24,reel,Pcal contre D,Pcal-D,60-90-120,Pcal 6 graines,D 6 graines,47.45,52.55

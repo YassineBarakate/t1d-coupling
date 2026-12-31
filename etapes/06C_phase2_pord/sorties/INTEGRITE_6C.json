@@ -1,0 +1,145 @@
+{
+ "quand": "2026-12-26T05:57:44",
+ "controles": {
+  "verrous_6C": {
+   "PROTOCOLE_6C": {
+    "empreinte": "332b1bae0ae58f25d0851a2e0d0466a1d339c0647b865734a2e26d46c6838351",
+    "intact": true
+   },
+   "GRAINES_6C": {
+    "empreinte": "64bdd72a938c550d2662c381816e9a65d0dba03f502be6aeab5bdf349a31da83",
+    "intact": true
+   },
+   "CONTRASTES_PREVUS_6C": {
+    "empreinte": "ef9dd58774c7b6016ecc3a23cf24968754ef9fa58a317db55dc26b31555a85d5",
+    "intact": true
+   },
+   "CODE_HORS_VERROU_6C": {
+    "empreinte": "927eac79c88639903632595ff57852a7fb577dde3989f5dafd9fb870fffb734d",
+    "intact": true
+   },
+   "VERROU_6C": {
+    "empreinte": "f6889ce8e6ba8ea868aca5b2f73ded6cd23603b9c2e3a018df191f2a02eb79e5",
+    "intact": true
+   }
+  },
+  "verrous_amont": {
+   "3B/DECOUPAGE_3B_LOCK": "intact",
+   "3B/TAUX_LOCK": "intact",
+   "3B/PARAMETRES_POPULATION_LOCK": "intact",
+   "6B/PROTOCOLE_6B": "intact",
+   "5/OUVERTURE_VALIDATION_5": "intact"
+  },
+  "decoupage": {
+   "TRAIN": 696,
+   "DEV": 77,
+   "VALIDATION": 137
+  },
+  "sources": {
+   "v3_core.py": {
+    "identique": true,
+    "sha256": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d"
+   },
+   "v5_final.py": {
+    "identique": true,
+    "sha256": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c"
+   }
+  },
+  "reseaux": {
+   "nombre": 36,
+   "modifies": [],
+   "tous_identiques": true
+  },
+  "resultats_DEV": {
+   "nombre": 27,
+   "intacts": 23,
+   "completes_et_consignes": [
+    {
+     "fichier": "CONTRASTES_6C.csv",
+     "etat": "complete avec VALIDATION, lignes DEV identiques",
+     "sha_gel": "ab47f39cf7bc7b0c248de4c9ab50d5a377af5610431166d55ef62eca7fd23f8e",
+     "sha_courant": "be8b091643d2b9608c47c79c3c083b8be7eb15ec00fd81c95e75789b361038ce"
+    },
+    {
+     "fichier": "PLACEBO_APPARIE_6C.csv",
+     "etat": "complete avec VALIDATION, lignes DEV identiques",
+     "sha_gel": "f985d3f15f262131d02a6e38687041e123a6a444e81de5b17f6ad3741d712921",
+     "sha_courant": "6fac94f8bf8436fe33e7ee4544b15c3c660aa38494f18b5c851b460addb4862d"
+    },
+    {
+     "fichier": "PROFIL_HORIZON_6C.csv",
+     "etat": "complete avec VALIDATION, lignes DEV identiques",
+     "sha_gel": "377e119842c666e493c45a2cf2bbc3403ad8006591e3f59f689bafccead5532f",
+     "sha_courant": "56c84afea964fed094a00607d86be6197085d3a795bba5bb80fd07e7ebf04c33"
+    },
+    {
+     "fichier": "sorties/PLANCHER_6C.json",
+     "etat": "complete avec VALIDATION, lignes DEV identiques",
+     "sha_gel": "5267359d7b097451610cc337c14b9e9d956ad2d9e4d6f5619e8c9b4a0ce43cdc",
+     "sha_courant": "d87b8fa1e375079e3060d43870fba3cb32e52efe90109aa18d1f304d1d148b56"
+    }
+   ],
+   "modifies_hors_consignation": [],
+   "aucun_change": true
+  },
+  "noms_d_etudes_dans_les_livrables": {
+   "fichiers": {},
+   "note": "les noms de cohortes et leurs effectifs viennent du verrou de 3B et ne sont pas des identifiants de sujet ; aucun identifiant pseudonyme ne doit figurer"
+  },
+  "mentions_des_scelles": {
+   "fichiers": {
+    "acces5.py": [
+     "test.parquet",
+     "PEDAP",
+     "OhioT1DM",
+     "T1D-UOM"
+    ],
+    "c_contrastes_prevus.py": [
+     "test.parquet"
+    ],
+    "commun6c.py": [
+     "test.parquet",
+     "PEDAP",
+     "OhioT1DM",
+     "T1D-UOM"
+    ],
+    "e_verrou_protocole.py": [
+     "test.parquet",
+     "PEDAP",
+     "OhioT1DM",
+     "T1D-UOM"
+    ],
+    "n_validation.py": [
+     "test.parquet"
+    ],
+    "v5_final.py": [
+     "T1D-UOM"
+    ],
+    "v_verrou6c.py": [
+     "test.parquet",
+     "PEDAP",
+     "OhioT1DM",
+     "T1D-UOM"
+    ],
+    "zj_jugement6c.py": [
+     "test.parquet",
+     "PEDAP",
+     "OhioT1DM",
+     "T1D-UOM"
+    ],
+    "zz_integrite6c.py": [
+     "test.parquet",
+     "PEDAP",
+     "OhioT1DM",
+     "T1D-UOM",
+     "T1D_UOM"
+    ]
+   },
+   "note": "une mention en commentaire ou dans une liste de rappel n est pas un chemin ; aucun open/np.load/read_parquet ne doit les viser"
+  },
+  "lectures_des_scelles": {
+   "trouvees": {},
+   "aucune": true
+  }
+ }
+}

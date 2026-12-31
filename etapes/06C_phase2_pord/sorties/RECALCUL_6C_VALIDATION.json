@@ -1,0 +1,113 @@
+{
+ "quand": "2026-12-26T05:51:49",
+ "partition": "VALIDATION",
+ "lignes": 692,
+ "critere": "ecart compare a la precision d ecriture de chaque colonne, soit un demi-ulp de sa derniere decimale, avec un plancher a 1e-6",
+ "lignes_hors_tolerance": 0,
+ "pire_rapport_a_la_tolerance": {
+  "quoi": "test t : statistique",
+  "cle": "Pord|Pcal|5",
+  "ecart": 4.998384858634353e-05,
+  "tolerance": 5e-05,
+  "marge": 0.9997
+ },
+ "par_niveau": {
+  "1": {
+   "lignes": 686,
+   "hors_tolerance": 0,
+   "pire_marge": 0.9997
+  },
+  "2": {
+   "lignes": 6,
+   "hors_tolerance": 0,
+   "pire_marge": 0.0486
+  }
+ },
+ "par_quoi": {
+  "IC95 bas": {
+   "ecart_max": 4.88876e-06,
+   "tolerance": 4.9999999999999996e-06,
+   "pire_marge": 0.9778,
+   "hors_tolerance": 0
+  },
+  "IC95 haut": {
+   "ecart_max": 4.92579e-06,
+   "tolerance": 4.9999999999999996e-06,
+   "pire_marge": 0.9852,
+   "hors_tolerance": 0
+  },
+  "MARD de la reference": {
+   "ecart_max": 4.8621e-10,
+   "tolerance": 1e-06,
+   "pire_marge": 0.0005,
+   "hors_tolerance": 0
+  },
+  "MARD du bras contraste": {
+   "ecart_max": 4.8621e-10,
+   "tolerance": 1e-06,
+   "pire_marge": 0.0005,
+   "hors_tolerance": 0
+  },
+  "MARD par bras, graine et horizon": {
+   "ecart_max": 4.98815e-10,
+   "tolerance": 1e-06,
+   "pire_marge": 0.0005,
+   "hors_tolerance": 0
+  },
+  "MARD par sujet, inference refaite": {
+   "ecart_max": 4.85669e-08,
+   "tolerance": 1e-06,
+   "pire_marge": 0.0486,
+   "hors_tolerance": 0
+  },
+  "gain relatif": {
+   "ecart_max": 4.96922e-06,
+   "tolerance": 4.9999999999999996e-06,
+   "pire_marge": 0.9938,
+   "hors_tolerance": 0
+  },
+  "part de sujets ameliores": {
+   "ecart_max": 0.00357664,
+   "tolerance": 0.005,
+   "pire_marge": 0.7153,
+   "hors_tolerance": 0
+  },
+  "plancher apparie_6c6": {
+   "ecart_max": 1.91282e-06,
+   "tolerance": 4.9999999999999996e-06,
+   "pire_marge": 0.3826,
+   "hors_tolerance": 0
+  },
+  "plancher paires": {
+   "ecart_max": 4.71057e-06,
+   "tolerance": 4.9999999999999996e-06,
+   "pire_marge": 0.9421,
+   "hors_tolerance": 0
+  },
+  "test t : ecart-type": {
+   "ecart_max": 4.89485e-06,
+   "tolerance": 4.9999999999999996e-06,
+   "pire_marge": 0.979,
+   "hors_tolerance": 0
+  },
+  "test t : gain moyen par graine": {
+   "ecart_max": 4.97458e-06,
+   "tolerance": 4.9999999999999996e-06,
+   "pire_marge": 0.9949,
+   "hors_tolerance": 0
+  },
+  "test t : graines negatives": {
+   "ecart_max": 0.0,
+   "tolerance": 1e-06,
+   "pire_marge": 0.0,
+   "hors_tolerance": 0
+  },
+  "test t : statistique": {
+   "ecart_max": 4.99838e-05,
+   "tolerance": 5e-05,
+   "pire_marge": 0.9997,
+   "hors_tolerance": 0
+  }
+ },
+ "verdict": "ACCORD"
+}

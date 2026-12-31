@@ -1,0 +1,24 @@
+{
+ "original": "T1D_V6_ETAPE_3C\\code\\b_calibration.py",
+ "original_sha256": "0dc6fe2a29a7a15384836b3e2731a7ca69cce6ab0f3be4139a5cb6f265af27f4",
+ "original_lignes": 133,
+ "copie": "T1D_V6_NFEV300\\code\\b_calibration_nfev.py",
+ "copie_sha256": "e46bcd9bd8a0b4e1c5555b4739a6776ae80091d4e04548a77fe78ba80f5ed30e",
+ "copie_lignes": 134,
+ "substitution": {
+  "avant": "max_nfev=55",
+  "apres": "max_nfev=NFEV",
+  "occurrences_dans_l_original": 1
+ },
+ "ajout": {
+  "ligne": "NFEV = 55                       # SEULE chose que ce dossier fait varier : 55 puis 300",
+  "apres_l_ancre": "K = core.K"
+ },
+ "diff": [
+  "+NFEV = 55                       # SEULE chose que ce dossier fait varier : 55 puis 300",
+  "-                      max_nfev=55, ftol=1e-9, gtol=1e-8, xtol=1e-9)",
+  "+                      max_nfev=NFEV, ftol=1e-9, gtol=1e-8, xtol=1e-9)"
+ ],
+ "reste_identique": true,
+ "regle": "la copie est GENEREE par substitution, jamais saisie a la main ; le script echoue si la substitution n est pas unique ou si le corps differe ailleurs"
+}

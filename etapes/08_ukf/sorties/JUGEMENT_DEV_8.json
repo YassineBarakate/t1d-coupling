@@ -1,0 +1,273 @@
+{
+ "quand": "2026-12-28T22:43:22",
+ "partition": "DEV",
+ "sujets": 77,
+ "tirages": 5000,
+ "couple": {
+  "sigma_G": 0.15,
+  "sigma_z": 0.16,
+  "R": 0.00025676
+ },
+ "fenetre": 288,
+ "determinisme": "l UKF est DETERMINISTE : pas de graines, donc pas de test t par graine sur lui, et le plancher de placebo entre graines ne s applique pas a lui",
+ "controle_de_validite": {
+  "MARD_5": 1.880515,
+  "seuil_5": 2.1059,
+  "MARD_10": 3.939264,
+  "seuil_10": 4.2033,
+  "passe": true
+ },
+ "Phi_recalcule_contre_publie": {
+  "60-90-120": {
+   "recalcule": 21.983971478,
+   "publie": 21.984,
+   "ecart": -2.8522e-05
+  },
+  "5": {
+   "recalcule": 2.105919244,
+   "publie": 2.1059,
+   "ecart": 1.9244e-05
+  },
+  "10": {
+   "recalcule": 4.203284269,
+   "publie": 4.2033,
+   "ecart": -1.5731e-05
+  },
+  "15": {
+   "recalcule": 6.280589374,
+   "publie": 6.2806,
+   "ecart": -1.0626e-05
+  },
+  "30": {
+   "recalcule": 11.677856857,
+   "publie": 11.6779,
+   "ecart": -4.3143e-05
+  },
+  "60": {
+   "recalcule": 18.796116623,
+   "publie": 18.7961,
+   "ecart": 1.6623e-05
+  },
+  "90": {
+   "recalcule": 22.530715108,
+   "publie": 22.5307,
+   "ecart": 1.5108e-05
+  },
+  "120": {
+   "recalcule": 24.625082704,
+   "publie": 24.6251,
+   "ecart": -1.7296e-05
+  }
+ },
+ "MARD_60_90_120": {
+  "Phi": 21.983971478,
+  "UKF": 21.872549673,
+  "D": 20.329747368,
+  "UKF_contraint": 21.872549673,
+  "UKF_g0": 21.872549063,
+  "UKF_libre": 21.93915886,
+  "UKF_libre_g0": 21.939158431,
+  "persistance": 25.827593633
+ },
+ "variante_principale": {
+  "laquelle": "UKF",
+  "autre": "UKF_libre",
+  "MARD_long": {
+   "UKF": 21.87255,
+   "UKF_g0": 21.872549,
+   "UKF_libre": 21.939159,
+   "UKF_libre_g0": 21.939158,
+   "Phi": 21.983971
+  },
+  "ecart": 0.066609,
+  "pourquoi": "celle des deux qui a le MARD_long le plus bas sur DEV, contrainte ou non : la revendication est une borne superieure sur ce qu un filtre peut faire, donc elle se calcule avec le meilleur concurrent"
+ },
+ "part_comblee": {
+  "f": 0.067356,
+  "pct": 6.736,
+  "formule": "f = (MARD_Phi - MARD_UKF) / (MARD_Phi - MARD_D) sur 60-90-120",
+  "points_gagnes": 0.111421806,
+  "ecart_Phi_D": 1.654224111,
+  "intervalle": {
+   "bas": 0.02709,
+   "haut": 0.067356,
+   "par_variante": {
+    "UKF_contraint": {
+     "MARD_long": 21.872549673,
+     "f": 0.067356,
+     "lecture": "B"
+    },
+    "UKF_libre": {
+     "MARD_long": 21.93915886,
+     "f": 0.02709,
+     "lecture": "B"
+    }
+   },
+   "lectures": [
+    "B"
+   ],
+   "meme_lecture": true,
+   "distance_au_seuil_B": 0.832644,
+   "rapport_contrainte_sur_effet": {
+    "contrainte_vaut_points": 0.066609187,
+    "effet_mesure_points": 0.111421806,
+    "rapport": 0.5978,
+    "f_deplace_de": 0.040266,
+    "estimation_du_mandant_sur_TRAIN": {
+     "contrainte": 0.088,
+     "effet": 0.019355,
+     "rapport": 4.6
+    }
+   },
+   "pourquoi": "la contrainte de positivite vaut, sur DEV, 0.5978 fois l effet que l etape mesure : un f unique serait un artefact de ce choix d implementation, donc f est rapporte comme l intervalle que les deux variantes delimitent"
+  }
+ },
+ "lecture": {
+  "laquelle": "B",
+  "texte": "0 < f < 0,90 : l UKF est entre Phi et D, encore moins bon que D -> le filtrage ameliore le predicteur mecaniste sans combler l ecart. L article rapporte tau avec les deux denominateurs.",
+  "attendue_par_le_mandant": "B",
+  "concorde": true,
+  "dementi_f_superieur_a_un_demi": false
+ },
+ "anomalie_30_min": {
+  "gain_pct": 2.48526,
+  "IC95": [
+   1.48564,
+   3.29163
+  ],
+  "persiste": false,
+  "provisoire_TRAIN": {
+   "valeur": -0.35,
+   "mesure_au_point": "point retenu de la grille INITIALE (0.15, 0.08, 1.129e-03), que les etages 2 et 3 ont depuis deplace : a comparer avec prudence"
+  }
+ },
+ "contrastes": {
+  "UKF contre Phi|60-90-120": {
+   "gain_relatif_pct": 0.50683,
+   "IC95_bas": -1.00113,
+   "IC95_haut": 1.48063,
+   "p_bootstrap": 0.3968,
+   "sujets_ameliores_pct": 68.83,
+   "lecture_bootstrap": "INDETERMINE",
+   "t_gain_moyen_pct": null,
+   "t_IC_bas": null,
+   "t_IC_haut": null,
+   "t_p": null,
+   "t_favorables": null,
+   "t_defavorables": null
+  },
+  "UKF contre D|60-90-120": {
+   "gain_relatif_pct": -7.58889,
+   "IC95_bas": -9.42216,
+   "IC95_haut": -5.94357,
+   "p_bootstrap": 0.0002,
+   "sujets_ameliores_pct": 6.49,
+   "lecture_bootstrap": "PERTE",
+   "t_gain_moyen_pct": -7.59402,
+   "t_IC_bas": -8.08574,
+   "t_IC_haut": -7.1023,
+   "t_p": 0.0,
+   "t_favorables": 0.0,
+   "t_defavorables": 12.0
+  },
+  "UKF contre persistance|60-90-120": {
+   "gain_relatif_pct": 15.31325,
+   "IC95_bas": 13.88255,
+   "IC95_haut": 16.45255,
+   "p_bootstrap": 0.0002,
+   "sujets_ameliores_pct": 98.7,
+   "lecture_bootstrap": "BENEFICE",
+   "t_gain_moyen_pct": null,
+   "t_IC_bas": null,
+   "t_IC_haut": null,
+   "t_p": null,
+   "t_favorables": null,
+   "t_defavorables": null
+  },
+  "Phi contre D|60-90-120": {
+   "gain_relatif_pct": -8.13696,
+   "IC95_bas": -9.5175,
+   "IC95_haut": -6.65153,
+   "p_bootstrap": 0.0002,
+   "sujets_ameliores_pct": 2.6,
+   "lecture_bootstrap": "PERTE",
+   "t_gain_moyen_pct": -8.14212,
+   "t_IC_bas": -8.63634,
+   "t_IC_haut": -7.6479,
+   "t_p": 0.0,
+   "t_favorables": 0.0,
+   "t_defavorables": 12.0
+  },
+  "Phi contre persistance|60-90-120": {
+   "gain_relatif_pct": 14.88184,
+   "IC95_bas": 13.79679,
+   "IC95_haut": 15.85441,
+   "p_bootstrap": 0.0002,
+   "sujets_ameliores_pct": 98.7,
+   "lecture_bootstrap": "BENEFICE",
+   "t_gain_moyen_pct": null,
+   "t_IC_bas": null,
+   "t_IC_haut": null,
+   "t_p": null,
+   "t_favorables": null,
+   "t_defavorables": null
+  }
+ },
+ "ecretage": {
+  "points_sigma_vus": 4177653984,
+  "points_ecretes_avant_propagation": 888166490,
+  "points_ecretes_apres_propagation": 0,
+  "part_points_ecretes": 0.212599342,
+  "origines_touchees": 853279,
+  "part_origines_touchees": 1.0,
+  "par_etat_avant": {
+   "Gp": 1488574,
+   "S1": 113068770,
+   "S2": 105034129,
+   "I": 238801883,
+   "X_sur_kI": 60142445,
+   "Q1_sur_Ag": 200563016,
+   "Q2_sur_Ag": 178688017,
+   "Gs": 815422
+  },
+  "par_etat_apres": {
+   "Gp": 0,
+   "S1": 0,
+   "S2": 0,
+   "I": 0,
+   "X_sur_kI": 0,
+   "Q1_sur_Ag": 0,
+   "Q2_sur_Ag": 0,
+   "Gs": 0
+  },
+  "part_par_etat_avant": {
+   "Gp": 0.000356318,
+   "S1": 0.027065135,
+   "S2": 0.025141893,
+   "I": 0.057161719,
+   "X_sur_kI": 0.014396225,
+   "Q1_sur_Ag": 0.048008527,
+   "Q2_sur_Ag": 0.042772335,
+   "Gs": 0.000195187
+  },
+  "part_par_etat_apres": {
+   "Gp": 0.0,
+   "S1": 0.0,
+   "S2": 0.0,
+   "I": 0.0,
+   "X_sur_kI": 0.0,
+   "Q1_sur_Ag": 0.0,
+   "Q2_sur_Ag": 0.0,
+   "Gs": 0.0
+  },
+  "consigne": "ajout 1 du mandant : au-dessus de quelques pour cent d origines touchees, prevenir avant de rapporter le verdict",
+  "prevenu_le": "2026-12-28, sur la mesure TRAIN (ECRETAGE_8.json) : 14,70 % des points sigma au point retenu. Arbitrage du mandant : rapporter les deux variantes sur DEV, principal = le MARD_long le plus bas, et donner la repartition par etat SANS l interpreter."
+ },
+ "divergence": {
+  "etats_non_finis": 0,
+  "part": 0.0,
+  "Gp_hors_de_0_a_50": 2,
+  "part_Gp_hors": 2.344e-06,
+  "definition": "non fini, ou Gp posterieur hors de ]0 ; 50.0] mmol/L"
+ }
+}

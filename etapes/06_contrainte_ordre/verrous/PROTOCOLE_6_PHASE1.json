@@ -1,0 +1,114 @@
+{
+ "etape": "6",
+ "phase": "1",
+ "date": "2026-12-24T14:26:37",
+ "question": "la contrainte d ordre rend-elle le prior physiologiquement plausible ?",
+ "reference_litterature": "Zou et al., ICML 2024 ; Cai et al. 2026 : ces travaux contraignent l ORDRE des effets et ne fournissent aucune valeur cible",
+ "contrainte": {
+  "forme": "penalite a charnieres sur l ordre des reponses, sans aucune valeur cible",
+  "marge_mmol_par_L": 0.3,
+  "motif_marge": "un dixieme de la reponse clinique attendue a 50 g (+3,41 mmol/L), valeur proposee par le mandat et declaree avant tout calcul",
+  "instants_min": [
+   60.0,
+   90.0,
+   120.0
+  ],
+  "doses_glucides_g": [
+   0.0,
+   50.0,
+   100.0
+  ],
+  "ordre_glucides": "Gp(100) > Gp(50) > Gp(0)",
+  "doses_insuline_U": [
+   0.0,
+   1.0,
+   3.0
+  ],
+  "ordre_insuline": "Gp(3) < Gp(1) < Gp(0)",
+  "defauts": 12,
+  "formule": "somme des max(0, marge - ecart) sur les paires consecutives et les trois instants",
+  "etat_initial": "Gp = Gs = 9 mmol/L, cascades vides, basal constant au debit median du patient - identique au protocole de plausibilite de 3C",
+  "trajectoire": "reference_solution (DOP853), le meme solveur que la mesure : la penalite porte donc exactement sur la grandeur mesuree",
+  "aucun_terme_d_amplitude": true
+ },
+ "poids": {
+  "rapports": [
+   100.0,
+   1.0,
+   10.0
+  ],
+  "principal": 100.0,
+  "definition": "residu de charniere = w * defaut / marge, avec w = sqrt(r * n_donnees / 12), de sorte que le rapport r soit le poids total de l ordre rapporte a celui des donnees, independamment du nombre d origines du patient",
+  "motif_du_principal": "la phase 1 demande si la contrainte PEUT rendre le prior plausible : c est une question de faisabilite dans les bornes de P5, donc le run principal laisse l ordre dominer. Les rapports 1 et 10 sont rapportes a titre de sensibilite, et tous trois figureront au rapport.",
+  "perte": "huber, f_scale 0.15, inchangee par rapport a 3C ; elle s applique aussi aux residus de charniere, ce qui les adoucit sans en changer le sens"
+ },
+ "calibration": {
+  "base": "3C\\code\\b_calibration.py, repris sans modification sauf le terme d ordre",
+  "objectif": "I0 de P5, least_squares, Huber 0.15 sur l erreur relative, 7 horizons",
+  "fenetre_jours_valides": 14,
+  "bornes": {
+   "kappa_I": [
+    0.0001,
+    1.0
+   ],
+   "kappa_M": [
+    0.0001,
+    0.3
+   ],
+   "Gref": [
+    2.0,
+    60.0
+   ],
+   "SG": [
+    0.002,
+    0.04
+   ]
+  },
+  "departs": "trois, dont les valeurs de population de 3B",
+  "sujets": {
+   "TRAIN": 696,
+   "DEV": 77,
+   "VALIDATION": 137
+  },
+  "donnees": "3C\\donnees_privees\\<PART>_CAL, en LECTURE SEULE"
+ },
+ "mesure": {
+  "chemin_unique": "b_mesures.py mesure les DEUX priors, sans contrainte et avec : c est la condition pour que l ecart entre les deux colonnes veuille dire quelque chose",
+  "protocole_3c": "reference_solution depuis Gp=Gs=9 mmol/L, basal median, cascades vides ; ecart maximal NON SIGNE a la trajectoire sans evenement",
+  "reponses_signees": "Gp(dose, t) - Gp(0, t) aux instants 60, 90 et 120 min",
+  "bornes_sensibilite": [
+   0.5,
+   6.0
+  ],
+  "reproduction_3c": "verifiee avant ce verrou : part de sensibilite 22,84 %, mediane de la part des evenements 1,0544, kappa_I 17,39 % et kappa_M 21,26 % a une borne sur TRAIN, identiques au chiffre pres aux valeurs de 3C"
+ },
+ "verrou_go_nogo": {
+  "GO": "part de sensibilite dans [0,5 ; 6] mmol/L/U > 50 % ET part a une borne < 10 % pour kappa_I, kappa_M et SG, simultanement",
+  "seuil_sensibilite": 0.5,
+  "seuil_borne": 0.1,
+  "partition_de_reference": "TRAIN, comme les chiffres de 3C repris par le mandat",
+  "NO_GO": "ecrire DECISION_6.md, livrer la phase 1, et S ARRETER. Ne pas lancer la phase 2.",
+  "non_renegociables": true
+ },
+ "ecarts_au_mandat": [
+  "Le mandat annonce SG a une borne 19,40 % ; la valeur du projet est 19,83 % (rapport de 3C) et elle est reproduite ici au chiffre pres. Les six autres chiffres du tableau concordent.",
+  "Le mandat annonce une reponse a 50 g de +0,63 mmol/L et a 1 U de -0,17 mmol/L. Ces deux valeurs ne figurent nulle part dans le depot et ne peuvent pas etre reproduites : 3C ne simule jamais 50 g et mesure un maximum NON SIGNE sur 300 min. Les reponses signees mesurees ici sont rapportees en regard, avec leur protocole.",
+  "Le mandat annonce TRAIN 774 sujets ; le verrou de 3B donne TRAIN 696, DEV 77, VALIDATION 137. Decoupage de l etape 5 conserve, sur decision de l utilisateur.",
+  "Le poids du terme d ordre n est pas fixe par le mandat : il est declare ici."
+ ],
+ "code_sha256": {
+  "commun6.py": "baed0ec543768933ccf0ffbdf229e259c797a2c90f59456e806e0c6f0a569f0a",
+  "b_mesures.py": "77102849bdf03df29e0b1fa0f51cab7179fa8b7d169535a47f807c81d7510305",
+  "c_calibrer_ordre.py": "841a480d124cae258d4b8834043853ab1482b757f95cef4cddc0009e71c9f4ac",
+  "d_mesurer.py": "9d01e57cdff202e93f95c679d8bf01cb486fca1043ff844c3084b01dc21d9073",
+  "e_verdict.py": "f132ce7c6b7e1c93afa9107c35fa77384e71e8efafeb822c547ad99f61f4e880",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c"
+ },
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ]
+}

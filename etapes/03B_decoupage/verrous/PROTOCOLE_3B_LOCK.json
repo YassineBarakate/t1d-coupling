@@ -1,0 +1,165 @@
+{
+ "etape": "3B",
+ "date": "2026-12-22T18:24:12",
+ "question": "A encodeur identique, une structure physiologique ameliore-t-elle la prevision a 60/90/120 min chez des patients jamais vus ?",
+ "donnees": {
+  "source": "train.parquet (lecture seule)",
+  "sha256": "67175CEDF9A441CD8C50F6699E24E3D32C805DE392F216071693A964E9A1111A",
+  "scelles": [
+   "test.parquet",
+   "PEDAP",
+   "OhioT1DM",
+   "T1D-UOM",
+   "VALIDATION jusqu a OUVERTURE_VALIDATION.json"
+  ],
+  "retires": [
+   "HUPA-UCM",
+   "etudes sans glucides"
+  ],
+  "decoupage_sha256": "b469baf4e0d491b505b0458799a682a9501fad4ac5599b82421f34051985c9e2",
+  "effectifs": {
+   "TRAIN": 696,
+   "DEV": 77,
+   "VALIDATION": 137
+  },
+  "origines": {
+   "TRAIN": 1356579,
+   "DEV": 1067339,
+   "VALIDATION": "non construit"
+  }
+ },
+ "origines": {
+  "TRAIN": "jours valides de 3A, un pas de 30 min, au plus 2000 par patient repartis sur toute la duree, meme poids total par patient",
+  "DEV_VALIDATION": "pas de 30 min, sans plafond, tous les jours ; 60 min de CGM passe complet et les 7 cibles ; critere jour valide non applique",
+  "communs_TEST": "dernieres 24 h retirees de TRAIN"
+ },
+ "causalite": {
+  "CGM": "lignes <= t",
+  "evenements": "basal, bolus, glucides : lignes <= t-5 min",
+  "censure": "CGM <= 40 ou >= 400 mg/dL censure avant conversion ; mmol/L = mg/dL / 18,0156",
+  "basal": "U/min = valeur / 5",
+  "TDD": "moyenne causale des 7 jours precedents, exigeant au moins 288 lignes d insuline observees ; sinon mediane de TRAIN hors DEV ; TDD et son statut fournis a tous les bras",
+  "zero_vide": "valeurs manquantes mises a zero, avec la part de lignes absentes sur 1 h et 24 h comme indicateur",
+  "normalisation": "TRAIN hors DEV uniquement, poids egal par patient"
+ },
+ "bras": {
+  "T": "HistGradientBoosting, un modele par horizon, perte absolue ponderee par 1/glycemie",
+  "D": "reseau direct, sept sorties, sans physique ni capteur",
+  "S": "decodeur de A1 avec capteur, prior Gp plat (= Gp0 constant)",
+  "P0": "decodeur de A1 avec prior physiologique, lambda = 0",
+  "P": "identique a P0, lambda = 0,003",
+  "encodeur": "Crossformer 60 min de A1 (12 pas, 6 canaux, patchs de 4, largeur 24), identique et meme initialisation pour les quatre reseaux",
+  "parametres": {
+   "D": 17032,
+   "S": 17040,
+   "P0": 17040,
+   "P": 17040
+  },
+  "ecart_parametres_pct": 0.05,
+  "perte": "meme perte observationnelle (Huber relatif, delta 0,15, poids d horizon 1/1/1/2/2/2/2) et memes horizons (MH) pour D, S, P0 et P"
+ },
+ "prior": {
+  "parametres_sha256": "4aaa4c5b2eac898234083aeaf35d77a0f13438fb60d8b3ecf0a71841b79f0d5f",
+  "kappa_I": 0.00671569340632999,
+  "kappa_M": 0.004469021812985844,
+  "Gref": 6.744818560080318,
+  "SG": 0.0048497890238788565,
+  "TDD_reference": 38.65764236450195,
+  "a_la_borne": [],
+  "kappa_I_patient": "kappa_I de population x (TDD de reference / TDD passee), rapport borne entre 0,25 et 4 ; kappa_M commun",
+  "cinetiques": "nominales sauf SG",
+  "basal_futur": "dernier debit connu, constant",
+  "evenements_futurs": "aucun"
+ },
+ "entrainement": {
+  "optimiseur": "AdamW",
+  "weight_decay": 0.0001,
+  "lot": 2048,
+  "epoques": 25,
+  "graines": [
+   149,
+   263,
+   397
+  ],
+  "planificateur": "cosinus de lr a 1e-5 sur 25 epoques",
+  "gradient_clip": 5.0,
+  "reglage": "taux choisi sur DEV avec le bras D et la graine 149 seulement, parmi 5e-4, 1e-3, 3e-3 ; ce choix favorise plutot D",
+  "meilleure_epoque": "MARD moyenne 60/90/120 sur DEV, poids egal par patient",
+  "reutilisation": "le reglage retenu de D avec la graine 149 sert de reseau final D/149 (memes donnees, meme graine, memes epoques)",
+  "reseaux_finaux": 12,
+  "duree_mesuree_s_par_epoque": {
+   "D": 26.41362819999995,
+   "S": 26.619913800001086,
+   "P0": 26.51218119999976,
+   "P": 27.854456400000345
+  },
+  "duree_estimee_h": 2.604359688888912,
+  "VRAM_Mio": 2079.923828125,
+  "bras_T": "epoque equivalente choisie sur DEV tous les 50 arbres, au plus 500"
+ },
+ "evaluation": {
+  "partition": "VALIDATION, ouverte une seule fois",
+  "metrique": "MARD par patient, moyenne des graines, puis moyenne a poids egal par patient",
+  "principal": "P contre D, moyenne 60/90/120 min",
+  "secondaires": [
+   "P contre P0 (residu physique)",
+   "P0 contre S (prior)",
+   "S contre D (capteur)",
+   "T contre D (modele tabulaire)"
+  ],
+  "correction": "Holm sur les quatre contrastes secondaires a 60/90/120",
+  "bootstrap": {
+   "tirages": 5000,
+   "unite": "patient",
+   "apparie": true,
+   "IC": 95,
+   "graine": 20261222
+  },
+  "lecture": {
+   "BENEFICE": "borne basse > 0 et gain >= 1 %",
+   "EQUIVALENCE": "IC entierement entre -1 % et +1 %",
+   "PERTE": "borne haute < 0 et perte >= 1 %",
+   "INDETERMINE": "sinon"
+  },
+  "generalite": "un BENEFICE n est general que si le signe est le meme dans Loop et ReplaceBG",
+  "rapporte": [
+   "chaque horizon",
+   "persistance",
+   "prior seul",
+   "MAE",
+   "RMSE",
+   "biais",
+   "hypoglycemie < 3,9",
+   "hyperglycemie > 10",
+   "par etude",
+   "par age",
+   "par capteur"
+  ],
+  "seuils": "7 % et 12 % rapportes, jamais optimises",
+  "reserves": [
+   "AZT1D : 3 patients, descriptif seulement",
+   "Loop sous Dexcom G6 parait lisse : prudence a court terme",
+   "le traitement est confondu avec l etude et le capteur : aucune conclusion sur le traitement"
+  ]
+ },
+ "code_sha256": {
+  "commun.py": "0b449ebdee7f36fdea42d1a62f3657e245f9b6751e70a490ae06a63dd532d72c",
+  "acces.py": "0ea35d61dbdf581c9f1df768beb79a64447480a4953bd3403783d237e16e3fe1",
+  "pied.py": "3d7d527ea8373c2ee6ff729c124baed61eac945f4cb2a2ba59d617b77d015e00",
+  "a_decoupage.py": "14cce294dfcca01756d7ccd6292ad2383277ca42cd7f1df659b40e21ac3debc1",
+  "b_origines.py": "a0259a231aa6fa46d2ae7912625e302b65c0e2f5a7810b12af43ad020ba2904a",
+  "c_population.py": "39a010a440d3a80adbebd56d7fec11f1560ea8a46ff03510320c7150ae414853",
+  "modeles3b.py": "750c32094d8e394d287a888befff27283697917efc1383a09ca324262730dfd1",
+  "bras_t.py": "0f6bc487aee15ffe65ecd2b03fe7ab4315ad522e0b615efba9973e8cb690831a",
+  "pilote.py": "8770d641df37dc8cdc4ae8a207b497a5d1f8942d5a7c7669b024689ac2a1362e",
+  "evaluer.py": "3e432c5cef091fd2a7ba77efc1994ab55902c5757dcc743bc468e94829036dee",
+  "tests3b.py": "eda322097f4a29b73d41ce24316de134311e53c6332ee101de447004119b1a77",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c"
+ },
+ "tests_sha256": "c547378fa956293a7d965abf98cd4d947ff19d295f99f08b8e9020d97a96e874",
+ "tests": 14,
+ "ecarts": [
+  "Modele d assistant passe de Opus 5.6 a Opus 5 apres les tests et avant le verrou du protocole, sur autorisation explicite ; aucun entrainement retenu n avait eu lieu."
+ ]
+}

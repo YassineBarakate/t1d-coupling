@@ -1,0 +1,28 @@
+{
+ "etape": "7B",
+ "protocole_sha256": "bf78428efc1454fcf8814ca60b1632bbe65cd6740d094118f87a0a7f88e67aa0",
+ "corrections": [
+  {
+   "quand": "2026-12-28T00:29:51",
+   "motif": "consignation d un AJOUT, non d une correction : f_campagne7b.py a ete ecrit 42 secondes apres les quatre verrous et ne figure donc pas dans code_sha256 du protocole, alors que c est lui qui a conduit les douze entrainements",
+   "au_moment_de_l_ajout": "aucun entrainement n avait eu lieu : la campagne a demarre vers 15:24:39, apres l ecriture du script a 15:24:21",
+   "portee": "le script de lancement ne fixe aucun element du protocole. Regime, graines, lambda, bras et capacite viennent de modeles7b.py et de commun7b.py, verrouilles tous les deux et verifies inchanges ci-dessous.",
+   "fichiers_modifies": {},
+   "fichiers_ajoutes": {
+    "f_campagne7b.py": "280ef862a627df57c6b3556b9dd52a55f03779b66130026ee4a0079897c49ff3"
+   },
+   "dates_d_ecriture": {
+    "f_campagne7b.py": "2026-12-27T15:24:21"
+   },
+   "fichiers_disparus": [],
+   "regime_intact": {
+    "modeles7b_sha256": "0bd2a09b45809d1696291970579117484ec5b0b0431c2574d53d84e78c65c7fc",
+    "egal_a_la_derivation": true,
+    "egal_au_code_sha256_du_protocole": true,
+    "commun7b_sha256": "f53dda6c1f12fa901c7ccbf2b90c2fcffd342fcc024d969fd67bfc8a3a34a221",
+    "commun7b_egal_au_protocole": true
+   }
+  }
+ ],
+ "meme_ecart_a_l_etape_7": "oui : f_campagne7.py avait ete consigne de la meme facon dans CORRECTIONS_APRES_VERROU_7.json, classe « consigne »"
+}

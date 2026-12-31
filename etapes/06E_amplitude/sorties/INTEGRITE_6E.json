@@ -1,0 +1,206 @@
+{
+ "quand": "2026-12-26T12:43:57",
+ "sources": {
+  "v3_core.py": {
+   "sha_origine": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+   "sha_6C": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+   "identique": true
+  },
+  "v5_final.py": {
+   "sha_origine": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+   "sha_6C": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+   "identique": true
+  }
+ },
+ "verrous_amont": {
+  "DECOUPAGE_3B_LOCK": {
+   "existe": true,
+   "sha": "b469baf4e0d491b505b0458799a682a9501fad4ac5599b82421f34051985c9e2"
+  },
+  "PROTOCOLE_6C": {
+   "existe": true,
+   "sha": "332b1bae0ae58f25d0851a2e0d0466a1d339c0647b865734a2e26d46c6838351"
+  },
+  "VERROU_6C": {
+   "existe": true,
+   "sha": "f6889ce8e6ba8ea868aca5b2f73ded6cd23603b9c2e3a018df191f2a02eb79e5"
+  },
+  "JUGEMENT_6B": {
+   "existe": true,
+   "sha": "3f0c1d3c205d7bfc89328996c8f6787b5b11b62d9ff0a22a4ffe3344d3c6c7f4"
+  }
+ },
+ "reseaux_6C": {
+  "attendus": 36,
+  "verifies": 36,
+  "intacts": 36,
+  "modifies": [],
+  "absents": [],
+  "note": ""
+ },
+ "livrables": [
+  {
+   "fichier": "ALPHA_ETOILE_6E.csv",
+   "octets": 1899,
+   "colonnes": [
+    "bras",
+    "horizon",
+    "alpha_etoile_DEV",
+    "alpha_etoile_VALIDATION",
+    "MARD_DEV_a_0",
+    "MARD_DEV_a_1",
+    "MARD_DEV_a_etoile",
+    "MARD_VAL_a_0",
+    "MARD_VAL_a_1",
+    "MARD_VAL_a_etoile_DEV",
+    "MARD_VAL_a_etoile_VAL",
+    "surajustement_du_choix",
+    "gain_du_reglage_DEV_pct",
+    "gain_du_reglage_VAL_pct",
+    "information_DEV_pct",
+    "information_VAL_pct"
+   ],
+   "colonnes_interdites": [],
+   "noms_de_cohorte": []
+  },
+  {
+   "fichier": "APPARIE_ALPHA_6E.csv",
+   "octets": 3875,
+   "colonnes": [
+    "partition",
+    "compare",
+    "horizon",
+    "sujets",
+    "ecart_moyen_points",
+    "IC95_bas",
+    "IC95_haut",
+    "ecart_relatif_pct",
+    "sujets_ou_a_fait_moins_bien_pct",
+    "separable_de_zero",
+    "comparaison"
+   ],
+   "colonnes_interdites": [],
+   "noms_de_cohorte": []
+  },
+  {
+   "fichier": "BALAYAGE_AMPLITUDE_6E.csv",
+   "octets": 49007,
+   "colonnes": [
+    "partition",
+    "bras",
+    "horizon",
+    "alpha",
+    "origines",
+    "sujets",
+    "MARD_par_sujet",
+    "MARD_groupee",
+    "predictions_non_positives"
+   ],
+   "colonnes_interdites": [],
+   "noms_de_cohorte": []
+  },
+  {
+   "fichier": "INSULINE_STRATES_6E.csv",
+   "octets": 46103,
+   "colonnes": [
+    "partition",
+    "stratification",
+    "cellule",
+    "horizon",
+    "sujets",
+    "origines",
+    "graines",
+    "MARD_D",
+    "etendue_graines_D",
+    "MARD_Pcal",
+    "etendue_graines_Pcal",
+    "MARD_Pord",
+    "etendue_graines_Pord",
+    "gain_Pcal_pct",
+    "gain_Pcal_etendue_graines",
+    "gain_Pord_pct",
+    "gain_Pord_etendue_graines",
+    "rapport_amplitude_Pcal",
+    "mauvais_sens_Pcal_pct",
+    "rapport_amplitude_Pord",
+    "mauvais_sens_Pord_pct",
+    "degat_Pcal_points",
+    "degat_Pcal_points_etendue_graines",
+    "degat_Pord_points",
+    "degat_Pord_points_etendue_graines",
+    "base_terciles"
+   ],
+   "colonnes_interdites": [],
+   "noms_de_cohorte": []
+  },
+  {
+   "fichier": "LISIBILITE_CELLULES_6E.csv",
+   "octets": 31349,
+   "colonnes": [
+    "partition",
+    "base_terciles",
+    "stratification",
+    "cellule",
+    "horizon",
+    "graines",
+    "origines",
+    "degat_Pord_points",
+    "erreur_type_Pord",
+    "t_Pord",
+    "graines_defavorables_Pord",
+    "lisible_Pord",
+    "degat_Pcal_points",
+    "erreur_type_Pcal",
+    "t_Pcal",
+    "graines_defavorables_Pcal",
+    "lisible_Pcal",
+    "origines_pct",
+    "contribution_approchee_points"
+   ],
+   "colonnes_interdites": [],
+   "noms_de_cohorte": []
+  },
+  {
+   "fichier": "PREMISSE_INSULINE_6E.csv",
+   "octets": 6163,
+   "colonnes": [
+    "partition",
+    "bras",
+    "horizon",
+    "origines",
+    "mouvement_complet_median",
+    "mouvement_reel_median",
+    "mouvement_sans_I_median",
+    "contribution_sans_I_median",
+    "part_sans_I_pct",
+    "signe_change_sans_I_pct",
+    "mouvement_sans_I_u_median",
+    "contribution_sans_I_u_median",
+    "part_sans_I_u_pct",
+    "signe_change_sans_I_u_pct",
+    "mouvement_derive_median",
+    "contribution_derive_median",
+    "part_derive_pct",
+    "signe_change_derive_pct",
+    "MARD_complet",
+    "MARD_sans_I",
+    "MARD_sans_I_u",
+    "MARD_derive",
+    "MARD_persistance",
+    "contribution_sans_I_mediane_signee",
+    "contribution_sans_I_negative_pct",
+    "contribution_sans_I_u_mediane_signee",
+    "contribution_sans_I_u_negative_pct",
+    "contribution_derive_mediane_signee",
+    "contribution_derive_negative_pct"
+   ],
+   "colonnes_interdites": [],
+   "noms_de_cohorte": []
+  },
+  {
+   "fichier": "RAPPORT_6E.md",
+   "octets": 25522
+  }
+ ],
+ "verdict": "INTEGRITE COMPLETE"
+}

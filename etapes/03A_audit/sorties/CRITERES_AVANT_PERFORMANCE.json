@@ -1,0 +1,14 @@
+{
+ "statut": "PROPOSE, NON VERROUILLE",
+ "ecrit_le": "2026-12-22T17:46:03",
+ "avant_toute_performance": true,
+ "jour_valide": "CGM >= 70 % des pas, basal renseigne >= 80 %, au moins un bolus > 0 et un apport de glucides > 0",
+ "criteres": [
+  "C1 quatre entrees separees : au moins 1 jour valide",
+  "C2 basal delivre par pompe : injections exclues",
+  "C3 CGM natif 5 min non interpole : part de segments lineaires <= 5 %",
+  "C4 au moins 14 jours valides (meme duree minimale que v3_core.py:90)",
+  "C5 insuline plausible : dose totale mediane 0,1 a 2 U/kg/j (poids en livres / 2,20462 ; 5 a 150 U/j si poids absent) et part basale 10 a 90 %",
+  "C6 doublons : un seul patient par paire, celui qui a le plus de jours valides"
+ ]
+}

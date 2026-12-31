@@ -1,0 +1,5 @@
+{"statut":"PROPOSE, NON VERROUILLE","horodatage":"2026-12-22T17:42:10",
+"base":"effectifs, durees, traitements, capteurs, taux de presence des colonnes ; aucune mesure ni performance consultee",
+"etudes_reservees":{"PEDAP":"59 patients, 16319 patients-jours, enfants de 2 a 5 ans (age median 4), Control-IQ ; les quatre entrees sont presentes ; population la plus eloignee du reste","OhioT1DM":"12 patients, pompe sans boucle fermee (SAP), seul groupe important sous capteur Medtronic Enlite ; quatre entrees presentes ; absent de test.parquet"},
+"ecartees":{"ReplaceBG":"seule grande etude a basal programme avec quatre entrees : necessaire a l'entrainement","Loop":"trop dominante (81 M lignes)","AZT1D/HUPA-UCM/ShanghaiT1DM":"trop petites ou peu de glucides"},
+"exclue":{"T1D-UOM":"exclue de l'entrainement et de la validation"}}

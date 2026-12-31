@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-23T15:45:02",
+ "phase": "0",
+ "tests": {
+  "causalite : la fenetre s arrete a l origine": {
+   "resultat": "PASS",
+   "ecart_max": 0.0,
+   "origines": 24
+  },
+  "causalite : variables scalaires, futur et ligne insuline a t modifies": {
+   "resultat": "PASS",
+   "ecart_max": 0.0,
+   "origines": 18
+  },
+  "la ligne t-5 est bien utilisee": {
+   "resultat": "PASS"
+  },
+  "temoin positif : les cibles, elles, changent quand le futur change": {
+   "resultat": "PASS",
+   "origines_touchees": 18
+  },
+  "masque : binaire, glucose nul sur les trous, couverture exacte, 13 glucoses valides a l origine": {
+   "resultat": "PASS",
+   "ecart_couverture_max": 0.0
+  },
+  "masque : le canal 0 est nul exactement la ou le masque est nul": {
+   "resultat": "PASS",
+   "trous": 25745,
+   "total": 516096
+  },
+  "aucune fuite entre sujets : toute fenetre et toute cible restent dans le sujet": {
+   "resultat": "PASS",
+   "TRAIN": {
+    "avant": 0,
+    "apres": 0,
+    "origines": 885890,
+    "marge_min_avant": 4033,
+    "marge_min_apres": 0
+   },
+   "DEV": {
+    "avant": 0,
+    "apres": 0,
+    "origines": 853279,
+    "marge_min_avant": 4113,
+    "marge_min_apres": 0
+   }
+  },
+  "index : pat retrouve par recherche dans bornes": {
+   "resultat": "PASS"
+  },
+  "normalisation : apprise sur TRAIN hors DEV seulement": {
+   "resultat": "PASS",
+   "centre": 8.062017,
+   "echelle": 3.135124
+  },
+  "temoin : la normalisation de DEV differe de celle retenue": {
+   "resultat": "PASS",
+   "centre_DEV": 8.206646,
+   "centre_retenu": 8.062017
+  },
+  "reprise : identique au bit pres": {
+   "resultat": "PASS"
+  },
+  "parametres : D et Pcal a 5 % pres dans chaque cellule": {
+   "resultat": "PASS",
+   "rapport_max": 1.0204,
+   "cellule": "12|128"
+  },
+  "cellule 60 min : encodeur de forme identique a 3B/3C (patch 4, 3 jetons, largeur 24)": {
+   "resultat": "PASS",
+   "parametres_D": 17032,
+   "parametres_Pcal": 17040,
+   "rappel_3B": "17 032 et 17 040"
+  },
+  "gradients : finis, aucun nul": {
+   "resultat": "PASS",
+   "D": {
+    "nuls": 0,
+    "finis": true,
+    "total": 34
+   },
+   "Pcal": {
+    "nuls": 0,
+    "finis": true,
+    "total": 34
+   }
+  },
+  "scelles : VALIDATION fermee pour l etape 5, etudes reservees, TEST, partitions disjointes": {
+   "resultat": "PASS"
+  }
+ },
+ "parametres_par_cellule": {
+  "12|24": {
+   "D": 17032,
+   "Pcal": 17040
+  },
+  "12|64": {
+   "D": 108447,
+   "Pcal": 106840
+  },
+  "12|128": {
+   "D": 418615,
+   "Pcal": 410264
+  },
+  "48|24": {
+   "D": 18040,
+   "Pcal": 18048
+  },
+  "48|64": {
+   "D": 111135,
+   "Pcal": 109528
+  },
+  "48|128": {
+   "D": 423991,
+   "Pcal": 415640
+  },
+  "288|24": {
+   "D": 18160,
+   "Pcal": 18168
+  },
+  "288|64": {
+   "D": 111455,
+   "Pcal": 109848
+  },
+  "288|128": {
+   "D": 424631,
+   "Pcal": 416280
+  },
+  "2016|24": {
+   "D": 19024,
+   "Pcal": 19032
+  },
+  "2016|64": {
+   "D": 113759,
+   "Pcal": 112152
+  },
+  "2016|128": {
+   "D": 429239,
+   "Pcal": 420888
+  }
+ },
+ "patch": {
+  "12": 4,
+  "48": 1,
+  "288": 6,
+  "2016": 42
+ },
+ "jetons": {
+  "12": 3,
+  "48": 48,
+  "288": 48,
+  "2016": 48
+ }
+}

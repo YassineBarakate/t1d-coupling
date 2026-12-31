@@ -1,0 +1,221 @@
+{
+ "quand": "2026-12-28T01:30:25",
+ "etape": "7B",
+ "question": "le terme de physique dans la perte, ou la facon dont le prior entre : lequel des deux produit le gain de Pin mesure a l etape 7 ? Pcal0 ne change QU UNE des deux choses.",
+ "protocole_sha256": "bf78428efc1454fcf8814ca60b1632bbe65cd6740d094118f87a0a7f88e67aa0",
+ "verrou_sha256": "a61beb47b297303baeb17f9271727a1b0f64e43e4c9d8721e925474dae3b3004",
+ "ouverture_de_VALIDATION": "sixieme du projet (3B, 3C, etape 5, 6C, etape 7, puis 7B) ; reproduction sur d autres sujets, pas un test independant",
+ "partitions": {
+  "DEV": {
+   "MARD_60_90_120": {
+    "D": 20.329747368,
+    "Pcal": 20.792250618,
+    "Pcal0": 20.629710763
+   },
+   "plancher_apparie_6c6": 1.02736,
+   "contraste_1_non_inferiorite": {
+    "statut": "RAPPORTE SEPAREMENT, condition d aucune lecture",
+    "marge_pct": -1.1375,
+    "gain_pct": -1.48097,
+    "IC95": [
+     -2.06454,
+     -0.89741
+    ],
+    "graines": [
+     1,
+     11
+    ],
+    "etablie": false,
+    "strictement_superieur": false,
+    "mesurable": "mesurable",
+    "mesurable_etape5": "NON MESURABLE"
+   },
+   "contraste_2_Pcal0_contre_Pcal": {
+    "gain_pct": 0.77992,
+    "IC95": [
+     0.41608,
+     1.14377
+    ],
+    "graines": [
+     11,
+     1
+    ],
+    "bootstrap_pct": 0.78173,
+    "sujets_ameliores_pct": 96.1,
+    "mesurable": "mesurable",
+    "mesurable_etape5": "NON MESURABLE"
+   },
+   "contraste_3_bascule": {
+    "Pcal": {
+     "5": 10.69603,
+     "10": 5.28441,
+     "15": 2.39768,
+     "30": -1.43798,
+     "60": -2.18179,
+     "90": -2.22579,
+     "120": -2.41581
+    },
+    "Pcal0": {
+     "5": 12.40784,
+     "10": 5.48912,
+     "15": 1.86802,
+     "30": -0.94877,
+     "60": -0.95036,
+     "90": -1.39892,
+     "120": -1.95328
+    }
+   },
+   "contraste_4_reprise": {
+    "bootstrap": -2.27501,
+    "bootstrap_attendu": -2.27501,
+    "test_t": -2.28229,
+    "test_t_attendu": -2.28229,
+    "ecart_bootstrap": 0.0,
+    "ecart_test_t": 0.0
+   },
+   "partage": {
+    "part_lambda": 0.351435,
+    "part_couplage": 0.648565,
+    "IC_i": [
+     0.186525,
+     0.516345
+    ],
+    "IC_ii": [
+     -0.428288,
+     0.633362
+    ],
+    "denominateurs_negatifs_en_ii": [
+     "829"
+    ]
+   },
+   "lecture": {
+    "laquelle": "C",
+    "texte": "part entre 25 et 75 % -> les deux contribuent ; l article rapporte le partage avec son IC",
+    "decidee_par": "la part de lambda ponctuelle, et elle seule"
+   },
+   "tau_60_90_120": {
+    "Pcal": 0.279584,
+    "Pord": 1.875715,
+    "Pin": -0.078522,
+    "Pcal0": 0.181329
+   }
+  },
+  "VALIDATION": {
+   "MARD_60_90_120": {
+    "D": 20.651975918,
+    "Pcal": 21.209254671,
+    "Pcal0": 21.039004435
+   },
+   "plancher_apparie_6c6": 1.15843,
+   "contraste_1_non_inferiorite": {
+    "statut": "RAPPORTE SEPAREMENT, condition d aucune lecture",
+    "marge_pct": -1.1375,
+    "gain_pct": -1.87987,
+    "IC95": [
+     -2.4661,
+     -1.29364
+    ],
+    "graines": [
+     0,
+     12
+    ],
+    "etablie": false,
+    "strictement_superieur": false,
+    "mesurable": "mesurable",
+    "mesurable_etape5": "NON MESURABLE"
+   },
+   "contraste_2_Pcal0_contre_Pcal": {
+    "gain_pct": 0.8007,
+    "IC95": [
+     0.42057,
+     1.18084
+    ],
+    "graines": [
+     11,
+     1
+    ],
+    "bootstrap_pct": 0.80272,
+    "sujets_ameliores_pct": 96.35,
+    "mesurable": "mesurable",
+    "mesurable_etape5": "NON MESURABLE"
+   },
+   "contraste_3_bascule": {
+    "Pcal": {
+     "5": 9.61733,
+     "10": 3.82488,
+     "15": 1.43291,
+     "30": -2.20497,
+     "60": -2.58446,
+     "90": -2.68073,
+     "120": -2.82493
+    },
+    "Pcal0": {
+     "5": 11.50258,
+     "10": 4.42691,
+     "15": 1.51213,
+     "30": -1.31288,
+     "60": -1.36735,
+     "90": -1.7496,
+     "120": -2.38266
+    }
+   },
+   "contraste_4_reprise": {
+    "bootstrap": -2.69843,
+    "bootstrap_attendu": -2.69843,
+    "test_t": -2.70561,
+    "test_t_attendu": -2.70561,
+    "ecart_bootstrap": 0.0,
+    "ecart_test_t": 0.0
+   },
+   "partage": {
+    "part_lambda": 0.305503,
+    "part_couplage": 0.694497,
+    "IC_i": [
+     0.159934,
+     0.451072
+    ],
+    "IC_ii": [
+     0.169978,
+     0.469963
+    ],
+    "denominateurs_negatifs_en_ii": []
+   },
+   "lecture": {
+    "laquelle": "C",
+    "texte": "part entre 25 et 75 % -> les deux contribuent ; l article rapporte le partage avec son IC",
+    "decidee_par": "la part de lambda ponctuelle, et elle seule"
+   },
+   "tau_60_90_120": {
+    "Pcal": 0.328096,
+    "Pord": 1.819984,
+    "Pin": -0.094754,
+    "Pcal0": 0.227862
+   }
+  }
+ },
+ "lecture_qui_s_applique": {
+  "par_partition": {
+   "DEV": "C",
+   "VALIDATION": "C"
+  },
+  "concordent": true,
+  "laquelle": "C",
+  "texte": "part entre 25 et 75 % -> les deux contribuent ; l article rapporte le partage avec son IC",
+  "regle": "LA PART DE LAMBDA SEULE. Le mandant a reecrit le §5 le 2026-12-27 pour fermer le trou que l assistant avait signale : aucun resultat ne peut sortir des quatre."
+ },
+ "non_inferiorite": {
+  "DEV": false,
+  "VALIDATION": false
+ },
+ "controles": {
+  "recalcul": {
+   "controles": 1476,
+   "hors_tolerance": 0,
+   "verdict": "ACCORD"
+  },
+  "integrite": "COMPLETE",
+  "lignes_DEV_inchangees_apres_le_gel": true,
+  "placebo_avant_les_contrastes": true,
+  "reprise_6C": "REGIME INCHANGE"
+ }
+}

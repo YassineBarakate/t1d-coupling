@@ -1,0 +1,134 @@
+{
+ "quand": "2026-12-28T00:09:00",
+ "entrainements_neufs": 12,
+ "secondes": 31463,
+ "reseaux_de_6C_intacts": 24,
+ "controle_2_2": {
+  "regle": "mandat 7B, §2.2 : max |phys| sur toutes les epoques des 12 reseaux doit valoir exactement 0,0",
+  "reseaux": 12,
+  "epoques": 300,
+  "max_phys": 0.0
+ },
+ "journal": [
+  {
+   "bras": "Pcal0",
+   "graine": 149,
+   "meilleure_epoque": 14,
+   "DEV_long": 20.605037421851748,
+   "secondes": 2585.405136199999,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "7bd97af277e062a2345204c5079c5a8d0fe5a2cbe9b4cc7e7771cafb19694f33"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 263,
+   "meilleure_epoque": 6,
+   "DEV_long": 20.550302444188677,
+   "secondes": 2541.7571530999994,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "7060c67e419776b3ed23a870d1053346ff503e7a0f169e97f7f5b9356aed1f21"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 397,
+   "meilleure_epoque": 8,
+   "DEV_long": 20.53949887227594,
+   "secondes": 2617.2523394999953,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "af063e0985d58a141852b85ac912864c44356587f45383d58ddfd01612de74d3"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 541,
+   "meilleure_epoque": 5,
+   "DEV_long": 20.67199137461972,
+   "secondes": 2663.5429695999956,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "cbef895fa225d554f986e892673e685893b228da47a5837a53219ba5a5442871"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 659,
+   "meilleure_epoque": 2,
+   "DEV_long": 20.798297914805445,
+   "secondes": 2666.8360569000142,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "b1719f481e25e81cc3986ed609ce13b52122f9364cb24169d9e55ad7a3c0f43a"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 787,
+   "meilleure_epoque": 4,
+   "DEV_long": 20.596692982352724,
+   "secondes": 2674.270232700008,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "ace466a5e72c9e869b3f7c6adb528550de3f1451ca0bd26746dba6372f794110"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 101,
+   "meilleure_epoque": 4,
+   "DEV_long": 20.685944974446418,
+   "secondes": 2682.5695305999943,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "9a61cf5cc3f44b6391e34fc622028843fb7287afe208d03e2ee645aaf333feee"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 647,
+   "meilleure_epoque": 6,
+   "DEV_long": 20.51022787931601,
+   "secondes": 2615.7832180000005,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "13f9851c3b31182fcc2b76b83ce14fba3a1e2334e4584b6a823676c2cf408d65"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 673,
+   "meilleure_epoque": 10,
+   "DEV_long": 20.57723971335302,
+   "secondes": 2570.0600111999847,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "39930bb6a873c65639e7cbd7592ded641ab300d26cd46fbccbbf1e6666c9f5fa"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 727,
+   "meilleure_epoque": 5,
+   "DEV_long": 20.630625252928837,
+   "secondes": 2630.8623500999965,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "f7cf8b935d724d1188bd893f9af1bcea9202f43b0039033ad13b5b1a7a91210d"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 829,
+   "meilleure_epoque": 10,
+   "DEV_long": 20.54049740993197,
+   "secondes": 2623.5256646000053,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "fb113f2e969a2eee07b3c1878f5e1f2910a83a60f4342f17e79d6f69a64a0b80"
+  },
+  {
+   "bras": "Pcal0",
+   "graine": 983,
+   "meilleure_epoque": 7,
+   "DEV_long": 20.579151816019042,
+   "secondes": 2571.0379113000163,
+   "parametres": 108696,
+   "phys_max": 0.0,
+   "sha_meilleur": "907ce51e264c34fbee4acd9c7c473dd60c303ffe69f7b482eee27a3d83b3ec61"
+  }
+ ]
+}

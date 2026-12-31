@@ -1,0 +1,66 @@
+{
+ "enveloppe_CSV": {
+  "tirages": 400000,
+  "gp_min": 0.04888168701798117,
+  "gp_non_positifs": 0,
+  "gp_non_finis": 0,
+  "ancrage_inexact_f64": 0,
+  "ancrage_inexact_f32": 0,
+  "gs_min": 0.03269247838020492,
+  "corr_non_positifs": 0,
+  "plancher_atteint": 0,
+  "somme_a_max": 35.580497016115714,
+  "ecart_recurrence_max": 4.263256414560601e-13,
+  "ecart_recurrence_hors_plancher": 4.263256414560601e-13,
+  "coef_a_min": 0.005173009043922008,
+  "coef_c_min": 0.03861953434007724
+ },
+ "boite_P5": {
+  "tirages": 400000,
+  "gp_min": 0.0021252494771033525,
+  "gp_non_positifs": 0,
+  "gp_non_finis": 0,
+  "ancrage_inexact_f64": 0,
+  "ancrage_inexact_f32": 0,
+  "gs_min": 0.006984112698281907,
+  "corr_non_positifs": 0,
+  "plancher_atteint": 55340,
+  "somme_a_max": 293.90001481929175,
+  "ecart_recurrence_max": 73.43988111746151,
+  "ecart_recurrence_hors_plancher": 5.115907697472721e-13,
+  "coef_a_min": 0.005182766629405773,
+  "coef_c_min": 0.023901740063680597
+ },
+ "panel_realiste": {
+  "somme_a_max": 3.7855475629995574,
+  "seuil_plancher": 46.051701859880914
+ },
+ "encadrement": {
+  "n": 5000004,
+  "bornes": [
+   0.30119421191220214,
+   3.3201169227365472
+  ],
+  "f64": {
+   "min": 0.30119421191220214,
+   "max": 3.3201169227365472,
+   "hors": 0,
+   "egalites": 684089
+  },
+  "f32": {
+   "min": 0.3011941909790039,
+   "max": 3.3201169967651367,
+   "bornes": [
+    0.3011941909790039,
+    3.3201169967651367
+   ],
+   "hors": 0,
+   "depassement_bornes_reelles": [
+    2.0933198230377315e-08,
+    7.402858948069024e-08
+   ],
+   "egalites": 1135737
+  },
+  "valeur_en_0": 1.0
+ }
+}

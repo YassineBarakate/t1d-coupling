@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-22T22:06:28",
+ "principal": {
+  "gain_relatif_pct": 0.03691275703519015,
+  "IC95_bas": -0.10007721916716894,
+  "IC95_haut": 0.2242425455515415,
+  "MARD_a": 20.896958794075044,
+  "MARD_b": 20.904675286072386,
+  "lecture": "EQUIVALENCE"
+ },
+ "par_etude": {
+  "Loop": {
+   "gain_relatif_pct": 0.0049795098206351085,
+   "IC95_bas": -0.15466991494029747,
+   "IC95_haut": 0.2299787727042889,
+   "lecture": "EQUIVALENCE"
+  },
+  "ReplaceBG": {
+   "gain_relatif_pct": 0.0071863022089391215,
+   "IC95_bas": -0.13356540047346876,
+   "IC95_haut": 0.14126025888368857,
+   "lecture": "EQUIVALENCE"
+  }
+ },
+ "general": false
+}

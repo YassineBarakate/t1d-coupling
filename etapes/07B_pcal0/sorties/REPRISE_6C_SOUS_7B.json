@@ -1,0 +1,80 @@
+{
+ "quand": "2026-12-27T15:22:03",
+ "verdict": "REGIME INCHANGE",
+ "regle": "mandat 7B, §2.1 : si ce controle echoue, arreter avant d entrainer",
+ "compare": "obs, phys, les 7 MARD du sous-echantillon de DEV, et DEV_long, a l epoque 1, contre fini.json de 6C",
+ "configuration": "chaque reseau est rejoue dans SA configuration de 6C : D a lambda = 0 et Pcal a lambda = 0,003 avec avec_q = True. LAM[\"Pcal\"] n est pas modifie par l etape 7B ; Pcal0 est un bras nouveau ajoute a cote.",
+ "modeles7b_sha256": "0bd2a09b45809d1696291970579117484ec5b0b0431c2574d53d84e78c65c7fc",
+ "reseaux": [
+  {
+   "bras": "D",
+   "graine": 149,
+   "lambda_employe": 0.0,
+   "avec_q": false,
+   "obs_6C": 0.09924084693193436,
+   "obs_7B": 0.09924084693193436,
+   "ecart_obs": 0.0,
+   "phys_6C": 0.0,
+   "phys_7B": 0.0,
+   "ecart_phys": 0.0,
+   "DEV_6C": [
+    2.5621,
+    4.147,
+    6.1082,
+    10.8852,
+    17.263,
+    21.1409,
+    23.2059
+   ],
+   "DEV_7B": [
+    2.5621,
+    4.147,
+    6.1082,
+    10.8852,
+    17.263,
+    21.1409,
+    23.2059
+   ],
+   "ecart_DEV": 0.0,
+   "DEV_long_6C": 20.53662630565625,
+   "DEV_long_7B": 20.53662630565625,
+   "ecart_DEV_long": 0.0,
+   "identique": true
+  },
+  {
+   "bras": "Pcal",
+   "graine": 149,
+   "lambda_employe": 0.003,
+   "avec_q": true,
+   "obs_6C": 0.09948467463254929,
+   "obs_7B": 0.09948467463254929,
+   "ecart_obs": 0.0,
+   "phys_6C": 0.26548898220062256,
+   "phys_7B": 0.26548898220062256,
+   "ecart_phys": 0.0,
+   "DEV_6C": [
+    1.9403,
+    3.9002,
+    5.9132,
+    11.0366,
+    17.5526,
+    21.4894,
+    23.9126
+   ],
+   "DEV_7B": [
+    1.9403,
+    3.9002,
+    5.9132,
+    11.0366,
+    17.5526,
+    21.4894,
+    23.9126
+   ],
+   "ecart_DEV": 0.0,
+   "DEV_long_6C": 20.98484002101628,
+   "DEV_long_7B": 20.98484002101628,
+   "ecart_DEV_long": 0.0,
+   "identique": true
+  }
+ ]
+}

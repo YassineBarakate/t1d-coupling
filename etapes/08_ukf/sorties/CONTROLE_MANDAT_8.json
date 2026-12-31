@@ -1,0 +1,222 @@
+{
+ "quand": "2026-12-28T13:55:33",
+ "pieces": 26,
+ "ecarts": 0,
+ "verdict": "CONFORME",
+ "denominateurs_de_tau_DEV": {
+  "5": 0.073663588,
+  "10": 0.346747907,
+  "15": 0.595222707,
+  "30": 1.287633403,
+  "60": 1.804820606,
+  "90": 1.666571738,
+  "120": 1.491265553,
+  "60-90-120": 1.654252632
+ },
+ "detail": [
+  {
+   "piece": "§5 Phi a 5 min sur DEV",
+   "attendu": 2.106,
+   "lu": 2.1059,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§5 Phi a 10 min sur DEV",
+   "attendu": 4.203,
+   "lu": 4.2033,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§6 persistance 60-90-120 sur DEV",
+   "attendu": 25.828,
+   "lu": 25.82759363294358,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§6 D 60-90-120 sur DEV",
+   "attendu": 20.329747,
+   "lu": 20.329747367690995,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§6 Phi 60-90-120 sur DEV (denominateur de tau)",
+   "attendu": 21.984,
+   "lu": 21.984,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 SS = [1, 1, 1, 0.10, 50, 50]",
+   "attendu": [
+    1.0,
+    1.0,
+    1.0,
+    0.1,
+    50.0,
+    50.0
+   ],
+   "lu": [
+    1.0,
+    1.0,
+    1.0,
+    0.1,
+    50.0,
+    50.0
+   ],
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 SS present a l identique dans 3B, 3C et l etape 5",
+   "attendu": true,
+   "lu": true,
+   "accord": true,
+   "note": "{'3B': True, '3C': True, 'etape 5': True}"
+  },
+  {
+   "piece": "§3 TRAIN : sujets du decoupage",
+   "attendu": 696,
+   "lu": 696,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "    DEV : sujets du decoupage",
+   "attendu": 77,
+   "lu": 77,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3/§4 TRAIN : origines RETENUES (retenu.npy)",
+   "attendu": 885890,
+   "lu": 885890,
+   "accord": true,
+   "note": "c est le compte du mandat : celui qu emploient les reseaux"
+  },
+  {
+   "piece": "    TRAIN : origines STOCKEES (patients.pkl)",
+   "attendu": null,
+   "lu": 1620981,
+   "accord": true,
+   "note": "plafond de d_plafond.py applique a TRAIN seulement"
+  },
+  {
+   "piece": "    TRAIN : sujets AVEC au moins une origine",
+   "attendu": null,
+   "lu": 691,
+   "accord": true,
+   "note": "696 au decoupage"
+  },
+  {
+   "piece": "§3/§4 DEV : origines RETENUES (retenu.npy)",
+   "attendu": 853279,
+   "lu": 853279,
+   "accord": true,
+   "note": "c est le compte du mandat : celui qu emploient les reseaux"
+  },
+  {
+   "piece": "    DEV : origines STOCKEES (patients.pkl)",
+   "attendu": null,
+   "lu": 853279,
+   "accord": true,
+   "note": "plafond de d_plafond.py applique a TRAIN seulement"
+  },
+  {
+   "piece": "    DEV : sujets AVEC au moins une origine",
+   "attendu": null,
+   "lu": 77,
+   "accord": true,
+   "note": "77 au decoupage"
+  },
+  {
+   "piece": "§1 initial_states contient « [-3,-2,-1,0] »",
+   "attendu": true,
+   "lu": true,
+   "accord": true,
+   "note": "§Objet : quatre dernieres mesures CGM"
+  },
+  {
+   "piece": "§1 initial_states contient « [-.06,-.02,.02,.06] »",
+   "attendu": true,
+   "lu": true,
+   "accord": true,
+   "note": "les poids de la pente"
+  },
+  {
+   "piece": "§1 initial_states contient « K.tauC * slope »",
+   "attendu": true,
+   "lu": true,
+   "accord": true,
+   "note": "gp0 = g + tauC * pente"
+  },
+  {
+   "piece": "§1 initial_states contient « physical.cascade »",
+   "attendu": true,
+   "lu": true,
+   "accord": true,
+   "note": "la cascade vient de la recursion, pas de 4 points"
+  },
+  {
+   "piece": "§1 tauC",
+   "attendu": 8.2237,
+   "lu": 8.2237,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§1 nombre d etats",
+   "attendu": 8,
+   "lu": 8,
+   "accord": true,
+   "note": "('Gp', 'S1', 'S2', 'I', 'X_sur_kI', 'Q1_sur_Ag', 'Q2_sur_Ag', 'Gs')"
+  },
+  {
+   "piece": "§4 points sigma d un UKF a 8 etats",
+   "attendu": 17,
+   "lu": 17,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§1 theta de 3C present",
+   "attendu": true,
+   "lu": true,
+   "accord": true,
+   "note": "T1D_V6_ETAPE_3C\\donnees_privees\\TRAIN_CAL\\theta_PCAL.npy"
+  },
+  {
+   "piece": "§1 operateur capteur repris, non reinvente",
+   "attendu": true,
+   "lu": true,
+   "accord": true,
+   "note": "v5_final.py sha 966b9a4411dbb3bb"
+  },
+  {
+   "piece": "§6 denominateurs de tau identiques a TAU_7B.csv",
+   "attendu": 0.0,
+   "lu": 0.0,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 variance du capteur sur TRAIN",
+   "attendu": "a estimer",
+   "lu": {
+    "triplets": 3309370,
+    "ecart_type_d2": 0.23268259787723886,
+    "sigma_MAD": 0.03359763834312964,
+    "R_MAD": 0.0011288013022357352,
+    "sigma_std": 0.09499227280407326,
+    "R_std": 0.009023531892483476,
+    "variance_quantification": 0.00025675640879603036
+   },
+   "accord": true,
+   "note": "la difference seconde majore sigma par la courbure reelle du glucose ; la version MAD est robuste aux repas et aux bolus, ou la courbure est forte"
+  }
+ ]
+}

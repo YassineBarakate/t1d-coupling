@@ -1,0 +1,225 @@
+{
+ "quand": "2026-12-26T10:51:48",
+ "verdict": "ECARTS",
+ "statut": "relecture, aucun calcul",
+ "controles": [
+  {
+   "quoi": "rapport_amplitude|Pcal|15",
+   "mandat": 0.542,
+   "source": 0.5423,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "rapport_median",
+   "conforme": true
+  },
+  {
+   "quoi": "mauvais_sens|Pcal|15",
+   "mandat": 32.8,
+   "source": 32.804,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "mauvais_sens_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "rapport_amplitude|Pord|15",
+   "mandat": 1.172,
+   "source": 1.1724,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "rapport_median",
+   "conforme": true
+  },
+  {
+   "quoi": "mauvais_sens|Pord|15",
+   "mandat": 40.2,
+   "source": 40.236,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "mauvais_sens_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "rapport_amplitude|Pcal|30",
+   "mandat": 0.52,
+   "source": 0.5204,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "rapport_median",
+   "conforme": true
+  },
+  {
+   "quoi": "mauvais_sens|Pcal|30",
+   "mandat": 35.6,
+   "source": 35.585,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "mauvais_sens_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "rapport_amplitude|Pord|30",
+   "mandat": 1.449,
+   "source": 1.4491,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "rapport_median",
+   "conforme": true
+  },
+  {
+   "quoi": "mauvais_sens|Pord|30",
+   "mandat": 40.0,
+   "source": 40.008,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "mauvais_sens_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "rapport_amplitude|Pcal|60",
+   "mandat": 0.554,
+   "source": 0.5539,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "rapport_median",
+   "conforme": true
+  },
+  {
+   "quoi": "mauvais_sens|Pcal|60",
+   "mandat": 36.0,
+   "source": 36.039,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "mauvais_sens_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "rapport_amplitude|Pord|60",
+   "mandat": 1.421,
+   "source": 1.4206,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "rapport_median",
+   "conforme": true
+  },
+  {
+   "quoi": "mauvais_sens|Pord|60",
+   "mandat": 36.9,
+   "source": 36.893,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "mauvais_sens_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "rapport_amplitude|Pcal|120",
+   "mandat": 0.629,
+   "source": 0.6294,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "rapport_median",
+   "conforme": true
+  },
+  {
+   "quoi": "mauvais_sens|Pcal|120",
+   "mandat": 34.2,
+   "source": 34.182,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "mauvais_sens_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "rapport_amplitude|Pord|120",
+   "mandat": 1.187,
+   "source": 1.1869,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "rapport_median",
+   "conforme": true
+  },
+  {
+   "quoi": "mauvais_sens|Pord|120",
+   "mandat": 33.3,
+   "source": 33.319,
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "mauvais_sens_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "Pord_pire_que_persistance_des_10min",
+   "mandat": ">= 10 min",
+   "source": "horizons perdants : [10, 15, 30, 60, 90, 120]",
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "MARD_prior_nu vs MARD_persistance",
+   "conforme": true
+  },
+  {
+   "quoi": "Pcal_bat_persistance_partout",
+   "mandat": "7 horizons sur 7",
+   "source": "horizons gagnants : [5, 10, 15, 30, 60, 90, 120]",
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "MARD_prior_nu vs MARD_persistance",
+   "conforme": true
+  },
+  {
+   "quoi": "part_hausses_sans_repas|DEV",
+   "mandat": 48.0,
+   "source": 48.241,
+   "fichier": "QUALITE_JOURNAUX_6D.csv",
+   "colonne": "somme(hausses_sans_repas_tous)/somme(hausses_tous)",
+   "conforme": true
+  },
+  {
+   "quoi": "agregat_JSON_coherent|DEV",
+   "mandat": 48.241,
+   "source": 48.241,
+   "fichier": "QUALITE_JOURNAUX_6D.json",
+   "colonne": "part_globale_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "part_hausses_sans_repas|TRAIN",
+   "mandat": 48.0,
+   "source": 48.201,
+   "fichier": "QUALITE_JOURNAUX_6D.csv",
+   "colonne": "somme(hausses_sans_repas_tous)/somme(hausses_tous)",
+   "conforme": true
+  },
+  {
+   "quoi": "agregat_JSON_coherent|TRAIN",
+   "mandat": 48.201,
+   "source": 48.201,
+   "fichier": "QUALITE_JOURNAUX_6D.json",
+   "colonne": "part_globale_pct",
+   "conforme": true
+  },
+  {
+   "quoi": "facteur_kappa_I",
+   "mandat": 3.8,
+   "source": 8.9521,
+   "fichier": "theta_PCAL.npy / theta_SGFIXE.npy (TRAIN, r100)",
+   "colonne": "mediane de kappa_I",
+   "conforme": false
+  },
+  {
+   "quoi": "facteur_SG",
+   "mandat": "(non cite par le mandat)",
+   "source": 3.8433,
+   "fichier": "theta_PCAL.npy / theta_SGFIXE.npy (TRAIN, r100)",
+   "colonne": "mediane de SG",
+   "conforme": null
+  }
+ ],
+ "facteurs_parametres": {
+  "kappa_I": {
+   "mediane_Pcal": 0.008505,
+   "mediane_Pord": 0.076139,
+   "rapport_des_medianes": 8.9521,
+   "mediane_du_rapport_par_sujet": 8.6206
+  },
+  "kappa_M": {
+   "mediane_Pcal": 0.008095,
+   "mediane_Pord": 0.063089,
+   "rapport_des_medianes": 7.7931,
+   "mediane_du_rapport_par_sujet": 8.2611
+  },
+  "Gref": {
+   "mediane_Pcal": 7.285983,
+   "mediane_Pord": 9.593211,
+   "rapport_des_medianes": 1.3167,
+   "mediane_du_rapport_par_sujet": 1.3092
+  },
+  "SG": {
+   "mediane_Pcal": 0.005204,
+   "mediane_Pord": 0.02,
+   "rapport_des_medianes": 3.8433,
+   "mediane_du_rapport_par_sujet": 3.8433
+  }
+ }
+}

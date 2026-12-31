@@ -1,0 +1,44 @@
+{
+ "contraste_principal": {
+  "contraste": "Pcal 288/64 contre D 288/64",
+  "horizon": "60-90-120",
+  "MARD_a": 20.781777319,
+  "MARD_b": 20.313844877,
+  "gain_relatif_pct": -2.30351,
+  "IC95_bas": -3.26594,
+  "IC95_haut": -1.4413,
+  "p_bootstrap": 0.0002,
+  "plancher_graines_pct": 1.09764,
+  "mesurable": "mesurable",
+  "lecture": "PERTE"
+ },
+ "regimes": {
+  "configuration de 3C": [
+   12,
+   24
+  ],
+  "cellule retenue": [
+   288,
+   64
+  ]
+ },
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787
+ ],
+ "sujets": 77,
+ "tirages": 5000,
+ "regles": "identiques a 3B (evaluer.py), seuil de 1 %",
+ "placebo_avant_tout": "le plancher de bruit entre graines a ete calcule et ecrit avant la lecture du contraste ; un effet qui ne depasse pas deux fois ce plancher est declare NON MESURABLE",
+ "plancher_par_bras_et_regime_pct": {
+  "D 12/24": 4.08638,
+  "D 288/64": 1.09764,
+  "Pcal 12/24": 1.24437,
+  "Pcal 288/64": 0.61021
+ },
+ "VALIDATION": "fermee : ce jugement ne porte que sur DEV"
+}

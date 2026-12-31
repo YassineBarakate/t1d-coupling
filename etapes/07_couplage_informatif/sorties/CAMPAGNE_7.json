@@ -1,0 +1,116 @@
+{
+ "quand": "2026-12-26T22:57:19",
+ "entrainements_neufs": 12,
+ "secondes": 31526,
+ "reseaux_de_6C_intacts": 24,
+ "journal": [
+  {
+   "bras": "Pin",
+   "graine": 149,
+   "meilleure_epoque": 4,
+   "DEV_long": 20.085032990063763,
+   "secondes": 2614.918373399996,
+   "parametres": 114503,
+   "sha_meilleur": "062799a81e59d249a74fba4b156c688853fc47925710b46828d8bcedb90802f9"
+  },
+  {
+   "bras": "Pin",
+   "graine": 263,
+   "meilleure_epoque": 6,
+   "DEV_long": 20.09455052454707,
+   "secondes": 2614.8150647999573,
+   "parametres": 114503,
+   "sha_meilleur": "e25bf0d5ffc18f81a83ded9d39fce07379d0ed3fd2d4a6b7d71e4f89087e8151"
+  },
+  {
+   "bras": "Pin",
+   "graine": 397,
+   "meilleure_epoque": 9,
+   "DEV_long": 20.010901517403738,
+   "secondes": 2613.6605683000234,
+   "parametres": 114503,
+   "sha_meilleur": "d2b37e446fc16ba85827ebe0d00c47b18993f689747d1a114027f9905440a709"
+  },
+  {
+   "bras": "Pin",
+   "graine": 541,
+   "meilleure_epoque": 3,
+   "DEV_long": 20.1534722528893,
+   "secondes": 2603.0657032000163,
+   "parametres": 114503,
+   "sha_meilleur": "139374aa179ef701bf65cdbf7a42f878a590cfd2dce585bd42bec8303e9efcf9"
+  },
+  {
+   "bras": "Pin",
+   "graine": 659,
+   "meilleure_epoque": 2,
+   "DEV_long": 20.189004364983788,
+   "secondes": 2635.126902900025,
+   "parametres": 114503,
+   "sha_meilleur": "9517c93603690c6109d049a48b75d05a1b617bca7d1eed1d81b1fd0b8ce37b25"
+  },
+  {
+   "bras": "Pin",
+   "graine": 787,
+   "meilleure_epoque": 5,
+   "DEV_long": 20.286127602648566,
+   "secondes": 2613.8004965,
+   "parametres": 114503,
+   "sha_meilleur": "f6837817c3e8c0ce1ba6ee0c4c483a9660a35cba062d53e10c8cf57a85eeeaa0"
+  },
+  {
+   "bras": "Pin",
+   "graine": 101,
+   "meilleure_epoque": 3,
+   "DEV_long": 20.27353414384468,
+   "secondes": 2591.330263400014,
+   "parametres": 114503,
+   "sha_meilleur": "9e00f68fb4d5f490cef6959b9a904780617f7647101f7c6d2022d9c1ef2fc09d"
+  },
+  {
+   "bras": "Pin",
+   "graine": 647,
+   "meilleure_epoque": 4,
+   "DEV_long": 20.18213391365273,
+   "secondes": 2657.167634199999,
+   "parametres": 114503,
+   "sha_meilleur": "8dd0808380ee21eb9f6843bff922ad621396b1756e7b85fb83156f20c861d26f"
+  },
+  {
+   "bras": "Pin",
+   "graine": 673,
+   "meilleure_epoque": 2,
+   "DEV_long": 20.21689623600872,
+   "secondes": 2616.1355233000068,
+   "parametres": 114503,
+   "sha_meilleur": "8070f27b5a194e835d4b1e24775cb46a07e287c274805b5198be0628538b67d3"
+  },
+  {
+   "bras": "Pin",
+   "graine": 727,
+   "meilleure_epoque": 8,
+   "DEV_long": 20.024185407783932,
+   "secondes": 2945.824216799985,
+   "parametres": 114503,
+   "sha_meilleur": "344e4bbe9e9683dece5d755fa7e8ffc7bbc25c1ab8d22759269c6943e315734b"
+  },
+  {
+   "bras": "Pin",
+   "graine": 829,
+   "meilleure_epoque": 4,
+   "DEV_long": 20.181626803580638,
+   "secondes": 2497.4510137000034,
+   "parametres": 114503,
+   "sha_meilleur": "afc92e9a23d8e39746355552dfb9d39492a3ac5931ed33ce977c334cfd1e0b1a"
+  },
+  {
+   "bras": "Pin",
+   "graine": 983,
+   "meilleure_epoque": 3,
+   "DEV_long": 20.36278703480201,
+   "secondes": 2500.5655697000184,
+   "parametres": 114503,
+   "sha_meilleur": "9e6d2755d068f1aafd3b116889bd68a69d177911a5951573fb74a35a205fc9df"
+  }
+ ]
+}

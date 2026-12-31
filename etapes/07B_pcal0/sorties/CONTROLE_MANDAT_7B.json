@@ -1,0 +1,520 @@
+{
+ "quand": "2026-12-27T15:03:16",
+ "pieces": 43,
+ "ecarts": 3,
+ "verdict": "3 ECART(S)",
+ "bascule_de_Pcal": {
+  "DEV": {
+   "gains": {
+    "5": 11.18548,
+    "10": 5.46515,
+    "15": 2.49293,
+    "30": -1.39557,
+    "60": -2.16844,
+    "90": -2.21317,
+    "120": -2.40906
+   },
+   "changements_de_signe_avant": [
+    "30"
+   ]
+  },
+  "VALIDATION": {
+   "gains": {
+    "5": 10.15446,
+    "10": 3.97049,
+    "15": 1.51646,
+    "30": -2.17439,
+    "60": -2.57001,
+    "90": -2.67296,
+    "120": -2.81602
+   },
+   "changements_de_signe_avant": [
+    "30"
+   ]
+  }
+ },
+ "prior_de_Pcal_en_6D": {
+  "DEV": {
+   "5": {
+    "rapport_median": 0.59,
+    "mauvais_sens_pct": 31.514,
+    "MARD_prior_nu": 2.0569,
+    "MARD_persistance": 2.7382
+   },
+   "10": {
+    "rapport_median": 0.5808,
+    "mauvais_sens_pct": 31.408,
+    "MARD_prior_nu": 4.1441,
+    "MARD_persistance": 5.1839
+   },
+   "15": {
+    "rapport_median": 0.5423,
+    "mauvais_sens_pct": 32.804,
+    "MARD_prior_nu": 6.2158,
+    "MARD_persistance": 7.4151
+   },
+   "30": {
+    "rapport_median": 0.5204,
+    "mauvais_sens_pct": 35.585,
+    "MARD_prior_nu": 11.6022,
+    "MARD_persistance": 13.0124
+   },
+   "60": {
+    "rapport_median": 0.5539,
+    "mauvais_sens_pct": 36.039,
+    "MARD_prior_nu": 18.6656,
+    "MARD_persistance": 21.0077
+   },
+   "90": {
+    "rapport_median": 0.5902,
+    "mauvais_sens_pct": 35.111,
+    "MARD_prior_nu": 22.2901,
+    "MARD_persistance": 26.1082
+   },
+   "120": {
+    "rapport_median": 0.6294,
+    "mauvais_sens_pct": 34.182,
+    "MARD_prior_nu": 24.2652,
+    "MARD_persistance": 29.6284
+   }
+  },
+  "VALIDATION": {
+   "5": {
+    "rapport_median": 0.8637,
+    "mauvais_sens_pct": 31.667,
+    "MARD_prior_nu": 2.0903,
+    "MARD_persistance": 2.7824
+   },
+   "10": {
+    "rapport_median": 0.5653,
+    "mauvais_sens_pct": 31.465,
+    "MARD_prior_nu": 4.2117,
+    "MARD_persistance": 5.2666
+   },
+   "15": {
+    "rapport_median": 0.5277,
+    "mauvais_sens_pct": 32.784,
+    "MARD_prior_nu": 6.3152,
+    "MARD_persistance": 7.5365
+   },
+   "30": {
+    "rapport_median": 0.5055,
+    "mauvais_sens_pct": 35.295,
+    "MARD_prior_nu": 11.7697,
+    "MARD_persistance": 13.2462
+   },
+   "60": {
+    "rapport_median": 0.5378,
+    "mauvais_sens_pct": 35.374,
+    "MARD_prior_nu": 18.8712,
+    "MARD_persistance": 21.4355
+   },
+   "90": {
+    "rapport_median": 0.5937,
+    "mauvais_sens_pct": 34.251,
+    "MARD_prior_nu": 22.4507,
+    "MARD_persistance": 26.6142
+   },
+   "120": {
+    "rapport_median": 0.6272,
+    "mauvais_sens_pct": 33.273,
+    "MARD_prior_nu": 24.4,
+    "MARD_persistance": 30.1273
+   }
+  }
+ },
+ "prior_nu_bat_la_persistance": {
+  "DEV": true,
+  "VALIDATION": true
+ },
+ "mediane_Pcal_6C_secondes": 2535.0374467,
+ "detail": [
+  {
+   "piece": "§1 borne basse du facteur",
+   "ecrit": 0.30119,
+   "lu": 0.30119421191220214,
+   "ecart": 4.211912202123358e-06,
+   "tolerance": 5.000001000000001e-06,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§1 borne haute du facteur",
+   "ecrit": 3.32012,
+   "lu": 3.3201169227365472,
+   "ecart": 3.0772634529441234e-06,
+   "tolerance": 5.000001000000001e-06,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§1 parametres de Pcal",
+   "ecrit": 108696.0,
+   "lu": 108696.0,
+   "ecart": 0.0,
+   "tolerance": 0.500000000001,
+   "accord": true,
+   "note": "Pcal0 les a par construction : modeles6c branche sur bras == \"D\", donc tout bras qui n est pas D recoit h = 128 et 24 sorties"
+  },
+  {
+   "piece": "§1 parametres de l encodeur",
+   "ecrit": 94336.0,
+   "lu": 94336.0,
+   "ecart": 0.0,
+   "tolerance": 0.500000000001,
+   "accord": true,
+   "note": "lu dans CAPACITE_7.detail"
+  },
+  {
+   "piece": "§1 largeur de la tete de Pcal",
+   "ecrit": 128.0,
+   "lu": 128.0,
+   "ecart": 0.0,
+   "tolerance": 0.500000000001,
+   "accord": true,
+   "note": "h = round((63 si D sinon 48) * w / 24), modeles6c.py ligne 68"
+  },
+  {
+   "piece": "§1 sorties de la tete de Pcal",
+   "ecrit": 24.0,
+   "lu": 24.0,
+   "ecart": 0.0,
+   "tolerance": 0.500000000001,
+   "accord": true,
+   "note": "n = 7 si D sinon 24, meme ligne"
+  },
+  {
+   "piece": "§1 regime, contexte",
+   "ecrit": "288 pas / largeur 64 / patch 12 / 24 jetons",
+   "lu": "etape 5 : contexte 288 pas, largeur 64, patch 12, 24 jetons",
+   "ecart": NaN,
+   "tolerance": NaN,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§1 decoupage",
+   "ecrit": "TRAIN 696, DEV 77, VALIDATION 137",
+   "lu": "DECOUPAGE_3B_LOCK : TRAIN 696, DEV 77, VALIDATION 137",
+   "ecart": NaN,
+   "tolerance": NaN,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§1 lot",
+   "ecrit": 2048.0,
+   "lu": 2048.0,
+   "ecart": 0.0,
+   "tolerance": 0.500000000001,
+   "accord": true,
+   "note": "BATCH de modeles6c.py, repris tel quel"
+  },
+  {
+   "piece": "§1 epoques",
+   "ecrit": 25.0,
+   "lu": 25.0,
+   "ecart": 0.0,
+   "tolerance": 0.500000000001,
+   "accord": true,
+   "note": "EPOCHS de modeles6c.py"
+  },
+  {
+   "piece": "§1 ordre des graines \"employe depuis 6C\"",
+   "ecrit": "[101, 149, 263, 397, 541, 647, 659, 673, 727, 787, 829, 983]",
+   "lu": "[149, 263, 397, 541, 659, 787, 101, 647, 673, 727, 829, 983]",
+   "ecart": NaN,
+   "tolerance": NaN,
+   "accord": false,
+   "note": "le mandat donne les 12 graines TRIEES ; l ordre reellement employe depuis 6C est celui du verrou, les 6 de l etape 5 puis les 6 ajoutees en 6C. Sans consequence : les tests sont apparies par graine, donc invariants a l ordre."
+  },
+  {
+   "piece": "§1 ensemble des graines",
+   "ecrit": "[101, 149, 263, 397, 541, 647, 659, 673, 727, 787, 829, 983]",
+   "lu": "[101, 149, 263, 397, 541, 647, 659, 673, 727, 787, 829, 983]",
+   "ecart": NaN,
+   "tolerance": NaN,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§4 MARD Pcal DEV",
+   "ecrit": 20.792250618,
+   "lu": 20.792250617666667,
+   "ecart": 3.33333360913457e-10,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§4 MARD D DEV",
+   "ecrit": 20.329747368,
+   "lu": 20.32974736775,
+   "ecart": 2.5000090886351245e-10,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§4 exces de Pcal sur D, DEV",
+   "ecrit": 0.46250325,
+   "lu": 0.4625032499166686,
+   "ecart": 8.333139733807116e-11,
+   "tolerance": 5.001e-09,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§4 MARD Pcal VALIDATION",
+   "ecrit": 21.209254671,
+   "lu": 21.209254671083333,
+   "ecart": 8.333245204994455e-11,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§4 MARD D VALIDATION",
+   "ecrit": 20.651975918,
+   "lu": 20.65197591825,
+   "ecart": 2.4999735614983365e-10,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§4 exces de Pcal sur D, VALIDATION",
+   "ecrit": 0.55727875,
+   "lu": 0.5572787528333336,
+   "ecart": 2.8333335677643845e-09,
+   "tolerance": 5.001e-09,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 reprise Pcal contre D, bootstrap, DEV",
+   "ecrit": -2.27501,
+   "lu": -2.27501,
+   "ecart": 0.0,
+   "tolerance": 5.000001000000001e-06,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 reprise Pcal contre D, test t, DEV",
+   "ecrit": -2.28229,
+   "lu": -2.28229,
+   "ecart": 0.0,
+   "tolerance": 5.000001000000001e-06,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 reprise Pcal contre D, bootstrap, VALIDATION",
+   "ecrit": -2.69843,
+   "lu": -2.69843,
+   "ecart": 0.0,
+   "tolerance": 5.000001000000001e-06,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 reprise Pcal contre D, test t, VALIDATION",
+   "ecrit": -2.70561,
+   "lu": -2.70561,
+   "ecart": 0.0,
+   "tolerance": 5.000001000000001e-06,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 bascule de Pcal, DEV",
+   "ecrit": "entre 15 et 30 min",
+   "lu": "changement de signe avant ['30']",
+   "ecart": NaN,
+   "tolerance": NaN,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§3 bascule de Pcal, VALIDATION",
+   "ecrit": "entre 15 et 30 min",
+   "lu": "changement de signe avant ['30']",
+   "ecart": NaN,
+   "tolerance": NaN,
+   "accord": true,
+   "note": ""
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, DEV 5",
+   "ecrit": 2.1059,
+   "lu": 2.1059,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, DEV 10",
+   "ecrit": 4.2033,
+   "lu": 4.2033,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, DEV 15",
+   "ecrit": 6.2806,
+   "lu": 6.2806,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, DEV 30",
+   "ecrit": 11.6779,
+   "lu": 11.6779,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, DEV 60",
+   "ecrit": 18.7961,
+   "lu": 18.7961,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, DEV 90",
+   "ecrit": 22.5307,
+   "lu": 22.5307,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, DEV 120",
+   "ecrit": 24.6251,
+   "lu": 24.6251,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, DEV 60-90-120",
+   "ecrit": 21.984,
+   "lu": 21.984,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, VALIDATION 5",
+   "ecrit": 2.1391,
+   "lu": 2.1391,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, VALIDATION 10",
+   "ecrit": 4.2692,
+   "lu": 4.2692,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, VALIDATION 15",
+   "ecrit": 6.3702,
+   "lu": 6.3702,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, VALIDATION 30",
+   "ecrit": 11.8624,
+   "lu": 11.8624,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, VALIDATION 60",
+   "ecrit": 19.1335,
+   "lu": 19.1335,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, VALIDATION 90",
+   "ecrit": 22.907,
+   "lu": 22.907,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, VALIDATION 120",
+   "ecrit": 25.0111,
+   "lu": 25.0111,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§7 prior nu Pcal inchange, VALIDATION 60-90-120",
+   "ecrit": 22.3505,
+   "lu": 22.3505,
+   "ecart": 0.0,
+   "tolerance": 5.01e-10,
+   "accord": true,
+   "note": "la valeur du tableau consolide est bien celle de 6E, non recalculee"
+  },
+  {
+   "piece": "§6 \"aux horizons longs le prior derive dans le mauvais sens\"",
+   "ecrit": "prior de Pcal dans le mauvais sens aux horizons longs",
+   "lu": "rapport d amplitude median 0,55-0,63 (amplitude TROP PETITE, pas inversee) ; mauvais sens 34-36 % des origines a 60-120 min ; et le prior nu de Pcal bat la persistance aux 7 horizons sur les deux partitions : {'DEV': True, 'VALIDATION': True}",
+   "ecart": NaN,
+   "tolerance": NaN,
+   "accord": false,
+   "note": "le mandat decrit Pord, pas Pcal. Pour Pcal le defaut mesure en 6D/6E est une amplitude trop PETITE (rapport 0,52 a 0,63), pas une derive inversee. Le prior nu de Pcal reste toutefois moins bon que D aux horizons longs, donc la conclusion du §6 tient ; c est sa justification qui est a reformuler."
+  },
+  {
+   "piece": "§11 duree, 12 entrainements (h)",
+   "ecrit": 9.0,
+   "lu": 8.450124822333335,
+   "ecart": 0.5498751776666655,
+   "tolerance": 0.500000000001,
+   "accord": false,
+   "note": "mediane de Pcal en 6C = 2535.0 s par reseau, sur 12 reseaux"
+  },
+  {
+   "piece": "§8 VALIDATION, compte des ouvertures",
+   "ecrit": "6e ouverture (3B, 3C, etape 5, 6C, 7, puis 7B)",
+   "lu": "verrous d ouverture trouves : ['etape 5', '6C', 'etape 7'] (3C non verifie ici)",
+   "ecart": NaN,
+   "tolerance": NaN,
+   "accord": true,
+   "note": "le compte du mandat est coherent avec les verrous presents"
+  }
+ ]
+}

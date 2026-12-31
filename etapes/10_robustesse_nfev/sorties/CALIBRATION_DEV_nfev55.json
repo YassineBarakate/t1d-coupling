@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-30T15:43:38",
+ "partition": "DEV",
+ "budget_nfev": 55,
+ "sujets": 77,
+ "origines": 7700,
+ "secondes": 4.4,
+ "replis": {
+  "PCAL": 0,
+  "M": 0
+ },
+ "status_retenu_non_positif": {
+  "PCAL": 0,
+  "M": 0
+ },
+ "sujets_avec_un_depart_non_positif": {
+  "PCAL": 0,
+  "M": 0
+ },
+ "departs_non_positifs": {
+  "PCAL": 0,
+  "M": 0
+ },
+ "departs_par_sujet": 3,
+ "nfev_median": {
+  "PCAL": 9,
+  "M": 6
+ },
+ "nfev_q90": {
+  "PCAL": 13,
+  "M": 7
+ },
+ "nfev_au_budget": {
+  "PCAL": 0,
+  "M": 0
+ },
+ "cout_median": {
+  "PCAL": 0.01071502,
+  "M": 0.01125976
+ }
+}

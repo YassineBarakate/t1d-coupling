@@ -1,0 +1,102 @@
+partition,quoi,cle,recalcul,rapport,ecart,tolerance,accord,marge
+DEV,hausses_tous,0,1440.0,1440.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,0,133.0,133.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,0,9.23611111111111,9.236,0.00011111111111006267,0.0005,True,0.22222222222012533
+DEV,hausses_tous,3,19236.0,19236.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,3,13152.0,13152.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,3,68.37180286961946,68.372,0.0001971303805419211,0.0005,True,0.3942607610838422
+DEV,hausses_tous,7,15632.0,15632.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,7,7481.0,7481.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,7,47.856960081883315,47.857,3.9918116684134475e-05,0.0005,True,0.07983623336826895
+DEV,hausses_tous,37,13537.0,13537.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,37,8228.0,8228.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,37,60.7815616458595,60.782,0.0004383541404990865,0.0005,True,0.876708280998173
+DEV,hausses_tous,43,12114.0,12114.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,43,4370.0,4370.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,43,36.07396400858511,36.074,3.5991414890190754e-05,0.0005,True,0.07198282978038151
+DEV,hausses_tous,45,16989.0,16989.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,45,9528.0,9528.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,45,56.08334804873742,56.083,0.000348048737421891,0.0005,True,0.696097474843782
+DEV,hausses_tous,49,3822.0,3822.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,49,2576.0,2576.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,49,67.3992673992674,67.399,0.00026739926740049214,0.0005,True,0.5347985348009843
+DEV,hausses_tous,59,7276.0,7276.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,59,3366.0,3366.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,59,46.26168224299065,46.262,0.00031775700934844053,0.0005,True,0.6355140186968811
+DEV,hausses_tous,68,13972.0,13972.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,68,9258.0,9258.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,68,66.26109361580303,66.261,9.36158030384604e-05,0.0005,True,0.1872316060769208
+DEV,hausses_tous,69,8097.0,8097.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,69,4104.0,4104.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,69,50.68543905150056,50.685,0.0004390515005567863,0.0005,True,0.8781030011135726
+DEV,hausses_tous,72,11667.0,11667.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,72,7469.0,7469.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,72,64.01817090940258,64.018,0.00017090940258412957,0.0005,True,0.34181880516825913
+DEV,hausses_tous,76,7569.0,7569.0,0.0,1e-09,True,0.0
+DEV,hausses_sans_repas_tous,76,3146.0,3146.0,0.0,1e-09,True,0.0
+DEV,part_sans_repas_tous_pct,76,41.56427533359757,41.564,0.00027533359757114795,0.0005,True,0.5506671951422959
+DEV,strates concordantes sur 20000 origines,horizon 5,20000.0,20000.0,0.0,1e-09,True,0.0
+DEV,strates concordantes sur 20000 origines,horizon 10,20000.0,20000.0,0.0,1e-09,True,0.0
+DEV,strates concordantes sur 20000 origines,horizon 15,20000.0,20000.0,0.0,1e-09,True,0.0
+DEV,strates concordantes sur 20000 origines,horizon 30,20000.0,20000.0,0.0,1e-09,True,0.0
+DEV,strates concordantes sur 20000 origines,horizon 60,20000.0,20000.0,0.0,1e-09,True,0.0
+DEV,strates concordantes sur 20000 origines,horizon 90,20000.0,20000.0,0.0,1e-09,True,0.0
+DEV,strates concordantes sur 20000 origines,horizon 120,20000.0,20000.0,0.0,1e-09,True,0.0
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|avec repas|5,2.1967,2.1866,0.010124505574175657,0.0335,True,0.30222404699031813
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|intermediaire|5,2.0346,2.0139,0.02073978779047847,0.0379,True,0.5472239522553686
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|sans repas|5,1.7929,1.7836,0.009256973370906474,0.0203,True,0.45600854043874256
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|repas passe|5,2.1562,2.1298,0.026394090155597016,0.0511,True,0.5165183983482782
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|sans repas passe|5,1.7945,1.7884,0.006135042408498714,0.0164,True,0.37408795173772647
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|avec repas|10,4.6849,4.644,0.04089184928366585,0.1387,True,0.29482227313385617
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|intermediaire|10,4.4307,4.3954,0.03525534343742276,0.0671,True,0.5254149543580142
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|sans repas|10,3.8542,3.8055,0.04869750256548633,0.1286,True,0.3786742034641239
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|repas passe|10,4.7813,4.7548,0.02648509125564047,0.0694,True,0.3816295569977013
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|sans repas passe|10,3.8356,3.79,0.04564892415340882,0.1207,True,0.3782015257117549
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|avec repas|15,7.4218,7.3956,0.026203004523694062,0.1854,True,0.1413322789843261
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|intermediaire|15,7.0244,7.0203,0.004095413932087233,0.0079,True,0.5184068268464851
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|sans repas|15,6.0578,6.0549,0.002946979361287738,0.1567,True,0.01880650517733081
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|repas passe|15,7.6776,7.7088,0.031150981026576652,0.0656,True,0.4748625156490343
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|sans repas passe|15,6.0206,6.0115,0.009062625303235095,0.1561,True,0.05805653621547146
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|avec repas|30,14.4439,14.5111,0.06719935275052791,0.1616,True,0.41583757890178163
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|intermediaire|30,13.9431,14.0221,0.07900228323023839,0.1397,True,0.5655138384412197
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|sans repas|30,11.4493,11.5234,0.07409384667930752,0.1952,True,0.37957913257841963
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|repas passe|30,15.3409,15.4868,0.1459397898176249,0.2251,True,0.6483331400161035
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|sans repas passe|30,11.4391,11.4939,0.054828574624758986,0.1611,True,0.34033876241315325
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|avec repas|60,23.2728,23.4056,0.1328013064733078,0.2275,True,0.5837420064760782
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|intermediaire|60,22.5974,22.7421,0.14466222898232672,0.2663,True,0.5432303003467019
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|sans repas|60,18.3305,18.4366,0.10614286489377989,0.2091,True,0.5076177182868479
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|repas passe|60,23.9578,24.1551,0.1972651854509948,0.3066,True,0.643395908189807
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|sans repas passe|60,18.6939,18.7777,0.08379726384118769,0.1632,True,0.5134636264778657
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|avec repas|90,26.8788,26.9965,0.1177099127127974,0.211,True,0.5578668848947744
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|intermediaire|90,26.6909,26.7927,0.10184037022257897,0.1807,True,0.563588103057991
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|sans repas|90,21.8551,21.8855,0.030436583361872493,0.0779,True,0.39071352197525666
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|repas passe|90,27.2241,27.3361,0.11199410057601611,0.1797,True,0.6232281612466116
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|sans repas passe|90,22.499,22.5262,0.027209286052350734,0.0659,True,0.4128874970007699
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|avec repas|120,28.6234,28.6971,0.07369515067441412,0.2122,True,0.3472910022356933
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|intermediaire|120,29.3103,29.284,0.026279452686658544,0.0464,True,0.5663675147986755
+DEV,"MARD par strate, une graine contre la moyenne des trois",futur|sans repas|120,23.6627,23.7717,0.10897970310378113,0.2877,True,0.37879632639479016
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|repas passe|120,28.693,28.6878,0.005214218551525818,0.056,True,0.09311104556296103
+DEV,"MARD par strate, une graine contre la moyenne des trois",passe|sans repas passe|120,24.5222,24.6423,0.12014540747844293,0.3284,True,0.36585081448977746
+DEV,hors_atteinte_pct,horizon 5,0.05203456313819981,0.052,3.456313819981405e-05,5e-05,True,0.691262763996281
+DEV,hors_atteinte_pct,horizon 10,0.003984628708781067,0.004,1.5371291218932784e-05,5e-05,True,0.3074258243786557
+DEV,hors_atteinte_pct,horizon 15,0.009844376809929695,0.0098,4.437680992969498e-05,5e-05,True,0.8875361985938995
+DEV,hors_atteinte_pct,horizon 30,0.06328527949240519,0.0633,1.4720507594809251e-05,5e-05,True,0.294410151896185
+DEV,hors_atteinte_pct,horizon 60,0.49339079011671444,0.4934,9.209883285565823e-06,5e-05,True,0.18419766571131646
+DEV,hors_atteinte_pct,horizon 90,0.8295059411985998,0.8295,5.941198599757058e-06,5e-05,True,0.11882397199514116
+DEV,hors_atteinte_pct,horizon 120,0.9573656447656628,0.9574,3.4355234337257734e-05,5e-05,True,0.6871046867451547
+DEV,gain_pct,Pcal|5,11.18547641142359,11.185,0.0004764114235893402,0.0005,True,0.9528228471786804
+DEV,gain_pct,Pcal|10,5.465147082549904,5.465,0.00014708254990392078,0.0005,True,0.29416509980784156
+DEV,gain_pct,Pcal|15,2.492931711594404,2.493,6.828840559602867e-05,0.0005,True,0.13657681119205733
+DEV,gain_pct,Pcal|30,-1.395572920283139,-1.396,0.00042707971686084534,0.0005,True,0.8541594337216907
+DEV,gain_pct,Pcal|60,-2.168436265652751,-2.168,0.00043626565275101115,0.0005,True,0.8725313055020223
+DEV,gain_pct,Pcal|90,-2.213166154240098,-2.213,0.0001661542400981375,0.0005,True,0.332308480196275
+DEV,gain_pct,Pcal|120,-2.4090552811081967,-2.409,5.52811081968585e-05,0.0005,True,0.110562216393717
+DEV,gain_pct,Pcal|long,-2.2750073653553304,-2.275,7.3653553305241815e-06,0.0005,True,0.014730710661048363
+DEV,gain_pct,Pord|5,5.652527510036509,5.653,0.00047248996349047445,0.0005,True,0.9449799269809489
+DEV,gain_pct,Pord|10,-7.022438914384543,-7.022,0.00043891438454313203,0.0005,True,0.8778287690862641
+DEV,gain_pct,Pord|15,-15.103568811289293,-15.104,0.0004311887107064649,0.0005,True,0.8623774214129298
+DEV,gain_pct,Pord|30,-22.480187944331085,-22.48,0.00018794433108482167,0.0005,True,0.37588866216964334
+DEV,gain_pct,Pord|60,-20.05243147021043,-20.052,0.000431470210429552,0.0005,True,0.862940420859104
+DEV,gain_pct,Pord|90,-15.029358003975467,-15.029,0.0003580039754673692,0.0005,True,0.7160079509347383
+DEV,gain_pct,Pord|120,-11.955703671643203,-11.956,0.0002963283567964936,0.0005,True,0.5926567135929872
+DEV,gain_pct,Pord|long,-15.262891553829805,-15.263,0.00010844617019500902,0.0005,True,0.21689234039001803

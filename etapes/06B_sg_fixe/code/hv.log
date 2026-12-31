@@ -1,0 +1,83 @@
+﻿{
+ "date": "2026-12-25T00:19:01",
+ "etape": "6B",
+ "verrou": "PROTOCOLE_6B",
+ "regle": "un script ecrit apres le verrou ne peut y etre enregistre ; son empreinte est figee ici et verifiee ensuite",
+ "scripts": [
+  {
+   "fichier": "a_verrou_6b.py",
+   "sha256": "1d3e5dc8d19a5e2d46b2b5299e092b5ed9e7e68442cccf8bce51369be4daa856",
+   "motif": "ecrit PROTOCOLE_6B.json, donc anterieur au verrou et non verrouillable par lui"
+  },
+  {
+   "fichier": "correction_apres_verrou6b.py",
+   "sha256": "1a863752dced278e7487f656f6b17b88f5988d28c52719fe0e1b142d15cc75fd",
+   "motif": "tient le journal CORRECTIONS_APRES_VERROU_6B.json"
+  },
+  {
+   "fichier": "h_chiffres6b.py",
+   "sha256": "e663a198c052f9b72c4b217503d1e808a1ea4cd6c0f158667e05e03217ad7346",
+   "motif": "relit les sorties et imprime chaque chiffre cite par le rapport, avec sa source ; ne calcule rien"
+  },
+  {
+   "fichier": "i_hors_verrou6b.py",
+   "sha256": "5e61b851dfc6f61d8964ed6fe773b8d2bca8d6881de4696122abfa2c503ae276",
+   "motif": "ce recensement lui-meme"
+  }
+ ],
+ "dans_le_verrou": [
+  "b_mesures.py",
+  "c_calibrer_sg_fixe.py",
+  "commun6.py",
+  "commun6b.py",
+  "d_mesurer6b.py",
+  "e_verdict6b.py",
+  "f_recalcul6b.py",
+  "v3_core.py",
+  "v5_final.py"
+ ],
+ "copies_d_etapes_anterieures": [
+  {
+   "fichier": "acces.py",
+   "sha256": "750820b2501429808583afbe8a83891f43bbe5d9e99b17fc8f7cf9cbf6b8e4ea",
+   "origine": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_6\\code\\acces.py",
+   "identique_a_l_origine": true
+  },
+  {
+   "fichier": "b_calibration.py",
+   "sha256": "0dc6fe2a29a7a15384836b3e2731a7ca69cce6ab0f3be4139a5cb6f265af27f4",
+   "origine": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_6\\code\\b_calibration.py",
+   "identique_a_l_origine": true
+  },
+  {
+   "fichier": "c_calibrer_ordre.py",
+   "sha256": "59f85ecb12a4832b5a58c192aa6658f4228a09d1a1810f2ca1558fd624e6f072",
+   "origine": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_6\\code\\c_calibrer_ordre.py",
+   "identique_a_l_origine": true
+  },
+  {
+   "fichier": "commun.py",
+   "sha256": "5739fcc9188f4c6b021e6a1e720d0ab2743db1bee5a6999cd7172fa79bcb3ac2",
+   "origine": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_6\\code\\commun.py",
+   "identique_a_l_origine": true
+  },
+  {
+   "fichier": "d_mesurer.py",
+   "sha256": "ea3617c83babca93f334be9aeee92445270af6a62ed96bc8749589a90ae9c546",
+   "origine": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_6\\code\\d_mesurer.py",
+   "identique_a_l_origine": true
+  },
+  {
+   "fichier": "f_recalcul.py",
+   "sha256": "c57e43f4a9b81280be3682f73d894bdf5a6ec5715840299b9c81439dbb09ce96",
+   "origine": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_6\\code\\f_recalcul.py",
+   "identique_a_l_origine": true
+  },
+  {
+   "fichier": "pied.py",
+   "sha256": "3d7d527ea8373c2ee6ff729c124baed61eac945f4cb2a2ba59d617b77d015e00",
+   "origine": "C:\\Users\\MSI\\Documents\\T1D_V6_ETAPE_6\\code\\pied.py",
+   "identique_a_l_origine": true
+  }
+ ]
+}

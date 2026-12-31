@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-28T00:30:07",
+ "etape": "7B",
+ "regle": "ouverture unique de VALIDATION",
+ "reentrainement": "aucun, comme a l etape 5, en 6C et a l etape 7 : les poids ne dependent que de TRAIN et l epoque est choisie sur DEV",
+ "protocole_sha256": "bf78428efc1454fcf8814ca60b1632bbe65cd6740d094118f87a0a7f88e67aa0",
+ "reseaux": {
+  "nombre": 36,
+  "repris_de_6C": 24,
+  "entraines_ici": 12,
+  "sha256": {
+   "D|288|64|101": "256cd6a39b6aaa0f280a21ec9cacb44e1b08d95c502b0e158216d0410c1f1cc8",
+   "D|288|64|149": "9502453040e08c7554522aef3dd9a3fa19395f5d52eea0d748b6475830f08c71",
+   "D|288|64|263": "58436e39ce554a7b87ea29da3052759e3dc0917ce1e6a93878e3b6544452b12f",
+   "D|288|64|397": "499e83ff2fafb84be57745fe8dc76c1300f08525d6d271323ff82dbc6307a809",
+   "D|288|64|541": "a855ea5724afdf9b1fd060359b601bce2af2a2da8b44eb7fd6d3416c4e6565b9",
+   "D|288|64|647": "6054fd446a1e0462c5575820b9a07fc7e22534c5b02862caef9d219b01407607",
+   "D|288|64|659": "5ceb2dd37789111350d2218a9ee5eb4e568d31e45115ae4cf4f14a6eaf91e1c2",
+   "D|288|64|673": "67ed745b77378985031d62851053fa93d69ceaacf26ded44ef78083dd812e451",
+   "D|288|64|727": "f10d7f40feef8b55eda941733b81b065c97ebae15a1a5e4c627d95f41d7eaaa9",
+   "D|288|64|787": "9207dd155686288b845ff5501012a9378ebd2245e414a4298d4c3e045cf88401",
+   "D|288|64|829": "cf378ebb7623ae84940f31ce70026b333c80159152704957c82152707d70e566",
+   "D|288|64|983": "049be0f505363a67629aff7e211a5c49f05c100a525a045070956c067a76dc85",
+   "Pcal|288|64|101": "296bd0443dd0b049eaf1b3f0f4ce0e729136c9ebb8573c644c7a268f3107c2e9",
+   "Pcal|288|64|149": "25bf02d2a40f51c8f35d47603b056587c7c5d5930c538878b630912e65d70c20",
+   "Pcal|288|64|263": "e9895523cbbceef88ee2133b1f945a96a1723cb835f924eba42ac5d4a1d172a0",
+   "Pcal|288|64|397": "b36d1ac17095cb320a7f26e77bb3d9ee80a0656df4e870a4305af819bee1eb88",
+   "Pcal|288|64|541": "c10aa4c08c710f3ca6209bd572eb6525bd7f300a570c7401d45efda6de05437d",
+   "Pcal|288|64|647": "937f501d3333a38bf9b0b665bbbb40d046165de6c205cf091c33bec2f07f5689",
+   "Pcal|288|64|659": "04770c2d868f940a96e992d03053582d12d10cfda93359911b4e3ea15893f708",
+   "Pcal|288|64|673": "133d2a5da8313f997010fcb5def86a9fb4aa27577a9814df208ab2b286fbc86e",
+   "Pcal|288|64|727": "bf5eb6722dd74eda0d63d5d4e92949b1cb563ea1b9f71573292657012423fa22",
+   "Pcal|288|64|787": "ef505ec2ca37347c26e3ede46ed18f82e969b415402b6b6ff47b310e3523af33",
+   "Pcal|288|64|829": "5095c30b91b115ecd2d1388735b660da9a5fc9ecf84a15f8b5f0ac96220f13ff",
+   "Pcal|288|64|983": "b6f185c844a689e67fc6eee5ea6a5058d94df7612dfc264181f3f129ddac6399",
+   "Pcal0|288|64|101": "9a61cf5cc3f44b6391e34fc622028843fb7287afe208d03e2ee645aaf333feee",
+   "Pcal0|288|64|149": "7bd97af277e062a2345204c5079c5a8d0fe5a2cbe9b4cc7e7771cafb19694f33",
+   "Pcal0|288|64|263": "7060c67e419776b3ed23a870d1053346ff503e7a0f169e97f7f5b9356aed1f21",
+   "Pcal0|288|64|397": "af063e0985d58a141852b85ac912864c44356587f45383d58ddfd01612de74d3",
+   "Pcal0|288|64|541": "cbef895fa225d554f986e892673e685893b228da47a5837a53219ba5a5442871",
+   "Pcal0|288|64|647": "13f9851c3b31182fcc2b76b83ce14fba3a1e2334e4584b6a823676c2cf408d65",
+   "Pcal0|288|64|659": "b1719f481e25e81cc3986ed609ce13b52122f9364cb24169d9e55ad7a3c0f43a",
+   "Pcal0|288|64|673": "39930bb6a873c65639e7cbd7592ded641ab300d26cd46fbccbbf1e6666c9f5fa",
+   "Pcal0|288|64|727": "f7cf8b935d724d1188bd893f9af1bcea9202f43b0039033ad13b5b1a7a91210d",
+   "Pcal0|288|64|787": "ace466a5e72c9e869b3f7c6adb528550de3f1451ca0bd26746dba6372f794110",
+   "Pcal0|288|64|829": "fb113f2e969a2eee07b3c1878f5e1f2910a83a60f4342f17e79d6f69a64a0b80",
+   "Pcal0|288|64|983": "907ce51e264c34fbee4acd9c7c473dd60c303ffe69f7b482eee27a3d83b3ec61"
+  }
+ },
+ "resultats_sur_DEV": {
+  "nombre": 31,
+  "sha256": {
+   "CONTRASTES_7B.csv": "6dd1378d6c22d686277ffc8ebfd8e594b1d7a6c7bf668f058655d6e58d5d6641",
+   "PLACEBO_APPARIE_7B.csv": "765f229e5c12fe4b62c26f679294c2894f134eb76f61d273acc772a2c98250a0",
+   "PROFIL_HORIZON_7B.csv": "e5f2db21c60602e1beb122e43cc7995f8e5c441bd641b75b225ee8d30df3e9d3",
+   "RESULTATS_7B.csv": "f04b6969ccbd7af423fa95c6305c065714cea446bfb4b6000c65bc6b70fb14d3",
+   "TAU_7B.csv": "c02509ec429e339973045b3b0f74db8f040489f97aa0237a6d09cca306a06a0f",
+   "PARTAGE_LAMBDA_7B.json": "1f75613e08629a09c713b995f1377fdc4ffdb51877b8ea69092aa764fa9af992",
+   "PROPOSITION_7B.md": "6e0d68a58c5e41d0efb57b1b01b633eacd8dd6fc5da5e3e843bfdf1874506784",
+   "sorties/CAMPAGNE_7B.json": "d7c18e2c361343024653bd76a2fd8d0650b1c58a0acf852ed7e728798ff9c60b",
+   "sorties/CONTROLE_MANDAT_7B.json": "7601b509d8557d3d9d5e0b23583f6f8af95ee1078af62a9886bc7e1a60de536a",
+   "sorties/DERIVATION_MODELES_7B.json": "93e1c62959034a30265850ba26d34a992322d17df0b00c4ff59001f0fe1146d9",
+   "sorties/DEV_COMPLET_7B.csv": "a1533a0a667d97484779746fd08bb5cb1760207aca0d3b844018175356fcd8eb",
+   "sorties/EVALUATION_DEV_7B.json": "8120e2103eb504ec125424ea29edd171c38f45190951566f069bab0d5392c782",
+   "sorties/JUGEMENT_DEV_7B.json": "6334ab3a498ee79ab6ad91d99c0931dc7116ef3c3f5d95d44b694c9d86593544",
+   "sorties/NORMES.json": "678472786ff78a41a5c583e6a3f68a800f15afcc992f57f975fae87129f16bc3",
+   "sorties/PLANCHER_7B.json": "21dc879d9a83e3281159ce450fecb37d51cf6b8a1111c206b6238a94642487c8",
+   "sorties/REPRISE_6C_SOUS_7B.json": "4719ac6ba0920ad2fd49665779cb6f7e3ada8cd42b0f8f60d7504e121c780bf3",
+   "sorties/TAU_CONTROLE_7B.csv": "fa93e72d937f9e8a19633cc7930362906a160022cc33d42eac41017ccd0b8b91",
+   "verrous/CAPACITE_7B.json": "1dfef9192a891ef5dcfdb06fa5be9bcab1650e1c38f821827b40a82aa29c5da7",
+   "verrous/CAPACITE_7B.sha256": "e4f6b9a1f7bf70c8378ba78289fd8c9287db6df5ea1989df80830986b5564024",
+   "verrous/CONTRASTES_PREVUS_7B.json": "f2c2aa4c2be4531465891e3a04469eac030fb8fbc48ea1b51c06a185e5543c3c",
+   "verrous/CONTRASTES_PREVUS_7B.sha256": "8187f3298bba4adb87a4c2d61ef0de920ae1b7b71da24231d198f5888b8c5751",
+   "verrous/CORRECTIONS_APRES_VERROU_7B.json": "ed68e3c466fe4c6350bcad0aca3785c9230e3a7b60bad3c9da455483ee4ef911",
+   "verrous/CORRECTIONS_APRES_VERROU_7B.sha256": "d03442c86dc163b68a703231ea7f9e866c0d64238f540ca4f76b92d1bf14047a",
+   "verrous/GRAINES_7B.json": "3a19697185693f671c7855c7ee4e1e32163ae36c202e0c5bf9da47b0ce86ca92",
+   "verrous/GRAINES_7B.sha256": "b44279edd003e9150b1539f78fa8df6086191143934ea3f1015b929fa6124b9c",
+   "verrous/PROTOCOLE_7B.json": "bf78428efc1454fcf8814ca60b1632bbe65cd6740d094118f87a0a7f88e67aa0",
+   "verrous/PROTOCOLE_7B.sha256": "34445e57f8f3df6427086b89b23c174ce849a1e461c43a214a414834834aa438",
+   "donnees_privees/DEV/mard_sujets_D.npz": "4d4c5a3463b36052dfc1d677f4a40fac0cb9ab43a02dcab7a3bcf18995ef1a1a",
+   "donnees_privees/DEV/mard_sujets_Pcal.npz": "81cd07c695c3ed7ac4a03a39faab011811987597c71cb1e2f4948d2aaf094827",
+   "donnees_privees/DEV/mard_sujets_Pcal0.npz": "61ab1f31a1404b1ad1d21879de0ba96b6ff63d992c7683866c4e73f88cfa79bd",
+   "donnees_privees/DEV/mard_sujets_persistance.npz": "913a8534634bf724fe2273dfbf220f11e12b57540c039f9966f6d1e520482081"
+  }
+ },
+ "code": {
+  "par_classe": {
+   "verrouille": 6,
+   "corrige": 0,
+   "consigne": 1,
+   "posterieur": 9
+  },
+  "fichiers": {
+   "a_controle7b.py": {
+    "sha256": "374f634a25d609099037ea248e6f1d7d9afc4e985ef8b64fb7759358b4bc9bf7",
+    "classe": "verrouille"
+   },
+   "b_deriver_modeles7b.py": {
+    "sha256": "390b798103e7b9856d2b1228a4d40f48918f6aa39599c398ef9f3111e9c5bd89",
+    "classe": "verrouille"
+   },
+   "commun7b.py": {
+    "sha256": "f53dda6c1f12fa901c7ccbf2b90c2fcffd342fcc024d969fd67bfc8a3a34a221",
+    "classe": "verrouille"
+   },
+   "d_reprise7b.py": {
+    "sha256": "833e87fd0147331b5654a9b1a7dc9715feceda4a04ecf038498f2e9698bc45d6",
+    "classe": "verrouille"
+   },
+   "e_verrous7b.py": {
+    "sha256": "e9085d14c2171e255cf09c1e081028fb71915d583ef910e85434c565bc0fd368",
+    "classe": "verrouille"
+   },
+   "f_campagne7b.py": {
+    "sha256": "280ef862a627df57c6b3556b9dd52a55f03779b66130026ee4a0079897c49ff3",
+    "classe": "consigne"
+   },
+   "g_evaluer7b.py": {
+    "sha256": "7d6d4ed7d25eaf67e8836f87be0dae7d7a795c1997bb42ee8ad934a5062800ca",
+    "classe": "posterieur"
+   },
+   "h_placebo7b.py": {
+    "sha256": "b57b16cece5107360c5fe92d24098cbf02abd7d7248c761610503fea26bd9901",
+    "classe": "posterieur"
+   },
+   "i_contrastes7b.py": {
+    "sha256": "0e4a209b45c908aa15b33e570a621b9e930691da01ff85f4f4d52b17d83fb3eb",
+    "classe": "posterieur"
+   },
+   "k_partage7b.py": {
+    "sha256": "0596d59edb082cac8006ede4d8a499b31e6ee5bca8a84d185f744aabafe061c4",
+    "classe": "posterieur"
+   },
+   "l_tau7b.py": {
+    "sha256": "c342122a1167623a0febbead7a2b611f73bc71d46e848e5521229fe69179ac70",
+    "classe": "posterieur"
+   },
+   "modeles7b.py": {
+    "sha256": "0bd2a09b45809d1696291970579117484ec5b0b0431c2574d53d84e78c65c7fc",
+    "classe": "verrouille"
+   },
+   "n_verrou7b.py": {
+    "sha256": "ca85233f41c7a96dadcbf7c62f679acbf854b9707470c315896dc6d0fc6d9f3f",
+    "classe": "posterieur"
+   },
+   "o_validation7b.py": {
+    "sha256": "f2007823ce8fcf64ac611bf5e687ff3b0a566ce4dc827746c21646288666b600",
+    "classe": "posterieur"
+   },
+   "z_consignation7b.py": {
+    "sha256": "c42a04c33afbd95a6b9a2461e1f39ceafe0a278e02da1fa936015bd45650b246",
+    "classe": "posterieur"
+   },
+   "z_recalcul7b.py": {
+    "sha256": "f27f96e4f8a9d452a224e9ace1c39ff48fa9c4288e90f9b180b2e16aacfdb891",
+    "classe": "posterieur"
+   }
+  },
+  "note": "les scripts \"posterieur\" n analysent que des poids deja figes ; le placebo a ete calcule et ecrit avant tout contraste entre bras, ce que l ordre h_placebo7b.py puis i_contrastes7b.py atteste ; \"consigne\" ne couvre que f_campagne7b.py, ajoute 42 secondes apres les verrous et avant tout entrainement, avec sa date dans CORRECTIONS_APRES_VERROU_7B.json"
+ },
+ "scelles": [
+  "test.parquet",
+  "PEDAP",
+  "OhioT1DM",
+  "T1D-UOM"
+ ],
+ "ouverture": "SIXIEME ouverture de VALIDATION du projet : 3B, 3C, etape 5, 6C, etape 7, puis celle-ci. Mesuree sans verdict en 6B, 6D et 6E.",
+ "rappel": "ce n est PAS un test independant : c est une reproduction sur d autres sujets. Une confirmation propre exigera test.parquet, scelle."
+}

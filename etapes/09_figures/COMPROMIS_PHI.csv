@@ -1,0 +1,15 @@
+partition,configuration,famille,r,theta,disponible,MARD_5,MARD_10,MARD_15,MARD_30,MARD_60,MARD_90,MARD_120,MARD_60_90_120,sujets,origines
+TRAIN,"3C, sans contrainte",aucune,0,T1D_V6_ETAPE_3C\donnees_privees\TRAIN_CAL\theta_PCAL.npy,True,2.153435,4.302197,6.427801,11.996305,19.264889,22.957495,25.018179,22.413521,691.0,885890.0
+TRAIN,"contraint, SG libre, r=1",SG libre,1,T1D_V6_ETAPE_6\donnees_privees\r1\TRAIN_CAL\theta_ORDRE.npy,True,2.169139,4.389761,6.623492,12.56165,20.368956,24.358334,26.653691,23.79366,691.0,885890.0
+TRAIN,"contraint, SG libre, r=10",SG libre,10,T1D_V6_ETAPE_6\donnees_privees\r10\TRAIN_CAL\theta_ORDRE.npy,True,2.198832,4.550234,6.972876,13.49136,21.927897,26.138457,28.583622,25.549992,691.0,885890.0
+TRAIN,"contraint, SG libre, r=100",SG libre,100,T1D_V6_ETAPE_6\donnees_privees\r100\TRAIN_CAL\theta_ORDRE.npy,True,2.229848,4.689175,7.251548,14.151915,22.900755,27.143103,29.580209,26.541356,691.0,885890.0
+TRAIN,"contraint, SG fixe, r=1",SG fixe,1,T1D_V6_ETAPE_6B\donnees_privees\r1\TRAIN_CAL\theta_SGFIXE.npy,True,2.319405,5.20363,8.327472,16.501491,25.019343,27.885056,28.958999,27.287799,691.0,885890.0
+TRAIN,"contraint, SG fixe, r=10",SG fixe,10,T1D_V6_ETAPE_6B\donnees_privees\r10\TRAIN_CAL\theta_SGFIXE.npy,True,2.43548,5.670837,9.193414,18.169215,26.752256,29.293312,30.207785,28.751118,691.0,885890.0
+TRAIN,"contraint, SG fixe, r=100",SG fixe,100,T1D_V6_ETAPE_6B\donnees_privees\r100\TRAIN_CAL\theta_SGFIXE.npy,True,2.468558,5.790807,9.40472,18.545502,27.11721,29.588734,30.476385,29.060776,691.0,885890.0
+DEV,"3C, sans contrainte",aucune,0,T1D_V6_ETAPE_3C\donnees_privees\DEV_CAL\theta_PCAL.npy,True,2.105919,4.203284,6.280589,11.677857,18.796117,22.530715,24.625083,21.983971,77.0,853279.0
+DEV,"contraint, SG libre, r=1",SG libre,1,T1D_V6_ETAPE_6\donnees_privees\r1\DEV_CAL\theta_ORDRE.npy,False,,,,,,,,,,
+DEV,"contraint, SG libre, r=10",SG libre,10,T1D_V6_ETAPE_6\donnees_privees\r10\DEV_CAL\theta_ORDRE.npy,False,,,,,,,,,,
+DEV,"contraint, SG libre, r=100",SG libre,100,T1D_V6_ETAPE_6\donnees_privees\r100\DEV_CAL\theta_ORDRE.npy,True,2.182867,4.590493,7.107328,13.895298,22.717539,27.208509,29.864131,26.596727,77.0,853279.0
+DEV,"contraint, SG fixe, r=1",SG fixe,1,T1D_V6_ETAPE_6B\donnees_privees\r1\DEV_CAL\theta_SGFIXE.npy,False,,,,,,,,,,
+DEV,"contraint, SG fixe, r=10",SG fixe,10,T1D_V6_ETAPE_6B\donnees_privees\r10\DEV_CAL\theta_SGFIXE.npy,False,,,,,,,,,,
+DEV,"contraint, SG fixe, r=100",SG fixe,100,T1D_V6_ETAPE_6B\donnees_privees\r100\DEV_CAL\theta_SGFIXE.npy,True,2.427915,5.709525,9.290895,18.350301,27.03589,29.646369,30.571558,29.084606,77.0,853279.0

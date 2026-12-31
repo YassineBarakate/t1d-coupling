@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-27T15:23:39",
+ "etape": "7B",
+ "mesure_avant": "tout entrainement",
+ "contexte": {
+  "D": 23,
+  "Pcal": 23,
+  "Pord": 23,
+  "Pcal0": 23
+ },
+ "parametres": {
+  "D": 110303,
+  "Pcal": 108696,
+  "Pord": 108696,
+  "Pcal0": 108696
+ },
+ "ecart_a_D_pct": {
+  "D": 0.0,
+  "Pcal": -1.457,
+  "Pord": -1.457,
+  "Pcal0": -1.457
+ },
+ "Pcal0_identique_a_Pcal": true,
+ "detail": "l encodeur est identique au bit pour les quatre bras (94 336 parametres). Pcal0 recoit la tete de Pcal (h = 128, 24 sorties) sans aucune substitution d architecture, parce que les trois branches de Reseau testent l egalite a 'D'. lambda n est pas un parametre : il n apparait que dans perte() et dans (ob + LAM[bras]*ph).backward().",
+ "controle_du_mandat": "le §1 dit que c est un controle a passer, pas une question ouverte : il est passe, et mesure"
+}

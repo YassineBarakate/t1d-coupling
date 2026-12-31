@@ -1,0 +1,32 @@
+﻿{
+ "date": "2026-12-23T01:11:06",
+ "partition": "DEV",
+ "principal": {
+  "gain_relatif_pct": 0.5388792087085315,
+  "IC95_bas": -1.4092863545825767,
+  "IC95_haut": 3.085592063077524,
+  "MARD_a": 20.87392808485439,
+  "MARD_b": 20.987022787181434,
+  "lecture": "INDETERMINE"
+ },
+ "par_etude": {
+  "Loop": {
+   "gain_relatif_pct": 1.1394729358236155,
+   "IC95_bas": -1.1407278339908582,
+   "IC95_haut": 4.302392778513765,
+   "lecture": "INDETERMINE"
+  },
+  "ReplaceBG": {
+   "gain_relatif_pct": -2.143254131739303,
+   "IC95_bas": -4.94543122620276,
+   "IC95_haut": -0.025231602007311376,
+   "lecture": "PERTE"
+  }
+ },
+ "quartiles_part_evenements": [
+  0.4532,
+  1.1709,
+  3.724
+ ],
+ "general": false
+}

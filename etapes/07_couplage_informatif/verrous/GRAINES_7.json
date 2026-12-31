@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-26T14:04:01",
+ "etape": 7,
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "origine": "les douze graines de 6C, reprises telles quelles : aucun tirage neuf",
+ "pourquoi": "les bras D et Pcal ne sont PAS reentraines, ils sont repris de 6C ; Pin doit donc partager leurs graines une a une pour que le test t apparie par graine ait un sens",
+ "entrainements_neufs": {
+  "D": 0,
+  "Pcal": 0,
+  "Pin": 12
+ }
+}

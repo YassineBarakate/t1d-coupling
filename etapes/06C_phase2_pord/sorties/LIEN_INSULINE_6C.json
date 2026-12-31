@@ -1,0 +1,340 @@
+{
+ "hypothese": "si la perte aux horizons longs persiste avec Pord, la reponse insulinique sous-cliniquee en est la premiere cause",
+ "a_5": {
+  "DEV": {
+   "sujets": 77,
+   "alignement_theta_ecart_max": 4.974580747330037e-10,
+   "sensibilite_1U": {
+    "mediane": 0.870919,
+    "min": 0.694933,
+    "max": 1.009481
+   },
+   "correlations": {
+    "60": {
+     "pearson": 0.2504,
+     "spearman": 0.1178,
+     "p": 0.028032
+    },
+    "90": {
+     "pearson": 0.2194,
+     "spearman": 0.1107,
+     "p": 0.055269
+    },
+    "120": {
+     "pearson": 0.2231,
+     "spearman": 0.152,
+     "p": 0.05116
+    }
+   }
+  },
+  "VALIDATION": {
+   "sujets": 137,
+   "alignement_theta_ecart_max": 4.979313072972502e-10,
+   "sensibilite_1U": {
+    "mediane": 0.867234,
+    "min": 0.717831,
+    "max": 1.003101
+   },
+   "correlations": {
+    "60": {
+     "pearson": 0.305,
+     "spearman": 0.2672,
+     "p": 0.00029
+    },
+    "90": {
+     "pearson": 0.3098,
+     "spearman": 0.2818,
+     "p": 0.00023
+    },
+    "120": {
+     "pearson": 0.3258,
+     "spearman": 0.2873,
+     "p": 0.000102
+    }
+   }
+  }
+ },
+ "b_5": {
+  "parametres_bien_determines": [
+   "kappa_M",
+   "Gref",
+   "SG",
+   "tauG",
+   "tauC"
+  ],
+  "seuil": 0.1,
+  "croisement": {
+   "population_3B | DEV | Pcal contre D": {
+    "part_bien_determinee": {
+     "pearson": 0.8589,
+     "spearman": 1.0
+    },
+    "part_tauC": {
+     "pearson": 0.9329,
+     "spearman": 1.0
+    },
+    "part_kappa_I": {
+     "pearson": -0.8622,
+     "spearman": -1.0
+    },
+    "part_SG": {
+     "pearson": 0.3413,
+     "spearman": 0.5
+    },
+    "part_kappa_M": {
+     "pearson": -0.8525,
+     "spearman": -1.0
+    }
+   },
+   "population_3B | DEV | Pord contre D": {
+    "part_bien_determinee": {
+     "pearson": 0.5237,
+     "spearman": 0.3929
+    },
+    "part_tauC": {
+     "pearson": 0.6744,
+     "spearman": 0.3929
+    },
+    "part_kappa_I": {
+     "pearson": -0.5307,
+     "spearman": -0.3929
+    },
+    "part_SG": {
+     "pearson": -0.1314,
+     "spearman": -0.5357
+    },
+    "part_kappa_M": {
+     "pearson": -0.5322,
+     "spearman": -0.3929
+    }
+   },
+   "population_3B | DEV | Pord contre Pcal": {
+    "part_bien_determinee": {
+     "pearson": 0.0088,
+     "spearman": 0.0
+    },
+    "part_tauC": {
+     "pearson": 0.1998,
+     "spearman": 0.0
+    },
+    "part_kappa_I": {
+     "pearson": -0.0167,
+     "spearman": 0.0
+    },
+    "part_SG": {
+     "pearson": -0.6169,
+     "spearman": -0.8571
+    },
+    "part_kappa_M": {
+     "pearson": -0.027,
+     "spearman": 0.0
+    }
+   },
+   "population_3B | VALIDATION | Pcal contre D": {
+    "part_bien_determinee": {
+     "pearson": 0.84,
+     "spearman": 1.0
+    },
+    "part_tauC": {
+     "pearson": 0.9157,
+     "spearman": 1.0
+    },
+    "part_kappa_I": {
+     "pearson": -0.8422,
+     "spearman": -1.0
+    },
+    "part_SG": {
+     "pearson": 0.314,
+     "spearman": 0.5
+    },
+    "part_kappa_M": {
+     "pearson": -0.8297,
+     "spearman": -1.0
+    }
+   },
+   "population_3B | VALIDATION | Pord contre D": {
+    "part_bien_determinee": {
+     "pearson": 0.4304,
+     "spearman": 0.3929
+    },
+    "part_tauC": {
+     "pearson": 0.589,
+     "spearman": 0.3929
+    },
+    "part_kappa_I": {
+     "pearson": -0.4365,
+     "spearman": -0.3929
+    },
+    "part_SG": {
+     "pearson": -0.2302,
+     "spearman": -0.5357
+    },
+    "part_kappa_M": {
+     "pearson": -0.436,
+     "spearman": -0.3929
+    }
+   },
+   "population_3B | VALIDATION | Pord contre Pcal": {
+    "part_bien_determinee": {
+     "pearson": -0.1284,
+     "spearman": 0.0
+    },
+    "part_tauC": {
+     "pearson": 0.0617,
+     "spearman": 0.0
+    },
+    "part_kappa_I": {
+     "pearson": 0.1213,
+     "spearman": 0.0
+    },
+    "part_SG": {
+     "pearson": -0.714,
+     "spearman": -0.8571
+    },
+    "part_kappa_M": {
+     "pearson": 0.112,
+     "spearman": 0.0
+    }
+   },
+   "reactif | DEV | Pcal contre D": {
+    "part_bien_determinee": {
+     "pearson": 0.3317,
+     "spearman": 0.5357
+    },
+    "part_tauC": {
+     "pearson": 0.9366,
+     "spearman": 1.0
+    },
+    "part_kappa_I": {
+     "pearson": -0.7569,
+     "spearman": -0.8929
+    },
+    "part_SG": {
+     "pearson": 0.736,
+     "spearman": 1.0
+    },
+    "part_kappa_M": {
+     "pearson": -0.8089,
+     "spearman": -1.0
+    }
+   },
+   "reactif | DEV | Pord contre D": {
+    "part_bien_determinee": {
+     "pearson": 0.0251,
+     "spearman": -0.1786
+    },
+    "part_tauC": {
+     "pearson": 0.681,
+     "spearman": 0.3929
+    },
+    "part_kappa_I": {
+     "pearson": -0.4494,
+     "spearman": -0.3929
+    },
+    "part_SG": {
+     "pearson": 0.3448,
+     "spearman": 0.3929
+    },
+    "part_kappa_M": {
+     "pearson": -0.4576,
+     "spearman": -0.3929
+    }
+   },
+   "reactif | DEV | Pord contre Pcal": {
+    "part_bien_determinee": {
+     "pearson": -0.3005,
+     "spearman": -0.2143
+    },
+    "part_tauC": {
+     "pearson": 0.2079,
+     "spearman": 0.0
+    },
+    "part_kappa_I": {
+     "pearson": 0.0041,
+     "spearman": -0.1071
+    },
+    "part_SG": {
+     "pearson": -0.1858,
+     "spearman": 0.0
+    },
+    "part_kappa_M": {
+     "pearson": 0.0606,
+     "spearman": 0.0
+    }
+   },
+   "reactif | VALIDATION | Pcal contre D": {
+    "part_bien_determinee": {
+     "pearson": 0.3346,
+     "spearman": 0.5357
+    },
+    "part_tauC": {
+     "pearson": 0.9198,
+     "spearman": 1.0
+    },
+    "part_kappa_I": {
+     "pearson": -0.7503,
+     "spearman": -0.8929
+    },
+    "part_SG": {
+     "pearson": 0.71,
+     "spearman": 1.0
+    },
+    "part_kappa_M": {
+     "pearson": -0.7846,
+     "spearman": -1.0
+    }
+   },
+   "reactif | VALIDATION | Pord contre D": {
+    "part_bien_determinee": {
+     "pearson": -0.019,
+     "spearman": -0.1786
+    },
+    "part_tauC": {
+     "pearson": 0.5962,
+     "spearman": 0.3929
+    },
+    "part_kappa_I": {
+     "pearson": -0.3787,
+     "spearman": -0.3929
+    },
+    "part_SG": {
+     "pearson": 0.2412,
+     "spearman": 0.3929
+    },
+    "part_kappa_M": {
+     "pearson": -0.3578,
+     "spearman": -0.3929
+    }
+   },
+   "reactif | VALIDATION | Pord contre Pcal": {
+    "part_bien_determinee": {
+     "pearson": -0.3588,
+     "spearman": -0.2143
+    },
+    "part_tauC": {
+     "pearson": 0.07,
+     "spearman": 0.0
+    },
+    "part_kappa_I": {
+     "pearson": 0.116,
+     "spearman": -0.1071
+    },
+    "part_SG": {
+     "pearson": -0.3202,
+     "spearman": 0.0
+    },
+    "part_kappa_M": {
+     "pearson": 0.1985,
+     "spearman": 0.0
+    }
+   }
+  }
+ },
+ "reference_etape5": {
+  "DEV": -0.83,
+  "VALIDATION": -0.837,
+  "source": "COMPLEMENTS_5.md, complement 3"
+ },
+ "lecture_5a": "les sujets de sensibilite plus forte s en tirent mieux, donc correlation positive",
+ "lecture_5b": "la correlation de -0,83 doit faiblir"
+}

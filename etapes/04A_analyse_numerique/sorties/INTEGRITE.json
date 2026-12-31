@@ -1,0 +1,16 @@
+{
+ "copies": {
+  "v3_core.py": true,
+  "v5_final.py": true,
+  "physics_g3.py": true
+ },
+ "copies_identiques": 3,
+ "fichiers_sources_modifies": 0,
+ "liste_modifies": [],
+ "csv_examines": 14,
+ "colonnes_interdites": 0,
+ "detail": {},
+ "pycache": 0,
+ "npy": 0,
+ "taille_Mo": 3.15
+}

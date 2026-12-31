@@ -1,0 +1,133 @@
+{
+ "quand": "2026-12-30T16:09:47",
+ "objet": "scelle les neuf fichiers produits en conservant le champ `essais` de un_patient",
+ "nature": "verrou de CLOTURE ; il ne preenregistre rien",
+ "rapport_a_VERROU_NFEV": {
+  "vient_apres": true,
+  "remplace": false,
+  "VERROU_NFEV_sha256": "6a78a26219dab201ef4085bb941aef016404e63872624ba6d9379c4d05058d4c",
+  "VERROU_NFEV_fichiers": 25,
+  "VERROU_NFEV_intact_a_la_pose": true,
+  "regle": "un verrou ne se reecrit pas, il s ajoute ; les deux coexistent et couvrent des fichiers disjoints"
+ },
+ "fichiers": {
+  "donnees_privees/essais_TRAIN_nfev55.npz": {
+   "sha256": "a8175b9506d57f257b38c78a59052172c75de8faa95551270fad7249058c82fa",
+   "octets": 102510
+  },
+  "donnees_privees/essais_TRAIN_nfev300.npz": {
+   "sha256": "a8175b9506d57f257b38c78a59052172c75de8faa95551270fad7249058c82fa",
+   "octets": 102510
+  },
+  "donnees_privees/essais_DEV_nfev55.npz": {
+   "sha256": "8c8e59c5dfa844007675d0717d96766914494a36b5dde892bc7e2e799735e11b",
+   "octets": 14076
+  },
+  "donnees_privees/essais_DEV_nfev300.npz": {
+   "sha256": "8c8e59c5dfa844007675d0717d96766914494a36b5dde892bc7e2e799735e11b",
+   "octets": 14076
+  },
+  "ACCORD_DEPARTS.csv": {
+   "sha256": "0dbaff7a197e96128f01212890bc48981f5e886772c69d72297c741fb97d5be7",
+   "octets": 1169
+  },
+  "sorties/ACCORD_DEPARTS.json": {
+   "sha256": "0bff91990a61e95a2040e2bd3bc231cb84d6098cca8ad68e25cf887ff5efda58",
+   "octets": 7594
+  },
+  "sorties/ESSAIS.json": {
+   "sha256": "b2191996a29216311c287d15a66da4407ab14bca5554ac08a51104102f83499f",
+   "octets": 1905
+  },
+  "code/e_essais.py": {
+   "sha256": "6539816b9cc03386924b89037b740e5d5b8e10aca02446c6958c65fe3a9be9c5",
+   "octets": 5668
+  },
+  "code/f_accord.py": {
+   "sha256": "f8593c5d94f18fd0543af1565b80504d64f251c209c0c15fac26f7e41d8ac581",
+   "octets": 6126
+  }
+ },
+ "nombre": 9,
+ "deja_scelles_ailleurs": [],
+ "ce_qu_ils_contiennent": {
+  "essais_npz": "theta (n,3,4), cout (n,3), nfev (n,3), status (n,3), retenu (n,), repli (n,)",
+  "regle_du_retenu": "cout le plus bas parmi les departs a status > 0 et theta fini, comme min(ok, key=...) a b_calibration.py:79",
+  "definitions_de_l_accord": {
+   "accord": "etendue des trois valeurs rapportee a celle du depart retenu, <= 1 % sur toutes les composantes ajustees",
+   "meilleur_et_pire": "par le cout, celui qui sert a choisir (b_calibration.py:79)",
+   "depart_1": "parametres de population de 3B"
+  },
+  "seuil_accord": 0.01
+ },
+ "resultats_scelles": {
+  "TRAIN|55|PCAL": {
+   "accord_1pct_pct": 100.0,
+   "ecart_median": 5.059078393276579e-06,
+   "ecart_max": 0.0023775777810119635,
+   "retenu_pas_le_depart_1_pct": 60.49,
+   "cout_best_vs_pire_median": 3.0728693939085344e-13
+  },
+  "TRAIN|55|M": {
+   "accord_1pct_pct": 100.0,
+   "ecart_median": 1.2210431951212353e-06,
+   "ecart_max": 5.080186174134803e-05,
+   "retenu_pas_le_depart_1_pct": 65.23,
+   "cout_best_vs_pire_median": 1.1802781750228196e-13
+  },
+  "TRAIN|300|PCAL": {
+   "accord_1pct_pct": 100.0,
+   "ecart_median": 5.059078393276579e-06,
+   "ecart_max": 0.0023775777810119635,
+   "retenu_pas_le_depart_1_pct": 60.49,
+   "cout_best_vs_pire_median": 3.0728693939085344e-13
+  },
+  "TRAIN|300|M": {
+   "accord_1pct_pct": 100.0,
+   "ecart_median": 1.2210431951212353e-06,
+   "ecart_max": 5.080186174134803e-05,
+   "retenu_pas_le_depart_1_pct": 65.23,
+   "cout_best_vs_pire_median": 1.1802781750228196e-13
+  },
+  "DEV|55|PCAL": {
+   "accord_1pct_pct": 100.0,
+   "ecart_median": 5.713379938865964e-06,
+   "ecart_max": 0.0005843624862244865,
+   "retenu_pas_le_depart_1_pct": 63.64,
+   "cout_best_vs_pire_median": 2.192251429668225e-13
+  },
+  "DEV|55|M": {
+   "accord_1pct_pct": 100.0,
+   "ecart_median": 8.508244464244057e-07,
+   "ecart_max": 1.058967715665621e-05,
+   "retenu_pas_le_depart_1_pct": 64.94,
+   "cout_best_vs_pire_median": 8.413917842506237e-14
+  },
+  "DEV|300|PCAL": {
+   "accord_1pct_pct": 100.0,
+   "ecart_median": 5.713379938865964e-06,
+   "ecart_max": 0.0005843624862244865,
+   "retenu_pas_le_depart_1_pct": 63.64,
+   "cout_best_vs_pire_median": 2.192251429668225e-13
+  },
+  "DEV|300|M": {
+   "accord_1pct_pct": 100.0,
+   "ecart_median": 8.508244464244057e-07,
+   "ecart_max": 1.058967715665621e-05,
+   "retenu_pas_le_depart_1_pct": 64.94,
+   "cout_best_vs_pire_median": 8.413917842506237e-14
+  }
+ },
+ "partitions": {
+  "calibrees": [
+   "TRAIN",
+   "DEV"
+  ],
+  "VALIDATION": "NON OUVERTE"
+ },
+ "scelleur": {
+  "fichier": "code/g_verrou_essais.py",
+  "sha256": "3dcd9521fa2b3ca02297e96cbdf4d044b1f3f44f140ac5908aaa53988afd4ec9",
+  "note": "le producteur du verrou, trace a part : il ne figure pas parmi les neuf"
+ }
+}

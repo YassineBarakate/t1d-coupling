@@ -1,0 +1,28 @@
+         nom            classe origine_classe  patients  patients_quatre_entrees  patients_quatre_entrees_14_jours  patients_eligibles                                                        note
+       AZT1D pompe automatique            lue      21.0                     21.0                              19.0                17.0                                                            
+     BrisT1D   basal programme            lue       3.0                      0.0                               0.0                 0.0                                                            
+     BrisT1D           inconnu non renseignee      14.0                      0.0                               0.0                 0.0                                                            
+     BrisT1D pompe automatique            lue       1.0                      0.0                               0.0                 0.0                                                            
+        CTR3 pompe automatique            lue      27.0                      0.0                               0.0                 0.0                                                            
+       DCLP3 pompe automatique            lue     101.0                      0.0                               0.0                 0.0                                                            
+       DCLP5   basal programme            lue      10.0                      0.0                               0.0                 0.0                                                            
+       DCLP5 pompe automatique            lue      80.0                      0.0                               0.0                 0.0                                                            
+       Flair pompe automatique            lue     102.0                      0.0                               0.0                 0.0                                                            
+    HUPA-UCM   basal programme            lue      12.0                     11.0                               1.0                 1.0                                                            
+    HUPA-UCM        injections            lue       8.0                      7.0                               3.0                 0.0                                                            
+       IOBP2 pompe automatique            lue     299.0                      0.0                               0.0                 0.0                                                            
+        Loop pompe automatique            lue     761.0                    750.0                             741.0               713.0                                                            
+   ReplaceBG   basal programme            lue     182.0                    177.0                             174.0               174.0                                                            
+   ReplaceBG           inconnu non renseignee       6.0                      6.0                               6.0                 6.0                                                            
+      SIESTA   basal programme            lue       5.0                      0.0                               0.0                 0.0                                                            
+ShanghaiT1DM   basal programme            lue       6.0                      0.0                               0.0                 0.0                                                            
+ShanghaiT1DM        injections            lue       5.0                      0.0                               0.0                 0.0                                                            
+       PEDAP pompe automatique            lue      59.0                     59.0                               NaN                 NaN presence de valeurs non nulles seulement ; mesures non lues
+    OhioT1DM   basal programme            lue      12.0                     12.0                               NaN                 NaN presence de valeurs non nulles seulement ; mesures non lues
+     T1D-UOM        injections            lue       7.0                      7.0                               NaN                 NaN presence de valeurs non nulles seulement ; mesures non lues
+     T1D-UOM   basal programme            lue       6.0                      5.0                               NaN                 NaN presence de valeurs non nulles seulement ; mesures non lues
+plafond 1000 772102 part Loop 0.783
+plafond 2000 1507914 part Loop 0.789
+train 774 val 137 communs 88 poids absents {'AZT1D': 14, 'HUPA-UCM': 0, 'Loop': 47, 'ReplaceBG': 0} val {'AZT1D': 3, 'Loop': 7, 'ReplaceBG': 0}
+grille TRAIN Go 5 canaux 1.5861212
+jours valides % Loop 0.8427006805787173

@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-25T00:01:25",
+ "partition": "TRAIN",
+ "rapport_poids": 100.0,
+ "marge": 0.3,
+ "SG_fixe": 0.02,
+ "parametres_estimes": [
+  "kappa_I",
+  "kappa_M",
+  "Gref"
+ ],
+ "sujets": 696,
+ "origines": 69600,
+ "secondes": 3011.8,
+ "replis": 0,
+ "part_a_la_borne": {
+  "kappa_I": 0.0,
+  "kappa_M": 0.0043,
+  "Gref": 0.0
+ },
+ "quantiles": {
+  "kappa_I": [
+   0.049022,
+   0.069069,
+   0.076139,
+   0.081998,
+   0.114197
+  ],
+  "kappa_M": [
+   0.006275,
+   0.037997,
+   0.063089,
+   0.095957,
+   0.3
+  ],
+  "Gref": [
+   5.267133,
+   8.476765,
+   9.593211,
+   11.17224,
+   18.194072
+  ]
+ },
+ "cout_median": 0.01673625,
+ "cout_donnees_median": 0.06146255,
+ "cout_ordre_median": 0.0005755,
+ "nfev_median": 28,
+ "nfev_q90": 36,
+ "nfev_au_budget": 0,
+ "budget_nfev": 300
+}

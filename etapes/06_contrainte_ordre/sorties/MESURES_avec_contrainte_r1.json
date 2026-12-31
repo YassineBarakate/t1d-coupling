@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-24T19:52:28",
+ "etiquette": "avec_contrainte_r1",
+ "source": "r1",
+ "marge_mmol_par_L": 0.3,
+ "protocole_3c": "reference_solution depuis Gp=Gs=9 mmol/L, basal median du patient, cascades vides ; ecart maximal NON SIGNE a la trajectoire sans evenement",
+ "reponses_signees": "Gp(dose, t) - Gp(0, t) aux instants 60, 90 et 120 min",
+ "par_partition": {
+  "TRAIN": {
+   "sujets": 696,
+   "distributions": {
+    "sensibilite_1U": {
+     "n": 696,
+     "min": 0.296,
+     "q1": 0.8891,
+     "mediane": 1.0944,
+     "q3": 1.4848,
+     "max": 3.1537
+    },
+    "repas_10g": {
+     "n": 696,
+     "min": 0.0737,
+     "q1": 0.5572,
+     "mediane": 0.7955,
+     "q3": 1.093,
+     "max": 10.1326
+    },
+    "evenements_60g_6U": {
+     "n": 696,
+     "min": 0.3259,
+     "q1": 1.193,
+     "mediane": 1.863,
+     "q3": 2.7328,
+     "max": 40.4611
+    },
+    "derive_120min": {
+     "n": 696,
+     "min": 0.0145,
+     "q1": 0.7953,
+     "mediane": 1.4315,
+     "q3": 2.1392,
+     "max": 7.8236
+    },
+    "part_evenements": {
+     "n": 696,
+     "min": 0.1498,
+     "q1": 0.7749,
+     "mediane": 1.3703,
+     "q3": 2.6064,
+     "max": 100.0119
+    },
+    "glucides_50g_a_120min": {
+     "n": 696,
+     "min": 0.3526,
+     "q1": 2.4302,
+     "mediane": 3.4747,
+     "q3": 4.8289,
+     "max": 43.1711
+    },
+    "insuline_1U_a_120min": {
+     "n": 696,
+     "min": -2.1142,
+     "q1": -0.979,
+     "mediane": -0.6472,
+     "q3": -0.5545,
+     "max": -0.1673
+    },
+    "defaut_ordre": {
+     "n": 696,
+     "min": 0.0,
+     "q1": 0.0518,
+     "mediane": 0.1481,
+     "q3": 0.1552,
+     "max": 0.9188
+    }
+   },
+   "part_sensibilite_dans_0p5_6": 0.9813,
+   "mediane_part_evenements": 1.3703,
+   "part_ordre_respecte": 0.0086,
+   "part_a_la_borne": {
+    "kappa_I": 0.0,
+    "kappa_M": 0.0014,
+    "Gref": 0.0,
+    "SG": 0.7385
+   }
+  }
+ },
+ "secondes": 43.8
+}

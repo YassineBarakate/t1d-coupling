@@ -1,0 +1,33 @@
+{
+ "cible": "densite mediane de 3B",
+ "densite_mediane_3B": 5.424,
+ "plafond_retenu": 1335,
+ "origines_TRAIN": 885890,
+ "TRAIN": {
+  "densite_med": 5.427,
+  "densite_q25": 4.211,
+  "densite_q75": 6.794,
+  "densite_max": 48.0,
+  "au_plafond": 644,
+  "sujets": 696,
+  "sans_origine": 5,
+  "jours_couverts_med": 245.0
+ },
+ "si_plafond_2000": {
+  "densite_med": 8.065,
+  "origines": 1309884
+ },
+ "DEV": {
+  "sujets": 77,
+  "origines": 853279,
+  "sans_plafond": true,
+  "densite_med": 39.376,
+  "jours_couverts_med": 281.0
+ },
+ "ecart_3C": {
+  "origines_3C_TRAIN": 1328106,
+  "origines_3C_DEV": 899138,
+  "sujets_TRAIN_sans_origine": 5,
+  "cause": "k >= 2016 et toute la fenetre d une semaine apres le 14e jour valide"
+ }
+}

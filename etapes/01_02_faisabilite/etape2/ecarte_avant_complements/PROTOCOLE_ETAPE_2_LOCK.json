@@ -1,0 +1,50 @@
+{
+ "etape": 2,
+ "bras": {
+  "B0": "A1 : Crossformer 60 min, prior HUBER",
+  "B1": "A1 + P+",
+  "B2": "C0 (MLP) memes entrees 60 min ancrees + P+",
+  "G": "B0 + Gp0 = Gp0_physique*exp(0,3*tanh(g)), g initialise a zero, propage dans le prior",
+  "F": "B0 + 3 indicateurs causaux de fiabilite, ajout lineaire initialise a zero dans le decodeur",
+  "T": "combinaison des correctifs passes"
+ },
+ "tauC": "Le tauC calibre archive vaut 8,2237 pour les 4 patients et tous les plis, identique au nominal : la premiere moitie du correctif G ne change rien, seule la correction apprise agit",
+ "pplus": "P1 : P5 pli 2 ; P2 : P5 pli 3 (accord utilisateur) ; SELECT : reestimation dans TRAIN puis verrou",
+ "entrainement": {
+  "graines": [
+   149,
+   263,
+   397
+  ],
+  "epoques": 25,
+  "epoque_retenue": "derniere (25), fixe : aucune selection sur la validation du pli",
+  "lot": 768,
+  "optimiseur": "AdamW 1e-3, wd 1e-4, cosinus, ecretage 5",
+  "lambda_phys": 0.003,
+  "normalisation": "ajustement du pli"
+ },
+ "mesure": "MARD par patient, moyenne des graines, puis patients a poids egaux ; chaque pli separement",
+ "criteres": {
+  "G": "MARD 5/10/15 : gain relatif >= 1 % et MARD 60/90/120 : perte <= 0,5 % relatif",
+  "B1,B2,F,T": "MARD 60/90/120 : gain relatif >= 1 %",
+  "tous": "gain (bloc principal) sur >= 3 patients sur 4 et aucune perte macro > 0,25 point a 5, 10, 15 ou 30 min",
+  "passage": "toutes les conditions sur P1 ET sur P2"
+ },
+ "T": "si >= 2 correctifs passent : prior P+ si B1 ou B2 passe ; architecture C0 si B2 passe avec un gain long moyen superieur a B1 ; G et F ajoutes s ils passent. Un seul passe : T = ce bras. Aucun : T non execute",
+ "choix": "parmi les bras passes (T compris), meilleur gain long moyen P1/P2 ; si aucun ne passe, SELECT n est pas ouvert pour l etape 2",
+ "statistique": "bootstrap apparie par jours de 24 h, 2000 tirages, IC95, Holm sur les bras de chaque pli ; SELECT : meme signe et IC95 excluant 0 sur le bloc principal du bras",
+ "reserve": "retrospectif, heures de reception inconnues (STOP_CAUSAL) ; validation de P2 deja consultee par P5, P6 et P6-bis",
+ "date": "2026-12-22T14:29:48",
+ "code_sha256": {
+  "bras.py": "e49eef95f94aa85138de141905241643fd58e90be8c9423dfeb4e2bb17178db0",
+  "etape2.py": "27e6abe533391bbd5096d1e02b186f6de330039fa7d0bbd4883daa9431524d15",
+  "networks.py": "1b1d0124a424a928959f59a9d85e392321283b6bd05cf895fea5f4ac6a0a5723",
+  "historical.py": "1f9295b7d06775634407502b670fb3183dbfc251c7a5243fc45e6d2b98e32eda",
+  "design.py": "d9547d105d07287c9e5afef394e202d8effbef54ae7ecadf64ff70d63fe83a42",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "protect.py": "149a4d3c2c10d0ec48cb59e9ff5d45388e433e08e43f7641d86297af837b256a",
+  "stage_inputs.py": "0e2a8114f67be0e6672d9f3682c11be8eec39c2fb352ab6332c6141cc20186d7"
+ },
+ "tests_sha256": "fcc49965b499fabcb799e3b1c32560e3deb3d4411db298f99483ea0f476ceef4"
+}

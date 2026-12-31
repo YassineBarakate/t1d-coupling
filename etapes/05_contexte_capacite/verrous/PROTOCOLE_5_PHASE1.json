@@ -1,0 +1,221 @@
+{
+ "etape": "5",
+ "phase": "1",
+ "date": "2026-12-23T16:01:08",
+ "question": "De combien la longueur du contexte et la capacite ameliorent-elles la prevision a 60/90/120 min ? (le prior est teste en phase 2)",
+ "reference_litterature": "Karagoz, Breton et El Fathi, arXiv:2505.08821, IFAC 2025 : le reglage \"une semaine\" vient de cet article et n est pas de nous",
+ "donnees": {
+  "source": "train.parquet (lecture seule)",
+  "decoupage_sha256": "b469baf4e0d491b505b0458799a682a9501fad4ac5599b82421f34051985c9e2",
+  "calibrations": "theta_PCAL de 3C, reutilisees sans modification",
+  "scelles": [
+   "test.parquet",
+   "PEDAP",
+   "OhioT1DM",
+   "T1D-UOM",
+   "VALIDATION jusqu a OUVERTURE_VALIDATION_5.json"
+  ],
+  "effectifs": {
+   "TRAIN": 696,
+   "DEV": 77,
+   "VALIDATION": 137
+  },
+  "origines_stockees": {
+   "TRAIN": 1620981,
+   "DEV": 853279
+  },
+  "origines_TRAIN_retenues": 885890,
+  "origines_DEV": 853279
+ },
+ "chaine": {
+  "principe": "serie complete par sujet en float32, chaque origine est une position",
+  "memoire_Mo": 1903.2,
+  "canaux": "0 glucose, 1 masque, 2 inutilise (comme 3B), 3 bolus, 4 glucides, 5 basal",
+  "masque": "un patch sans aucun glucose valide est ecarte de l attention temporelle sur les canaux 0 a 2 ; les canaux d evenements ne sont jamais ecartes",
+  "couverture_minimale": 0.7,
+  "contexte_max": 2016
+ },
+ "origines": {
+  "regle": "13 glucoses valides a l origine, 7 cibles presentes, toute la fenetre d une semaine posterieure au 14e jour valide de 3C, >= 70 % du contexte present, pas de 30 min, jour valide sur TRAIN",
+  "commun_a_toutes_les_cellules": true,
+  "motif": "sans jeu commun, les cellules ne seraient pas comparables",
+  "plafond": 1335,
+  "plafond_3B_3C": 2000,
+  "densite_retenue": 5.427,
+  "densite_3B": 5.424,
+  "densite_3C": 7.678,
+  "densite_si_plafond_2000": 8.065,
+  "DEV_sans_plafond": true
+ },
+ "grille": [
+  {
+   "nt": 12,
+   "w": 24,
+   "patch": 4,
+   "jetons": 3,
+   "lot": 2048,
+   "parametres_D": 17032,
+   "parametres_Pcal": 17040,
+   "s_epoque": 14.4,
+   "Mio": 2535.0
+  },
+  {
+   "nt": 12,
+   "w": 64,
+   "patch": 4,
+   "jetons": 3,
+   "lot": 2048,
+   "parametres_D": 108447,
+   "parametres_Pcal": 106840,
+   "s_epoque": 18.2,
+   "Mio": 2599.0
+  },
+  {
+   "nt": 48,
+   "w": 24,
+   "patch": 2,
+   "jetons": 24,
+   "lot": 2048,
+   "parametres_D": 17488,
+   "parametres_Pcal": 17496,
+   "s_epoque": 63.9,
+   "Mio": 4333.0
+  },
+  {
+   "nt": 48,
+   "w": 64,
+   "patch": 2,
+   "jetons": 24,
+   "lot": 2048,
+   "parametres_D": 109663,
+   "parametres_Pcal": 108056,
+   "s_epoque": 99.9,
+   "Mio": 5401.0
+  },
+  {
+   "nt": 288,
+   "w": 24,
+   "patch": 12,
+   "jetons": 24,
+   "lot": 2048,
+   "parametres_D": 17728,
+   "parametres_Pcal": 17736,
+   "s_epoque": 64.1,
+   "Mio": 4345.0
+  },
+  {
+   "nt": 288,
+   "w": 64,
+   "patch": 12,
+   "jetons": 24,
+   "lot": 2048,
+   "parametres_D": 110303,
+   "parametres_Pcal": 108696,
+   "s_epoque": 100.0,
+   "Mio": 5413.0
+  },
+  {
+   "nt": 2016,
+   "w": 24,
+   "patch": 84,
+   "jetons": 24,
+   "lot": 2048,
+   "parametres_D": 19456,
+   "parametres_Pcal": 19464,
+   "s_epoque": 67.3,
+   "Mio": 4426.0
+  },
+  {
+   "nt": 2016,
+   "w": 64,
+   "patch": 84,
+   "jetons": 24,
+   "lot": 2048,
+   "parametres_D": 114911,
+   "parametres_Pcal": 113304,
+   "s_epoque": 103.1,
+   "Mio": 5494.0
+  }
+ ],
+ "largeurs_retenues": [
+  24,
+  64
+ ],
+ "largeurs_ecartees": [
+  128
+ ],
+ "patch": {
+  "12": 4,
+  "48": 2,
+  "288": 12,
+  "2016": 84
+ },
+ "jetons": {
+  "12": 3,
+  "48": 24,
+  "288": 24,
+  "2016": 24
+ },
+ "jetons_hors_plage": {
+  "12": "patch 4, 3 jetons : la plage 24-64 est inatteignable a 12 pas ; on garde l encodeur de 3B/3C pour que cette cellule reproduise 3C"
+ },
+ "entrainement": {
+  "bras": "D seul au criblage",
+  "optimiseur": "AdamW",
+  "weight_decay": 0.0001,
+  "epoques": 25,
+  "graines_criblage": [
+   149,
+   263
+  ],
+  "graine_confirmation": 397,
+  "planificateur": "cosinus de lr a 1e-5",
+  "gradient_clip": 5.0,
+  "taux": 0.003,
+  "reglage": "AUCUN : le taux de 3B est repris tel quel",
+  "lots": "par cellule, reduits avant toute reduction de largeur",
+  "fraction_memoire": 0.82
+ },
+ "evaluation": {
+  "selection_epoque": "MARD 60/90/120 sur un sous-echantillon fixe de DEV, 1550 origines par sujet au plus",
+  "motif": "evaluer les 853 279 origines de DEV a chaque epoque couterait autant que l entrainement",
+  "mesures_rapportees": "DEV complet, une fois par reseau retenu",
+  "choix": "la cellule la MOINS COUTEUSE parmi celles a 0,3 point du meilleur DEV",
+  "placebo": "contraste entre graines d une meme cellule ; si ce plancher depasse la moitie de l ecart entre deux cellules, elles sont NON SEPARABLES",
+  "VALIDATION": "fermee jusqu a la phase 3"
+ },
+ "budget": {
+  "total_h_grille_retenue": 7.37,
+  "total_h_grille_complete": 14.78,
+  "limite_h": 8,
+  "part_evaluation": 0.036,
+  "cellule_la_plus_couteuse": {
+   "nt": 2016,
+   "w": 128,
+   "s_epoque": 170.6
+  }
+ },
+ "code_sha256": {
+  "commun5.py": "95793dfa930cbdcb52c88f4686ac09c5bd69d220da568705030580300143eba0",
+  "acces5.py": "e7bb7ca23b57fe7d357350b30de24d06ea0519ae55f6d8fa5c5089451d208e41",
+  "pied.py": "3d7d527ea8373c2ee6ff729c124baed61eac945f4cb2a2ba59d617b77d015e00",
+  "c_series.py": "b250ff941d0b2e884446e62057765613e08f2516ce51e028b82a5d6b29bde763",
+  "d_plafond.py": "3f3648c4239ddfde55e4e4feba2683598afc4152a39391e638f5676464858abc",
+  "modeles5.py": "92558f1010df6cef39eba712ee28254b1f126cc024041716b12cb5c2852a20ae",
+  "e_tests.py": "674b0d25d19a434817dfab5d6727ae87598a71336fbe6924d9b70f99be8d86a3",
+  "f_cout.py": "f410a9db835ab4dac62f3b6f4b3002d92785a9738c4e1ebe5c1ef4e88490c684",
+  "g_criblage.py": "3ee9ff083934ef3c3b84fbb525d19aaf3b7b68abe2124b31fdfa05cea2b718c3",
+  "i_evaluer.py": "da9ff66bef330ca0e4ab8aa50cb75cc4bf134e591118f697590bb4045f21901e",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c"
+ },
+ "tests_sha256": "8bb981a5de7d88a90b92d250065573c7e8c58da62b9cf730f804f2a4960883d1",
+ "tests": 15,
+ "ecarts": [
+  "Le modele d assistant est passe d Opus 5.6 a Opus 5 pendant l etape 5, avant tout entrainement retenu : mandat et code relus, verrous de 3B et 3C verifies par SHA-256, les 15 tests rejoues.",
+  "La garde de VALIDATION est propre a l etape 5 (OUVERTURE_VALIDATION_5.json) : celles de 3B et 3C existent deja et ne valent pas ouverture ici.",
+  "La selection d epoque se fait sur un sous-echantillon de DEV, non sur DEV entier.",
+  "Le plafond d origines passe de 2000 a 1335 pour retrouver la densite de 3B.",
+  "Cinq sujets de TRAIN perdent toutes leurs origines : une semaine de contexte apres le 14e jour valide ne tient pas dans leur enregistrement."
+ ]
+}

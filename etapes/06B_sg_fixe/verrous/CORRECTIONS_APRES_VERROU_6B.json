@@ -1,0 +1,16 @@
+{
+ "regle": "le verrou n est jamais reecrit ; chaque correction est consignee ici avec les deux empreintes",
+ "corrections": [
+  {
+   "date": "2026-12-24T21:41:35",
+   "fichier": "f_recalcul6b.py",
+   "verrou": "PROTOCOLE_6B",
+   "sha256_fige_par_le_verrou": "1db3afcb616e2fb1d40e07be59138b88545a6de793f78ad95bd1190989d109fe",
+   "sha256_apres_correction": "7ac287f19897660513edbd70a31f46821736fc8be7186defe7434d431acf9c13",
+   "nature": "ajout, avant tout usage retenu : comparaison SUJET PAR SUJET entre le recalcul et le chemin de mesure (mediane, maximum, nombre de lignes au-dessus de 1e-9), et controle que les parametres lus sont identiques. Motif : un accord sur une mediane ne porte que sur un sujet et l arrondi du CSV peut l annuler. Le verdict exige desormais les trois. Aucune tolerance assouplie.",
+   "calibrations_deja_ecrites": [
+    "r100\\DEV_CAL\\theta_SGFIXE.npy"
+   ]
+  }
+ ]
+}

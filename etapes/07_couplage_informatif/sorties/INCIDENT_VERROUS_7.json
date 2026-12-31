@@ -1,0 +1,81 @@
+{
+ "quand": "2026-12-26T14:11:05",
+ "incident": "les quatre verrous de l etape 7 ont ete ecrits dans T1D_V6_ETAPE_6C\\verrous au lieu de T1D_V6_ETAPE_7\\verrous",
+ "cause": "verrou() et verifier() sont definies dans commun6c et se referment sur le V de ce module ; redefinir V dans commun7 ne change pas ce qu elles voient",
+ "portee": "ecriture hors du dossier dedie a l etape, contraire aux regles d integrite du mandat",
+ "degats": "aucun : verrou() refuse d ecraser, et aucun fichier de 6C n a ete modifie",
+ "verification_des_verrous_de_6C": {
+  "PROTOCOLE_6C": {
+   "sha256": "332b1bae0ae58f25d0851a2e0d0466a1d339c0647b865734a2e26d46c6838351",
+   "attendu": "332b1bae0ae58f25d0851a2e0d0466a1d339c0647b865734a2e26d46c6838351",
+   "intact": true
+  },
+  "VERROU_6C": {
+   "sha256": "f6889ce8e6ba8ea868aca5b2f73ded6cd23603b9c2e3a018df191f2a02eb79e5",
+   "attendu": "f6889ce8e6ba8ea868aca5b2f73ded6cd23603b9c2e3a018df191f2a02eb79e5",
+   "intact": true
+  }
+ },
+ "verrous_de_6C_restants": [
+  "CODE_HORS_VERROU_6C.json",
+  "CODE_HORS_VERROU_6C.sha256",
+  "CONTRASTES_PREVUS_6C.sha256",
+  "GRAINES_6C.sha256",
+  "PROTOCOLE_6C.json",
+  "PROTOCOLE_6C.sha256",
+  "VERROU_6C.json",
+  "VERROU_6C.sha256"
+ ],
+ "correction": "fichiers deplaces vers les verrous de l etape 7, empreintes revrifiees apres deplacement ; verrou() et verifier() redefinies dans commun7 pour viser V",
+ "fichiers_deplaces": [
+  {
+   "nom": "GRAINES_7.json",
+   "de": "T1D_V6_ETAPE_6C\\verrous\\GRAINES_7.json",
+   "vers": "T1D_V6_ETAPE_7\\verrous\\GRAINES_7.json",
+   "sha256": "3179b2faca4699998668363440c4818a9315749351381fbca7beb7f1c3830265"
+  },
+  {
+   "nom": "GRAINES_7.sha256",
+   "de": "T1D_V6_ETAPE_6C\\verrous\\GRAINES_7.sha256",
+   "vers": "T1D_V6_ETAPE_7\\verrous\\GRAINES_7.sha256",
+   "sha256": "6b8dad154ef322f6afbe1ee09c2284a1691e2c7be504834f675ab5f22fdfe953"
+  },
+  {
+   "nom": "CONTRASTES_PREVUS_7.json",
+   "de": "T1D_V6_ETAPE_6C\\verrous\\CONTRASTES_PREVUS_7.json",
+   "vers": "T1D_V6_ETAPE_7\\verrous\\CONTRASTES_PREVUS_7.json",
+   "sha256": "d290037094d258d1c118352a1f2066ad43f28247e41be5e12045e07da4f17ee9"
+  },
+  {
+   "nom": "CONTRASTES_PREVUS_7.sha256",
+   "de": "T1D_V6_ETAPE_6C\\verrous\\CONTRASTES_PREVUS_7.sha256",
+   "vers": "T1D_V6_ETAPE_7\\verrous\\CONTRASTES_PREVUS_7.sha256",
+   "sha256": "ae08885e6b548612be16ec9e926b0218e113cda1210ee144340b1de5decc1399"
+  },
+  {
+   "nom": "CAPACITE_7.json",
+   "de": "T1D_V6_ETAPE_6C\\verrous\\CAPACITE_7.json",
+   "vers": "T1D_V6_ETAPE_7\\verrous\\CAPACITE_7.json",
+   "sha256": "dea418ebeb78de28d7e1f1b1fe361ec641eefcbd703947c786a3c7a5687d008a"
+  },
+  {
+   "nom": "CAPACITE_7.sha256",
+   "de": "T1D_V6_ETAPE_6C\\verrous\\CAPACITE_7.sha256",
+   "vers": "T1D_V6_ETAPE_7\\verrous\\CAPACITE_7.sha256",
+   "sha256": "9ac223397f43b8c98f5347d2a9c0b56bd2db357b762bdc52f0196c22680de54d"
+  },
+  {
+   "nom": "PROTOCOLE_7.json",
+   "de": "T1D_V6_ETAPE_6C\\verrous\\PROTOCOLE_7.json",
+   "vers": "T1D_V6_ETAPE_7\\verrous\\PROTOCOLE_7.json",
+   "sha256": "420a5bae30c01fe82cbc94c2b2a5b7becae8183f8f3662e787289797faf56523"
+  },
+  {
+   "nom": "PROTOCOLE_7.sha256",
+   "de": "T1D_V6_ETAPE_6C\\verrous\\PROTOCOLE_7.sha256",
+   "vers": "T1D_V6_ETAPE_7\\verrous\\PROTOCOLE_7.sha256",
+   "sha256": "a1869348e153334561e99d1793193b8da2c42a2cb1defb2e4405d8fb7b7b9821"
+  }
+ ],
+ "detecte_par": "f_campagne7.py, qui a refuse de demarrer faute de trouver GRAINES_7.json"
+}

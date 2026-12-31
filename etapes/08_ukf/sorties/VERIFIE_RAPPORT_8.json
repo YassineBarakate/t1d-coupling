@@ -1,0 +1,441 @@
+{
+ "quand": "2026-12-28T23:31:26",
+ "cites": 72,
+ "absents": 0,
+ "regle": "chaque chaine est cherchee TELLE QUELLE dans RAPPORT_8.md, avec la virgule decimale du francais ; un chiffre du texte qui ne correspond plus a son livrable fait echouer ce controle",
+ "verdict": "ACCORD",
+ "detail": [
+  {
+   "quoi": "pieces du mandat",
+   "chaine": "**26 pièces vérifiées, 0 écart",
+   "source": "CONTROLE_MANDAT_8.pieces/ecarts",
+   "present": true
+  },
+  {
+   "quoi": "denominateur du mandat",
+   "chaine": "1,654253",
+   "source": "CONTROLE_MANDAT_8.denominateurs_de_tau_DEV",
+   "present": true
+  },
+  {
+   "quoi": "seuil 5 min",
+   "chaine": "2,1059",
+   "source": "JUGEMENT_DEV_8.seuil_5",
+   "present": true
+  },
+  {
+   "quoi": "seuil 10 min",
+   "chaine": "4,2033",
+   "source": "JUGEMENT_DEV_8.seuil_10",
+   "present": true
+  },
+  {
+   "quoi": "un pas est Phi",
+   "chaine": "8,88e-15",
+   "source": "VERIFICATION_8.preuve_1.ecart_Gp",
+   "present": true
+  },
+  {
+   "quoi": "Gp max de la preuve 1",
+   "chaine": "20,56",
+   "source": "VERIFICATION_8.preuve_1.Gp_max",
+   "present": true
+  },
+  {
+   "quoi": "entrees, Q1/Ag",
+   "chaine": "2,99e-05",
+   "source": "VERIFICATION_8.preuve_2",
+   "present": true
+  },
+  {
+   "quoi": "entrees, I",
+   "chaine": "4,95e-08",
+   "source": "VERIFICATION_8.preuve_2",
+   "present": true
+  },
+  {
+   "quoi": "trace initiale",
+   "chaine": "9465,86",
+   "source": "DIAGNOSTIC_FILTRE_8.trace.initiale",
+   "present": true
+  },
+  {
+   "quoi": "trace a mi-fenetre",
+   "chaine": "468,66",
+   "source": "DIAGNOSTIC_FILTRE_8.trace.a_mi_fenetre",
+   "present": true
+  },
+  {
+   "quoi": "trace finale",
+   "chaine": "467,21",
+   "source": "DIAGNOSTIC_FILTRE_8.trace.finale",
+   "present": true
+  },
+  {
+   "quoi": "144 contre 288 sur l etat",
+   "chaine": "3e-06",
+   "source": "SANITE_8.sensibilite_fenetre[\"144 contre 288\"]",
+   "present": true
+  },
+  {
+   "quoi": "12 contre 24 sur l etat",
+   "chaine": "9,1e-03",
+   "source": "SANITE_8.sensibilite_fenetre[\"12 contre 24\"]",
+   "present": true
+  },
+  {
+   "quoi": "MARD_long etage 1",
+   "chaine": "22,180570",
+   "source": "REGLAGE_Q_8.retenu_grille_initiale",
+   "present": true
+  },
+  {
+   "quoi": "MARD_long retenu",
+   "chaine": "22,157907",
+   "source": "REGLAGE_Q_8.retenu",
+   "present": true
+  },
+  {
+   "quoi": "plancher de quantification",
+   "chaine": "2,5676e-04",
+   "source": "commun8/e_grille8.R_PLANCHER",
+   "present": true
+  },
+  {
+   "quoi": "degradation sigma_z 0,32 a R=2.567600e-04",
+   "chaine": "+0,178274",
+   "source": "CORRECTIONS_APRES_VERROU_8.retournement_de_sigma_z",
+   "present": true
+  },
+  {
+   "quoi": "degradation sigma_z 0,32 a R=1.129000e-03",
+   "chaine": "+0,176731",
+   "source": "CORRECTIONS_APRES_VERROU_8.retournement_de_sigma_z",
+   "present": true
+  },
+  {
+   "quoi": "degradation sigma_z 0,32 a R=9.024000e-03",
+   "chaine": "+0,169991",
+   "source": "CORRECTIONS_APRES_VERROU_8.retournement_de_sigma_z",
+   "present": true
+  },
+  {
+   "quoi": "MARD_long Phi",
+   "chaine": "21,983971",
+   "source": "JUGEMENT_DEV_8.MARD_60_90_120",
+   "present": true
+  },
+  {
+   "quoi": "MARD_long UKF",
+   "chaine": "21,872550",
+   "source": "JUGEMENT_DEV_8.MARD_60_90_120",
+   "present": true
+  },
+  {
+   "quoi": "MARD_long D",
+   "chaine": "20,329747",
+   "source": "JUGEMENT_DEV_8.MARD_60_90_120",
+   "present": true
+  },
+  {
+   "quoi": "f",
+   "chaine": "0,067356",
+   "source": "JUGEMENT_DEV_8.part_comblee.f",
+   "present": true
+  },
+  {
+   "quoi": "f en %",
+   "chaine": "6,736",
+   "source": "JUGEMENT_DEV_8.part_comblee.pct",
+   "present": true
+  },
+  {
+   "quoi": "points gagnes",
+   "chaine": "0,111422",
+   "source": "JUGEMENT_DEV_8.part_comblee.points_gagnes",
+   "present": true
+  },
+  {
+   "quoi": "ecart Phi-D recalcule",
+   "chaine": "1,654224",
+   "source": "JUGEMENT_DEV_8.part_comblee.ecart_Phi_D",
+   "present": true
+  },
+  {
+   "quoi": "borne basse de f en %",
+   "chaine": "2,709",
+   "source": "JUGEMENT_DEV_8.part_comblee.intervalle",
+   "present": true
+  },
+  {
+   "quoi": "borne haute de f en %",
+   "chaine": "6,736",
+   "source": "JUGEMENT_DEV_8.part_comblee.intervalle",
+   "present": true
+  },
+  {
+   "quoi": "lecture",
+   "chaine": "**Lecture B**",
+   "source": "JUGEMENT_DEV_8.lecture",
+   "present": true
+  },
+  {
+   "quoi": "denominateur Phi",
+   "chaine": "1,654224",
+   "source": "TAU_SENSIBILITE_8",
+   "present": true
+  },
+  {
+   "quoi": "denominateur UKF",
+   "chaine": "1,542802",
+   "source": "TAU_SENSIBILITE_8",
+   "present": true
+  },
+  {
+   "quoi": "la contrainte vaut sur DEV",
+   "chaine": "0,066609",
+   "source": "JUGEMENT_DEV_8.variante_principale.ecart",
+   "present": true
+  },
+  {
+   "quoi": "part des points ecretes sur DEV",
+   "chaine": "21,26",
+   "source": "JUGEMENT_DEV_8.ecretage.part_points_ecretes",
+   "present": true
+  },
+  {
+   "quoi": "ecretage TRAIN au point retenu",
+   "chaine": "21,13",
+   "source": "ECRETAGE_8.par_point[retenu]",
+   "present": true
+  },
+  {
+   "quoi": "la contrainte vaut sur TRAIN",
+   "chaine": "0,2832",
+   "source": "ECRETAGE_8.sans_contrainte",
+   "present": true
+  },
+  {
+   "quoi": "deplacement Q2/Ag moyen",
+   "chaine": "14,82",
+   "source": "ECRETAGE_8.sans_contrainte.ecart_etat_moyen",
+   "present": true
+  },
+  {
+   "quoi": "deplacement Q2/Ag max",
+   "chaine": "88,68",
+   "source": "ECRETAGE_8.sans_contrainte.ecart_etat_max",
+   "present": true
+  },
+  {
+   "quoi": "deplacement de Gp moyen",
+   "chaine": "0,156",
+   "source": "DIAGNOSTIC_FILTRE_8.deplacement_de_Gp",
+   "present": true
+  },
+  {
+   "quoi": "deplacement de Gp median",
+   "chaine": "0,105",
+   "source": "DIAGNOSTIC_FILTRE_8.deplacement_de_Gp",
+   "present": true
+  },
+  {
+   "quoi": "deplacement de Gp p99",
+   "chaine": "0,789",
+   "source": "DIAGNOSTIC_FILTRE_8.deplacement_de_Gp",
+   "present": true
+  },
+  {
+   "quoi": "controles du recalcul",
+   "chaine": "**498**",
+   "source": "RECALCUL_8.controles",
+   "present": true
+  },
+  {
+   "quoi": "ecart max contre DOP853",
+   "chaine": "3,46e-04",
+   "source": "RECALCUL_8.contre_DOP853.ecart_max",
+   "present": true
+  },
+  {
+   "quoi": "reseaux relus",
+   "chaine": "**48 / 48**",
+   "source": "INTEGRITE_8.reseaux_relus",
+   "present": true
+  },
+  {
+   "quoi": "origines de DEV",
+   "chaine": "853279",
+   "source": "DIAGNOSTIC_FILTRE_8.origines",
+   "present": true
+  },
+  {
+   "quoi": "IC95 de f, borne basse",
+   "chaine": "-13,465",
+   "source": "IC_F_8.variantes.UKF_contraint.IC95_pct",
+   "present": true
+  },
+  {
+   "quoi": "IC95 de f, borne haute",
+   "chaine": "+19,025",
+   "source": "IC_F_8.variantes.UKF_contraint.IC95_pct",
+   "present": true
+  },
+  {
+   "quoi": "distance de la borne haute a 0,90",
+   "chaine": "0,7098",
+   "source": "IC_F_8.variantes.UKF_contraint.distance_borne_haute_au_seuil_C",
+   "present": true
+  },
+  {
+   "quoi": "difference Phi - UKF, IC bas",
+   "chaine": "-0,218960",
+   "source": "IC_F_8...difference.IC95",
+   "present": true
+  },
+  {
+   "quoi": "difference Phi - UKF, IC haut",
+   "chaine": "+0,326710",
+   "source": "IC_F_8...difference.IC95",
+   "present": true
+  },
+  {
+   "quoi": "minimum du denominateur",
+   "chaine": "1,013470",
+   "source": "IC_F_8.denominateur.minimum_sur_les_tirages",
+   "present": true
+  },
+  {
+   "quoi": "f transpose, borne basse",
+   "chaine": "-0,1324",
+   "source": "IC_F_8...controle_a_reponse_connue.f_transpose",
+   "present": true
+  },
+  {
+   "quoi": "f transpose, borne haute",
+   "chaine": "+0,1975",
+   "source": "IC_F_8...controle_a_reponse_connue.f_transpose",
+   "present": true
+  },
+  {
+   "quoi": "etendue de f sur les graines",
+   "chaine": "0,025652",
+   "source": "IC_F_8...sensibilite_aux_graines.etendue",
+   "present": true
+  },
+  {
+   "quoi": "ecart-type de MARD_long(D)",
+   "chaine": "0,1470",
+   "source": "IC_F_8...MARD_long_de_D_ecart_type",
+   "present": true
+  },
+  {
+   "quoi": "etendue de MARD_long(D)",
+   "chaine": "0,5681",
+   "source": "IC_F_8...MARD_long_de_D_etendue",
+   "present": true
+  },
+  {
+   "quoi": "effet de la fenetre",
+   "chaine": "+0,000009",
+   "source": "FENETRE_ECRETAGE_8.decomposition.effet_de_la_fenetre",
+   "present": true
+  },
+  {
+   "quoi": "la contrainte sur DEV",
+   "chaine": "0,066609",
+   "source": "FENETRE_ECRETAGE_8.decomposition.arrivee_DEV",
+   "present": true
+  },
+  {
+   "quoi": "bk median",
+   "chaine": "0,0833",
+   "source": "UNITES_BASAL_8.ordre_de_grandeur.bk_mediane",
+   "present": true
+  },
+  {
+   "quoi": "u_edo median en U/h",
+   "chaine": "1,0000",
+   "source": "UNITES_BASAL_8.ordre_de_grandeur.u_edo_mediane_U_par_h",
+   "present": true
+  },
+  {
+   "quoi": "basal journalier implicite",
+   "chaine": "24,0",
+   "source": "UNITES_BASAL_8.ordre_de_grandeur.basal_journalier_implicite_U",
+   "present": true
+  },
+  {
+   "quoi": "basal si bk etait un debit horaire",
+   "chaine": "2,0",
+   "source": "UNITES_BASAL_8.ordre_de_grandeur.basal_journalier_si_bk_etait_un_debit_horaire_U",
+   "present": true
+  },
+  {
+   "quoi": "mediane de l etape 8 a panel egal",
+   "chaine": "3,85e-05",
+   "source": "DOP853_CONTRE_4A_8.quantiles_etape_8",
+   "present": true
+  },
+  {
+   "quoi": "mediane de 4A",
+   "chaine": "7,72e-05",
+   "source": "DOP853_CONTRE_4A_8.quantiles_4A.q50",
+   "present": true
+  },
+  {
+   "quoi": "max de l etape 8 a panel egal",
+   "chaine": "7,20e-04",
+   "source": "DOP853_CONTRE_4A_8.quantiles_etape_8",
+   "present": true
+  },
+  {
+   "quoi": "max de 4A",
+   "chaine": "1,99e-03",
+   "source": "DOP853_CONTRE_4A_8.quantiles_4A.max",
+   "present": true
+  },
+  {
+   "quoi": "part sous 1,24e-04, etape 8",
+   "chaine": "76 %",
+   "source": "DOP853_CONTRE_4A_8.quantiles_etape_8.etat_du_filtre",
+   "present": true
+  },
+  {
+   "quoi": "part sous 1,24e-04, etat de Phi",
+   "chaine": "87 %",
+   "source": "DOP853_CONTRE_4A_8.quantiles_etape_8.etat_de_Phi",
+   "present": true
+  },
+  {
+   "quoi": "mediane depuis l etat de Phi",
+   "chaine": "2,46e-05",
+   "source": "DOP853_CONTRE_4A_8.quantiles_etape_8.etat_de_Phi",
+   "present": true
+  },
+  {
+   "quoi": "Pcal a 5 min",
+   "chaine": "1,804921",
+   "source": "TAU_SENSIBILITE_8, horizon 5, bras Pcal",
+   "present": true
+  },
+  {
+   "quoi": "UKF a 5 min",
+   "chaine": "1,880515",
+   "source": "TAU_SENSIBILITE_8, horizon 5, MARD_reference",
+   "present": true
+  },
+  {
+   "quoi": "D a 5 min",
+   "chaine": "2,032236",
+   "source": "TAU_SENSIBILITE_8, horizon 5, MARD_D",
+   "present": true
+  },
+  {
+   "quoi": "Pcal bat l UKF de",
+   "chaine": "**4,0 %**",
+   "source": "calcule depuis TAU_SENSIBILITE_8 : 100 x (1 - Pcal / UKF) a 5 min",
+   "present": true
+  }
+ ]
+}

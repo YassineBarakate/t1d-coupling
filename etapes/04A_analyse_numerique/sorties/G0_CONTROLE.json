@@ -1,0 +1,26 @@
+{
+ "tolerance": 5.1e-07,
+ "ecart_abs_max_10": 4.92886290155356e-07,
+ "ecart_rel_max_10": 0.00021849697630227372,
+ "ecart_abs_max_30": 4.978943416184684e-07,
+ "reussi_10": true,
+ "reussi_30": true,
+ "touchent_borne_30": 15,
+ "origines_min_max": [
+  100,
+  100
+ ],
+ "sans_bornes_interieurs": {
+  "n": 15,
+  "ecart_log_max": 0.002875247955324637,
+  "gain_rel_max": 2.5447494587861365e-13
+ },
+ "sans_bornes_a_la_borne": {
+  "n": 15,
+  "gain_rel_max": 0.020579275218997974
+ },
+ "departs_aleatoires": {
+  "gain_rel_max": 1.8981561073069426e-12,
+  "ecart_log_max": 0.002892569645849287
+ }
+}

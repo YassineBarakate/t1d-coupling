@@ -1,0 +1,1671 @@
+{
+ "quand": "2026-12-26T12:07:49",
+ "partition": "DEV",
+ "statut": "EXPLORATOIRE, rien n est preenregistre",
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787,
+  101,
+  647,
+  673,
+  727,
+  829,
+  983
+ ],
+ "bornes_tercile_X_global": [
+  0.13257591426372528,
+  0.23645751178264618
+ ],
+ "definition": {
+  "action_insulinique": "X = kappa_I * z[:, 3] ; kappa_I est constant dans un sujet, donc les terciles PAR SUJET de z[:, 3] sont ceux de X",
+  "base_par_sujet": "terciles dans chaque sujet : chaque sujet est dans les trois cellules",
+  "base_global": "terciles sur toutes les origines : trie en partie les sujets",
+  "hausse": "y(t+h) - y(t) > 3.0 mmol/L"
+ },
+ "lecture": {
+  "par_sujet|tercile|Pcal": {
+   "5": {
+    "X bas": {
+     "gain": 8.142,
+     "degat_points": -0.1547,
+     "degat_points_etendue_graines": 0.5591,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": 13.929,
+     "degat_points": -0.2907,
+     "degat_points_etendue_graines": 0.5932,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": 8.402,
+     "degat_points": -0.1681,
+     "degat_points_etendue_graines": 0.6026,
+     "origines": 284758
+    }
+   },
+   "10": {
+    "X bas": {
+     "gain": 3.816,
+     "degat_points": -0.1371,
+     "degat_points_etendue_graines": 0.5174,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": 7.411,
+     "degat_points": -0.2907,
+     "degat_points_etendue_graines": 1.165,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": 3.456,
+     "degat_points": -0.135,
+     "degat_points_etendue_graines": 0.7988,
+     "origines": 284758
+    }
+   },
+   "15": {
+    "X bas": {
+     "gain": 1.75,
+     "degat_points": -0.0924,
+     "degat_points_etendue_graines": 0.6226,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": 4.06,
+     "degat_points": -0.232,
+     "degat_points_etendue_graines": 0.912,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": 0.615,
+     "degat_points": -0.0364,
+     "degat_points_etendue_graines": 0.9083,
+     "origines": 284758
+    }
+   },
+   "30": {
+    "X bas": {
+     "gain": -1.032,
+     "degat_points": 0.097,
+     "degat_points_etendue_graines": 0.5883,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -0.799,
+     "degat_points": 0.083,
+     "degat_points_etendue_graines": 1.4174,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -2.099,
+     "degat_points": 0.2359,
+     "degat_points_etendue_graines": 0.9478,
+     "origines": 284758
+    }
+   },
+   "60": {
+    "X bas": {
+     "gain": -2.163,
+     "degat_points": 0.3315,
+     "degat_points_etendue_graines": 0.6572,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -1.317,
+     "degat_points": 0.2236,
+     "degat_points_etendue_graines": 1.379,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -2.951,
+     "degat_points": 0.5458,
+     "degat_points_etendue_graines": 1.0097,
+     "origines": 284758
+    }
+   },
+   "90": {
+    "X bas": {
+     "gain": -2.89,
+     "degat_points": 0.5463,
+     "degat_points_etendue_graines": 0.5899,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -1.274,
+     "degat_points": 0.2631,
+     "degat_points_etendue_graines": 1.5595,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -2.709,
+     "degat_points": 0.6181,
+     "degat_points_etendue_graines": 0.9018,
+     "origines": 284758
+    }
+   },
+   "120": {
+    "X bas": {
+     "gain": -3.341,
+     "degat_points": 0.7074,
+     "degat_points_etendue_graines": 0.6228,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -1.707,
+     "degat_points": 0.3881,
+     "degat_points_etendue_graines": 1.3639,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -2.44,
+     "degat_points": 0.6166,
+     "degat_points_etendue_graines": 0.7773,
+     "origines": 284758
+    }
+   }
+  },
+  "par_sujet|tercile|Pord": {
+   "5": {
+    "X bas": {
+     "gain": 2.752,
+     "degat_points": -0.0523,
+     "degat_points_etendue_graines": 0.4564,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": 10.404,
+     "degat_points": -0.2171,
+     "degat_points_etendue_graines": 0.6111,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -0.45,
+     "degat_points": 0.009,
+     "degat_points_etendue_graines": 0.4668,
+     "origines": 284758
+    }
+   },
+   "10": {
+    "X bas": {
+     "gain": -7.26,
+     "degat_points": 0.2607,
+     "degat_points_etendue_graines": 0.4581,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -2.002,
+     "degat_points": 0.0785,
+     "degat_points_etendue_graines": 1.0382,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -14.495,
+     "degat_points": 0.5664,
+     "degat_points_etendue_graines": 0.6293,
+     "origines": 284758
+    }
+   },
+   "15": {
+    "X bas": {
+     "gain": -12.179,
+     "degat_points": 0.6433,
+     "degat_points_etendue_graines": 0.8153,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -10.929,
+     "degat_points": 0.6246,
+     "degat_points_etendue_graines": 1.0174,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -22.801,
+     "degat_points": 1.3481,
+     "degat_points_etendue_graines": 1.1943,
+     "origines": 284758
+    }
+   },
+   "30": {
+    "X bas": {
+     "gain": -18.724,
+     "degat_points": 1.7601,
+     "degat_points_etendue_graines": 0.7652,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -18.408,
+     "degat_points": 1.9119,
+     "degat_points_etendue_graines": 1.2083,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -29.75,
+     "degat_points": 3.3432,
+     "degat_points_etendue_graines": 1.1215,
+     "origines": 284758
+    }
+   },
+   "60": {
+    "X bas": {
+     "gain": -17.814,
+     "degat_points": 2.73,
+     "degat_points_etendue_graines": 0.5656,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -16.916,
+     "degat_points": 2.8714,
+     "degat_points_etendue_graines": 0.8873,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -24.985,
+     "degat_points": 4.6215,
+     "degat_points_etendue_graines": 0.9566,
+     "origines": 284758
+    }
+   },
+   "90": {
+    "X bas": {
+     "gain": -15.058,
+     "degat_points": 2.8461,
+     "degat_points_etendue_graines": 0.5268,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -13.253,
+     "degat_points": 2.7375,
+     "degat_points_etendue_graines": 1.4328,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -16.801,
+     "degat_points": 3.8327,
+     "degat_points_etendue_graines": 0.9261,
+     "origines": 284758
+    }
+   },
+   "120": {
+    "X bas": {
+     "gain": -12.73,
+     "degat_points": 2.6953,
+     "degat_points_etendue_graines": 0.531,
+     "origines": 273640
+    },
+    "X moyen": {
+     "gain": -11.043,
+     "degat_points": 2.5111,
+     "degat_points_etendue_graines": 1.1112,
+     "origines": 294881
+    },
+    "X haut": {
+     "gain": -12.262,
+     "degat_points": 3.0988,
+     "degat_points_etendue_graines": 0.5753,
+     "origines": 284758
+    }
+   }
+  },
+  "par_sujet|croisement|Pcal": {
+   "5": {
+    "X bas | hausse": {
+     "gain": -0.212,
+     "degat_points": 0.0687,
+     "degat_points_etendue_graines": 2.1229,
+     "origines": 10
+    },
+    "X bas | reste": {
+     "gain": 8.148,
+     "degat_points": -0.1547,
+     "degat_points_etendue_graines": 0.559,
+     "origines": 273630
+    },
+    "X moyen | hausse": {
+     "gain": -0.129,
+     "degat_points": 0.0449,
+     "degat_points_etendue_graines": 1.6078,
+     "origines": 7
+    },
+    "X moyen | reste": {
+     "gain": 13.935,
+     "degat_points": -0.2907,
+     "degat_points_etendue_graines": 0.5932,
+     "origines": 294874
+    },
+    "X haut | hausse": {
+     "gain": -0.189,
+     "degat_points": 0.049,
+     "degat_points_etendue_graines": 1.9443,
+     "origines": 4
+    },
+    "X haut | reste": {
+     "gain": 8.404,
+     "degat_points": -0.1681,
+     "degat_points_etendue_graines": 0.6026,
+     "origines": 284754
+    }
+   },
+   "10": {
+    "X bas | hausse": {
+     "gain": 4.31,
+     "degat_points": -0.9479,
+     "degat_points_etendue_graines": 4.9898,
+     "origines": 113
+    },
+    "X bas | reste": {
+     "gain": 3.82,
+     "degat_points": -0.1368,
+     "degat_points_etendue_graines": 0.5165,
+     "origines": 273527
+    },
+    "X moyen | hausse": {
+     "gain": 3.843,
+     "degat_points": -0.9004,
+     "degat_points_etendue_graines": 5.7465,
+     "origines": 136
+    },
+    "X moyen | reste": {
+     "gain": 7.42,
+     "degat_points": -0.2904,
+     "degat_points_etendue_graines": 1.1646,
+     "origines": 294745
+    },
+    "X haut | hausse": {
+     "gain": 2.738,
+     "degat_points": -0.5089,
+     "degat_points_etendue_graines": 5.1024,
+     "origines": 91
+    },
+    "X haut | reste": {
+     "gain": 3.458,
+     "degat_points": -0.1349,
+     "degat_points_etendue_graines": 0.7978,
+     "origines": 284667
+    }
+   },
+   "15": {
+    "X bas | hausse": {
+     "gain": 5.356,
+     "degat_points": -1.1976,
+     "degat_points_etendue_graines": 7.0857,
+     "origines": 1015
+    },
+    "X bas | reste": {
+     "gain": 1.702,
+     "degat_points": -0.0886,
+     "degat_points_etendue_graines": 0.6106,
+     "origines": 272625
+    },
+    "X moyen | hausse": {
+     "gain": 4.689,
+     "degat_points": -1.0675,
+     "degat_points_etendue_graines": 8.3374,
+     "origines": 1059
+    },
+    "X moyen | reste": {
+     "gain": 4.043,
+     "degat_points": -0.2282,
+     "degat_points_etendue_graines": 0.9076,
+     "origines": 293822
+    },
+    "X haut | hausse": {
+     "gain": 5.153,
+     "degat_points": -1.1399,
+     "degat_points_etendue_graines": 6.5632,
+     "origines": 695
+    },
+    "X haut | reste": {
+     "gain": 0.582,
+     "degat_points": -0.0342,
+     "degat_points_etendue_graines": 0.8909,
+     "origines": 284063
+    }
+   },
+   "30": {
+    "X bas | hausse": {
+     "gain": 3.404,
+     "degat_points": -0.9993,
+     "degat_points_etendue_graines": 6.9254,
+     "origines": 7713
+    },
+    "X bas | reste": {
+     "gain": -1.457,
+     "degat_points": 0.1282,
+     "degat_points_etendue_graines": 0.5059,
+     "origines": 265927
+    },
+    "X moyen | hausse": {
+     "gain": 4.212,
+     "degat_points": -1.2154,
+     "degat_points_etendue_graines": 6.442,
+     "origines": 8410
+    },
+    "X moyen | reste": {
+     "gain": -1.228,
+     "degat_points": 0.1206,
+     "degat_points_etendue_graines": 1.5228,
+     "origines": 286471
+    },
+    "X haut | hausse": {
+     "gain": 4.289,
+     "degat_points": -1.2084,
+     "degat_points_etendue_graines": 4.9942,
+     "origines": 6793
+    },
+    "X haut | reste": {
+     "gain": -2.474,
+     "degat_points": 0.2676,
+     "degat_points_etendue_graines": 0.8703,
+     "origines": 277965
+    }
+   },
+   "60": {
+    "X bas | hausse": {
+     "gain": 1.657,
+     "degat_points": -0.5945,
+     "degat_points_etendue_graines": 6.2126,
+     "origines": 22353
+    },
+    "X bas | reste": {
+     "gain": -3.034,
+     "degat_points": 0.4076,
+     "degat_points_etendue_graines": 0.5889,
+     "origines": 251287
+    },
+    "X moyen | hausse": {
+     "gain": 2.742,
+     "degat_points": -0.972,
+     "degat_points_etendue_graines": 5.8021,
+     "origines": 22682
+    },
+    "X moyen | reste": {
+     "gain": -2.1,
+     "degat_points": 0.3228,
+     "degat_points_etendue_graines": 1.4562,
+     "origines": 272199
+    },
+    "X haut | hausse": {
+     "gain": 3.254,
+     "degat_points": -1.1244,
+     "degat_points_etendue_graines": 6.7825,
+     "origines": 22208
+    },
+    "X haut | reste": {
+     "gain": -3.916,
+     "degat_points": 0.6707,
+     "degat_points_etendue_graines": 0.8167,
+     "origines": 262550
+    }
+   },
+   "90": {
+    "X bas | hausse": {
+     "gain": 1.601,
+     "degat_points": -0.6188,
+     "degat_points_etendue_graines": 5.87,
+     "origines": 33109
+    },
+    "X bas | reste": {
+     "gain": -4.29,
+     "degat_points": 0.6905,
+     "degat_points_etendue_graines": 1.0071,
+     "origines": 240531
+    },
+    "X moyen | hausse": {
+     "gain": 1.963,
+     "degat_points": -0.753,
+     "degat_points_etendue_graines": 6.7045,
+     "origines": 31344
+    },
+    "X moyen | reste": {
+     "gain": -2.069,
+     "degat_points": 0.3818,
+     "degat_points_etendue_graines": 1.5077,
+     "origines": 263537
+    },
+    "X haut | hausse": {
+     "gain": 3.277,
+     "degat_points": -1.2575,
+     "degat_points_etendue_graines": 7.9362,
+     "origines": 31894
+    },
+    "X haut | reste": {
+     "gain": -4.015,
+     "degat_points": 0.8357,
+     "degat_points_etendue_graines": 1.0577,
+     "origines": 252864
+    }
+   },
+   "120": {
+    "X bas | hausse": {
+     "gain": 1.391,
+     "degat_points": -0.549,
+     "degat_points_etendue_graines": 4.3618,
+     "origines": 40880
+    },
+    "X bas | reste": {
+     "gain": -4.998,
+     "degat_points": 0.8923,
+     "degat_points_etendue_graines": 1.1322,
+     "origines": 232760
+    },
+    "X moyen | hausse": {
+     "gain": 1.864,
+     "degat_points": -0.745,
+     "degat_points_etendue_graines": 4.3622,
+     "origines": 36819
+    },
+    "X moyen | reste": {
+     "gain": -2.673,
+     "degat_points": 0.5392,
+     "degat_points_etendue_graines": 1.4176,
+     "origines": 258062
+    },
+    "X haut | hausse": {
+     "gain": 3.173,
+     "degat_points": -1.2858,
+     "degat_points_etendue_graines": 5.8193,
+     "origines": 37476
+    },
+    "X haut | reste": {
+     "gain": -3.862,
+     "degat_points": 0.8847,
+     "degat_points_etendue_graines": 0.9882,
+     "origines": 247282
+    }
+   }
+  },
+  "par_sujet|croisement|Pord": {
+   "5": {
+    "X bas | hausse": {
+     "gain": 0.167,
+     "degat_points": -0.054,
+     "degat_points_etendue_graines": 2.0718,
+     "origines": 10
+    },
+    "X bas | reste": {
+     "gain": 2.754,
+     "degat_points": -0.0523,
+     "degat_points_etendue_graines": 0.4563,
+     "origines": 273630
+    },
+    "X moyen | hausse": {
+     "gain": 0.43,
+     "degat_points": -0.1495,
+     "degat_points_etendue_graines": 1.7085,
+     "origines": 7
+    },
+    "X moyen | reste": {
+     "gain": 10.408,
+     "degat_points": -0.2171,
+     "degat_points_etendue_graines": 0.6111,
+     "origines": 294874
+    },
+    "X haut | hausse": {
+     "gain": -0.535,
+     "degat_points": 0.1384,
+     "degat_points_etendue_graines": 1.9252,
+     "origines": 4
+    },
+    "X haut | reste": {
+     "gain": -0.449,
+     "degat_points": 0.009,
+     "degat_points_etendue_graines": 0.4668,
+     "origines": 284754
+    }
+   },
+   "10": {
+    "X bas | hausse": {
+     "gain": 4.038,
+     "degat_points": -0.8881,
+     "degat_points_etendue_graines": 4.3995,
+     "origines": 113
+    },
+    "X bas | reste": {
+     "gain": -7.294,
+     "degat_points": 0.2612,
+     "degat_points_etendue_graines": 0.459,
+     "origines": 273527
+    },
+    "X moyen | hausse": {
+     "gain": 2.036,
+     "degat_points": -0.4771,
+     "degat_points_etendue_graines": 3.4106,
+     "origines": 136
+    },
+    "X moyen | reste": {
+     "gain": -2.009,
+     "degat_points": 0.0786,
+     "degat_points_etendue_graines": 1.0383,
+     "origines": 294745
+    },
+    "X haut | hausse": {
+     "gain": -5.253,
+     "degat_points": 0.9762,
+     "degat_points_etendue_graines": 3.2941,
+     "origines": 91
+    },
+    "X haut | reste": {
+     "gain": -14.516,
+     "degat_points": 0.5664,
+     "degat_points_etendue_graines": 0.6285,
+     "origines": 284667
+    }
+   },
+   "15": {
+    "X bas | hausse": {
+     "gain": 3.182,
+     "degat_points": -0.7116,
+     "degat_points_etendue_graines": 5.1231,
+     "origines": 1015
+    },
+    "X bas | reste": {
+     "gain": -12.449,
+     "degat_points": 0.648,
+     "degat_points_etendue_graines": 0.8077,
+     "origines": 272625
+    },
+    "X moyen | hausse": {
+     "gain": 0.323,
+     "degat_points": -0.0736,
+     "degat_points_etendue_graines": 4.726,
+     "origines": 1059
+    },
+    "X moyen | reste": {
+     "gain": -11.103,
+     "degat_points": 0.6268,
+     "degat_points_etendue_graines": 1.025,
+     "origines": 293822
+    },
+    "X haut | hausse": {
+     "gain": -3.368,
+     "degat_points": 0.7451,
+     "degat_points_etendue_graines": 4.2585,
+     "origines": 695
+    },
+    "X haut | reste": {
+     "gain": -22.972,
+     "degat_points": 1.3493,
+     "degat_points_etendue_graines": 1.1892,
+     "origines": 284063
+    }
+   },
+   "30": {
+    "X bas | hausse": {
+     "gain": 3.964,
+     "degat_points": -1.1636,
+     "degat_points_etendue_graines": 5.6899,
+     "origines": 7713
+    },
+    "X bas | reste": {
+     "gain": -20.92,
+     "degat_points": 1.8401,
+     "degat_points_etendue_graines": 0.7603,
+     "origines": 265927
+    },
+    "X moyen | hausse": {
+     "gain": 1.132,
+     "degat_points": -0.3265,
+     "degat_points_etendue_graines": 4.3684,
+     "origines": 8410
+    },
+    "X moyen | reste": {
+     "gain": -20.141,
+     "degat_points": 1.9772,
+     "degat_points_etendue_graines": 1.2346,
+     "origines": 286471
+    },
+    "X haut | hausse": {
+     "gain": -3.73,
+     "degat_points": 1.0509,
+     "degat_points_etendue_graines": 3.7039,
+     "origines": 6793
+    },
+    "X haut | reste": {
+     "gain": -31.307,
+     "degat_points": 3.3865,
+     "degat_points_etendue_graines": 1.136,
+     "origines": 277965
+    }
+   },
+   "60": {
+    "X bas | hausse": {
+     "gain": 3.735,
+     "degat_points": -1.3404,
+     "degat_points_etendue_graines": 4.8366,
+     "origines": 22353
+    },
+    "X bas | reste": {
+     "gain": -22.968,
+     "degat_points": 3.085,
+     "degat_points_etendue_graines": 0.7125,
+     "origines": 251287
+    },
+    "X moyen | hausse": {
+     "gain": 0.923,
+     "degat_points": -0.3272,
+     "degat_points_etendue_graines": 4.3498,
+     "origines": 22682
+    },
+    "X moyen | reste": {
+     "gain": -20.444,
+     "degat_points": 3.143,
+     "degat_points_etendue_graines": 1.1097,
+     "origines": 272199
+    },
+    "X haut | hausse": {
+     "gain": -5.797,
+     "degat_points": 2.0035,
+     "degat_points_etendue_graines": 4.8889,
+     "origines": 22208
+    },
+    "X haut | reste": {
+     "gain": -28.129,
+     "degat_points": 4.8175,
+     "degat_points_etendue_graines": 1.0248,
+     "origines": 262550
+    }
+   },
+   "90": {
+    "X bas | hausse": {
+     "gain": 4.492,
+     "degat_points": -1.7358,
+     "degat_points_etendue_graines": 5.095,
+     "origines": 33109
+    },
+    "X bas | reste": {
+     "gain": -21.804,
+     "degat_points": 3.5096,
+     "degat_points_etendue_graines": 1.1223,
+     "origines": 240531
+    },
+    "X moyen | hausse": {
+     "gain": 1.66,
+     "degat_points": -0.6368,
+     "degat_points_etendue_graines": 5.8417,
+     "origines": 31344
+    },
+    "X moyen | reste": {
+     "gain": -17.095,
+     "degat_points": 3.1543,
+     "degat_points_etendue_graines": 1.7298,
+     "origines": 263537
+    },
+    "X haut | hausse": {
+     "gain": -3.223,
+     "degat_points": 1.2369,
+     "degat_points_etendue_graines": 5.6016,
+     "origines": 31894
+    },
+    "X haut | reste": {
+     "gain": -19.875,
+     "degat_points": 4.1365,
+     "degat_points_etendue_graines": 0.9484,
+     "origines": 252864
+    }
+   },
+   "120": {
+    "X bas | hausse": {
+     "gain": 4.48,
+     "degat_points": -1.7675,
+     "degat_points_etendue_graines": 3.1204,
+     "origines": 40880
+    },
+    "X bas | reste": {
+     "gain": -19.847,
+     "degat_points": 3.5431,
+     "degat_points_etendue_graines": 1.1241,
+     "origines": 232760
+    },
+    "X moyen | hausse": {
+     "gain": 1.713,
+     "degat_points": -0.6844,
+     "degat_points_etendue_graines": 3.3282,
+     "origines": 36819
+    },
+    "X moyen | reste": {
+     "gain": -14.836,
+     "degat_points": 2.9932,
+     "degat_points_etendue_graines": 1.2756,
+     "origines": 258062
+    },
+    "X haut | hausse": {
+     "gain": -1.925,
+     "degat_points": 0.7803,
+     "degat_points_etendue_graines": 3.8046,
+     "origines": 37476
+    },
+    "X haut | reste": {
+     "gain": -15.048,
+     "degat_points": 3.4472,
+     "degat_points_etendue_graines": 0.745,
+     "origines": 247282
+    }
+   }
+  },
+  "global|tercile|Pcal": {
+   "5": {
+    "X bas": {
+     "gain": 12.807,
+     "degat_points": -0.2673,
+     "degat_points_etendue_graines": 0.5167,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": 8.07,
+     "degat_points": -0.1549,
+     "degat_points_etendue_graines": 0.5657,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": 8.58,
+     "degat_points": -0.1817,
+     "degat_points_etendue_graines": 0.6132,
+     "origines": 284427
+    }
+   },
+   "10": {
+    "X bas": {
+     "gain": 6.492,
+     "degat_points": -0.2514,
+     "degat_points_etendue_graines": 0.7396,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": 3.825,
+     "degat_points": -0.1423,
+     "degat_points_etendue_graines": 0.6718,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": 3.41,
+     "degat_points": -0.142,
+     "degat_points_etendue_graines": 0.8112,
+     "origines": 284427
+    }
+   },
+   "15": {
+    "X bas": {
+     "gain": 3.67,
+     "degat_points": -0.2053,
+     "degat_points_etendue_graines": 0.7277,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": 1.475,
+     "degat_points": -0.0822,
+     "degat_points_etendue_graines": 0.7633,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": 0.151,
+     "degat_points": -0.0094,
+     "degat_points_etendue_graines": 1.0765,
+     "origines": 284427
+    }
+   },
+   "30": {
+    "X bas": {
+     "gain": -0.921,
+     "degat_points": 0.0896,
+     "degat_points_etendue_graines": 1.0992,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -0.878,
+     "degat_points": 0.0912,
+     "degat_points_etendue_graines": 0.7862,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -3.569,
+     "degat_points": 0.4148,
+     "degat_points_etendue_graines": 1.0804,
+     "origines": 284427
+    }
+   },
+   "60": {
+    "X bas": {
+     "gain": -1.623,
+     "degat_points": 0.2553,
+     "degat_points_etendue_graines": 1.1837,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -1.849,
+     "degat_points": 0.315,
+     "degat_points_etendue_graines": 0.7903,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -4.311,
+     "degat_points": 0.821,
+     "degat_points_etendue_graines": 1.0748,
+     "origines": 284427
+    }
+   },
+   "90": {
+    "X bas": {
+     "gain": -1.873,
+     "degat_points": 0.362,
+     "degat_points_etendue_graines": 1.1256,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -2.366,
+     "degat_points": 0.4936,
+     "degat_points_etendue_graines": 0.6283,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -3.786,
+     "degat_points": 0.8855,
+     "degat_points_etendue_graines": 1.1405,
+     "origines": 284427
+    }
+   },
+   "120": {
+    "X bas": {
+     "gain": -2.478,
+     "degat_points": 0.5342,
+     "degat_points_etendue_graines": 1.2851,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -2.645,
+     "degat_points": 0.6105,
+     "degat_points_etendue_graines": 0.5828,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -2.906,
+     "degat_points": 0.7632,
+     "degat_points_etendue_graines": 0.9181,
+     "origines": 284427
+    }
+   }
+  },
+  "global|tercile|Pord": {
+   "5": {
+    "X bas": {
+     "gain": 8.933,
+     "degat_points": -0.1864,
+     "degat_points_etendue_graines": 0.5199,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": 2.915,
+     "degat_points": -0.056,
+     "degat_points_etendue_graines": 0.4382,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": 0.419,
+     "degat_points": -0.0089,
+     "degat_points_etendue_graines": 0.4905,
+     "origines": 284427
+    }
+   },
+   "10": {
+    "X bas": {
+     "gain": -2.751,
+     "degat_points": 0.1066,
+     "degat_points_etendue_graines": 0.916,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -6.824,
+     "degat_points": 0.2539,
+     "degat_points_etendue_graines": 0.4914,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -13.022,
+     "degat_points": 0.5422,
+     "degat_points_etendue_graines": 0.6179,
+     "origines": 284427
+    }
+   },
+   "15": {
+    "X bas": {
+     "gain": -10.005,
+     "degat_points": 0.5597,
+     "degat_points_etendue_graines": 1.0025,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -12.195,
+     "degat_points": 0.6797,
+     "degat_points_etendue_graines": 0.9322,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -22.123,
+     "degat_points": 1.3799,
+     "degat_points_etendue_graines": 1.2509,
+     "origines": 284427
+    }
+   },
+   "30": {
+    "X bas": {
+     "gain": -17.621,
+     "degat_points": 1.7153,
+     "degat_points_etendue_graines": 1.0467,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -17.946,
+     "degat_points": 1.8648,
+     "degat_points_etendue_graines": 0.878,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -30.172,
+     "degat_points": 3.5062,
+     "degat_points_etendue_graines": 0.9868,
+     "origines": 284427
+    }
+   },
+   "60": {
+    "X bas": {
+     "gain": -17.029,
+     "degat_points": 2.6777,
+     "degat_points_etendue_graines": 1.0126,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -16.534,
+     "degat_points": 2.8173,
+     "degat_points_etendue_graines": 0.7191,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -25.374,
+     "degat_points": 4.8325,
+     "degat_points_etendue_graines": 0.9371,
+     "origines": 284427
+    }
+   },
+   "90": {
+    "X bas": {
+     "gain": -14.847,
+     "degat_points": 2.8692,
+     "degat_points_etendue_graines": 0.9031,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -13.1,
+     "degat_points": 2.7336,
+     "degat_points_etendue_graines": 0.5483,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -16.778,
+     "degat_points": 3.9243,
+     "degat_points_etendue_graines": 0.857,
+     "origines": 284427
+    }
+   },
+   "120": {
+    "X bas": {
+     "gain": -13.175,
+     "degat_points": 2.8399,
+     "degat_points_etendue_graines": 1.336,
+     "origines": 284426
+    },
+    "X moyen": {
+     "gain": -10.753,
+     "degat_points": 2.4824,
+     "degat_points_etendue_graines": 0.3977,
+     "origines": 284426
+    },
+    "X haut": {
+     "gain": -11.582,
+     "degat_points": 3.0412,
+     "degat_points_etendue_graines": 0.6945,
+     "origines": 284427
+    }
+   }
+  },
+  "global|croisement|Pcal": {
+   "5": {
+    "X bas | hausse": {
+     "gain": -0.114,
+     "degat_points": 0.0358,
+     "degat_points_etendue_graines": 2.3892,
+     "origines": 11
+    },
+    "X bas | reste": {
+     "gain": 12.814,
+     "degat_points": -0.2673,
+     "degat_points_etendue_graines": 0.5167,
+     "origines": 284415
+    },
+    "X moyen | hausse": {
+     "gain": -0.357,
+     "degat_points": 0.1262,
+     "degat_points_etendue_graines": 1.3703,
+     "origines": 7
+    },
+    "X moyen | reste": {
+     "gain": 8.074,
+     "degat_points": -0.155,
+     "degat_points_etendue_graines": 0.5657,
+     "origines": 284419
+    },
+    "X haut | hausse": {
+     "gain": 0.148,
+     "degat_points": -0.0377,
+     "degat_points_etendue_graines": 1.8554,
+     "origines": 3
+    },
+    "X haut | reste": {
+     "gain": 8.581,
+     "degat_points": -0.1817,
+     "degat_points_etendue_graines": 0.6132,
+     "origines": 284424
+    }
+   },
+   "10": {
+    "X bas | hausse": {
+     "gain": 4.34,
+     "degat_points": -0.9579,
+     "degat_points_etendue_graines": 4.9866,
+     "origines": 146
+    },
+    "X bas | reste": {
+     "gain": 6.5,
+     "degat_points": -0.2512,
+     "degat_points_etendue_graines": 0.739,
+     "origines": 284280
+    },
+    "X moyen | hausse": {
+     "gain": 2.602,
+     "degat_points": -0.5218,
+     "degat_points_etendue_graines": 5.5266,
+     "origines": 108
+    },
+    "X moyen | reste": {
+     "gain": 3.83,
+     "degat_points": -0.1422,
+     "degat_points_etendue_graines": 0.6721,
+     "origines": 284318
+    },
+    "X haut | hausse": {
+     "gain": 2.399,
+     "degat_points": -0.5071,
+     "degat_points_etendue_graines": 4.7671,
+     "origines": 86
+    },
+    "X haut | reste": {
+     "gain": 3.417,
+     "degat_points": -0.142,
+     "degat_points_etendue_graines": 0.8108,
+     "origines": 284341
+    }
+   },
+   "15": {
+    "X bas | hausse": {
+     "gain": 5.123,
+     "degat_points": -1.1532,
+     "degat_points_etendue_graines": 7.2211,
+     "origines": 1172
+    },
+    "X bas | reste": {
+     "gain": 3.657,
+     "degat_points": -0.2019,
+     "degat_points_etendue_graines": 0.7234,
+     "origines": 283254
+    },
+    "X moyen | hausse": {
+     "gain": 4.541,
+     "degat_points": -0.9975,
+     "degat_points_etendue_graines": 7.3275,
+     "origines": 949
+    },
+    "X moyen | reste": {
+     "gain": 1.437,
+     "degat_points": -0.0792,
+     "degat_points_etendue_graines": 0.7563,
+     "origines": 283477
+    },
+    "X haut | hausse": {
+     "gain": 3.828,
+     "degat_points": -0.8302,
+     "degat_points_etendue_graines": 6.4443,
+     "origines": 648
+    },
+    "X haut | reste": {
+     "gain": 0.131,
+     "degat_points": -0.0081,
+     "degat_points_etendue_graines": 1.0624,
+     "origines": 283779
+    }
+   },
+   "30": {
+    "X bas | hausse": {
+     "gain": 3.551,
+     "degat_points": -1.0425,
+     "degat_points_etendue_graines": 6.863,
+     "origines": 8181
+    },
+    "X bas | reste": {
+     "gain": -1.281,
+     "degat_points": 0.117,
+     "degat_points_etendue_graines": 1.1818,
+     "origines": 276245
+    },
+    "X moyen | hausse": {
+     "gain": 4.021,
+     "degat_points": -1.146,
+     "degat_points_etendue_graines": 6.6752,
+     "origines": 8223
+    },
+    "X moyen | reste": {
+     "gain": -1.245,
+     "degat_points": 0.1222,
+     "degat_points_etendue_graines": 0.665,
+     "origines": 276203
+    },
+    "X haut | hausse": {
+     "gain": 2.002,
+     "degat_points": -0.5567,
+     "degat_points_etendue_graines": 4.4114,
+     "origines": 6512
+    },
+    "X haut | reste": {
+     "gain": -3.847,
+     "degat_points": 0.4318,
+     "degat_points_etendue_graines": 0.9952,
+     "origines": 277915
+    }
+   },
+   "60": {
+    "X bas | hausse": {
+     "gain": 1.829,
+     "degat_points": -0.6537,
+     "degat_points_etendue_graines": 6.0032,
+     "origines": 22267
+    },
+    "X bas | reste": {
+     "gain": -2.305,
+     "degat_points": 0.3198,
+     "degat_points_etendue_graines": 1.165,
+     "origines": 262159
+    },
+    "X moyen | hausse": {
+     "gain": 2.145,
+     "degat_points": -0.7558,
+     "degat_points_etendue_graines": 6.196,
+     "origines": 23499
+    },
+    "X moyen | reste": {
+     "gain": -2.477,
+     "degat_points": 0.3785,
+     "degat_points_etendue_graines": 0.6496,
+     "origines": 260927
+    },
+    "X haut | hausse": {
+     "gain": 1.189,
+     "degat_points": -0.4121,
+     "degat_points_etendue_graines": 6.7336,
+     "origines": 21477
+    },
+    "X haut | reste": {
+     "gain": -5.075,
+     "degat_points": 0.8953,
+     "degat_points_etendue_graines": 0.8258,
+     "origines": 262950
+    }
+   },
+   "90": {
+    "X bas | hausse": {
+     "gain": 1.345,
+     "degat_points": -0.5136,
+     "degat_points_etendue_graines": 6.3133,
+     "origines": 32238
+    },
+    "X bas | reste": {
+     "gain": -2.769,
+     "degat_points": 0.4605,
+     "degat_points_etendue_graines": 0.9129,
+     "origines": 252188
+    },
+    "X moyen | hausse": {
+     "gain": 1.894,
+     "degat_points": -0.7296,
+     "degat_points_etendue_graines": 6.6918,
+     "origines": 32903
+    },
+    "X moyen | reste": {
+     "gain": -3.241,
+     "degat_points": 0.5951,
+     "degat_points_etendue_graines": 0.8661,
+     "origines": 251523
+    },
+    "X haut | hausse": {
+     "gain": 1.697,
+     "degat_points": -0.6506,
+     "degat_points_etendue_graines": 7.7182,
+     "origines": 31206
+    },
+    "X haut | reste": {
+     "gain": -4.883,
+     "degat_points": 1.0375,
+     "degat_points_etendue_graines": 1.0762,
+     "origines": 253221
+    }
+   },
+   "120": {
+    "X bas | hausse": {
+     "gain": 1.181,
+     "degat_points": -0.4627,
+     "degat_points_etendue_graines": 3.9531,
+     "origines": 39418
+    },
+    "X bas | reste": {
+     "gain": -3.691,
+     "degat_points": 0.6773,
+     "degat_points_etendue_graines": 1.2686,
+     "origines": 245008
+    },
+    "X moyen | hausse": {
+     "gain": 1.461,
+     "degat_points": -0.5859,
+     "degat_points_etendue_graines": 4.9227,
+     "origines": 38704
+    },
+    "X moyen | reste": {
+     "gain": -3.547,
+     "degat_points": 0.7144,
+     "degat_points_etendue_graines": 0.8573,
+     "origines": 245722
+    },
+    "X haut | hausse": {
+     "gain": 2.166,
+     "degat_points": -0.8768,
+     "degat_points_etendue_graines": 5.6888,
+     "origines": 37053
+    },
+    "X haut | reste": {
+     "gain": -4.083,
+     "degat_points": 0.9689,
+     "degat_points_etendue_graines": 0.9343,
+     "origines": 247374
+    }
+   }
+  },
+  "global|croisement|Pord": {
+   "5": {
+    "X bas | hausse": {
+     "gain": 0.407,
+     "degat_points": -0.1276,
+     "degat_points_etendue_graines": 2.5042,
+     "origines": 11
+    },
+    "X bas | reste": {
+     "gain": 8.938,
+     "degat_points": -0.1864,
+     "degat_points_etendue_graines": 0.5199,
+     "origines": 284415
+    },
+    "X moyen | hausse": {
+     "gain": -0.222,
+     "degat_points": 0.0786,
+     "degat_points_etendue_graines": 1.1319,
+     "origines": 7
+    },
+    "X moyen | reste": {
+     "gain": 2.916,
+     "degat_points": -0.056,
+     "degat_points_etendue_graines": 0.4381,
+     "origines": 284419
+    },
+    "X haut | hausse": {
+     "gain": 0.331,
+     "degat_points": -0.0845,
+     "degat_points_etendue_graines": 1.8447,
+     "origines": 3
+    },
+    "X haut | reste": {
+     "gain": 0.419,
+     "degat_points": -0.0089,
+     "degat_points_etendue_graines": 0.4905,
+     "origines": 284424
+    }
+   },
+   "10": {
+    "X bas | hausse": {
+     "gain": 4.443,
+     "degat_points": -0.9806,
+     "degat_points_etendue_graines": 4.1054,
+     "origines": 146
+    },
+    "X bas | reste": {
+     "gain": -2.764,
+     "degat_points": 0.1068,
+     "degat_points_etendue_graines": 0.9162,
+     "origines": 284280
+    },
+    "X moyen | hausse": {
+     "gain": -0.089,
+     "degat_points": 0.0178,
+     "degat_points_etendue_graines": 4.2688,
+     "origines": 108
+    },
+    "X moyen | reste": {
+     "gain": -6.839,
+     "degat_points": 0.2539,
+     "degat_points_etendue_graines": 0.4908,
+     "origines": 284318
+    },
+    "X haut | hausse": {
+     "gain": -1.948,
+     "degat_points": 0.4119,
+     "degat_points_etendue_graines": 2.6295,
+     "origines": 86
+    },
+    "X haut | reste": {
+     "gain": -13.055,
+     "degat_points": 0.5425,
+     "degat_points_etendue_graines": 0.6171,
+     "origines": 284341
+    }
+   },
+   "15": {
+    "X bas | hausse": {
+     "gain": 4.032,
+     "degat_points": -0.9075,
+     "degat_points_etendue_graines": 4.6872,
+     "origines": 1172
+    },
+    "X bas | reste": {
+     "gain": -10.224,
+     "degat_points": 0.5644,
+     "degat_points_etendue_graines": 1.0134,
+     "origines": 283254
+    },
+    "X moyen | hausse": {
+     "gain": 1.407,
+     "degat_points": -0.309,
+     "degat_points_etendue_graines": 5.0764,
+     "origines": 949
+    },
+    "X moyen | reste": {
+     "gain": -12.374,
+     "degat_points": 0.6824,
+     "degat_points_etendue_graines": 0.9234,
+     "origines": 283477
+    },
+    "X haut | hausse": {
+     "gain": -3.711,
+     "degat_points": 0.8048,
+     "degat_points_etendue_graines": 4.4302,
+     "origines": 648
+    },
+    "X haut | reste": {
+     "gain": -22.248,
+     "degat_points": 1.3805,
+     "degat_points_etendue_graines": 1.2467,
+     "origines": 283779
+    }
+   },
+   "30": {
+    "X bas | hausse": {
+     "gain": 5.096,
+     "degat_points": -1.4962,
+     "degat_points_etendue_graines": 5.6954,
+     "origines": 8181
+    },
+    "X bas | reste": {
+     "gain": -19.742,
+     "degat_points": 1.8026,
+     "degat_points_etendue_graines": 1.0794,
+     "origines": 276245
+    },
+    "X moyen | hausse": {
+     "gain": 2.657,
+     "degat_points": -0.7573,
+     "degat_points_etendue_graines": 4.7483,
+     "origines": 8223
+    },
+    "X moyen | reste": {
+     "gain": -19.752,
+     "degat_points": 1.9383,
+     "degat_points_etendue_graines": 0.873,
+     "origines": 276203
+    },
+    "X haut | hausse": {
+     "gain": -6.392,
+     "degat_points": 1.7774,
+     "degat_points_etendue_graines": 3.2654,
+     "origines": 6512
+    },
+    "X haut | reste": {
+     "gain": -31.435,
+     "degat_points": 3.5283,
+     "degat_points_etendue_graines": 0.9924,
+     "origines": 277915
+    }
+   },
+   "60": {
+    "X bas | hausse": {
+     "gain": 6.18,
+     "degat_points": -2.2093,
+     "degat_points_etendue_graines": 4.8721,
+     "origines": 22267
+    },
+    "X bas | reste": {
+     "gain": -22.416,
+     "degat_points": 3.1091,
+     "degat_points_etendue_graines": 1.263,
+     "origines": 262159
+    },
+    "X moyen | hausse": {
+     "gain": 1.211,
+     "degat_points": -0.4267,
+     "degat_points_etendue_graines": 4.7069,
+     "origines": 23499
+    },
+    "X moyen | reste": {
+     "gain": -20.318,
+     "degat_points": 3.1054,
+     "degat_points_etendue_graines": 0.7949,
+     "origines": 260927
+    },
+    "X haut | hausse": {
+     "gain": -7.23,
+     "degat_points": 2.5058,
+     "degat_points_etendue_graines": 4.8462,
+     "origines": 21477
+    },
+    "X haut | reste": {
+     "gain": -28.333,
+     "degat_points": 4.9986,
+     "degat_points_etendue_graines": 0.9436,
+     "origines": 262950
+    }
+   },
+   "90": {
+    "X bas | hausse": {
+     "gain": 7.057,
+     "degat_points": -2.6944,
+     "degat_points_etendue_graines": 5.2571,
+     "origines": 32238
+    },
+    "X bas | reste": {
+     "gain": -21.99,
+     "degat_points": 3.6569,
+     "degat_points_etendue_graines": 1.3552,
+     "origines": 252188
+    },
+    "X moyen | hausse": {
+     "gain": 2.089,
+     "degat_points": -0.8047,
+     "degat_points_etendue_graines": 5.7539,
+     "origines": 32903
+    },
+    "X moyen | reste": {
+     "gain": -17.504,
+     "degat_points": 3.2136,
+     "degat_points_etendue_graines": 0.852,
+     "origines": 251523
+    },
+    "X haut | hausse": {
+     "gain": -4.093,
+     "degat_points": 1.5695,
+     "degat_points_etendue_graines": 5.2463,
+     "origines": 31206
+    },
+    "X haut | reste": {
+     "gain": -19.616,
+     "degat_points": 4.1675,
+     "degat_points_etendue_graines": 0.9654,
+     "origines": 253221
+    }
+   },
+   "120": {
+    "X bas | hausse": {
+     "gain": 7.093,
+     "degat_points": -2.7781,
+     "degat_points_etendue_graines": 3.1788,
+     "origines": 39418
+    },
+    "X bas | reste": {
+     "gain": -21.227,
+     "degat_points": 3.8951,
+     "degat_points_etendue_graines": 1.5643,
+     "origines": 245008
+    },
+    "X moyen | hausse": {
+     "gain": 2.15,
+     "degat_points": -0.8622,
+     "degat_points_etendue_graines": 3.4011,
+     "origines": 38704
+    },
+    "X moyen | reste": {
+     "gain": -15.169,
+     "degat_points": 3.0558,
+     "degat_points_etendue_graines": 0.7061,
+     "origines": 245722
+    },
+    "X haut | hausse": {
+     "gain": -2.448,
+     "degat_points": 0.9907,
+     "degat_points_etendue_graines": 3.9759,
+     "origines": 37053
+    },
+    "X haut | reste": {
+     "gain": -13.967,
+     "degat_points": 3.3142,
+     "degat_points_etendue_graines": 0.8043,
+     "origines": 247374
+    }
+   }
+  }
+ }
+}

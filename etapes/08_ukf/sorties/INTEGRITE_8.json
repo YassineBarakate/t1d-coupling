@@ -1,0 +1,371 @@
+{
+ "quand": "2026-12-28T23:31:32",
+ "sources_de_reference": {
+  "v3_core.py": {
+   "original": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+   "chargee_depuis": "T1D_V6_ETAPE_6C\\code\\v3_core.py",
+   "chargee": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+   "copie_locale_dans_l_etape_8": false,
+   "identique": true
+  },
+  "v5_final.py": {
+   "original": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+   "chargee_depuis": "T1D_V6_ETAPE_6C\\code\\v5_final.py",
+   "chargee": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+   "copie_locale_dans_l_etape_8": false,
+   "identique": true
+  }
+ },
+ "reseaux_relus": {
+  "nombre": 48,
+  "intacts": 48,
+  "detail": {
+   "D|288|64|101": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\101\\meilleur.pt"
+   },
+   "D|288|64|149": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\149\\meilleur.pt"
+   },
+   "D|288|64|263": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\263\\meilleur.pt"
+   },
+   "D|288|64|397": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\397\\meilleur.pt"
+   },
+   "D|288|64|541": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\541\\meilleur.pt"
+   },
+   "D|288|64|647": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\647\\meilleur.pt"
+   },
+   "D|288|64|659": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\659\\meilleur.pt"
+   },
+   "D|288|64|673": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\673\\meilleur.pt"
+   },
+   "D|288|64|727": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\727\\meilleur.pt"
+   },
+   "D|288|64|787": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\787\\meilleur.pt"
+   },
+   "D|288|64|829": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\829\\meilleur.pt"
+   },
+   "D|288|64|983": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\D\\288_64\\983\\meilleur.pt"
+   },
+   "Pcal|288|64|101": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\101\\meilleur.pt"
+   },
+   "Pcal|288|64|149": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\149\\meilleur.pt"
+   },
+   "Pcal|288|64|263": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\263\\meilleur.pt"
+   },
+   "Pcal|288|64|397": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\397\\meilleur.pt"
+   },
+   "Pcal|288|64|541": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\541\\meilleur.pt"
+   },
+   "Pcal|288|64|647": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\647\\meilleur.pt"
+   },
+   "Pcal|288|64|659": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\659\\meilleur.pt"
+   },
+   "Pcal|288|64|673": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\673\\meilleur.pt"
+   },
+   "Pcal|288|64|727": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\727\\meilleur.pt"
+   },
+   "Pcal|288|64|787": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\787\\meilleur.pt"
+   },
+   "Pcal|288|64|829": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\829\\meilleur.pt"
+   },
+   "Pcal|288|64|983": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_6C\\modeles\\Pcal\\288_64\\983\\meilleur.pt"
+   },
+   "Pcal0|288|64|101": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\101\\meilleur.pt"
+   },
+   "Pcal0|288|64|149": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\149\\meilleur.pt"
+   },
+   "Pcal0|288|64|263": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\263\\meilleur.pt"
+   },
+   "Pcal0|288|64|397": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\397\\meilleur.pt"
+   },
+   "Pcal0|288|64|541": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\541\\meilleur.pt"
+   },
+   "Pcal0|288|64|647": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\647\\meilleur.pt"
+   },
+   "Pcal0|288|64|659": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\659\\meilleur.pt"
+   },
+   "Pcal0|288|64|673": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\673\\meilleur.pt"
+   },
+   "Pcal0|288|64|727": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\727\\meilleur.pt"
+   },
+   "Pcal0|288|64|787": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\787\\meilleur.pt"
+   },
+   "Pcal0|288|64|829": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\829\\meilleur.pt"
+   },
+   "Pcal0|288|64|983": {
+    "intact": true,
+    "verrou": "VERROU_7B",
+    "chemin": "T1D_V6_ETAPE_7B\\modeles\\Pcal0\\288_64\\983\\meilleur.pt"
+   },
+   "Pin|288|64|101": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\101\\meilleur.pt"
+   },
+   "Pin|288|64|149": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\149\\meilleur.pt"
+   },
+   "Pin|288|64|263": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\263\\meilleur.pt"
+   },
+   "Pin|288|64|397": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\397\\meilleur.pt"
+   },
+   "Pin|288|64|541": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\541\\meilleur.pt"
+   },
+   "Pin|288|64|647": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\647\\meilleur.pt"
+   },
+   "Pin|288|64|659": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\659\\meilleur.pt"
+   },
+   "Pin|288|64|673": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\673\\meilleur.pt"
+   },
+   "Pin|288|64|727": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\727\\meilleur.pt"
+   },
+   "Pin|288|64|787": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\787\\meilleur.pt"
+   },
+   "Pin|288|64|829": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\829\\meilleur.pt"
+   },
+   "Pin|288|64|983": {
+    "intact": true,
+    "verrou": "VERROU_7",
+    "chemin": "T1D_V6_ETAPE_7\\modeles\\Pin\\288_64\\983\\meilleur.pt"
+   }
+  }
+ },
+ "verrous_8": {
+  "CONTRASTES_PREVUS_8.json": true,
+  "PROTOCOLE_8.json": true,
+  "REGLAGE_PREVU_8.json": true,
+  "VERROU_8.json": true,
+  "VERROU_8BIS.json": true
+ },
+ "verrous_bien_places": {
+  "hors_du_dossier": [],
+  "dans_les_verrous_de_8": [
+   "CONTRASTES_PREVUS_8.json",
+   "CONTRASTES_PREVUS_8.sha256",
+   "PROTOCOLE_8.json",
+   "PROTOCOLE_8.sha256",
+   "REGLAGE_PREVU_8.json",
+   "REGLAGE_PREVU_8.sha256",
+   "VERROU_8.json",
+   "VERROU_8.sha256",
+   "VERROU_8BIS.json",
+   "VERROU_8BIS.sha256"
+  ]
+ },
+ "verrous_voisins": {
+  "6C": {
+   "fichiers": 8,
+   "coherents": {
+    "CODE_HORS_VERROU_6C.json": true,
+    "CONTRASTES_PREVUS_6C.json": true,
+    "GRAINES_6C.json": true,
+    "PROTOCOLE_6C.json": true,
+    "VERROU_6C.json": true
+   },
+   "tous_coherents": true,
+   "aucun_verrou_de_8": true
+  },
+  "etape_7": {
+   "fichiers": 12,
+   "coherents": {
+    "CAPACITE_7.json": true,
+    "CONTRASTES_PREVUS_7.json": true,
+    "CORRECTIONS_APRES_VERROU_7.json": true,
+    "GRAINES_7.json": true,
+    "PROTOCOLE_7.json": true,
+    "VERROU_7.json": true
+   },
+   "tous_coherents": true,
+   "aucun_verrou_de_8": true
+  },
+  "etape_7B": {
+   "fichiers": 12,
+   "coherents": {
+    "CAPACITE_7B.json": true,
+    "CONTRASTES_PREVUS_7B.json": true,
+    "CORRECTIONS_APRES_VERROU_7B.json": true,
+    "GRAINES_7B.json": true,
+    "PROTOCOLE_7B.json": true,
+    "VERROU_7B.json": true
+   },
+   "tous_coherents": true,
+   "aucun_verrou_de_8": true
+  }
+ },
+ "confidentialite": {
+  "RESULTATS_UKF_8.csv": {
+   "lignes": 40,
+   "colonnes": 7,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  },
+  "CONTRASTES_8.csv": {
+   "lignes": 40,
+   "colonnes": 23,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  },
+  "TAU_SENSIBILITE_8.csv": {
+   "lignes": 48,
+   "colonnes": 10,
+   "colonnes_suspectes": [],
+   "valeurs_suspectes": [],
+   "propre": true
+  }
+ },
+ "ecritures_hors_etape_8": {
+  "depuis": "2026-12-28 10:00:00",
+  "nombre": 0,
+  "fichiers": []
+ },
+ "validation": {
+  "fermee": true,
+  "message": "VALIDATION n est pas ouverte a l etape 8. Le mandat l exclut explicitement (§9) ; une ouverture serait la SEPTIEME du projet et demande l accord ecrit du mandant.",
+  "aucun_verrou_ne_l_ouvre": true,
+  "fichiers_VALIDATION_ecrits": []
+ },
+ "scelles": {
+  "mentionnes_dans_le_code": {
+   "test.parquet": true,
+   "PEDAP": true,
+   "OhioT1DM": true,
+   "T1D-UOM": true
+  },
+  "note": "une mention en commentaire n est pas un chemin ; aucun Path n y mene"
+ },
+ "verdict": "COMPLETE"
+}

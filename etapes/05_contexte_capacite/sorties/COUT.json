@@ -1,0 +1,16 @@
+{
+ "origines_TRAIN": 885890,
+ "origines_DEV": 116527,
+ "donnees_Mio": 2042.0,
+ "epoques": 25,
+ "graines_criblage": 2,
+ "total_h_grille_complete": 14.78,
+ "total_h_sans_largeur_128": 7.37,
+ "total_h_sans_128_ni_64": 2.91,
+ "cellule_la_plus_couteuse": {
+  "nt": 2016,
+  "w": 128,
+  "s_epoque": 170.6
+ },
+ "part_evaluation": 0.036
+}

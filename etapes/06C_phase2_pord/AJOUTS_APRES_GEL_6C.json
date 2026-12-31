@@ -1,0 +1,60 @@
+{
+ "quand": "2026-12-26T05:42:53",
+ "verrou": "f6889ce8e6ba8ea868aca5b2f73ded6cd23603b9c2e3a018df191f2a02eb79e5",
+ "regle": "les lignes partition = DEV doivent etre identiques, cellule par cellule, entre la version figee (sorties/gel_DEV/) et la version publiee",
+ "fichiers": {
+  "PLACEBO_APPARIE_6C.csv": {
+   "sha_gel": "f985d3f15f262131d02a6e38687041e123a6a444e81de5b17f6ad3741d712921",
+   "sha_courant": "6fac94f8bf8436fe33e7ee4544b15c3c660aa38494f18b5c851b460addb4862d",
+   "lignes_DEV_gel": 1584,
+   "lignes_DEV_courant": 1584,
+   "lignes_VALIDATION_ajoutees": 1584,
+   "lignes_DEV_identiques": true,
+   "nature": "lignes VALIDATION ajoutees apres l ouverture ; DEV inchange"
+  },
+  "CONTRASTES_6C.csv": {
+   "sha_gel": "ab47f39cf7bc7b0c248de4c9ab50d5a377af5610431166d55ef62eca7fd23f8e",
+   "sha_courant": "be8b091643d2b9608c47c79c3c083b8be7eb15ec00fd81c95e75789b361038ce",
+   "lignes_DEV_gel": 48,
+   "lignes_DEV_courant": 48,
+   "lignes_VALIDATION_ajoutees": 48,
+   "lignes_DEV_identiques": true,
+   "nature": "lignes VALIDATION ajoutees apres l ouverture ; DEV inchange"
+  },
+  "PROFIL_HORIZON_6C.csv": {
+   "sha_gel": "377e119842c666e493c45a2cf2bbc3403ad8006591e3f59f689bafccead5532f",
+   "sha_courant": "56c84afea964fed094a00607d86be6197085d3a795bba5bb80fd07e7ebf04c33",
+   "lignes_DEV_gel": 21,
+   "lignes_DEV_courant": 21,
+   "lignes_VALIDATION_ajoutees": 21,
+   "lignes_DEV_identiques": true,
+   "nature": "lignes VALIDATION ajoutees apres l ouverture ; DEV inchange"
+  },
+  "sorties/PLANCHER_6C.json": {
+   "sha_gel": "5267359d7b097451610cc337c14b9e9d956ad2d9e4d6f5619e8c9b4a0ce43cdc",
+   "sha_courant": "d87b8fa1e375079e3060d43870fba3cb32e52efe90109aa18d1f304d1d148b56",
+   "clefs_DEV": 6,
+   "clefs_DEV_identiques": true,
+   "clefs_VALIDATION_ajoutees": 6,
+   "valeurs_DEV": {
+    "DEV|apparie_6c6|D": 1.02736,
+    "DEV|apparie_6c6|Pcal": 0.6723,
+    "DEV|apparie_6c6|Pord": 0.605,
+    "DEV|paires|D": 2.74822,
+    "DEV|paires|Pcal": 1.68306,
+    "DEV|paires|Pord": 1.30155
+   }
+  },
+  "sorties/JUGEMENT_DEV_6C.json": {
+   "sha_gel": "a577735af9eead293ebcb36ad27aa23dac6c7c0a3b9ae426dfe47459e712eb9a",
+   "sha_courant": "a577735af9eead293ebcb36ad27aa23dac6c7c0a3b9ae426dfe47459e712eb9a",
+   "identique": true,
+   "nature": "le jugement sur DEV ne doit pas bouger du tout"
+  }
+ },
+ "verdict": "CONFORME",
+ "figes_intacts": {
+  "nombre": 23,
+  "sur": 27
+ }
+}

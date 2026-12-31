@@ -1,0 +1,41 @@
+partition,contraste,role,quoi,horizon,sujets,tirages,MARD_a,MARD_b,gain_relatif_pct,IC95_bas,IC95_haut,p_bootstrap,sujets_ameliores_pct,lecture_bootstrap,t_graines,t_gain_moyen_pct,t_ecart_type,t_IC_bas,t_IC_haut,t_p,t_favorables,t_defavorables
+DEV,UKF contre Phi,principal,isole l estimation d etat : tout le reste est identique,60-90-120,77,5000,21.872549673,21.983971478,0.50683,-1.00113,1.48063,0.3968,68.83,INDETERMINE,,,,,,,,
+DEV,UKF contre Phi,principal,isole l estimation d etat : tout le reste est identique,5,77,5000,1.880514783,2.105919244,10.70338,9.41565,11.95382,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,UKF contre Phi,principal,isole l estimation d etat : tout le reste est identique,10,77,5000,3.939264438,4.203284269,6.28127,5.2129,7.26055,0.0002,90.91,BENEFICE,,,,,,,,
+DEV,UKF contre Phi,principal,isole l estimation d etat : tout le reste est identique,15,77,5000,6.026228288,6.280589374,4.04996,3.13053,4.88227,0.0002,84.42,BENEFICE,,,,,,,,
+DEV,UKF contre Phi,principal,isole l estimation d etat : tout le reste est identique,30,77,5000,11.387631429,11.677856857,2.48526,1.48564,3.29163,0.0002,81.82,BENEFICE,,,,,,,,
+DEV,UKF contre Phi,principal,isole l estimation d etat : tout le reste est identique,60,77,5000,18.542144983,18.796116623,1.35119,-0.01189,2.2935,0.0516,79.22,INDETERMINE,,,,,,,,
+DEV,UKF contre Phi,principal,isole l estimation d etat : tout le reste est identique,90,77,5000,22.439901536,22.530715108,0.40307,-1.13911,1.40567,0.4856,68.83,INDETERMINE,,,,,,,,
+DEV,UKF contre Phi,principal,isole l estimation d etat : tout le reste est identique,120,77,5000,24.635602499,24.625082704,-0.04272,-1.61109,0.95717,0.9644,63.64,INDETERMINE,,,,,,,,
+DEV,UKF contre D,situe,l UKF contre le reseau seul,60-90-120,77,5000,21.872549673,20.329747368,-7.58889,-9.42216,-5.94357,0.0002,6.49,PERTE,12.0,-7.59402,0.77391,-8.08574,-7.1023,0.0,0.0,12.0
+DEV,UKF contre D,situe,l UKF contre le reseau seul,5,77,5000,1.880514783,2.032236412,7.46575,1.968,14.98192,0.0008,63.64,BENEFICE,12.0,7.00489,6.97237,2.57486,11.43492,0.0051461,10.0,2.0
+DEV,UKF contre D,situe,l UKF contre le reseau seul,10,77,5000,3.939264438,3.856552093,-2.14472,-6.43847,3.91894,0.4284,23.38,INDETERMINE,12.0,-2.30162,4.17953,-4.95717,0.35392,0.0828709,3.0,9.0
+DEV,UKF contre D,situe,l UKF contre le reseau seul,15,77,5000,6.026228288,5.685377293,-5.99522,-8.91331,-1.94538,0.0076,10.39,PERTE,12.0,-6.08584,3.18879,-8.11191,-4.05978,3.805e-05,1.0,11.0
+DEV,UKF contre D,situe,l UKF contre le reseau seul,30,77,5000,11.387631429,10.390266597,-9.59903,-11.32598,-7.6138,0.0002,2.6,PERTE,12.0,-9.6299,1.90132,-10.83794,-8.42185,0.0,0.0,12.0
+DEV,UKF contre D,situe,l UKF contre le reseau seul,60,77,5000,18.542144983,16.991279394,-9.12742,-10.8405,-7.50617,0.0002,3.9,PERTE,12.0,-9.13673,1.04882,-9.80312,-8.47034,0.0,0.0,12.0
+DEV,UKF contre D,situe,l UKF contre le reseau seul,90,77,5000,22.439901536,20.864128262,-7.55255,-9.43901,-5.80365,0.0002,6.49,PERTE,12.0,-7.56303,1.10325,-8.264,-6.86206,0.0,0.0,12.0
+DEV,UKF contre D,situe,l UKF contre le reseau seul,120,77,5000,24.635602499,23.133834447,-6.49165,-8.41183,-4.8426,0.0002,6.49,PERTE,12.0,-6.49758,0.8273,-7.02322,-5.97194,0.0,0.0,12.0
+DEV,UKF contre persistance,sante,controle de sante,60-90-120,77,5000,21.872549673,25.827593633,15.31325,13.88255,16.45255,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,UKF contre persistance,sante,controle de sante,5,77,5000,1.880514783,2.770004865,32.1115,30.33022,33.77429,0.0002,100.0,BENEFICE,,,,,,,,
+DEV,UKF contre persistance,sante,controle de sante,10,77,5000,3.939264438,5.21931987,24.52533,23.34094,25.6314,0.0002,100.0,BENEFICE,,,,,,,,
+DEV,UKF contre persistance,sante,controle de sante,15,77,5000,6.026228288,7.461241996,19.23291,18.31671,20.11583,0.0002,100.0,BENEFICE,,,,,,,,
+DEV,UKF contre persistance,sante,controle de sante,30,77,5000,11.387631429,13.068728837,12.86351,11.89249,13.70515,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,UKF contre persistance,sante,controle de sante,60,77,5000,18.542144983,21.123133949,12.21878,10.9348,13.23082,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,UKF contre persistance,sante,controle de sante,90,77,5000,22.439901536,26.33506764,14.7908,13.31361,15.95096,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,UKF contre persistance,sante,controle de sante,120,77,5000,24.635602499,30.02457931,17.94855,16.39418,19.20549,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,Phi contre D,reference,l ecart que tau prend pour denominateur,60-90-120,77,5000,21.983971478,20.329747368,-8.13696,-9.5175,-6.65153,0.0002,2.6,PERTE,12.0,-8.14212,0.77785,-8.63634,-7.6479,0.0,0.0,12.0
+DEV,Phi contre D,reference,l ecart que tau prend pour denominateur,5,77,5000,2.105919244,2.032236412,-3.6257,-10.34936,5.01159,0.3588,27.27,INDETERMINE,12.0,-4.1418,7.8081,-9.10283,0.81923,0.09327047,3.0,9.0
+DEV,Phi contre D,reference,l ecart que tau prend pour denominateur,10,77,5000,4.203284269,3.856552093,-8.99073,-13.98151,-2.20421,0.0132,10.39,PERTE,12.0,-9.15815,4.45966,-11.99168,-6.32462,1.958e-05,0.0,12.0
+DEV,Phi contre D,reference,l ecart que tau prend pour denominateur,15,77,5000,6.280589374,5.685377293,-10.46917,-13.65228,-6.00978,0.0002,7.79,PERTE,12.0,-10.56362,3.32339,-12.6752,-8.45204,2.8e-07,0.0,12.0
+DEV,Phi contre D,reference,l ecart que tau prend pour denominateur,30,77,5000,11.677856857,10.390266597,-12.39227,-14.06796,-10.26935,0.0002,1.3,PERTE,12.0,-12.42393,1.94978,-13.66276,-11.1851,0.0,0.0,12.0
+DEV,Phi contre D,reference,l ecart que tau prend pour denominateur,60,77,5000,18.796116623,16.991279394,-10.62214,-12.05175,-9.08742,0.0002,2.6,PERTE,12.0,-10.63158,1.06318,-11.30709,-9.95606,0.0,0.0,12.0
+DEV,Phi contre D,reference,l ecart que tau prend pour denominateur,90,77,5000,22.530715108,20.864128262,-7.98781,-9.42033,-6.41518,0.0002,5.19,PERTE,12.0,-7.99834,1.10772,-8.70215,-7.29453,0.0,0.0,12.0
+DEV,Phi contre D,reference,l ecart que tau prend pour denominateur,120,77,5000,24.625082704,23.133834447,-6.44618,-7.80447,-5.00674,0.0002,9.09,PERTE,12.0,-6.4521,0.82695,-6.97752,-5.92669,0.0,0.0,12.0
+DEV,Phi contre persistance,reference,Phi contre persistance,60-90-120,77,5000,21.983971478,25.827593633,14.88184,13.79679,15.85441,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,Phi contre persistance,reference,Phi contre persistance,5,77,5000,2.105919244,2.770004865,23.97417,22.52744,25.30369,0.0002,100.0,BENEFICE,,,,,,,,
+DEV,Phi contre persistance,reference,Phi contre persistance,10,77,5000,4.203284269,5.21931987,19.46682,18.35179,20.46317,0.0002,100.0,BENEFICE,,,,,,,,
+DEV,Phi contre persistance,reference,Phi contre persistance,15,77,5000,6.280589374,7.461241996,15.82381,14.90975,16.64175,0.0002,100.0,BENEFICE,,,,,,,,
+DEV,Phi contre persistance,reference,Phi contre persistance,30,77,5000,11.677856857,13.068728837,10.64275,9.81788,11.37635,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,Phi contre persistance,reference,Phi contre persistance,60,77,5000,18.796116623,21.123133949,11.01644,10.03301,11.89313,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,Phi contre persistance,reference,Phi contre persistance,90,77,5000,22.530715108,26.33506764,14.44596,13.34935,15.4499,0.0002,98.7,BENEFICE,,,,,,,,
+DEV,Phi contre persistance,reference,Phi contre persistance,120,77,5000,24.625082704,30.02457931,17.98359,16.77528,19.09291,0.0002,98.7,BENEFICE,,,,,,,,

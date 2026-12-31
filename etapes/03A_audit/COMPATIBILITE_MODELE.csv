@@ -1,0 +1,29 @@
+section,nom,colonne,unite_source,unite_modele,conversion,classe,origine_classe,patients,patients_quatre_entrees,patients_quatre_entrees_14_jours,patients_eligibles,note
+entree,CGM,CGM,mg/dL [DEDUIT des valeurs 39-401],mmol/L,"diviser par 18,0156 ; censurer <=40 et >=400 mg/dL avant conversion",,,,,,,
+entree,basal,basal,U par pas de 5 min [DEDUIT : insulin = basal + bolus et sommes journalieres],U/min,"diviser par 5, constant sur les 5 minutes",,,,,,,
+entree,bolus,bolus,U par pas de 5 min,U,aucune ; impulsion placee dans le pas (minute exacte inconnue),,,,,,,
+entree,glucides,carbs,g par pas de 5 min [DEDUIT],g,aucune ; impulsion placee dans le pas (minute exacte inconnue),,,,,,,
+entree,insuline totale,insulin,U par pas de 5 min,non utilisee,controle : basal + bolus,,,,,,,
+entree,poids,weight,livres [DEDUIT : mediane 142 a 177 chez les etudes d'adultes],kg,"diviser par 2,20462 ; absent des equations, requis seulement par la regle v3_core.py:82",,,,,,,
+effectifs,AZT1D,,,,,pompe automatique,lue,21.0,21.0,19.0,17.0,
+effectifs,BrisT1D,,,,,basal programme,lue,3.0,0.0,0.0,0.0,
+effectifs,BrisT1D,,,,,inconnu,non renseignee,14.0,0.0,0.0,0.0,
+effectifs,BrisT1D,,,,,pompe automatique,lue,1.0,0.0,0.0,0.0,
+effectifs,CTR3,,,,,pompe automatique,lue,27.0,0.0,0.0,0.0,
+effectifs,DCLP3,,,,,pompe automatique,lue,101.0,0.0,0.0,0.0,
+effectifs,DCLP5,,,,,basal programme,lue,10.0,0.0,0.0,0.0,
+effectifs,DCLP5,,,,,pompe automatique,lue,80.0,0.0,0.0,0.0,
+effectifs,Flair,,,,,pompe automatique,lue,102.0,0.0,0.0,0.0,
+effectifs,HUPA-UCM,,,,,basal programme,lue,12.0,11.0,1.0,1.0,
+effectifs,HUPA-UCM,,,,,injections,lue,8.0,7.0,3.0,0.0,
+effectifs,IOBP2,,,,,pompe automatique,lue,299.0,0.0,0.0,0.0,
+effectifs,Loop,,,,,pompe automatique,lue,761.0,750.0,741.0,713.0,
+effectifs,ReplaceBG,,,,,basal programme,lue,182.0,177.0,174.0,174.0,
+effectifs,ReplaceBG,,,,,inconnu,non renseignee,6.0,6.0,6.0,6.0,
+effectifs,SIESTA,,,,,basal programme,lue,5.0,0.0,0.0,0.0,
+effectifs,ShanghaiT1DM,,,,,basal programme,lue,6.0,0.0,0.0,0.0,
+effectifs,ShanghaiT1DM,,,,,injections,lue,5.0,0.0,0.0,0.0,
+effectifs,PEDAP,,,,,pompe automatique,lue,59.0,59.0,,,presence de valeurs non nulles seulement ; mesures non lues
+effectifs,OhioT1DM,,,,,basal programme,lue,12.0,12.0,,,presence de valeurs non nulles seulement ; mesures non lues
+effectifs,T1D-UOM,,,,,injections,lue,7.0,7.0,,,presence de valeurs non nulles seulement ; mesures non lues
+effectifs,T1D-UOM,,,,,basal programme,lue,6.0,5.0,,,presence de valeurs non nulles seulement ; mesures non lues

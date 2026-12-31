@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-24T21:35:45",
+ "partition": "DEV",
+ "rapport_poids": 100.0,
+ "marge": 0.3,
+ "SG_fixe": 0.02,
+ "parametres_estimes": [
+  "kappa_I",
+  "kappa_M",
+  "Gref"
+ ],
+ "sujets": 77,
+ "origines": 7700,
+ "secondes": 337.5,
+ "replis": 0,
+ "part_a_la_borne": {
+  "kappa_I": 0.0,
+  "kappa_M": 0.013,
+  "Gref": 0.0
+ },
+ "quantiles": {
+  "kappa_I": [
+   0.054562,
+   0.06937,
+   0.0744,
+   0.080757,
+   0.095393
+  ],
+  "kappa_M": [
+   0.00629,
+   0.047544,
+   0.072738,
+   0.107749,
+   0.3
+  ],
+  "Gref": [
+   6.471677,
+   8.636908,
+   9.914406,
+   11.022303,
+   15.871558
+  ]
+ },
+ "cout_median": 0.01585723,
+ "cout_donnees_median": 0.05784358,
+ "cout_ordre_median": 0.0005685,
+ "nfev_median": 27,
+ "nfev_q90": 36,
+ "nfev_au_budget": 0,
+ "budget_nfev": 300
+}

@@ -1,0 +1,192 @@
+{
+ "quand": "2026-12-26T13:46:54",
+ "verdict": "3 ECARTS",
+ "statut": "relecture, aucun entrainement",
+ "capacite": {
+  "D": 110303,
+  "Pcal": 108696,
+  "Pin (tete de D, nc + 25)": 114503
+ },
+ "controles": [
+  {
+   "quoi": "perte longue DEV",
+   "mandat": -2.3,
+   "source": -2.27501,
+   "fichier": "CONTRASTES_6C.csv",
+   "colonne": "gain_relatif_pct",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "perte longue VALIDATION",
+   "mandat": -2.9,
+   "source": -2.69843,
+   "fichier": "CONTRASTES_6C.csv",
+   "colonne": "gain_relatif_pct",
+   "conforme": false,
+   "note": "le test t apparie donne -2,70561 ; aucune des deux lectures ne vaut -2,9"
+  },
+  {
+   "quoi": "gain court DEV (Objet)",
+   "mandat": 11.2,
+   "source": 11.18548,
+   "fichier": "CONTRASTES_6C.csv",
+   "colonne": "gain_relatif_pct",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "perte DEV citee en 3.1",
+   "mandat": -2.275,
+   "source": -2.27501,
+   "fichier": "CONTRASTES_6C.csv",
+   "colonne": "gain_relatif_pct",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "gain court cite en 3.2",
+   "mandat": 11.17,
+   "source": 11.18548,
+   "fichier": "CONTRASTES_6C.csv",
+   "colonne": "gain_relatif_pct",
+   "conforme": false,
+   "note": "bootstrap 11.18548, test t apparie 10.69603 ; ni l un ni l autre ne vaut 11,17"
+  },
+  {
+   "quoi": "marge de non-inferiorite = moitie de la perte",
+   "mandat": 1.15,
+   "source": 1.1375,
+   "fichier": "CONTRASTES_6C.csv",
+   "colonne": "gain_relatif_pct / 2",
+   "conforme": false,
+   "note": "la moitie de 2,27501 vaut 1,1375 ; 1,15 est la moitie de 2,30, le chiffre arrondi"
+  },
+  {
+   "quoi": "seuil du gain court = moitie du gain de A",
+   "mandat": 5.6,
+   "source": 5.59274,
+   "fichier": "CONTRASTES_6C.csv",
+   "colonne": "gain_relatif_pct / 2",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "coupes de placebo",
+   "mandat": 462,
+   "source": 462,
+   "fichier": "PROTOCOLE_6C.json",
+   "colonne": "coupes_placebo",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "graines de 6C",
+   "mandat": 12,
+   "source": 12,
+   "fichier": "PROTOCOLE_6C.json",
+   "colonne": "graines",
+   "conforme": true,
+   "note": "[149, 263, 397, 541, 659, 787, 101, 647, 673, 727, 829, 983]"
+  },
+  {
+   "quoi": "decoupage TRAIN/DEV/VALIDATION",
+   "mandat": "696 / 77 / 137",
+   "source": {},
+   "fichier": "DECOUPAGE_3B_LOCK.json",
+   "colonne": "-",
+   "conforme": null,
+   "note": "verifie par les tailles des theta et des patients.pkl ci-dessous"
+  },
+  {
+   "quoi": "sujets TRAIN",
+   "mandat": 696,
+   "source": 696,
+   "fichier": "theta_PCAL.npy",
+   "colonne": "lignes",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "sujets DEV",
+   "mandat": 77,
+   "source": 77,
+   "fichier": "theta_PCAL.npy",
+   "colonne": "lignes",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "sujets VALIDATION",
+   "mandat": 137,
+   "source": 137,
+   "fichier": "theta_PCAL.npy",
+   "colonne": "lignes",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "parametres de D",
+   "mandat": 110303,
+   "source": 110303,
+   "fichier": "modeles6c.py",
+   "colonne": "nb_parametres",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "parametres des bras a prior",
+   "mandat": 108696,
+   "source": 108696,
+   "fichier": "modeles6c.py",
+   "colonne": "nb_parametres",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "plafond de capacite a 5 %",
+   "mandat": 115818,
+   "source": 114503,
+   "fichier": "modeles6c.py",
+   "colonne": "nb_parametres",
+   "conforme": true,
+   "note": "ecart a D : 3.808 %"
+  },
+  {
+   "quoi": "cout de 12 entrainements, en heures",
+   "mandat": "8 a 9",
+   "source": 8.32,
+   "fichier": "fini.json de 6C",
+   "colonne": "secondes",
+   "conforme": true,
+   "note": "mediane de D : 2496.7 s par reseau"
+  },
+  {
+   "quoi": "alpha* de Pcal entre 0,85 et 1,05",
+   "mandat": "[0,85 ; 1,05]",
+   "source": "[0.85 ; 1.05]",
+   "fichier": "ALPHA_ETOILE_6E.csv",
+   "colonne": "alpha_etoile_DEV",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "le prior nu de Pcal bat la persistance",
+   "mandat": "7 horizons sur 7",
+   "source": "7 sur 7",
+   "fichier": "AMPLITUDE_PRIOR_6D.csv",
+   "colonne": "MARD_prior_nu vs MARD_persistance",
+   "conforme": true,
+   "note": ""
+  },
+  {
+   "quoi": "6E : Pord sous Pcal partout, meme a son alpha*",
+   "mandat": true,
+   "source": true,
+   "fichier": "ALPHA_ETOILE_6E.json",
+   "colonne": "Pord_en_dessous_partout",
+   "conforme": true,
+   "note": ""
+  }
+ ]
+}

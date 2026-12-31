@@ -1,0 +1,44 @@
+critere,etude,patients,jours_calendaires,jours_CGM70,jours_valides,communs_avec_test
+C0 etudes ouvertes,AZT1D,21,854,835,522,2
+C0 etudes ouvertes,BrisT1D,18,3387,3052,0,1
+C0 etudes ouvertes,CTR3,27,6373,3931,0,2
+C0 etudes ouvertes,DCLP3,101,18086,16827,0,10
+C0 etudes ouvertes,DCLP5,90,18299,16375,0,9
+C0 etudes ouvertes,Flair,102,20857,15876,0,10
+C0 etudes ouvertes,HUPA-UCM,20,735,711,513,2
+C0 etudes ouvertes,IOBP2,299,29036,23945,0,29
+C0 etudes ouvertes,Loop,761,281940,251916,190521,76
+C0 etudes ouvertes,ReplaceBG,188,63176,40337,34451,18
+C0 etudes ouvertes,SIESTA,5,140,126,0,0
+C0 etudes ouvertes,ShanghaiT1DM,11,286,133,0,1
+C0 etudes ouvertes,TOTAL,1643,443169,374064,226007,160
+C1 quatre entrees,AZT1D,21,854,835,522,2
+C1 quatre entrees,HUPA-UCM,18,712,690,513,2
+C1 quatre entrees,Loop,750,279817,250546,190521,75
+C1 quatre entrees,ReplaceBG,183,61114,39595,34451,16
+C1 quatre entrees,TOTAL,972,342497,291666,226007,95
+C2 pompe,AZT1D,21,854,835,522,2
+C2 pompe,HUPA-UCM,11,140,127,115,1
+C2 pompe,Loop,750,279817,250546,190521,75
+C2 pompe,ReplaceBG,183,61114,39595,34451,16
+C2 pompe,TOTAL,965,341925,291103,225609,94
+C3 CGM non interpole,AZT1D,21,854,835,522,2
+C3 CGM non interpole,HUPA-UCM,1,15,14,14,0
+C3 CGM non interpole,Loop,750,279817,250546,190521,75
+C3 CGM non interpole,ReplaceBG,183,61114,39595,34451,16
+C3 CGM non interpole,TOTAL,955,341800,290990,225508,93
+C4 >=14 jours valides,AZT1D,19,812,794,508,0
+C4 >=14 jours valides,HUPA-UCM,1,15,14,14,0
+C4 >=14 jours valides,Loop,741,277634,248440,190487,75
+C4 >=14 jours valides,ReplaceBG,180,60127,39136,34432,15
+C4 >=14 jours valides,TOTAL,941,338588,288384,225441,90
+C5 insuline plausible,AZT1D,17,727,710,454,0
+C5 insuline plausible,HUPA-UCM,1,15,14,14,0
+C5 insuline plausible,Loop,715,267619,239840,187037,74
+C5 insuline plausible,ReplaceBG,180,60127,39136,34432,15
+C5 insuline plausible,TOTAL,913,328488,279700,221937,89
+C6 sans doublon,AZT1D,17,727,710,454,0
+C6 sans doublon,HUPA-UCM,1,15,14,14,0
+C6 sans doublon,Loop,713,267270,239511,186970,73
+C6 sans doublon,ReplaceBG,180,60127,39136,34432,15
+C6 sans doublon,TOTAL,911,328139,279371,221870,88

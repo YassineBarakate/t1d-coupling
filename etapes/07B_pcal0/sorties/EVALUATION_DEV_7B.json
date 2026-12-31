@@ -1,0 +1,205 @@
+{
+ "quand": "2026-12-28T00:27:18",
+ "sujets": 77,
+ "origines": 853279,
+ "regime": [
+  288,
+  64
+ ],
+ "graines": [
+  101,
+  149,
+  263,
+  397,
+  541,
+  647,
+  659,
+  673,
+  727,
+  787,
+  829,
+  983
+ ],
+ "identite_fonctions": {
+  "metriques": {
+   "source": "etape 5, code/i_evaluer.py",
+   "lignes": 15,
+   "sha256_du_texte": "eb045b5d3055ef9e",
+   "identique": true
+  },
+  "contraste": {
+   "source": "etape 5, code/m_contrastes.py",
+   "lignes": 7,
+   "sha256_du_texte": "76bd05d95ac09126",
+   "identique": true
+  },
+  "lecture": {
+   "source": "etape 5, code/m_contrastes.py",
+   "lignes": 9,
+   "sha256_du_texte": "7d792fa6667cdac5",
+   "identique": true
+  }
+ },
+ "reseaux": {
+  "jeu_DEV": {
+   "origines": 853279,
+   "colonnes": 23,
+   "prior_min": 0.1,
+   "prior_max": 24.7508526,
+   "part_au_plancher_pct": 1e-05,
+   "un_seul_jeu": "les trois bras partagent les 23 memes colonnes"
+  }
+ },
+ "controle_croise": {
+  "persistance_etape_5": {
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "persistance_6C": {
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "persistance_etape_7": {
+   "ecart_max": 0.0,
+   "accord": true
+  },
+  "D_6C": {
+   "graines": [
+    101,
+    149,
+    263,
+    397,
+    541,
+    647,
+    659,
+    673,
+    727,
+    787,
+    829,
+    983
+   ],
+   "ecart_max": 0.0,
+   "accord": true,
+   "par_graine": {
+    "101": 0.0,
+    "149": 0.0,
+    "263": 0.0,
+    "397": 0.0,
+    "541": 0.0,
+    "647": 0.0,
+    "659": 0.0,
+    "673": 0.0,
+    "727": 0.0,
+    "787": 0.0,
+    "829": 0.0,
+    "983": 0.0
+   },
+   "compare": "MARD par sujet, sujet par sujet, contre 6C"
+  },
+  "Pcal_6C": {
+   "graines": [
+    101,
+    149,
+    263,
+    397,
+    541,
+    647,
+    659,
+    673,
+    727,
+    787,
+    829,
+    983
+   ],
+   "ecart_max": 0.0,
+   "accord": true,
+   "par_graine": {
+    "101": 0.0,
+    "149": 0.0,
+    "263": 0.0,
+    "397": 0.0,
+    "541": 0.0,
+    "647": 0.0,
+    "659": 0.0,
+    "673": 0.0,
+    "727": 0.0,
+    "787": 0.0,
+    "829": 0.0,
+    "983": 0.0
+   },
+   "compare": "MARD par sujet, sujet par sujet, contre 6C"
+  },
+  "D_etape_7": {
+   "graines": [
+    101,
+    149,
+    263,
+    397,
+    541,
+    647,
+    659,
+    673,
+    727,
+    787,
+    829,
+    983
+   ],
+   "ecart_max": 0.0,
+   "accord": true,
+   "par_graine": {
+    "101": 0.0,
+    "149": 0.0,
+    "263": 0.0,
+    "397": 0.0,
+    "541": 0.0,
+    "647": 0.0,
+    "659": 0.0,
+    "673": 0.0,
+    "727": 0.0,
+    "787": 0.0,
+    "829": 0.0,
+    "983": 0.0
+   },
+   "compare": "MARD par sujet, sujet par sujet, contre etape_7"
+  },
+  "Pcal_etape_7": {
+   "graines": [
+    101,
+    149,
+    263,
+    397,
+    541,
+    647,
+    659,
+    673,
+    727,
+    787,
+    829,
+    983
+   ],
+   "ecart_max": 0.0,
+   "accord": true,
+   "par_graine": {
+    "101": 0.0,
+    "149": 0.0,
+    "263": 0.0,
+    "397": 0.0,
+    "541": 0.0,
+    "647": 0.0,
+    "659": 0.0,
+    "673": 0.0,
+    "727": 0.0,
+    "787": 0.0,
+    "829": 0.0,
+    "983": 0.0
+   },
+   "compare": "MARD par sujet, sujet par sujet, contre etape_7"
+  }
+ },
+ "reseaux_6C_intacts": 24,
+ "parametres": {
+  "D": 110303,
+  "Pcal": 108696,
+  "Pcal0": 108696
+ }
+}

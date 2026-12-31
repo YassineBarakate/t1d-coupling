@@ -1,0 +1,9 @@
+grandeur,sans_contrainte,avec_contrainte,variation,valeur_annoncee_mandat,ecart_mandat_sans_contrainte,reference_attendue,avec_contrainte_r1,avec_contrainte_r10
+"Reponse a 50 g de glucides, a 120 min (mmol/L, signee)",0.9483,5.4484,4.5001,0.63,0.3183,"+3,41 (parametres UOM)",3.4747,4.9217
+"Reponse a 1 U d insuline, a 120 min (mmol/L, signee)",-0.1455,-1.253,-1.1075,-0.17,0.0245,-2 a -3 (clinique),-0.6472,-1.2197
+"Part des sujets de sensibilite dans [0,5 ; 6] mmol/L/U",0.2284,1.0,0.7716,0.2284,0.0,-,0.9813,1.0
+kappa_I a une borne,0.1739,0.0,-0.1739,0.1739,0.0,-,0.0,0.0
+kappa_M a une borne,0.2126,0.0029,-0.2097,0.2126,0.0,-,0.0014,0.0029
+SG a une borne,0.1983,0.7845,0.5862,0.194,0.0043,-,0.7385,0.796
+Part des evenements (mediane),1.0544,0.9945,-0.0599,1.054,0.0004,-,1.3703,1.0533
+Repas 60 g + bolus 6 U contre derive vers Gref (mediane),1.0544,0.9945,-0.0599,0.15,0.9044,"ligne du mandat : 15 % est la valeur du prior de POPULATION 3B, non du prior calibre",1.3703,1.0533

@@ -1,0 +1,58 @@
+{
+ "etape": 2,
+ "version": "2 : complements de l utilisateur integres avant tout entrainement retenu",
+ "bras": {
+  "B0": "A1 : Crossformer 60 min, prior HUBER",
+  "B1": "A1 + P+",
+  "B2": "C0 (MLP) memes entrees 60 min ancrees + P+",
+  "G": "B0 + Gp0 = Gp0_physique*exp(0,3*tanh(g)), g initialise a zero, propage dans le prior",
+  "F": "B0 + 3 indicateurs causaux de fiabilite, ajout lineaire initialise a zero dans le decodeur",
+  "T": "combinaison des correctifs passes",
+  "E": "0,5 x B0 (moyenne des 3 graines) + 0,5 x C (etape 1), poids fixes, sans entrainement"
+ },
+ "historique": "49 ajustements lances sous un premier verrou, avant reception des complements, arretes et ecartes sans lecture des resultats (ecarte_avant_complements)",
+ "E": "propose par l utilisateur apres lecture de C sur SELECT. Compare a B0 moyenne sur 3 graines, et a C. N entre pas dans T",
+ "tauC": "Le tauC calibre archive vaut 8,2237 pour les 4 patients et tous les plis, identique au nominal : la premiere moitie du correctif G ne change rien, seule la correction apprise agit",
+ "pplus": "P1 : P5 pli 2 ; P2 : P5 pli 3, avec assertion d absence de fuite ; SELECT : reestimation entiere dans TRAIN, meme regle, puis verrou",
+ "entrainement": {
+  "graines": [
+   149,
+   263,
+   397
+  ],
+  "epoques": 25,
+  "epoque_retenue": "derniere (25), fixe : aucune selection sur la validation du pli",
+  "lot": 768,
+  "optimiseur": "AdamW 1e-3, wd 1e-4, cosinus, ecretage 5",
+  "lambda_phys": 0.003,
+  "normalisation": "ajustement du pli",
+  "maximum": 144
+ },
+ "mesure": "B0, B1, B2, G, F, T : erreur par graine puis moyenne des graines ; E : erreur de la prevision moyenne, contre B0 moyenne de la meme facon ; patients a poids egaux",
+ "criteres": {
+  "P1 (preuve principale)": "G : gain relatif >= 1 % sur 5/10/15 et perte <= 0,5 % sur 60/90/120 ; B1, B2, F, T, E : gain relatif >= 1 % sur 60/90/120 ; tous : gain sur >= 3 patients sur 4 et aucune perte macro > 0,25 point a 5, 10, 15 ou 30 min",
+  "P2 (ne pas perdre)": "gain relatif >= 0 sur le meme bloc, aucune perte macro > 0,25 point a 5, 10, 15 ou 30 min, et pour G perte <= 0,5 % sur 60/90/120",
+  "passage": "P1 ET P2"
+ },
+ "T": "si >= 2 correctifs GPU passent : prior P+ si B1 ou B2 passe ; architecture C0 si B2 passe avec un gain long P1 superieur a B1 ; G et F ajoutes s ils passent. Un seul passe : T = ce bras. Aucun : T non execute",
+ "choix": "parmi les bras GPU passes (T compris), meilleur gain long sur P1",
+ "SELECT": "ouvert une fois si un bras GPU ou E passe ; evalue B0, le bras GPU choisi, et E s il passe. Sinon ferme. Confirme si gain de meme signe et IC95 excluant 0 sur le bloc principal ; Holm rapporte",
+ "statistique": "bootstrap apparie par jours de 24 h, 2000 tirages, IC95 ; Holm sur tous les bras juges d un pli ; rapporte par patient et par groupe {PAT1,PAT2}, {PAT3,PAT4} ; contrastes descriptifs B2-B1 et E-C",
+ "interpretation": "kappa_I a sa borne pour 3 patients sur 4 : un gain de P+ n est pas attribue a l insuline ; O2 n est pas un plafond absolu",
+ "reserve": "retrospectif, heures de reception inconnues (STOP_CAUSAL) ; P2 deja consulte par P5, P6 et P6-bis ; TEST et CAL fermes",
+ "date": "2026-12-22T14:42:09",
+ "code_sha256": {
+  "bras.py": "667d7df11a8fbab8c29eab8bfb304c9b8816c139361a65b7171d04a59c4eff10",
+  "etape2.py": "2ed6ced96354b1cbc0d292f083a67d6ba39da0673a98bee58f78a82b0847aee9",
+  "pplus_full.py": "477b07fad462f4a5e6ece268b82080bc8a359aa440c21e7895c75db5fc84041f",
+  "networks.py": "1b1d0124a424a928959f59a9d85e392321283b6bd05cf895fea5f4ac6a0a5723",
+  "historical.py": "1f9295b7d06775634407502b670fb3183dbfc251c7a5243fc45e6d2b98e32eda",
+  "design.py": "d9547d105d07287c9e5afef394e202d8effbef54ae7ecadf64ff70d63fe83a42",
+  "v5_final.py": "966b9a4411dbb3bb432bfffa2eeb7c7c2f20c1f6be46532ba21ad6f5d53ef65c",
+  "v3_core.py": "e11f686f0221e0bc470ce412e7e38a708a68b420e8dd4b5c0df780314357d30d",
+  "protect.py": "149a4d3c2c10d0ec48cb59e9ff5d45388e433e08e43f7641d86297af837b256a",
+  "stage_inputs.py": "0e2a8114f67be0e6672d9f3682c11be8eec39c2fb352ab6332c6141cc20186d7"
+ },
+ "tests_sha256": "d08c5df195c0b70418ba62bdd964c6ab6fe23746c1a70e567d36a8152f5fd841",
+ "predictions_C_sha256": "d58ad3fbd9e6d4191c8e193dbc8b8cee3edce2fdb913ddc02e8a0ecfeb8046e3"
+}

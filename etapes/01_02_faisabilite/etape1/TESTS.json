@@ -1,0 +1,36 @@
+{
+ "verdict": "PASS",
+ "bras": {
+  "C": {
+   "n": 192,
+   "change_si_futur_perturbe": 0,
+   "change_si_glycemie_future_perturbee": 0
+  },
+  "C+M": {
+   "n": 192,
+   "change_si_futur_perturbe": 0,
+   "change_si_glycemie_future_perturbee": 0
+  },
+  "C+A": {
+   "n": 192,
+   "change_si_futur_perturbe": 0,
+   "change_si_glycemie_future_perturbee": 0
+  },
+  "C+A_sansFC": {
+   "n": 192,
+   "change_si_futur_perturbe": 0,
+   "change_si_glycemie_future_perturbee": 0
+  },
+  "O1": {
+   "n": 192,
+   "change_si_futur_perturbe": 192,
+   "change_si_glycemie_future_perturbee": 0
+  },
+  "O2": {
+   "n": 192,
+   "change_si_futur_perturbe": 192,
+   "change_si_glycemie_future_perturbee": 0
+  }
+ },
+ "projection_vs_cascade_ecart_max": 2.220446049250313e-16
+}

@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-24T17:51:04",
+ "partition": "TRAIN",
+ "sujets": 696,
+ "poids": "r100",
+ "marge": 0.3,
+ "SG_physiologique": 0.02,
+ "borne_basse_SG": 0.002,
+ "avertissement": "diagnostic hors verrou : aucun seuil revise, aucun bras entraine",
+ "prior_contraint": {
+  "mediane_sensibilite_1U": 1.9016,
+  "part_dans_0p5_6": 1.0,
+  "mediane_glucides_50g_a_120min": 5.4484,
+  "mediane_defaut_ordre": 0.0001
+ },
+ "prior_contraint_SG_remis_a_0p02": {
+  "mediane_sensibilite_1U": 1.579,
+  "part_dans_0p5_6": 1.0,
+  "mediane_glucides_50g_a_120min": 2.5594,
+  "mediane_defaut_ordre": 0.0
+ },
+ "prior_3C": {
+  "mediane_sensibilite_1U": 0.2268,
+  "part_dans_0p5_6": 0.2284,
+  "mediane_glucides_50g_a_120min": 0.9483,
+  "mediane_defaut_ordre": 1.3287
+ },
+ "prior_3C_avec_SG_du_contraint": {
+  "mediane_sensibilite_1U": 0.3094,
+  "part_dans_0p5_6": 0.2989,
+  "mediane_glucides_50g_a_120min": 1.1573,
+  "mediane_defaut_ordre": 1.2408
+ },
+ "SG_a_la_borne_basse": {
+  "part": 0.783,
+  "Gref_median_si_a_la_borne": 28.2989,
+  "Gref_median_sinon": 11.7187
+ },
+ "balayage_sujet_median": [
+  {
+   "SG": 0.002,
+   "sensibilite_1U": 2.0788,
+   "glucides_50g_a_120min": 4.9138,
+   "defaut_ordre": 0.0001
+  },
+  {
+   "SG": 0.004,
+   "sensibilite_1U": 2.2043,
+   "glucides_50g_a_120min": 4.433,
+   "defaut_ordre": 0.0
+  },
+  {
+   "SG": 0.008,
+   "sensibilite_1U": 2.1604,
+   "glucides_50g_a_120min": 3.6478,
+   "defaut_ordre": 0.0
+  },
+  {
+   "SG": 0.012,
+   "sensibilite_1U": 1.989,
+   "glucides_50g_a_120min": 3.0448,
+   "defaut_ordre": 0.0
+  },
+  {
+   "SG": 0.02,
+   "sensibilite_1U": 1.6238,
+   "glucides_50g_a_120min": 2.2084,
+   "defaut_ordre": 0.0
+  },
+  {
+   "SG": 0.03,
+   "sensibilite_1U": 1.2728,
+   "glucides_50g_a_120min": 1.5802,
+   "defaut_ordre": 0.0
+  },
+  {
+   "SG": 0.04,
+   "sensibilite_1U": 1.0291,
+   "glucides_50g_a_120min": 1.2015,
+   "defaut_ordre": 0.0
+  }
+ ]
+}

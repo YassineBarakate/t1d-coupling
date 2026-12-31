@@ -1,0 +1,31 @@
+{
+ "question": "la plausibilite physiologique de l UKF a-t-elle ete mesuree ?",
+ "reponse_courte": "NON au sens de c_plausibilite.py — et il n y a rien a mesurer, parce que cette grandeur ne depend que de theta, et que l UKF emploie theta_PCAL INCHANGE. Sa plausibilite EST celle de Pcal, Pcal0 et Pin.",
+ "pourquoi": {
+  "ce_dont_la_mesure_depend": "theta = (kappa_I, kappa_M, Gref, SG) et le basal median du sujet ; l etat initial est fixe a Gp = Gs = 9 mmol/L et cascades vides, identique pour tous",
+  "theta_de_l_UKF": "theta_PCAL.npy de 3C, impose par le §2 du mandat 8 : « Memes theta, meme EDO, meme operateur capteur. Si tu changes aussi les theta, le contraste ne veut plus rien dire. Ne les touche pas. »",
+  "controle": "6 sujets de DEV rejoues par c_plausibilite.controle : ecart max 4.90e-07 contre PLAUSIBILITE_DEV.csv",
+  "consequence": "sur l axe « part de sensibilite dans [0,5 ; 6] », l UKF est AU MEME POINT que Pcal : 22,84 % sur TRAIN, 22,08 % sur DEV, 20,44 % sur VALIDATION"
+ },
+ "ce_que_la_contrainte_de_l_UKF_contraint": {
+  "quoi": "la positivite des ETATS (points sigma projetes sur l orthant positif), pas les parametres",
+  "part_de_points_sigma_ecretes_sur_DEV": 0.212599342,
+  "ecretage_apres_propagation": 0,
+  "Gp_jamais_negatif_sans_contrainte": 0,
+  "lecture": "la dynamique de Phi ne produit jamais d etat negatif : sur cet axe-la, TOUS les bras qui emploient Phi sont a 100 %, y compris Pcal. Cet axe ne separe donc aucun bras."
+ },
+ "attention_a_la_figure": "le mandat 8-ter ecrit « il est contraint a la variete physique, donc tres plausible ». C est vrai de ses ETATS et faux de ses PARAMETRES. Si l axe de la figure 4 est la plausibilite du prior, l UKF se place exactement sur Pcal, et non en haut : il ne faut pas le dessiner ailleurs.",
+ "ce_qui_reste_vrai_et_qui_sert_la_figure": {
+  "MARD_long_UKF": 21.872549673,
+  "MARD_long_Phi": 21.983971478,
+  "ecart": -0.111422,
+  "MARD_5_UKF": 1.880514783,
+  "lecture": "l erreur longue de l UKF est bien celle de Phi a 0,11 point pres, donc le point « reparer l etat ne deplace pas le bras le long du compromis » tient — mais il se lit sur l axe de l ERREUR, pas sur celui de la plausibilite"
+ },
+ "si_une_autre_plausibilite_est_voulue": "une mesure de plausibilite de l ETAT RECONSTRUIT par le filtre n existe pas et n est definie nulle part dans le projet. Elle serait un calcul neuf, et il faudrait d abord dire ce qu elle mesure : part d origines a etats tous positifs ? part d insuline active dans une plage clinique ? Ce n est pas derivable des sorties existantes.",
+ "les_trois_csv_de_l_etape_8": [
+  "T1D_V6_ETAPE_8\\RESULTATS_UKF_8.csv",
+  "T1D_V6_ETAPE_8\\CONTRASTES_8.csv",
+  "T1D_V6_ETAPE_8\\TAU_SENSIBILITE_8.csv"
+ ]
+}

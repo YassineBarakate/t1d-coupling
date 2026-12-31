@@ -1,0 +1,412 @@
+{
+ "quand": "2026-12-26T10:54:25",
+ "partition": "DEV",
+ "statut": "EXPLORATOIRE, rien n est preenregistre",
+ "definition": "pred(alpha) = g0 + alpha * (prior @ A + g0 * rho - g0), aux 7 horizons ; horizon -1 = moyenne de la fenetre 60-90-120",
+ "grille": [
+  0.0,
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.35,
+  0.4,
+  0.45,
+  0.5,
+  0.55,
+  0.6,
+  0.65,
+  0.7,
+  0.75,
+  0.8,
+  0.85,
+  0.9,
+  0.95,
+  1.0,
+  1.05,
+  1.1,
+  1.15,
+  1.2,
+  1.25,
+  1.3,
+  1.35,
+  1.4,
+  1.45,
+  1.5
+ ],
+ "critere": "MARD par sujet (convention 3B/3C/5/6C)",
+ "continuite_6D": {
+  "ecart_max": 0.0,
+  "verdict": "ACCORD",
+  "detail": [
+   {
+    "bras": "Pcal",
+    "horizon": 5,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 2.0569,
+    "six_d": 2.0569,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 5,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 2.7382,
+    "six_d": 2.7382,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 10,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 4.1441,
+    "six_d": 4.1441,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 10,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 5.1839,
+    "six_d": 5.1839,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 15,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 6.2158,
+    "six_d": 6.2158,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 15,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 7.4151,
+    "six_d": 7.4151,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 30,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 11.6022,
+    "six_d": 11.6022,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 30,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 13.0124,
+    "six_d": 13.0124,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 60,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 18.6656,
+    "six_d": 18.6656,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 60,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 21.0077,
+    "six_d": 21.0077,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 90,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 22.2901,
+    "six_d": 22.2901,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 90,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 26.1082,
+    "six_d": 26.1082,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 120,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 24.2652,
+    "six_d": 24.2652,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pcal",
+    "horizon": 120,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 29.6284,
+    "six_d": 29.6284,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 5,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 2.3807,
+    "six_d": 2.3807,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 5,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 2.7382,
+    "six_d": 2.7382,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 10,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 5.6466,
+    "six_d": 5.6466,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 10,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 5.1839,
+    "six_d": 5.1839,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 15,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 9.2019,
+    "six_d": 9.2019,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 15,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 7.4151,
+    "six_d": 7.4151,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 30,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 18.1646,
+    "six_d": 18.1646,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 30,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 13.0124,
+    "six_d": 13.0124,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 60,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 26.6933,
+    "six_d": 26.6933,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 60,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 21.0077,
+    "six_d": 21.0077,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 90,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 29.2373,
+    "six_d": 29.2373,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 90,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 26.1082,
+    "six_d": 26.1082,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 120,
+    "alpha": 1.0,
+    "colonne_6D": "MARD_prior_nu",
+    "ici": 30.1456,
+    "six_d": 30.1456,
+    "ecart": 0.0
+   },
+   {
+    "bras": "Pord",
+    "horizon": 120,
+    "alpha": 0.0,
+    "colonne_6D": "MARD_persistance",
+    "ici": 29.6284,
+    "six_d": 29.6284,
+    "ecart": 0.0
+   }
+  ]
+ },
+ "optimum_sur_cette_partition": {
+  "Pcal|5": {
+   "alpha": 0.95,
+   "MARD_par_sujet": 2.1053,
+   "MARD_groupee": 2.0571,
+   "MARD_a_1": 2.1059,
+   "MARD_a_0": 2.77
+  },
+  "Pcal|10": {
+   "alpha": 1.05,
+   "MARD_par_sujet": 4.2013,
+   "MARD_groupee": 4.1409,
+   "MARD_a_1": 4.2033,
+   "MARD_a_0": 5.2193
+  },
+  "Pcal|15": {
+   "alpha": 1.05,
+   "MARD_par_sujet": 6.2765,
+   "MARD_groupee": 6.2112,
+   "MARD_a_1": 6.2806,
+   "MARD_a_0": 7.4612
+  },
+  "Pcal|30": {
+   "alpha": 0.95,
+   "MARD_par_sujet": 11.6705,
+   "MARD_groupee": 11.5947,
+   "MARD_a_1": 11.6779,
+   "MARD_a_0": 13.0687
+  },
+  "Pcal|60": {
+   "alpha": 0.85,
+   "MARD_par_sujet": 18.7107,
+   "MARD_groupee": 18.5781,
+   "MARD_a_1": 18.7961,
+   "MARD_a_0": 21.1231
+  },
+  "Pcal|90": {
+   "alpha": 0.85,
+   "MARD_par_sujet": 22.4176,
+   "MARD_groupee": 22.169,
+   "MARD_a_1": 22.5307,
+   "MARD_a_0": 26.3351
+  },
+  "Pcal|120": {
+   "alpha": 0.85,
+   "MARD_par_sujet": 24.5027,
+   "MARD_groupee": 24.1175,
+   "MARD_a_1": 24.6251,
+   "MARD_a_0": 30.0246
+  },
+  "Pcal|-1": {
+   "alpha": 0.85,
+   "MARD_par_sujet": 21.877,
+   "MARD_groupee": 21.6215,
+   "MARD_a_1": 21.984,
+   "MARD_a_0": 25.8276
+  },
+  "Pord|5": {
+   "alpha": 0.7,
+   "MARD_par_sujet": 2.3273,
+   "MARD_groupee": 2.2833,
+   "MARD_a_1": 2.4279,
+   "MARD_a_0": 2.77
+  },
+  "Pord|10": {
+   "alpha": 0.35,
+   "MARD_par_sujet": 4.846,
+   "MARD_groupee": 4.7964,
+   "MARD_a_1": 5.7095,
+   "MARD_a_0": 5.2193
+  },
+  "Pord|15": {
+   "alpha": 0.25,
+   "MARD_par_sujet": 7.1078,
+   "MARD_groupee": 7.0451,
+   "MARD_a_1": 9.2909,
+   "MARD_a_0": 7.4612
+  },
+  "Pord|30": {
+   "alpha": 0.2,
+   "MARD_par_sujet": 12.4841,
+   "MARD_groupee": 12.3891,
+   "MARD_a_1": 18.3503,
+   "MARD_a_0": 13.0687
+  },
+  "Pord|60": {
+   "alpha": 0.3,
+   "MARD_par_sujet": 19.3452,
+   "MARD_groupee": 19.133,
+   "MARD_a_1": 27.0359,
+   "MARD_a_0": 21.1231
+  },
+  "Pord|90": {
+   "alpha": 0.4,
+   "MARD_par_sujet": 22.9564,
+   "MARD_groupee": 22.5932,
+   "MARD_a_1": 29.6464,
+   "MARD_a_0": 26.3351
+  },
+  "Pord|120": {
+   "alpha": 0.5,
+   "MARD_par_sujet": 25.0695,
+   "MARD_groupee": 24.5586,
+   "MARD_a_1": 30.5716,
+   "MARD_a_0": 30.0246
+  },
+  "Pord|-1": {
+   "alpha": 0.4,
+   "MARD_par_sujet": 22.5775,
+   "MARD_groupee": 22.2098,
+   "MARD_a_1": 29.0846,
+   "MARD_a_0": 25.8276
+  }
+ }
+}

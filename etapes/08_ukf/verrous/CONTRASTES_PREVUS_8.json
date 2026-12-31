@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-28T14:41:02",
+ "etape": "8",
+ "ecrit_avant": "tout contraste",
+ "determinisme": "l UKF est DETERMINISTE : pas de graines, donc pas de test t par graine sur lui, et le plancher de placebo entre graines ne s applique pas a lui",
+ "contrastes": [
+  {
+   "no": 1,
+   "contraste": "UKF contre Phi",
+   "fenetre": "les 7 horizons et 60-90-120",
+   "role": "principal",
+   "nature": "bootstrap apparie PAR SUJET, 5 000 tirages, convention 3B",
+   "quoi": "c est le contraste qui isole l estimation d etat : tout le reste est identique"
+  },
+  {
+   "no": 2,
+   "contraste": "UKF contre D",
+   "fenetre": "60-90-120",
+   "role": "situe l UKF",
+   "nature": "l UKF est une seule valeur, D en a douze. On compare l UKF a CHACUNE des douze, ce qui donne douze differences appariees par sujet, et on applique le test t dessus.",
+   "aussi": "bootstrap par sujet contre la moyenne des douze"
+  },
+  {
+   "no": 3,
+   "contraste": "UKF contre la persistance",
+   "fenetre": "les 7 horizons",
+   "role": "controle de sante",
+   "reference_DEV_60_90_120": 25.827594
+  },
+  {
+   "no": 4,
+   "contraste": "sensibilite de tau",
+   "fenetre": "les 7 horizons",
+   "role": "la defense directe de la figure centrale",
+   "formule": "tau = (MARD_bras - MARD_D) / (MARD_reference - MARD_D), pour Pcal, Pcal0 et Pin, avec MARD_reference = Phi puis UKF",
+   "consigne": "imprimer LES DEUX denominateurs cote a cote. Si les signes de tau tiennent avec le meilleur prior disponible, l objection du §Objet tombe."
+  }
+ ],
+ "part_comblee": {
+  "formule": "f = (MARD_Phi - MARD_UKF) / (MARD_Phi - MARD_D) sur 60-90-120",
+  "code": "def part_comblee(mard_phi, mard_ukf, mard_D):\n    \"\"\"f = part de l ecart Phi -> D que l UKF comble, sur la fenetre 60-90-120.\n\n    C'est le chiffre que le mandant designe comme celui qui ferme l'attaque du §Objet et que\n    l'article citera : si f est petit, le handicap du prior n'est pas un probleme d'estimation.\n    \"\"\"\n    return (mard_phi - mard_ukf) / (mard_phi - mard_D)\n",
+  "role": "LE chiffre qui ferme l attaque, designe comme tel par le mandant, et celui que l article citera",
+  "provisoire_sur_TRAIN": "0,0043 / 0,0304 / 0,0233 point de gain a 60, 90 et 120 min pour un ecart Phi -> D de 1,654 point sur la fenetre longue, soit 1,17 % comble. A NE PAS ECRIRE comme un resultat avant DEV."
+ },
+ "lectures": {
+  "A": "f <= 0 : l UKF ne fait pas mieux que Phi sur la fenetre longue -> le handicap du prior n est PAS un probleme d estimation. La premisse tient, le denominateur de tau est equitable, et l article gagne une defense forte.",
+  "B": "0 < f < 0,90 : l UKF est entre Phi et D, encore moins bon que D -> le filtrage ameliore le predicteur mecaniste sans combler l ecart. L article rapporte tau avec les deux denominateurs.",
+  "C": "0,90 <= f <= 1,10 : l UKF est au niveau de D -> le modele mecaniste bien estime egale le reseau. L affirmation sur le couplage survit, mais « la physique seule est moins bonne » tombe, et l introduction doit etre reecrite.",
+  "D": "f > 1,10 : l UKF est meilleur que D aux horizons longs -> non prevu. L article change de forme, et il vaut infiniment mieux l apprendre maintenant qu apres soumission.",
+  "bande_de_C": "+-0.10 de l ecart Phi -> D, soit +-0,165 point de MARD sur DEV, du meme ordre que la dispersion de D entre ses douze graines sur cette fenetre (ecart-type 0,147). « Au niveau de D » veut donc dire « dans le bruit de D », et non « egal au chiffre pres ».",
+  "code": "def lecture_du_resultat(f):\n    \"\"\"A / B / C / D, par la seule part comblee f. Ecrite AVANT tout calcul de contraste.\n\n    A : f <= 0            -> l UKF ne fait pas mieux que Phi sur la fenetre longue\n    B : 0 < f < 0,90      -> entre Phi et D, encore moins bon que D\n    C : 0,90 <= f <= 1,10 -> au niveau de D\n    D : f > 1,10          -> meilleur que D aux horizons longs\n\n    La bande de C vaut +-10 % de l ecart Phi -> D, soit +-0,165 point de MARD sur DEV. Elle est du\n    meme ordre que la dispersion de D entre ses douze graines sur cette fenetre (ecart-type 0,147),\n    donc « au niveau de D » veut dire « dans le bruit de D », et non « egal au chiffre pres ».\n    \"\"\"\n    if f <= 0:\n        return 'A'\n    if f < 1 - BANDE_C:\n        return 'B'\n    if f <= 1 + BANDE_C:\n        return 'C'\n    return 'D'\n"
+ },
+ "attendu_par_le_mandant": {
+  "lecture": "B",
+  "texte": "UKF nettement meilleur que Phi aux horizons courts et seulement un peu meilleur aux longs, donc plus pres de Phi que de D sur 60-90-120",
+  "raison": "a 120 minutes l erreur dominante vient des glucides et de l insuline FUTURS, que l EDO ignore et qu aucun filtre ne devine. Un filtre corrige l etat present, pas l avenir non observe.",
+  "dementi": "un UKF qui gagne plus de la moitie de l ecart Phi -> D sur la fenetre longue, c est-a-dire f > 0,5. A dire sans l attenuer."
+ },
+ "reference_Phi_DEV": {
+  "5": 2.1059,
+  "10": 4.2033,
+  "15": 6.2806,
+  "30": 11.6779,
+  "60": 18.7961,
+  "90": 22.5307,
+  "120": 24.6251,
+  "60-90-120": 21.984
+ },
+ "reference_D_DEV": {
+  "60-90-120": 20.329747367690995
+ },
+ "denominateur_actuel_de_tau": {
+  "5": 0.073663588,
+  "10": 0.346747907,
+  "15": 0.595222707,
+  "30": 1.287633403,
+  "60": 1.804820606,
+  "90": 1.666571738,
+  "120": 1.491265553,
+  "60-90-120": 1.654252632
+ }
+}

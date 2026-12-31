@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-30T15:44:42",
+ "partition_evaluee": "DEV",
+ "origines": 853279,
+ "sujets": 77,
+ "MARD": {
+  "55": {
+   "budget": 55,
+   "MARD_5": 2.105919,
+   "MARD_10": 4.203284,
+   "MARD_15": 6.280589,
+   "MARD_30": 11.677857,
+   "MARD_60": 18.796117,
+   "MARD_90": 22.530715,
+   "MARD_120": 24.625083,
+   "MARD_60_90_120": 21.983971,
+   "sujets": 77,
+   "origines": 853279
+  },
+  "300": {
+   "budget": 300,
+   "MARD_5": 2.105919,
+   "MARD_10": 4.203284,
+   "MARD_15": 6.280589,
+   "MARD_30": 11.677857,
+   "MARD_60": 18.796117,
+   "MARD_90": 22.530715,
+   "MARD_120": 24.625083,
+   "MARD_60_90_120": 21.983971,
+   "sujets": 77,
+   "origines": 853279
+  }
+ },
+ "MARD_long": {
+  "55": 21.983971,
+  "300": 21.983971
+ },
+ "difference_MARD_long": 0.0,
+ "theta": {
+  "seuil_relatif": 0.01,
+  "sujets": 77,
+  "sujets_changes": 0,
+  "par_parametre": {
+   "kappa_I": 0,
+   "kappa_M": 0,
+   "Gref": 0,
+   "SG": 0
+  },
+  "ecart_relatif_max": 0.0,
+  "ecart_absolu_max": 0.0,
+  "identiques_au_bit_pres": true
+ },
+ "status": {
+  "TRAIN|55": {
+   "replis": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "status_retenu_non_positif": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "sujets_avec_un_depart_non_positif": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "departs_non_positifs": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "nfev_median": {
+    "PCAL": 10,
+    "M": 6
+   },
+   "nfev_q90": {
+    "PCAL": 13,
+    "M": 7
+   },
+   "nfev_au_budget": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "secondes": 42.9
+  },
+  "TRAIN|300": {
+   "replis": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "status_retenu_non_positif": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "sujets_avec_un_depart_non_positif": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "departs_non_positifs": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "nfev_median": {
+    "PCAL": 10,
+    "M": 6
+   },
+   "nfev_q90": {
+    "PCAL": 13,
+    "M": 7
+   },
+   "nfev_au_budget": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "secondes": 41.4
+  },
+  "DEV|55": {
+   "replis": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "status_retenu_non_positif": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "sujets_avec_un_depart_non_positif": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "departs_non_positifs": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "nfev_median": {
+    "PCAL": 9,
+    "M": 6
+   },
+   "nfev_q90": {
+    "PCAL": 13,
+    "M": 7
+   },
+   "nfev_au_budget": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "secondes": 4.4
+  },
+  "DEV|300": {
+   "replis": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "status_retenu_non_positif": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "sujets_avec_un_depart_non_positif": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "departs_non_positifs": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "nfev_median": {
+    "PCAL": 9,
+    "M": 6
+   },
+   "nfev_q90": {
+    "PCAL": 13,
+    "M": 7
+   },
+   "nfev_au_budget": {
+    "PCAL": 0,
+    "M": 0
+   },
+   "secondes": 4.5
+  }
+ },
+ "controle_a_reponse_connue": {
+  "publie": 21.984,
+  "recalcule": 21.983971478211828,
+  "ecart": 2.8522e-05,
+  "source": "TABLEAU_MARD.csv, prior nu Pcal, DEV, 60-90-120",
+  "accord": true
+ },
+ "validation": "NON OUVERTE",
+ "duree_min": 0.22
+}

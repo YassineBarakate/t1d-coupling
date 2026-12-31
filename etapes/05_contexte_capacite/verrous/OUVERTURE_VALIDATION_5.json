@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-24T09:46:42",
+ "regle": "ouverture unique",
+ "reentrainement": "aucun : les poids ne dependent que de TRAIN, voir l en-tete de n_validation.py",
+ "origines_TRAIN": null,
+ "configurations": [
+  "D 12/24",
+  "Pcal 12/24",
+  "D 288/64",
+  "Pcal 288/64"
+ ],
+ "graines": [
+  149,
+  263,
+  397,
+  541,
+  659,
+  787
+ ],
+ "modeles_sha256": {
+  "D|12|24|149": "511f391bc1ff0ef1c4d7154a9e627ba4565bee47e9746f4f6dcbdab179e1cdc1",
+  "D|12|24|263": "51d5d062d82d90b86799c3d98b082781ac50f2439de3259bfa213745eff1dd34",
+  "D|12|24|397": "c942c47cd7342422859fe48a3a894015c51bdb767b1f5eaad255c55357f08a59",
+  "D|12|24|541": "b576874aa056ce18408f4c1439fade5e94a0864a4c095b84e150fe1824f364f6",
+  "D|12|24|659": "0af8f07d71534ecd6fc52bdbfa7a641b841ae053ca6b2386d74189012484ce01",
+  "D|12|24|787": "0585f025a1f9a39ec142d75f3b11a34c6d644be9f823b4c0a48a01792634f08d",
+  "Pcal|12|24|149": "bb0c3e7280795b10dcd17a280d2186be098192370320bc1a8656cdd8b782262a",
+  "Pcal|12|24|263": "b93815cbf7a966aacbb27a4b9331770a4d6c6d7ae113067eab36df3bfd162059",
+  "Pcal|12|24|397": "1c71f0832eafe263d6aea40dc1c40deacacbd86e3f0c377c96cf0cf2cd5aff47",
+  "Pcal|12|24|541": "b14e918932c6a9c90f316b05a42f8ab268b47dad20639ab265460689fab4a6ed",
+  "Pcal|12|24|659": "a511f6283287268c0d247139b6ce51d78e2d2434547e8caa885761c4505c9c89",
+  "Pcal|12|24|787": "0387320cb8266be055c18f7edf55517cb0408b0d88dea14cb24902fc5949adc0",
+  "D|288|64|149": "9502453040e08c7554522aef3dd9a3fa19395f5d52eea0d748b6475830f08c71",
+  "D|288|64|263": "58436e39ce554a7b87ea29da3052759e3dc0917ce1e6a93878e3b6544452b12f",
+  "D|288|64|397": "499e83ff2fafb84be57745fe8dc76c1300f08525d6d271323ff82dbc6307a809",
+  "D|288|64|541": "a855ea5724afdf9b1fd060359b601bce2af2a2da8b44eb7fd6d3416c4e6565b9",
+  "D|288|64|659": "5ceb2dd37789111350d2218a9ee5eb4e568d31e45115ae4cf4f14a6eaf91e1c2",
+  "D|288|64|787": "9207dd155686288b845ff5501012a9378ebd2245e414a4298d4c3e045cf88401",
+  "Pcal|288|64|149": "25bf02d2a40f51c8f35d47603b056587c7c5d5930c538878b630912e65d70c20",
+  "Pcal|288|64|263": "e9895523cbbceef88ee2133b1f945a96a1723cb835f924eba42ac5d4a1d172a0",
+  "Pcal|288|64|397": "b36d1ac17095cb320a7f26e77bb3d9ee80a0656df4e870a4305af819bee1eb88",
+  "Pcal|288|64|541": "c10aa4c08c710f3ca6209bd572eb6525bd7f300a570c7401d45efda6de05437d",
+  "Pcal|288|64|659": "04770c2d868f940a96e992d03053582d12d10cfda93359911b4e3ea15893f708",
+  "Pcal|288|64|787": "ef505ec2ca37347c26e3ede46ed18f82e969b415402b6b6ff47b310e3523af33"
+ },
+ "corrections_de_code_consignees": [
+  {
+   "fichier": "h_persistance.py",
+   "sha_verrou": "441030e6ba4b5c24328f162fb931cb670410950470db4359d86fce1b19629b53",
+   "sha_courant": "eaa597ffba9ec8c3201d146eb8300f60144c0671959e94f18b42d7c08c08936b",
+   "nature": "Meme correction que i_evaluer.py : horizon ecrit en chaine, pour que la deduplication de DEV_COMPLET.csv fonctionne."
+  },
+  {
+   "fichier": "i_evaluer.py",
+   "sha_verrou": "1d3ad9fc8c49d2f5501a96568d450864ffc54bc71e7a6d7550410d6cc296e17a",
+   "sha_courant": "714cad0b39d5875f93ff83e6b684eaadb61651e7dd5c8fe918eafd6338e92e96",
+   "nature": "horizon ecrit en chaine (str) et non en entier. La colonne melangeait des entiers (5, 10, ...) et la chaine '60-90-120' ; relue depuis le CSV elle devenait entierement texte, si bien que drop_duplicates ne reconnaissait plus les lignes deja presentes et que DEV_COMPLET.csv contenait des doublons exacts pour les sept horizons numeriques. Les valeurs etaient identiques, donc aucun chiffre ne change, mais z_recalcul.py refusait de comparer. DEV_COMPLET.csv est regenere depuis zero."
+  },
+  {
+   "fichier": "k_placebo.py",
+   "sha_verrou": "6028d8517250dd30cbb6498377d173b8078b7d7da52a37989577e0e37b6174f8",
+   "sha_courant": "e6b97ed2608423a41910d472afe31822cff5dd8e549ba54ff5c07473832f94ce",
+   "nature": "Le texte du motif de la cellule retenue disait 22 paires NON SEPARABLES ; le compte calcule est 23 sur 28. Le chiffre calcule figurait deja correctement dans le verrou (phase1.la_regle_ne_departage_pas.paires_non_separables = 23) ; seul le texte libre etait faux. Aucun calcul ni choix modifie."
+  },
+  {
+   "fichier": "m_contrastes.py",
+   "sha_verrou": "f431093ebf8a51c1697482af05a73d6919bbca6357604f56e804406ca20b0f45",
+   "sha_courant": "8dd334d3712d044c12a90ceb83f0d416fc3626e0d5daee41f70442088c419c0f",
+   "nature": "Colonne 'mesurable' ajoutee a la liste des champs non numeriques de JUGEMENT_5.json : la conversion en float levait ValueError. Correction d ecriture seule, aucun calcul touche."
+  },
+  {
+   "fichier": "z_recalcul.py",
+   "sha_verrou": "21d38e58af76bac6a553457b63bc929ed0fcf84211704eb5be4c20de9407fbf6",
+   "sha_courant": "810e52a23614fabdb87bbcf9f1f868a8200b9bc8f5342597fb09b7f9222768f0",
+   "nature": "Deuxieme argument de partition (DEV par defaut, VALIDATION en phase 3) : meme chemin de recalcul independant pour les chiffres de VALIDATION. Comparaison des colonnes graine et horizon en chaine, pour tolerer la ligne 'moyenne' de VALIDATION_5.csv. Sortie renommee RECALCUL_<bras>_<partition>.csv. Aucune formule de calcul touchee."
+  }
+ ],
+ "seuils_descriptifs": {
+  "30 min": 7.0,
+  "60 min": 12.0
+ },
+ "rappel": "VALIDATION a deja ete ouverte en 3B et en 3C ; ce n est pas une confirmation independante. Une confirmation propre exigera test.parquet, qui reste scelle."
+}

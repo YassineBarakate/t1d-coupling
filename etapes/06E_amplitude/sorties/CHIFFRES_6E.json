@@ -1,0 +1,752 @@
+{
+ "quand": "2026-12-26T12:49:39",
+ "verdict": "TOUS CONFORMES",
+ "nb": 106,
+ "conformes": 106,
+ "recalcul": "ACCORD",
+ "controle_mandat": "ECARTS",
+ "chiffres": [
+  {
+   "chiffre": "facteur kappa_I, rapport des medianes",
+   "rapport": 8.95,
+   "source": 8.9521,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "facteur kappa_I, mediane par sujet",
+   "rapport": 8.62,
+   "source": 8.6206,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "facteur SG",
+   "rapport": 3.843,
+   "source": 3.8433,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "facteur kappa_M",
+   "rapport": 7.793,
+   "source": 7.7931,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "facteur Gref",
+   "rapport": 1.317,
+   "source": 1.3167,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pord h5",
+   "rapport": 0.7,
+   "source": 0.7,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pord h10",
+   "rapport": 0.35,
+   "source": 0.35,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pord h15",
+   "rapport": 0.25,
+   "source": 0.25,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pord h30",
+   "rapport": 0.2,
+   "source": 0.2,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pord h60",
+   "rapport": 0.3,
+   "source": 0.3,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pord h90",
+   "rapport": 0.4,
+   "source": 0.4,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pord h120",
+   "rapport": 0.5,
+   "source": 0.5,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pcal h5",
+   "rapport": 0.95,
+   "source": 0.95,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pcal h10",
+   "rapport": 1.05,
+   "source": 1.05,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pcal h15",
+   "rapport": 1.05,
+   "source": 1.05,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pcal h30",
+   "rapport": 0.95,
+   "source": 0.95,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pcal h60",
+   "rapport": 0.85,
+   "source": 0.85,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pcal h90",
+   "rapport": 0.85,
+   "source": 0.85,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pcal h120",
+   "rapport": 0.85,
+   "source": 0.85,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pord 60-90-120",
+   "rapport": 0.4,
+   "source": 0.4,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "alpha* Pcal 60-90-120",
+   "rapport": 0.85,
+   "source": 0.85,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pord a alpha*, DEV, h30",
+   "rapport": 12.484,
+   "source": 12.4841,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pcal a alpha*, DEV, h30",
+   "rapport": 11.671,
+   "source": 11.6705,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pord a alpha=1, DEV, h30",
+   "rapport": 18.35,
+   "source": 18.3503,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "persistance DEV h30",
+   "rapport": 13.069,
+   "source": 13.0687,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pord a alpha*, VAL, h30",
+   "rapport": 12.728,
+   "source": 12.7276,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pcal a alpha*, VAL, h30",
+   "rapport": 11.851,
+   "source": 11.8511,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pord a alpha*, DEV, 60-90-120",
+   "rapport": 22.578,
+   "source": 22.5775,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pcal a alpha*, DEV, 60-90-120",
+   "rapport": 21.877,
+   "source": 21.877,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pord a alpha*, VAL, 60-90-120",
+   "rapport": 23.076,
+   "source": 23.0761,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "Pcal a alpha*, VAL, 60-90-120",
+   "rapport": 22.226,
+   "source": 22.2262,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "sur-ajustement max du choix de alpha",
+   "rapport": 0.0023,
+   "source": 0.0023,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pord DEV h5",
+   "rapport": 15.98,
+   "source": 15.982,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pord DEV h10",
+   "rapport": 7.15,
+   "source": 7.152,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pord DEV h15",
+   "rapport": 4.74,
+   "source": 4.737,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pord DEV h30",
+   "rapport": 4.47,
+   "source": 4.473,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pord DEV h60",
+   "rapport": 8.42,
+   "source": 8.417,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pord DEV h90",
+   "rapport": 12.83,
+   "source": 12.83,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pord DEV h120",
+   "rapport": 16.5,
+   "source": 16.503,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pcal DEV h5",
+   "rapport": 24.0,
+   "source": 23.996,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pcal DEV h10",
+   "rapport": 19.5,
+   "source": 19.505,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pcal DEV h15",
+   "rapport": 15.88,
+   "source": 15.878,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pcal DEV h30",
+   "rapport": 10.7,
+   "source": 10.699,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pcal DEV h60",
+   "rapport": 11.42,
+   "source": 11.421,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pcal DEV h90",
+   "rapport": 14.88,
+   "source": 14.876,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "information Pcal DEV h120",
+   "rapport": 18.39,
+   "source": 18.391,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pord DEV h5",
+   "rapport": 93.88,
+   "source": 93.88,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pord DEV h15",
+   "rapport": 154.54,
+   "source": 154.54,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pord DEV h30",
+   "rapport": 172.97,
+   "source": 172.97,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pord DEV h60",
+   "rapport": 182.76,
+   "source": 182.76,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pord DEV h120",
+   "rapport": 150.85,
+   "source": 150.85,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pcal DEV h5",
+   "rapport": 11.13,
+   "source": 11.13,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pcal DEV h30",
+   "rapport": 52.04,
+   "source": 52.04,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pcal DEV h60",
+   "rapport": 62.02,
+   "source": 62.02,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pcal DEV h120",
+   "rapport": 57.62,
+   "source": 57.62,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "signe change Pord DEV h15",
+   "rapport": 43.41,
+   "source": 43.41,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "signe change Pord DEV h30",
+   "rapport": 45.647,
+   "source": 45.647,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "signe change Pord DEV h60",
+   "rapport": 45.515,
+   "source": 45.515,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "signe change Pcal DEV h30",
+   "rapport": 20.372,
+   "source": 20.372,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "MARD complet Pord DEV h30",
+   "rapport": 18.35,
+   "source": 18.3503,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "MARD sans_I Pord DEV h30",
+   "rapport": 25.641,
+   "source": 25.6409,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "MARD derive Pord DEV h30",
+   "rapport": 19.631,
+   "source": 19.6313,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "MARD complet Pcal DEV h30",
+   "rapport": 11.678,
+   "source": 11.6779,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "MARD complet Pord DEV h60",
+   "rapport": 27.036,
+   "source": 27.0359,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "MARD sans_I Pord DEV h60",
+   "rapport": 43.794,
+   "source": 43.7945,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "contribution signee Pord DEV h30",
+   "rapport": -1.6696,
+   "source": -1.6696,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "contribution signee Pord DEV h60",
+   "rapport": -2.8823,
+   "source": -2.8823,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "contribution signee Pcal DEV h30",
+   "rapport": -0.1804,
+   "source": -0.1804,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "contribution negative Pord DEV h30",
+   "rapport": 98.66,
+   "source": 98.66,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "mouvement complet Pord DEV h30",
+   "rapport": 0.9652,
+   "source": 0.9652,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "mouvement derive Pord DEV h30",
+   "rapport": 0.9317,
+   "source": 0.9317,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pord VAL h30",
+   "rapport": 176.31,
+   "source": 176.31,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "part insuline Pord VAL h60",
+   "rapport": 188.46,
+   "source": 188.46,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "signe change Pord VAL h30",
+   "rapport": 45.286,
+   "source": 45.286,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat tercile DEV h30 X bas",
+   "rapport": 1.76,
+   "source": 1.7601,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat tercile DEV h30 X moyen",
+   "rapport": 1.912,
+   "source": 1.9119,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat tercile DEV h30 X haut",
+   "rapport": 3.343,
+   "source": 3.3432,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat tercile DEV h60 X haut",
+   "rapport": 4.622,
+   "source": 4.6215,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat tercile VALIDATION h30 X haut",
+   "rapport": 3.639,
+   "source": 3.6387,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat tercile VALIDATION h60 X haut",
+   "rapport": 4.825,
+   "source": 4.8251,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat croisement DEV h30 X haut | hausse",
+   "rapport": 1.051,
+   "source": 1.0509,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat croisement DEV h60 X haut | hausse",
+   "rapport": 2.003,
+   "source": 2.0035,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat croisement DEV h30 X bas | hausse",
+   "rapport": -1.164,
+   "source": -1.1636,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat croisement VALIDATION h30 X haut | hausse",
+   "rapport": 1.448,
+   "source": 1.4484,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat croisement VALIDATION h60 X bas | hausse",
+   "rapport": -2.259,
+   "source": -2.2589,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat croisement DEV h30 X haut | reste",
+   "rapport": 3.386,
+   "source": 3.3865,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "part d origines X haut | hausse DEV h30",
+   "rapport": 0.796,
+   "source": 0.796,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "part d origines X haut | hausse DEV h60",
+   "rapport": 2.603,
+   "source": 2.603,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "contribution X haut | hausse DEV h30",
+   "rapport": 0.0084,
+   "source": 0.0084,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "contribution X haut | hausse DEV h60",
+   "rapport": 0.0521,
+   "source": 0.0521,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "contribution X haut | reste DEV h30",
+   "rapport": 1.1032,
+   "source": 1.1032,
+   "decimales": 4,
+   "conforme": true
+  },
+  {
+   "chiffre": "mauvais sens DEV h30 X haut | hausse",
+   "rapport": 51.524,
+   "source": 51.524,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "mauvais sens DEV h60 X haut | hausse",
+   "rapport": 56.57,
+   "source": 56.57,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "mauvais sens DEV h30 X bas | hausse",
+   "rapport": 21.73,
+   "source": 21.73,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "mauvais sens VALIDATION h30 X haut | hausse",
+   "rapport": 51.724,
+   "source": 51.724,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "rapport amplitude tercile DEV h30 X bas",
+   "rapport": 1.343,
+   "source": 1.3429,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "rapport amplitude tercile DEV h30 X moyen",
+   "rapport": 1.4,
+   "source": 1.3995,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "rapport amplitude tercile DEV h30 X haut",
+   "rapport": 1.825,
+   "source": 1.8254,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "degat Pcal tercile X haut DEV h30",
+   "rapport": 0.236,
+   "source": 0.2359,
+   "decimales": 3,
+   "conforme": true
+  },
+  {
+   "chiffre": "sujets defavorables DEV h5",
+   "rapport": 100.0,
+   "source": 100.0,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "sujets defavorables DEV h10",
+   "rapport": 100.0,
+   "source": 100.0,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "sujets defavorables DEV h15",
+   "rapport": 100.0,
+   "source": 100.0,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "sujets defavorables DEV h30",
+   "rapport": 94.81,
+   "source": 94.81,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "sujets defavorables DEV h60",
+   "rapport": 90.91,
+   "source": 90.91,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "sujets defavorables DEV h120",
+   "rapport": 76.62,
+   "source": 76.62,
+   "decimales": 2,
+   "conforme": true
+  },
+  {
+   "chiffre": "sujets defavorables VAL h120",
+   "rapport": 79.56,
+   "source": 79.56,
+   "decimales": 2,
+   "conforme": true
+  }
+ ]
+}

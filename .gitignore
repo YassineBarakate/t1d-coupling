@@ -1,0 +1,36 @@
+# Données de patients : jamais versionnées
+donnees_privees/
+*.parquet
+*.npy
+*.npz
+*.pkl
+
+# Poids de réseaux
+modeles/
+*.pt
+*.pth
+
+# Pieds de parquet : métadonnées des fichiers scellés
+*.parquet.bin
+pied_*.bin
+
+# Sorties volumineuses
+*.csv.gz
+*.zip
+
+# Partition de sélection intermédiaire
+sorties/dev/
+
+# Environnement local
+ENVIRONNEMENT.json
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Journal de construction du dépôt
+_journal_construction.json
+
+# Restes d'ecriture atomique
+*.tmp
